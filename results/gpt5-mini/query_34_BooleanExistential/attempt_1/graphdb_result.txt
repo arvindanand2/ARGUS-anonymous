@@ -1,0 +1,1322 @@
+manufacturer	product	label
+http://example.org/ontology/SC/a-americancompanies_dhs-company-inst	http://example.org/ontology/SC/SnaptiteValvedNipples-product	Snaptite Valved Nipples
+http://example.org/ontology/SC/a1machining_mskg-company-inst	http://example.org/ontology/SC/TurbineValves-product	Turbine Valves
+http://example.org/ontology/SC/aaaind_dhs-company-inst	http://example.org/ontology/SC/ValveAssemblies-product	Valve Assemblies
+http://example.org/ontology/SC/aagroup_dhs-company-inst	http://example.org/ontology/SC/ValveBlocks-product	Valve Blocks
+http://example.org/ontology/SC/abilityengineering_dhs-company-inst	http://example.org/ontology/SC/VacuumSealOffValves-product	Vacuum Seal Off Valves
+http://example.org/ontology/SC/abilityengineering_dhs-company-inst	http://example.org/ontology/SC/CryogenicCheckValve-product	Cryogenic Check Valve
+http://example.org/ontology/SC/abilityengineering_dhs-company-inst	http://example.org/ontology/SC/CatalystMeteringValves-product	Catalyst Metering Valves
+http://example.org/ontology/SC/accortechnology_dhs-company-inst	http://example.org/ontology/SC/CompressionValve-product	Compression Valve
+http://example.org/ontology/SC/accortechnology_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/accumatics_mskg-company-inst	http://example.org/ontology/SC/BallValves-product	Ball Valves
+http://example.org/ontology/SC/accumatics_mskg-company-inst	http://example.org/ontology/SC/CheckValves-product	Check Valves
+http://example.org/ontology/SC/accumatics_mskg-company-inst	http://example.org/ontology/SC/ControlValves-product	Control Valves
+http://example.org/ontology/SC/accumatics_mskg-company-inst	http://example.org/ontology/SC/PressurizedValveShutoffs-product	Pressurized Valve Shutoffs
+http://example.org/ontology/SC/accumatics_mskg-company-inst	http://example.org/ontology/SC/ReliefValves-product	Relief Valves
+http://example.org/ontology/SC/acemetalfinishing_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/acrylicart_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/acs-parts_mskg-company-inst	http://example.org/ontology/SC/FlowControlValve-product	Flow Control Valve
+http://example.org/ontology/SC/acs-parts_mskg-company-inst	http://example.org/ontology/SC/MotorizedWaterValve-product	Motorized Water Valve
+http://example.org/ontology/SC/acutecprecision_mskg-company-inst	http://example.org/ontology/SC/LeeCheckValves-product	Lee Check Valves
+http://example.org/ontology/SC/advancedceramictech_mskg-company-inst	http://example.org/ontology/SC/Valve-product	Valve
+http://example.org/ontology/SC/advcosinc_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/advcosinc_dhs-company-inst	http://example.org/ontology/SC/ValveComponents-product	Valve Components
+http://example.org/ontology/SC/aerospace-controls_dhs-company-inst	http://example.org/ontology/SC/AircraftValves-product	Aircraft Valves
+http://example.org/ontology/SC/aerospacecomponents_dhs-company-inst	http://example.org/ontology/SC/ReliefValves-product	Relief Valves
+http://example.org/ontology/SC/aerostarmfg_mskg-company-inst	http://example.org/ontology/SC/PumpsAndValves-product	Pumps And Valves
+http://example.org/ontology/SC/afetexas_mskg-company-inst	http://example.org/ontology/SC/ValveVaults-product	Valve Vaults
+http://example.org/ontology/SC/afgco_mskg-company-inst	http://example.org/ontology/SC/CheckValveGaskets-product	Check Valve Gaskets
+http://example.org/ontology/SC/aggressivetube_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/agstech_mskg-company-inst	http://example.org/ontology/SC/ControlValves-product	Control Valves
+http://example.org/ontology/SC/aimachining_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/aipprecision_mskg-company-inst	http://example.org/ontology/SC/ValveComponents-product	Valve Components
+http://example.org/ontology/SC/ajrindustries_dhs-company-inst	http://example.org/ontology/SC/ValveBlocks-product	Valve Blocks
+http://example.org/ontology/SC/albanymachine_mskg-company-inst	http://example.org/ontology/SC/HydraulicValves-product	Hydraulic Valves
+http://example.org/ontology/SC/aldaghonold_dhs-company-inst	http://example.org/ontology/SC/ThermostaticMixingValves-product	Thermostatic Mixing Valves
+http://example.org/ontology/SC/alehydraulic_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/alfalaval_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/alkoncorp_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/almomanifold_dhs-company-inst	http://example.org/ontology/SC/LogicPoppetValves-product	Logic Poppet Valves
+http://example.org/ontology/SC/americanblock_dhs-company-inst	http://example.org/ontology/SC/CollapsingPinReliefValve-product	Collapsing Pin Relief Valve
+http://example.org/ontology/SC/americanblock_dhs-company-inst	http://example.org/ontology/SC/ResetReliefValve-product	Reset Relief Valve
+http://example.org/ontology/SC/americanblock_dhs-company-inst	http://example.org/ontology/SC/PressureReliefValve-product	Pressure Relief Valve
+http://example.org/ontology/SC/americanblock_dhs-company-inst	http://example.org/ontology/SC/DartCheckValve-product	Dart Check Valve
+http://example.org/ontology/SC/americanblock_dhs-company-inst	http://example.org/ontology/SC/PlugValves-product	Plug Valves
+http://example.org/ontology/SC/americanblock_dhs-company-inst	http://example.org/ontology/SC/ChokeValves-product	Choke Valves
+http://example.org/ontology/SC/americaninsertflange_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/americaninsertflange_mskg-company-inst	http://example.org/ontology/SC/JacketedValves-product	Jacketed Valves
+http://example.org/ontology/SC/ameriprectool_mskg-company-inst	http://example.org/ontology/SC/ShutOffValves-product	Shut Off Valves
+http://example.org/ontology/SC/amgindy_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/ampcosafetytools_dhs-company-inst	http://example.org/ontology/SC/ValveWheelHooks-product	Valve Wheel Hooks
+http://example.org/ontology/SC/amtechmachine_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/amtechmachine_mskg-company-inst	http://example.org/ontology/SC/HighendValves-product	Highend Valves
+http://example.org/ontology/SC/amtexprecision_dhs-company-inst	http://example.org/ontology/SC/FixedvalveTray-product	Fixedvalve Tray
+http://example.org/ontology/SC/amtexprecision_dhs-company-inst	http://example.org/ontology/SC/FloatingvalveTray-product	Floatingvalve Tray
+http://example.org/ontology/SC/anchorharvey_dhs-company-inst	http://example.org/ontology/SC/SelfcontainedBreathingApparatusValves-product	Selfcontained Breathing Apparatus Valves
+http://example.org/ontology/SC/andersondahlen_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/andersonshumaker_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/ap-corp_dhs-company-inst	http://example.org/ontology/SC/FluidControlValves-product	Fluid Control Valves
+http://example.org/ontology/SC/apscopower_dhs-company-inst	http://example.org/ontology/SC/ValveAndFittingKits-product	Valve And Fitting Kits
+http://example.org/ontology/SC/apscopower_dhs-company-inst	http://example.org/ontology/SC/PressureProtectionValves-product	Pressure Protection Valves
+http://example.org/ontology/SC/apscopower_dhs-company-inst	http://example.org/ontology/SC/SelectorValves-product	Selector Valves
+http://example.org/ontology/SC/apscopower_dhs-company-inst	http://example.org/ontology/SC/DirectionalControlValves-product	Directional Control Valves
+http://example.org/ontology/SC/aptech-online_dhs-company-inst	http://example.org/ontology/SC/CheckValves-product	Check Valves
+http://example.org/ontology/SC/aptech-online_dhs-company-inst	http://example.org/ontology/SC/DiaphragmValves-product	Diaphragm Valves
+http://example.org/ontology/SC/aptech-online_dhs-company-inst	http://example.org/ontology/SC/ManualValves-product	Manual Valves
+http://example.org/ontology/SC/aquatrol_dhs-company-inst	http://example.org/ontology/SC/ReliefValves-product	Relief Valves
+http://example.org/ontology/SC/aquatrol_dhs-company-inst	http://example.org/ontology/SC/SafetyValves-product	Safety Valves
+http://example.org/ontology/SC/aquatrol_dhs-company-inst	http://example.org/ontology/SC/SafetyReliefValves-product	Safety Relief Valves
+http://example.org/ontology/SC/aquatrol_dhs-company-inst	http://example.org/ontology/SC/PressureReliefValves-product	Pressure Relief Valves
+http://example.org/ontology/SC/aquatrol_dhs-company-inst	http://example.org/ontology/SC/LiquidReliefValves-product	Liquid Relief Valves
+http://example.org/ontology/SC/araero_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/armadatech_mskg-company-inst	http://example.org/ontology/SC/ValveLocators-product	Valve Locators
+http://example.org/ontology/SC/armadatech_mskg-company-inst	http://example.org/ontology/SC/SprinklerWireAndValveLocator-product	Sprinkler Wire And Valve Locator
+http://example.org/ontology/SC/armadatech_mskg-company-inst	http://example.org/ontology/SC/DigitalWireAndValveLocator-product	Digital Wire And Valve Locator
+http://example.org/ontology/SC/armstrongmachine_mskg-company-inst	http://example.org/ontology/SC/SlushPumpValves-product	Slush Pump Valves
+http://example.org/ontology/SC/arnettepattern_dhs-company-inst	http://example.org/ontology/SC/ExhaustValveAssemblies-product	Exhaust Valve Assemblies
+http://example.org/ontology/SC/asbg_dhs-company-inst	http://example.org/ontology/SC/FlapperValves-product	Flapper Valves
+http://example.org/ontology/SC/asbg_dhs-company-inst	http://example.org/ontology/SC/ReedValves-product	Reed Valves
+http://example.org/ontology/SC/asbg_dhs-company-inst	http://example.org/ontology/SC/SuctionValves-product	Suction Valves
+http://example.org/ontology/SC/asbg_dhs-company-inst	http://example.org/ontology/SC/DischargeValves-product	Discharge Valves
+http://example.org/ontology/SC/asbg_dhs-company-inst	http://example.org/ontology/SC/LeafValves-product	Leaf Valves
+http://example.org/ontology/SC/asbg_dhs-company-inst	http://example.org/ontology/SC/ExhaustValves-product	Exhaust Valves
+http://example.org/ontology/SC/asbg_dhs-company-inst	http://example.org/ontology/SC/ValvePlates-product	Valve Plates
+http://example.org/ontology/SC/asdac_mskg-company-inst	http://example.org/ontology/SC/GasValves-product	Gas Valves
+http://example.org/ontology/SC/asdac_mskg-company-inst	http://example.org/ontology/SC/ValveStemsAndSeals-product	Valve Stems And Seals
+http://example.org/ontology/SC/ashlandfoundrymachineworks_mskg-company-inst	http://example.org/ontology/SC/ValveComponents-product	Valve Components
+http://example.org/ontology/SC/auto-turn_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/auto-turn_dhs-company-inst	http://example.org/ontology/SC/PressureReliefValves-product	Pressure Relief Valves
+http://example.org/ontology/SC/automaticvalve_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/avantiengineering_dhs-company-inst	http://example.org/ontology/SC/ValveSpools-product	Valve Spools
+http://example.org/ontology/SC/avantiengineering_dhs-company-inst	http://example.org/ontology/SC/ValveSeats-product	Valve Seats
+http://example.org/ontology/SC/awpwaterjet_mskg-company-inst	http://example.org/ontology/SC/OnoffValve-product	Onoff Valve
+http://example.org/ontology/SC/aymcdonald_dhs-company-inst	http://example.org/ontology/SC/BallValves-product	Ball Valves
+http://example.org/ontology/SC/aymcdonald_dhs-company-inst	http://example.org/ontology/SC/InlineDualCheckValves-product	Inline Dual Check Valves
+http://example.org/ontology/SC/babcock_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/baileyboiler_dhs-company-inst	http://example.org/ontology/SC/SafetyValves-product	Safety Valves
+http://example.org/ontology/SC/baileyboiler_dhs-company-inst	http://example.org/ontology/SC/BlowdownValves-product	Blowdown Valves
+http://example.org/ontology/SC/bakerhughes_dhs-company-inst	http://example.org/ontology/SC/IsolationValves-product	Isolation Valves
+http://example.org/ontology/SC/ballvalve_dhs-company-inst	http://example.org/ontology/SC/BallValves-product	Ball Valves
+http://example.org/ontology/SC/ballvalve_dhs-company-inst	http://example.org/ontology/SC/ValveAutomationSystems-product	Valve Automation Systems
+http://example.org/ontology/SC/balon_dhs-company-inst	http://example.org/ontology/SC/FloatingBallValves-product	Floating Ball Valves
+http://example.org/ontology/SC/balon_dhs-company-inst	http://example.org/ontology/SC/TrunnionBallValves-product	Trunnion Ball Valves
+http://example.org/ontology/SC/balon_dhs-company-inst	http://example.org/ontology/SC/SwingCheckValves-product	Swing Check Valves
+http://example.org/ontology/SC/balon_dhs-company-inst	http://example.org/ontology/SC/NeedleValves-product	Needle Valves
+http://example.org/ontology/SC/bandbmolders_mskg-company-inst	http://example.org/ontology/SC/DiverterValvesPlates-product	Diverter Valves  Plates
+http://example.org/ontology/SC/bardane_mskg-company-inst	http://example.org/ontology/SC/HydraulicValves-product	Hydraulic Valves
+http://example.org/ontology/SC/barkenshardchrome_dhs-company-inst	http://example.org/ontology/SC/ValveBlocks-product	Valve Blocks
+http://example.org/ontology/SC/barkenshardchrome_dhs-company-inst	http://example.org/ontology/SC/ControlValves-product	Control Valves
+http://example.org/ontology/SC/barocompanies_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/barocompanies_dhs-company-inst	http://example.org/ontology/SC/ControlValves-product	Control Valves
+http://example.org/ontology/SC/barocompanies_dhs-company-inst	http://example.org/ontology/SC/SafetyReliefValves-product	Safety Relief Valves
+http://example.org/ontology/SC/barocompanies_dhs-company-inst	http://example.org/ontology/SC/InstrumentValves-product	Instrument Valves
+http://example.org/ontology/SC/barocompanies_dhs-company-inst	http://example.org/ontology/SC/AutomatedValves-product	Automated Valves
+http://example.org/ontology/SC/bay-valve_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/bay-valve_dhs-company-inst	http://example.org/ontology/SC/ValveProducts-product	Valve Products
+http://example.org/ontology/SC/bay-valve_dhs-company-inst	http://example.org/ontology/SC/SafetyAndControlValves-product	Safety And Control Valves
+http://example.org/ontology/SC/bayat_mskg-company-inst	http://example.org/ontology/SC/SolenoidValves-product	Solenoid Valves
+http://example.org/ontology/SC/beaverstateplastics_mskg-company-inst	http://example.org/ontology/SC/IrrigationValveDiscs-product	Irrigation Valve Discs
+http://example.org/ontology/SC/benningautoparts_mskg-company-inst	http://example.org/ontology/SC/AirConditionerExpansionValve-product	Air Conditioner Expansion Valve
+http://example.org/ontology/SC/bentonfoundry_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/bericvalves_dhs-company-inst	http://example.org/ontology/SC/ValveProducts-product	Valve Products
+http://example.org/ontology/SC/bericvalves_dhs-company-inst	http://example.org/ontology/SC/QualityValveProducts-product	Quality Valve Products
+http://example.org/ontology/SC/bestfab_dhs-company-inst	http://example.org/ontology/SC/MarineValves-product	Marine Valves
+http://example.org/ontology/SC/bgproducts_dhs-company-inst	http://example.org/ontology/SC/WayValves-product	Way Valves
+http://example.org/ontology/SC/bgrsinc_dhs-company-inst	http://example.org/ontology/SC/DoubleDumpGateAirlockValves-product	Double Dump Gate Airlock Valves
+http://example.org/ontology/SC/bgrsinc_dhs-company-inst	http://example.org/ontology/SC/FlowValves-product	Flow Valves
+http://example.org/ontology/SC/bhdt_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/blacinc_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/blacinc_dhs-company-inst	http://example.org/ontology/SC/BallValves-product	Ball Valves
+http://example.org/ontology/SC/blacinc_dhs-company-inst	http://example.org/ontology/SC/CheckValves-product	Check Valves
+http://example.org/ontology/SC/blacinc_dhs-company-inst	http://example.org/ontology/SC/PlugValves-product	Plug Valves
+http://example.org/ontology/SC/blacinc_dhs-company-inst	http://example.org/ontology/SC/IsolationValves-product	Isolation Valves
+http://example.org/ontology/SC/blacinc_dhs-company-inst	http://example.org/ontology/SC/ButterflyValves-product	Butterfly Valves
+http://example.org/ontology/SC/blacinc_dhs-company-inst	http://example.org/ontology/SC/GlobeValves-product	Globe Valves
+http://example.org/ontology/SC/blacinc_dhs-company-inst	http://example.org/ontology/SC/GateValves-product	Gate Valves
+http://example.org/ontology/SC/blacinc_dhs-company-inst	http://example.org/ontology/SC/SlideValves-product	Slide Valves
+http://example.org/ontology/SC/blacinc_dhs-company-inst	http://example.org/ontology/SC/RisingStemTypeControlValves-product	Rising Stem Type Control Valves
+http://example.org/ontology/SC/blacinc_dhs-company-inst	http://example.org/ontology/SC/FractionatorIsolationValves-product	Fractionator Isolation Valves
+http://example.org/ontology/SC/blacinc_dhs-company-inst	http://example.org/ontology/SC/AntisurgeControlValves-product	Antisurge Control Valves
+http://example.org/ontology/SC/blacinc_dhs-company-inst	http://example.org/ontology/SC/EthyleneTransferLineValves-product	Ethylene Transfer Line Valves
+http://example.org/ontology/SC/blacinc_dhs-company-inst	http://example.org/ontology/SC/EthyleneBypassValves-product	Ethylene Bypass Valves
+http://example.org/ontology/SC/blacinc_dhs-company-inst	http://example.org/ontology/SC/PolypropyleneValves-product	Polypropylene Valves
+http://example.org/ontology/SC/blacinc_dhs-company-inst	http://example.org/ontology/SC/PropyleneValves-product	Propylene Valves
+http://example.org/ontology/SC/blueridgediecasting_mskg-company-inst	http://example.org/ontology/SC/ValveBodies-product	Valve Bodies
+http://example.org/ontology/SC/bmfcorp_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/bobdeansupply_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/bolttechmannings_mskg-company-inst	http://example.org/ontology/SC/ValveExerciseTool-product	Valve Exercise Tool
+http://example.org/ontology/SC/borgwarner_dhs-company-inst	http://example.org/ontology/SC/EgrValves-product	Egr Valves
+http://example.org/ontology/SC/bowmanvillefoundry_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/boyermachine_dhs-company-inst	http://example.org/ontology/SC/CheckValves-product	Check Valves
+http://example.org/ontology/SC/bramptonprecision_mskg-company-inst	http://example.org/ontology/SC/PumpAndValveParts-product	Pump And Valve Parts
+http://example.org/ontology/SC/brand-hyd_dhs-company-inst	http://example.org/ontology/SC/ReliefValves-product	Relief Valves
+http://example.org/ontology/SC/brand-hyd_dhs-company-inst	http://example.org/ontology/SC/HydraulicValves-product	Hydraulic Valves
+http://example.org/ontology/SC/brand-hyd_dhs-company-inst	http://example.org/ontology/SC/PilotCheckShuttleValves-product	Pilot Check  Shuttle Valves
+http://example.org/ontology/SC/brand-hyd_dhs-company-inst	http://example.org/ontology/SC/MonoblockValves-product	Monoblock Valves
+http://example.org/ontology/SC/brand-hyd_dhs-company-inst	http://example.org/ontology/SC/StackValves-product	Stack Valves
+http://example.org/ontology/SC/brasscraft_dhs-company-inst	http://example.org/ontology/SC/GasBallValves-product	Gas Ball Valves
+http://example.org/ontology/SC/brasscraft_dhs-company-inst	http://example.org/ontology/SC/NeedleHumidifierValves-product	Needle  Humidifier Valves
+http://example.org/ontology/SC/braxtonharris_dhs-company-inst	http://example.org/ontology/SC/SumpPumpCheckValve-product	Sump Pump Check Valve
+http://example.org/ontology/SC/braxtonharris_dhs-company-inst	http://example.org/ontology/SC/SewerReliefValves-product	Sewer Relief Valves
+http://example.org/ontology/SC/braxtonharris_dhs-company-inst	http://example.org/ontology/SC/CloseturinalValveRepair-product	Closeturinal Valve Repair
+http://example.org/ontology/SC/braxtonharris_dhs-company-inst	http://example.org/ontology/SC/FillValveRepair-product	Fill Valve Repair
+http://example.org/ontology/SC/braxtonharris_dhs-company-inst	http://example.org/ontology/SC/FlushValveRepair-product	Flush Valve Repair
+http://example.org/ontology/SC/braxtonharris_dhs-company-inst	http://example.org/ontology/SC/FlushValves-product	Flush Valves
+http://example.org/ontology/SC/bray_dhs-company-inst	http://example.org/ontology/SC/BallValves-product	Ball Valves
+http://example.org/ontology/SC/bray_dhs-company-inst	http://example.org/ontology/SC/CheckValves-product	Check Valves
+http://example.org/ontology/SC/bray_dhs-company-inst	http://example.org/ontology/SC/ControlValves-product	Control Valves
+http://example.org/ontology/SC/bray_dhs-company-inst	http://example.org/ontology/SC/ButterflyValves-product	Butterfly Valves
+http://example.org/ontology/SC/bray_dhs-company-inst	http://example.org/ontology/SC/KnifeGateValves-product	Knife Gate Valves
+http://example.org/ontology/SC/bray_dhs-company-inst	http://example.org/ontology/SC/CryogenicValves-product	Cryogenic Valves
+http://example.org/ontology/SC/bray_dhs-company-inst	http://example.org/ontology/SC/ResilientSeatedValves-product	Resilient Seated Valves
+http://example.org/ontology/SC/bray_dhs-company-inst	http://example.org/ontology/SC/HighPerformanceValves-product	High Performance Valves
+http://example.org/ontology/SC/bray_dhs-company-inst	http://example.org/ontology/SC/PieceBallValves-product	Piece Ball Valves
+http://example.org/ontology/SC/bray_dhs-company-inst	http://example.org/ontology/SC/SegmentedBallValves-product	Segmented Ball Valves
+http://example.org/ontology/SC/bray_dhs-company-inst	http://example.org/ontology/SC/PfaLinedValves-product	Pfa Lined Valves
+http://example.org/ontology/SC/burkert-usa_dhs-company-inst	http://example.org/ontology/SC/SolenoidValves-product	Solenoid Valves
+http://example.org/ontology/SC/burkert-usa_dhs-company-inst	http://example.org/ontology/SC/ProcessAndControlValves-product	Process And Control Valves
+http://example.org/ontology/SC/burkert-usa_dhs-company-inst	http://example.org/ontology/SC/ElectromotiveValves-product	Electromotive Valves
+http://example.org/ontology/SC/burkert-usa_dhs-company-inst	http://example.org/ontology/SC/SolenoidControlValves-product	Solenoid Control Valves
+http://example.org/ontology/SC/burkert_mskg-company-inst	http://example.org/ontology/SC/SolenoidValves-product	Solenoid Valves
+http://example.org/ontology/SC/burkert_mskg-company-inst	http://example.org/ontology/SC/ProcessAndControlValves-product	Process And Control Valves
+http://example.org/ontology/SC/burkert_mskg-company-inst	http://example.org/ontology/SC/ElectromotiveValves-product	Electromotive Valves
+http://example.org/ontology/SC/burkert_mskg-company-inst	http://example.org/ontology/SC/SolenoidControlValves-product	Solenoid Control Valves
+http://example.org/ontology/SC/c-m-p_mskg-company-inst	http://example.org/ontology/SC/BallValves-product	Ball Valves
+http://example.org/ontology/SC/c-m-p_mskg-company-inst	http://example.org/ontology/SC/CheckValves-product	Check Valves
+http://example.org/ontology/SC/c-m-p_mskg-company-inst	http://example.org/ontology/SC/SpaValves-product	Spa Valves
+http://example.org/ontology/SC/c-m-p_mskg-company-inst	http://example.org/ontology/SC/HydrosealPoolValves-product	Hydroseal Pool Valves
+http://example.org/ontology/SC/c-m-p_mskg-company-inst	http://example.org/ontology/SC/DiverterValves-product	Diverter Valves
+http://example.org/ontology/SC/c-m-p_mskg-company-inst	http://example.org/ontology/SC/SliceValves-product	Slice Valves
+http://example.org/ontology/SC/c-m-p_mskg-company-inst	http://example.org/ontology/SC/MultiportValves-product	Multiport Valves
+http://example.org/ontology/SC/c-m-p_mskg-company-inst	http://example.org/ontology/SC/SandValves-product	Sand Valves
+http://example.org/ontology/SC/calderaengineering_dhs-company-inst	http://example.org/ontology/SC/CeramictrimmedValves-product	Ceramictrimmed Valves
+http://example.org/ontology/SC/calderaengineering_dhs-company-inst	http://example.org/ontology/SC/BitumenLetdownValve-product	Bitumen Letdown Valve
+http://example.org/ontology/SC/calderaengineering_dhs-company-inst	http://example.org/ontology/SC/SootSlurryLetdownValve-product	Soot Slurry Letdown Valve
+http://example.org/ontology/SC/camcorpinc_mskg-company-inst	http://example.org/ontology/SC/DiverterValves-product	Diverter Valves
+http://example.org/ontology/SC/camcorpinc_mskg-company-inst	http://example.org/ontology/SC/BaghouseValves-product	Baghouse Valves
+http://example.org/ontology/SC/camcraft_dhs-company-inst	http://example.org/ontology/SC/OilControlValvesOcvs-product	Oil Control Valves Ocvs
+http://example.org/ontology/SC/camcraft_dhs-company-inst	http://example.org/ontology/SC/HydraulicControlValves-product	Hydraulic Control Valves
+http://example.org/ontology/SC/camcraft_dhs-company-inst	http://example.org/ontology/SC/ElectrohydraulicValveComponents-product	Electrohydraulic Valve Components
+http://example.org/ontology/SC/camdevelopment_mskg-company-inst	http://example.org/ontology/SC/BrassFlowValve-product	Brass Flow Valve
+http://example.org/ontology/SC/cannonequipment_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/capsonic_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/caronprecision_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/carpentertechnology_mskg-company-inst	http://example.org/ontology/SC/ValveBodies-product	Valve Bodies
+http://example.org/ontology/SC/carpentertechnology_mskg-company-inst	http://example.org/ontology/SC/ValveInserts-product	Valve Inserts
+http://example.org/ontology/SC/cascobaymolding_mskg-company-inst	http://example.org/ontology/SC/VentilatorValves-product	Ventilator Valves
+http://example.org/ontology/SC/cdvalve_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/cdvalve_dhs-company-inst	http://example.org/ontology/SC/LineServiceValves-product	Line Service Valves
+http://example.org/ontology/SC/cdvalve_dhs-company-inst	http://example.org/ontology/SC/ServiceValves-product	Service Valves
+http://example.org/ontology/SC/cdvalve_dhs-company-inst	http://example.org/ontology/SC/AutomotiveValves-product	Automotive Valves
+http://example.org/ontology/SC/cemti_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/centuryrubber_mskg-company-inst	http://example.org/ontology/SC/DuckbillValves-product	Duckbill Valves
+http://example.org/ontology/SC/centuryrubber_mskg-company-inst	http://example.org/ontology/SC/UmbrellaValves-product	Umbrella Valves
+http://example.org/ontology/SC/cfsusa_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/cfsusa_mskg-company-inst	http://example.org/ontology/SC/ValveComponents-product	Valve Components
+http://example.org/ontology/SC/chantland_dhs-company-inst	http://example.org/ontology/SC/RoboticValveBagPlacers-product	Robotic Valve Bag Placers
+http://example.org/ontology/SC/chantland_dhs-company-inst	http://example.org/ontology/SC/ValveBags-product	Valve Bags
+http://example.org/ontology/SC/checkall_dhs-company-inst	http://example.org/ontology/SC/CheckValves-product	Check Valves
+http://example.org/ontology/SC/checkall_dhs-company-inst	http://example.org/ontology/SC/FullserviceCheckValves-product	Fullservice Check Valves
+http://example.org/ontology/SC/checkall_dhs-company-inst	http://example.org/ontology/SC/EpicValves-product	Epic Valves
+http://example.org/ontology/SC/checkall_dhs-company-inst	http://example.org/ontology/SC/MinicheckValves-product	Minicheck Valves
+http://example.org/ontology/SC/checkall_dhs-company-inst	http://example.org/ontology/SC/UniversalSocketWeldCheckValves-product	Universal Socket Weld Check Valves
+http://example.org/ontology/SC/checkall_dhs-company-inst	http://example.org/ontology/SC/UniversalLowPressureCheckValves-product	Universal Low Pressure Check Valves
+http://example.org/ontology/SC/checkall_dhs-company-inst	http://example.org/ontology/SC/UniversalHighPressureCheckValves-product	Universal High Pressure Check Valves
+http://example.org/ontology/SC/checkall_dhs-company-inst	http://example.org/ontology/SC/CustomCheckValves-product	Custom Check Valves
+http://example.org/ontology/SC/chemposite_mskg-company-inst	http://example.org/ontology/SC/PlastomaticValves-product	Plastomatic Valves
+http://example.org/ontology/SC/chemtechplastics_mskg-company-inst	http://example.org/ontology/SC/SanitaryFlowControlValves-product	Sanitary Flow Control Valves
+http://example.org/ontology/SC/cherokeesteel_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/chicagofaucets_dhs-company-inst	http://example.org/ontology/SC/MixingValves-product	Mixing Valves
+http://example.org/ontology/SC/chicagofaucets_dhs-company-inst	http://example.org/ontology/SC/UrinalValves-product	Urinal Valves
+http://example.org/ontology/SC/chicagogasket_mskg-company-inst	http://example.org/ontology/SC/BallValveSeats-product	Ball Valve Seats
+http://example.org/ontology/SC/chicagotube_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/cla-val_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/cla-val_dhs-company-inst	http://example.org/ontology/SC/CheckValves-product	Check Valves
+http://example.org/ontology/SC/cla-val_dhs-company-inst	http://example.org/ontology/SC/PressureReliefValves-product	Pressure Relief Valves
+http://example.org/ontology/SC/cla-val_dhs-company-inst	http://example.org/ontology/SC/PressureControlValves-product	Pressure Control Valves
+http://example.org/ontology/SC/cla-val_dhs-company-inst	http://example.org/ontology/SC/FlowControlValves-product	Flow Control Valves
+http://example.org/ontology/SC/cla-val_dhs-company-inst	http://example.org/ontology/SC/AltitudeLevelControlValves-product	Altitude  Level Control Valves
+http://example.org/ontology/SC/cla-val_dhs-company-inst	http://example.org/ontology/SC/PumpControlValves-product	Pump Control Valves
+http://example.org/ontology/SC/cla-val_dhs-company-inst	http://example.org/ontology/SC/AirValves-product	Air Valves
+http://example.org/ontology/SC/cla-val_dhs-company-inst	http://example.org/ontology/SC/PressureReducingValves-product	Pressure Reducing Valves
+http://example.org/ontology/SC/cla-val_dhs-company-inst	http://example.org/ontology/SC/DelugeValves-product	Deluge Valves
+http://example.org/ontology/SC/cla-val_dhs-company-inst	http://example.org/ontology/SC/HoseAndFloorValves-product	Hose And Floor Valves
+http://example.org/ontology/SC/cla-val_dhs-company-inst	http://example.org/ontology/SC/LevelControlValves-product	Level Control Valves
+http://example.org/ontology/SC/cla-val_dhs-company-inst	http://example.org/ontology/SC/ValveControllers-product	Valve Controllers
+http://example.org/ontology/SC/cla-val_dhs-company-inst	http://example.org/ontology/SC/MagazineSprinklerValves-product	Magazine Sprinkler Valves
+http://example.org/ontology/SC/cla-val_dhs-company-inst	http://example.org/ontology/SC/FilterSeparatorValves-product	Filter Separator Valves
+http://example.org/ontology/SC/cla-val_dhs-company-inst	http://example.org/ontology/SC/VoidFillingValves-product	Void Filling Valves
+http://example.org/ontology/SC/cla-val_dhs-company-inst	http://example.org/ontology/SC/HydraulicallyOperatedCheckValves-product	Hydraulically Operated Check Valves
+http://example.org/ontology/SC/cla-val_dhs-company-inst	http://example.org/ontology/SC/BallastValves-product	Ballast Valves
+http://example.org/ontology/SC/cla-val_dhs-company-inst	http://example.org/ontology/SC/AutomaticFuelingAndDefuelingValves-product	Automatic Fueling And Defueling Valves
+http://example.org/ontology/SC/cla-val_dhs-company-inst	http://example.org/ontology/SC/RemoteControlValves-product	Remote Control Valves
+http://example.org/ontology/SC/cla-val_dhs-company-inst	http://example.org/ontology/SC/ThreewayManualControlValves-product	Threeway Manual Control Valves
+http://example.org/ontology/SC/cla-val_dhs-company-inst	http://example.org/ontology/SC/HydraulicallyActuatedCheckValves-product	Hydraulically Actuated Check Valves
+http://example.org/ontology/SC/cla-val_dhs-company-inst	http://example.org/ontology/SC/NonslamDualSpeedControlCheckValves-product	Nonslam Dual Speed Control Check Valves
+http://example.org/ontology/SC/cla-val_dhs-company-inst	http://example.org/ontology/SC/FloatingBallCheckValves-product	Floating Ball Check Valves
+http://example.org/ontology/SC/clarkengineering_dhs-company-inst	http://example.org/ontology/SC/HydraulicValves-product	Hydraulic Valves
+http://example.org/ontology/SC/claytoncorp_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/clowvalve_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/cloyes_dhs-company-inst	http://example.org/ontology/SC/VariableValveTimingChainKits-product	Variable Valve Timing Chain Kits
+http://example.org/ontology/SC/cloyes_dhs-company-inst	http://example.org/ontology/SC/VariableValveTimingSolenoids-product	Variable Valve Timing Solenoids
+http://example.org/ontology/SC/cloyes_dhs-company-inst	http://example.org/ontology/SC/VariableValveTimingSprockets-product	Variable Valve Timing Sprockets
+http://example.org/ontology/SC/cmfmfg_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/cmfmfg_dhs-company-inst	http://example.org/ontology/SC/OverflowValves-product	Overflow Valves
+http://example.org/ontology/SC/cmiwebsite_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/cmprecisiontech_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/cmprecisiontech_mskg-company-inst	http://example.org/ontology/SC/BallValves-product	Ball Valves
+http://example.org/ontology/SC/cmprecisiontech_mskg-company-inst	http://example.org/ontology/SC/OrificeValves-product	Orifice Valves
+http://example.org/ontology/SC/cnmfginc_dhs-company-inst	http://example.org/ontology/SC/PrecisionValveComponents-product	Precision Valve Components
+http://example.org/ontology/SC/colburnmfg_mskg-company-inst	http://example.org/ontology/SC/HousingValves-product	Housing Valves
+http://example.org/ontology/SC/colburnmfg_mskg-company-inst	http://example.org/ontology/SC/NutValves-product	Nut Valves
+http://example.org/ontology/SC/coleindust_mskg-company-inst	http://example.org/ontology/SC/ValveStemAssemblies-product	Valve Stem Assemblies
+http://example.org/ontology/SC/coleindust_mskg-company-inst	http://example.org/ontology/SC/GaugeValveSets-product	Gauge Valve Sets
+http://example.org/ontology/SC/collinsinst_dhs-company-inst	http://example.org/ontology/SC/ControlValves-product	Control Valves
+http://example.org/ontology/SC/collinsinst_dhs-company-inst	http://example.org/ontology/SC/FittingsValves-product	Fittings  Valves
+http://example.org/ontology/SC/collinsinst_dhs-company-inst	http://example.org/ontology/SC/ValvePartsTrim-product	Valve Parts  Trim
+http://example.org/ontology/SC/collinsinst_dhs-company-inst	http://example.org/ontology/SC/MiniatureValves-product	Miniature Valves
+http://example.org/ontology/SC/collinsinst_dhs-company-inst	http://example.org/ontology/SC/PlasticControlValves-product	Plastic Control Valves
+http://example.org/ontology/SC/colonialengineering_mskg-company-inst	http://example.org/ontology/SC/BallValves-product	Ball Valves
+http://example.org/ontology/SC/colonialengineering_mskg-company-inst	http://example.org/ontology/SC/CheckValves-product	Check Valves
+http://example.org/ontology/SC/colonialengineering_mskg-company-inst	http://example.org/ontology/SC/SwingCheckValves-product	Swing Check Valves
+http://example.org/ontology/SC/colonialengineering_mskg-company-inst	http://example.org/ontology/SC/ButterflyValves-product	Butterfly Valves
+http://example.org/ontology/SC/colonialengineering_mskg-company-inst	http://example.org/ontology/SC/PlasticValves-product	Plastic Valves
+http://example.org/ontology/SC/colonialengineering_mskg-company-inst	http://example.org/ontology/SC/SlocloseValves-product	Sloclose Valves
+http://example.org/ontology/SC/colonialengineering_mskg-company-inst	http://example.org/ontology/SC/AirreleasevacuumBreakerValves-product	Airreleasevacuum Breaker Valves
+http://example.org/ontology/SC/colonialengineering_mskg-company-inst	http://example.org/ontology/SC/SpringCheckValves-product	Spring Check Valves
+http://example.org/ontology/SC/colonialengineering_mskg-company-inst	http://example.org/ontology/SC/WaferCheckValves-product	Wafer Check Valves
+http://example.org/ontology/SC/comstockindustries_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/comtecmfg_mskg-company-inst	http://example.org/ontology/SC/ValveSeats-product	Valve Seats
+http://example.org/ontology/SC/comtecmfg_mskg-company-inst	http://example.org/ontology/SC/ValveStops-product	Valve Stops
+http://example.org/ontology/SC/connectorspecialists_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/consolidatedmill_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/continentalcontrols_dhs-company-inst	http://example.org/ontology/SC/FuelValves-product	Fuel Valves
+http://example.org/ontology/SC/continentalcontrols_dhs-company-inst	http://example.org/ontology/SC/EmbeddedFuelValveControls-product	Embedded Fuel Valve Controls
+http://example.org/ontology/SC/continentalhydraulics_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/continentalhydraulics_dhs-company-inst	http://example.org/ontology/SC/CheckValves-product	Check Valves
+http://example.org/ontology/SC/continentalhydraulics_dhs-company-inst	http://example.org/ontology/SC/DirectionalControlValves-product	Directional Control Valves
+http://example.org/ontology/SC/continentalhydraulics_dhs-company-inst	http://example.org/ontology/SC/PressureControlValves-product	Pressure Control Valves
+http://example.org/ontology/SC/continentalhydraulics_dhs-company-inst	http://example.org/ontology/SC/FlowControlValves-product	Flow Control Valves
+http://example.org/ontology/SC/continentalhydraulics_dhs-company-inst	http://example.org/ontology/SC/ProportionalValves-product	Proportional Valves
+http://example.org/ontology/SC/continentalhydraulics_dhs-company-inst	http://example.org/ontology/SC/HazardousLocationValves-product	Hazardous Location Valves
+http://example.org/ontology/SC/continentalhydraulics_dhs-company-inst	http://example.org/ontology/SC/ModularStackValves-product	Modular Stack Valves
+http://example.org/ontology/SC/controlflow_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/cornellforge_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/cornellforge_dhs-company-inst	http://example.org/ontology/SC/HighpressureValves-product	Highpressure Valves
+http://example.org/ontology/SC/craigtechinc_mskg-company-inst	http://example.org/ontology/SC/ValveManifolds-product	Valve Manifolds
+http://example.org/ontology/SC/cranenuclear_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/cranenuclear_dhs-company-inst	http://example.org/ontology/SC/BallValves-product	Ball Valves
+http://example.org/ontology/SC/cranenuclear_dhs-company-inst	http://example.org/ontology/SC/CheckValves-product	Check Valves
+http://example.org/ontology/SC/cranenuclear_dhs-company-inst	http://example.org/ontology/SC/PlugValves-product	Plug Valves
+http://example.org/ontology/SC/cranenuclear_dhs-company-inst	http://example.org/ontology/SC/ButterflyValves-product	Butterfly Valves
+http://example.org/ontology/SC/cranenuclear_dhs-company-inst	http://example.org/ontology/SC/GlobeValves-product	Globe Valves
+http://example.org/ontology/SC/cranenuclear_dhs-company-inst	http://example.org/ontology/SC/GateValves-product	Gate Valves
+http://example.org/ontology/SC/cranevalve_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/cranevalve_dhs-company-inst	http://example.org/ontology/SC/CraneValves-product	Crane Valves
+http://example.org/ontology/SC/cranevalve_dhs-company-inst	http://example.org/ontology/SC/IndustrialValves-product	Industrial Valves
+http://example.org/ontology/SC/crossmfg_dhs-company-inst	http://example.org/ontology/SC/HydraulicValves-product	Hydraulic Valves
+http://example.org/ontology/SC/crownmachineinc_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/csih2o_dhs-company-inst	http://example.org/ontology/SC/LegacyViewValves-product	Legacy View Valves
+http://example.org/ontology/SC/ctgasket_mskg-company-inst	http://example.org/ontology/SC/ValveSeats-product	Valve Seats
+http://example.org/ontology/SC/curtisprod_mskg-company-inst	http://example.org/ontology/SC/WaterControlValves-product	Water Control Valves
+http://example.org/ontology/SC/custompipe_dhs-company-inst	http://example.org/ontology/SC/SurgeValves-product	Surge Valves
+http://example.org/ontology/SC/cyclonic_dhs-company-inst	http://example.org/ontology/SC/ControlValves-product	Control Valves
+http://example.org/ontology/SC/cyclonic_dhs-company-inst	http://example.org/ontology/SC/ChokeValves-product	Choke Valves
+http://example.org/ontology/SC/cyclonic_dhs-company-inst	http://example.org/ontology/SC/SideentryAnglePatternControlValves-product	Sideentry Angle Pattern Control Valves
+http://example.org/ontology/SC/cyclonic_dhs-company-inst	http://example.org/ontology/SC/SideentryButtweldControlValves-product	Sideentry Buttweld Control Valves
+http://example.org/ontology/SC/cyclonic_dhs-company-inst	http://example.org/ontology/SC/StandardThreadedControlValves-product	Standard Threaded Control Valves
+http://example.org/ontology/SC/cyclonic_dhs-company-inst	http://example.org/ontology/SC/SideentryThreadedControlValves-product	Sideentry Threaded Control Valves
+http://example.org/ontology/SC/cyl-tec_dhs-company-inst	http://example.org/ontology/SC/MedicalValves-product	Medical Valves
+http://example.org/ontology/SC/cyl-tec_dhs-company-inst	http://example.org/ontology/SC/ResidualPressureValves-product	Residual Pressure Valves
+http://example.org/ontology/SC/cyrusshank_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/cyrusshank_dhs-company-inst	http://example.org/ontology/SC/PressureReliefValves-product	Pressure Relief Valves
+http://example.org/ontology/SC/cyrusshank_dhs-company-inst	http://example.org/ontology/SC/HandValves-product	Hand Valves
+http://example.org/ontology/SC/cyrusshank_dhs-company-inst	http://example.org/ontology/SC/RefrigerationValves-product	Refrigeration Valves
+http://example.org/ontology/SC/cyrusshank_dhs-company-inst	http://example.org/ontology/SC/QuickReleaseValves-product	Quick Release Valves
+http://example.org/ontology/SC/cyrusshank_dhs-company-inst	http://example.org/ontology/SC/QuickConnectReliefValves-product	Quick Connect Relief Valves
+http://example.org/ontology/SC/cyrusshank_dhs-company-inst	http://example.org/ontology/SC/ReplacementValves-product	Replacement Valves
+http://example.org/ontology/SC/dapcoind_mskg-company-inst	http://example.org/ontology/SC/BallValves-product	Ball Valves
+http://example.org/ontology/SC/dapcoind_mskg-company-inst	http://example.org/ontology/SC/NeedleValves-product	Needle Valves
+http://example.org/ontology/SC/dapcoind_mskg-company-inst	http://example.org/ontology/SC/FuelValves-product	Fuel Valves
+http://example.org/ontology/SC/dapcoind_mskg-company-inst	http://example.org/ontology/SC/RefrigerationValves-product	Refrigeration Valves
+http://example.org/ontology/SC/dapcoind_mskg-company-inst	http://example.org/ontology/SC/GrommetMountBallValves-product	Grommet Mount Ball Valves
+http://example.org/ontology/SC/dapcoind_mskg-company-inst	http://example.org/ontology/SC/InLineBallValves-product	In Line Ball Valves
+http://example.org/ontology/SC/davismachineandfab_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/davismachineandfab_mskg-company-inst	http://example.org/ontology/SC/RotatingDiscValve-product	Rotating Disc Valve
+http://example.org/ontology/SC/davismachineandfab_mskg-company-inst	http://example.org/ontology/SC/GateValve-product	Gate Valve
+http://example.org/ontology/SC/dearbornbortec_mskg-company-inst	http://example.org/ontology/SC/AircraftEngineSodiumCooledValveStems-product	Aircraft Engine Sodium Cooled Valve Stems
+http://example.org/ontology/SC/decaturfoundry_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/delta-power_dhs-company-inst	http://example.org/ontology/SC/CheckValves-product	Check Valves
+http://example.org/ontology/SC/delta-power_dhs-company-inst	http://example.org/ontology/SC/NeedleValves-product	Needle Valves
+http://example.org/ontology/SC/delta-power_dhs-company-inst	http://example.org/ontology/SC/ValveBodies-product	Valve Bodies
+http://example.org/ontology/SC/delta-power_dhs-company-inst	http://example.org/ontology/SC/DoublePoCheckValves-product	Double Po Check Valves
+http://example.org/ontology/SC/delta-power_dhs-company-inst	http://example.org/ontology/SC/CartridgeValves-product	Cartridge Valves
+http://example.org/ontology/SC/deltavalve_dhs-company-inst	http://example.org/ontology/SC/IsolationValves-product	Isolation Valves
+http://example.org/ontology/SC/deltavalve_dhs-company-inst	http://example.org/ontology/SC/BottomUnheadingValves-product	Bottom Unheading Valves
+http://example.org/ontology/SC/deltavalve_dhs-company-inst	http://example.org/ontology/SC/TopUnheadingValves-product	Top Unheading Valves
+http://example.org/ontology/SC/dhvindustries_dhs-company-inst	http://example.org/ontology/SC/BallValves-product	Ball Valves
+http://example.org/ontology/SC/dhvindustries_dhs-company-inst	http://example.org/ontology/SC/CastSteelValves-product	Cast Steel Valves
+http://example.org/ontology/SC/dhvindustries_dhs-company-inst	http://example.org/ontology/SC/WellheadValves-product	Wellhead Valves
+http://example.org/ontology/SC/dhvindustries_dhs-company-inst	http://example.org/ontology/SC/ForgedSteelValves-product	Forged Steel Valves
+http://example.org/ontology/SC/diacom_mskg-company-inst	http://example.org/ontology/SC/ValveSeats-product	Valve Seats
+http://example.org/ontology/SC/diacom_mskg-company-inst	http://example.org/ontology/SC/ValvePlungers-product	Valve Plungers
+http://example.org/ontology/SC/dingwells_mskg-company-inst	http://example.org/ontology/SC/SelectorValve-product	Selector Valve
+http://example.org/ontology/SC/discovery-precision_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/djindustrial_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/dmiinternational_dhs-company-inst	http://example.org/ontology/SC/ControlValves-product	Control Valves
+http://example.org/ontology/SC/dmiinternational_dhs-company-inst	http://example.org/ontology/SC/ReliefValves-product	Relief Valves
+http://example.org/ontology/SC/dmiinternational_dhs-company-inst	http://example.org/ontology/SC/PneumaticValves-product	Pneumatic Valves
+http://example.org/ontology/SC/dmiinternational_dhs-company-inst	http://example.org/ontology/SC/SnaptiteCheckValves-product	Snaptite Check Valves
+http://example.org/ontology/SC/domcastusa_mskg-company-inst	http://example.org/ontology/SC/ValveBoxes-product	Valve Boxes
+http://example.org/ontology/SC/dovedie_dhs-company-inst	http://example.org/ontology/SC/ValveComponents-product	Valve Components
+http://example.org/ontology/SC/dovemanufacturing_mskg-company-inst	http://example.org/ontology/SC/ValvetrainComponents-product	Valvetrain Components
+http://example.org/ontology/SC/dovemanufacturing_mskg-company-inst	http://example.org/ontology/SC/ValveTrainComponents-product	Valve Train Components
+http://example.org/ontology/SC/dowcovalve_dhs-company-inst	http://example.org/ontology/SC/SafetyValves-product	Safety Valves
+http://example.org/ontology/SC/dowcovalve_dhs-company-inst	http://example.org/ontology/SC/PressureReliefValves-product	Pressure Relief Valves
+http://example.org/ontology/SC/downholestabilization_dhs-company-inst	http://example.org/ontology/SC/DrillPipeFloatValve-product	Drill Pipe Float Valve
+http://example.org/ontology/SC/dtsfluidpower_dhs-company-inst	http://example.org/ontology/SC/ReliefValves-product	Relief Valves
+http://example.org/ontology/SC/dtsfluidpower_dhs-company-inst	http://example.org/ontology/SC/HydraulicValves-product	Hydraulic Valves
+http://example.org/ontology/SC/dtsfluidpower_dhs-company-inst	http://example.org/ontology/SC/MobileControlValves-product	Mobile Control Valves
+http://example.org/ontology/SC/dtsfluidpower_dhs-company-inst	http://example.org/ontology/SC/BrassValves-product	Brass Valves
+http://example.org/ontology/SC/dtsfluidpower_dhs-company-inst	http://example.org/ontology/SC/ShutoffValves-product	Shutoff Valves
+http://example.org/ontology/SC/dubross_dhs-company-inst	http://example.org/ontology/SC/PipelineValvePitsAndCovers-product	Pipeline Valve Pits And Covers
+http://example.org/ontology/SC/dun-riteplastics_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/durcomfg_mskg-company-inst	http://example.org/ontology/SC/FlowValves-product	Flow Valves
+http://example.org/ontology/SC/dvccon_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/dvccon_mskg-company-inst	http://example.org/ontology/SC/BallValves-product	Ball Valves
+http://example.org/ontology/SC/dvccon_mskg-company-inst	http://example.org/ontology/SC/CheckValves-product	Check Valves
+http://example.org/ontology/SC/dvccon_mskg-company-inst	http://example.org/ontology/SC/DiaphragmValves-product	Diaphragm Valves
+http://example.org/ontology/SC/dvccon_mskg-company-inst	http://example.org/ontology/SC/ButterflyValves-product	Butterfly Valves
+http://example.org/ontology/SC/dvccon_mskg-company-inst	http://example.org/ontology/SC/GlobeValves-product	Globe Valves
+http://example.org/ontology/SC/dynacron_dhs-company-inst	http://example.org/ontology/SC/ValveComponents-product	Valve Components
+http://example.org/ontology/SC/dynaquip_dhs-company-inst	http://example.org/ontology/SC/BallValves-product	Ball Valves
+http://example.org/ontology/SC/dynaquip_dhs-company-inst	http://example.org/ontology/SC/ButterflyValves-product	Butterfly Valves
+http://example.org/ontology/SC/dynaquip_dhs-company-inst	http://example.org/ontology/SC/LeadfreeValveSolutions-product	Leadfree Valve Solutions
+http://example.org/ontology/SC/dynaquip_dhs-company-inst	http://example.org/ontology/SC/DrainmasterTimedAutomaticDrainValve-product	Drainmaster Timed Automatic Drain Valve
+http://example.org/ontology/SC/dynaquip_dhs-company-inst	http://example.org/ontology/SC/AutomatedBallValves-product	Automated Ball Valves
+http://example.org/ontology/SC/dynaquip_dhs-company-inst	http://example.org/ontology/SC/AutomatedButterflyValves-product	Automated Butterfly Valves
+http://example.org/ontology/SC/eagle-plastics_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/eagletechnologies_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/eagray_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/eagray_dhs-company-inst	http://example.org/ontology/SC/BronzebrassValves-product	Bronzebrass Valves
+http://example.org/ontology/SC/eagray_dhs-company-inst	http://example.org/ontology/SC/CastductileIronValves-product	Castductile Iron Valves
+http://example.org/ontology/SC/eagray_dhs-company-inst	http://example.org/ontology/SC/PvcValves-product	Pvc Valves
+http://example.org/ontology/SC/eagray_dhs-company-inst	http://example.org/ontology/SC/StainlessSteelValves-product	Stainless Steel Valves
+http://example.org/ontology/SC/eagray_dhs-company-inst	http://example.org/ontology/SC/SanitaryStainlessFittingsValves-product	Sanitary Stainless Fittings  Valves
+http://example.org/ontology/SC/eddangmachineworks_dhs-company-inst	http://example.org/ontology/SC/ValveComponents-product	Valve Components
+http://example.org/ontology/SC/eddington_mskg-company-inst	http://example.org/ontology/SC/BackPressureValves-product	Back Pressure Valves
+http://example.org/ontology/SC/eddington_mskg-company-inst	http://example.org/ontology/SC/DoleValves-product	Dole Valves
+http://example.org/ontology/SC/elderrubber_mskg-company-inst	http://example.org/ontology/SC/CheckValves-product	Check Valves
+http://example.org/ontology/SC/elderrubber_mskg-company-inst	http://example.org/ontology/SC/DuckbillCheckValves-product	Duckbill Check Valves
+http://example.org/ontology/SC/elderrubber_mskg-company-inst	http://example.org/ontology/SC/ValveSeals-product	Valve Seals
+http://example.org/ontology/SC/elginind_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/elginind_mskg-company-inst	http://example.org/ontology/SC/ValveStemOilSeals-product	Valve Stem Oil Seals
+http://example.org/ontology/SC/eliz_mskg-company-inst	http://example.org/ontology/SC/ValveSeatsAndStems-product	Valve Seats And Stems
+http://example.org/ontology/SC/elkhartbrass_dhs-company-inst	http://example.org/ontology/SC/ApparatusValves-product	Apparatus Valves
+http://example.org/ontology/SC/elkhartbrass_dhs-company-inst	http://example.org/ontology/SC/ValvedSiamese-product	Valved Siamese
+http://example.org/ontology/SC/elkhartbrass_dhs-company-inst	http://example.org/ontology/SC/RemoteValveControls-product	Remote Valve Controls
+http://example.org/ontology/SC/elliottmfg_mskg-company-inst	http://example.org/ontology/SC/RemoteValveOperationProducts-product	Remote Valve Operation Products
+http://example.org/ontology/SC/ellwoodgroup_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/emanufacturing_mskg-company-inst	http://example.org/ontology/SC/ValveSeats-product	Valve Seats
+http://example.org/ontology/SC/emsco-nc_mskg-company-inst	http://example.org/ontology/SC/TandemValveLinkage-product	Tandem Valve Linkage
+http://example.org/ontology/SC/energybeams_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/energymfg_mskg-company-inst	http://example.org/ontology/SC/ControlValves-product	Control Valves
+http://example.org/ontology/SC/energymfg_mskg-company-inst	http://example.org/ontology/SC/DirectionalControlValves-product	Directional Control Valves
+http://example.org/ontology/SC/energymfg_mskg-company-inst	http://example.org/ontology/SC/IntegratedValveCylinders-product	Integrated Valve Cylinders
+http://example.org/ontology/SC/energymfg_mskg-company-inst	http://example.org/ontology/SC/LogSplitterValves-product	Log Splitter Valves
+http://example.org/ontology/SC/englermachine_mskg-company-inst	http://example.org/ontology/SC/StumbleValve-product	Stumble Valve
+http://example.org/ontology/SC/engnetglobal_mskg-company-inst	http://example.org/ontology/SC/ValvesActuators-product	Valves  Actuators
+http://example.org/ontology/SC/engvalves_dhs-company-inst	http://example.org/ontology/SC/CamtiteTopEntryMetalBallValve-product	Camtite Top Entry Metal Ball Valve
+http://example.org/ontology/SC/engvalves_dhs-company-inst	http://example.org/ontology/SC/DiafloWeirDiaphragmValve-product	Diaflo Weir Diaphragm Valve
+http://example.org/ontology/SC/engvalves_dhs-company-inst	http://example.org/ontology/SC/CamlinePlasticLinedTrunnionBallValve-product	Camline Plastic Lined Trunnion Ball Valve
+http://example.org/ontology/SC/engvalves_dhs-company-inst	http://example.org/ontology/SC/FabrivalveCTransmitterIsolationValve-product	Fabrivalve C Transmitter Isolation Valve
+http://example.org/ontology/SC/engvalves_dhs-company-inst	http://example.org/ontology/SC/FabrivalveCRecycleRejectValve-product	Fabrivalve C Recycle  Reject Valve
+http://example.org/ontology/SC/engvalves_dhs-company-inst	http://example.org/ontology/SC/FabrivalveCBidirectionalKnifeGateValve-product	Fabrivalve C Bidirectional Knife Gate Valve
+http://example.org/ontology/SC/engvalves_dhs-company-inst	http://example.org/ontology/SC/FabrivalveCfPortedSlideGate-product	Fabrivalve Cf Ported Slide Gate
+http://example.org/ontology/SC/engvalves_dhs-company-inst	http://example.org/ontology/SC/FabrivalveCfHeavyDutyKnifeGateValve-product	Fabrivalve Cf Heavy Duty Knife Gate Valve
+http://example.org/ontology/SC/engvalves_dhs-company-inst	http://example.org/ontology/SC/FabrivalveFSlideGateValve-product	Fabrivalve F Slide Gate Valve
+http://example.org/ontology/SC/engvalves_dhs-company-inst	http://example.org/ontology/SC/FabrivalveXsHighPerformanceKnifeGateValve-product	Fabrivalve Xs High Performance Knife Gate Valve
+http://example.org/ontology/SC/engvalves_dhs-company-inst	http://example.org/ontology/SC/SkotchBurnerShutoffValveForGasfiredSystems-product	Skotch Burner Shutoff Valve For Gasfired Systems
+http://example.org/ontology/SC/engvalves_dhs-company-inst	http://example.org/ontology/SC/SkotchBurnerShutoffValveForOilfiredSystems-product	Skotch Burner Shutoff Valve For Oilfired Systems
+http://example.org/ontology/SC/engvalves_dhs-company-inst	http://example.org/ontology/SC/FabrivalvePtaHeavyDutySlurryValve-product	Fabrivalve  Pta Heavy Duty Slurry Valve
+http://example.org/ontology/SC/engvalves_dhs-company-inst	http://example.org/ontology/SC/FabrivalveCDuctileIronKnifeGateValve-product	Fabrivalve C Ductile Iron Knife Gate Valve
+http://example.org/ontology/SC/engvalves_dhs-company-inst	http://example.org/ontology/SC/FabrivalveOmUrethaneLinedKnifeGateValve-product	Fabrivalve Om Urethane Lined Knife Gate Valve
+http://example.org/ontology/SC/engvalves_dhs-company-inst	http://example.org/ontology/SC/FabrivalveSulvUrethaneLinedKnifeGateValve-product	Fabrivalve Sulv Urethane Lined Knife Gate Valve
+http://example.org/ontology/SC/engvalves_dhs-company-inst	http://example.org/ontology/SC/HygienicDiaphragmValves-product	Hygienic Diaphragm Valves
+http://example.org/ontology/SC/enquipinc_dhs-company-inst	http://example.org/ontology/SC/OilstopValves-product	Oilstop Valves
+http://example.org/ontology/SC/ensinger-pc_mskg-company-inst	http://example.org/ontology/SC/ValveSeats-product	Valve Seats
+http://example.org/ontology/SC/eugeniossheetmetal_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/evanscomponents_dhs-company-inst	http://example.org/ontology/SC/HighPurityBallValves-product	High Purity Ball Valves
+http://example.org/ontology/SC/evanscomponents_dhs-company-inst	http://example.org/ontology/SC/FireRatedBallValves-product	Fire Rated Ball Valves
+http://example.org/ontology/SC/evanscomponents_dhs-company-inst	http://example.org/ontology/SC/VacuumRatedBallValves-product	Vacuum Rated Ball Valves
+http://example.org/ontology/SC/everestvalveusa_dhs-company-inst	http://example.org/ontology/SC/CheckValves-product	Check Valves
+http://example.org/ontology/SC/everestvalveusa_dhs-company-inst	http://example.org/ontology/SC/ControlValves-product	Control Valves
+http://example.org/ontology/SC/everestvalveusa_dhs-company-inst	http://example.org/ontology/SC/ReliefValves-product	Relief Valves
+http://example.org/ontology/SC/everestvalveusa_dhs-company-inst	http://example.org/ontology/SC/ButterflyValves-product	Butterfly Valves
+http://example.org/ontology/SC/everestvalveusa_dhs-company-inst	http://example.org/ontology/SC/GateValves-product	Gate Valves
+http://example.org/ontology/SC/everestvalveusa_dhs-company-inst	http://example.org/ontology/SC/KnifeGateValves-product	Knife Gate Valves
+http://example.org/ontology/SC/everestvalveusa_dhs-company-inst	http://example.org/ontology/SC/CryogenicValves-product	Cryogenic Valves
+http://example.org/ontology/SC/everestvalveusa_dhs-company-inst	http://example.org/ontology/SC/HighPerformanceValves-product	High Performance Valves
+http://example.org/ontology/SC/everestvalveusa_dhs-company-inst	http://example.org/ontology/SC/DamperValves-product	Damper Valves
+http://example.org/ontology/SC/everestvalveusa_dhs-company-inst	http://example.org/ontology/SC/JSealValves-product	J Seal Valves
+http://example.org/ontology/SC/everestvalveusa_dhs-company-inst	http://example.org/ontology/SC/RefractoryLinedValves-product	Refractory Lined Valves
+http://example.org/ontology/SC/everestvalveusa_dhs-company-inst	http://example.org/ontology/SC/ResilientSeatValves-product	Resilient Seat Valves
+http://example.org/ontology/SC/everestvalveusa_dhs-company-inst	http://example.org/ontology/SC/TankBottomValves-product	Tank Bottom Valves
+http://example.org/ontology/SC/everestvalveusa_dhs-company-inst	http://example.org/ontology/SC/CombinationCheckValves-product	Combination Check Valves
+http://example.org/ontology/SC/everestvalveusa_dhs-company-inst	http://example.org/ontology/SC/WedgeGateValves-product	Wedge Gate Valves
+http://example.org/ontology/SC/everestvalveusa_dhs-company-inst	http://example.org/ontology/SC/SlideguillotineValves-product	Slideguillotine Valves
+http://example.org/ontology/SC/everestvalveusa_dhs-company-inst	http://example.org/ontology/SC/PipelineGateValves-product	Pipeline Gate Valves
+http://example.org/ontology/SC/everestvalveusa_dhs-company-inst	http://example.org/ontology/SC/AtmosphericReliefValves-product	Atmospheric Relief Valves
+http://example.org/ontology/SC/excal-inc_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/extramet_mskg-company-inst	http://example.org/ontology/SC/ControlValves-product	Control Valves
+http://example.org/ontology/SC/extramet_mskg-company-inst	http://example.org/ontology/SC/ValveSeats-product	Valve Seats
+http://example.org/ontology/SC/extramet_mskg-company-inst	http://example.org/ontology/SC/ValveParts-product	Valve Parts
+http://example.org/ontology/SC/extramet_mskg-company-inst	http://example.org/ontology/SC/ValveStems-product	Valve Stems
+http://example.org/ontology/SC/fabco-air_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/fabcorp_dhs-company-inst	http://example.org/ontology/SC/BallValveBodies-product	Ball Valve Bodies
+http://example.org/ontology/SC/fabcorp_dhs-company-inst	http://example.org/ontology/SC/GateValveBodies-product	Gate Valve Bodies
+http://example.org/ontology/SC/fabcorp_dhs-company-inst	http://example.org/ontology/SC/SafetyReliefValveBodies-product	Safety Relief Valve Bodies
+http://example.org/ontology/SC/fabcorp_dhs-company-inst	http://example.org/ontology/SC/HydraulicSubseaValveComponents-product	Hydraulic Subsea Valve Components
+http://example.org/ontology/SC/faithmfg_dhs-company-inst	http://example.org/ontology/SC/ValveComponents-product	Valve Components
+http://example.org/ontology/SC/fasse_dhs-company-inst	http://example.org/ontology/SC/LiveDirectionalValves-product	Live Directional Valves
+http://example.org/ontology/SC/fasse_dhs-company-inst	http://example.org/ontology/SC/SpecialtyValves-product	Specialty Valves
+http://example.org/ontology/SC/fasse_dhs-company-inst	http://example.org/ontology/SC/ValveKits-product	Valve Kits
+http://example.org/ontology/SC/fema-corp_dhs-company-inst	http://example.org/ontology/SC/ProportionalValves-product	Proportional Valves
+http://example.org/ontology/SC/fema-corp_dhs-company-inst	http://example.org/ontology/SC/PilotValves-product	Pilot Valves
+http://example.org/ontology/SC/fema-corp_dhs-company-inst	http://example.org/ontology/SC/DirectDriveProportionalValves-product	Direct Drive Proportional Valves
+http://example.org/ontology/SC/fema-corp_dhs-company-inst	http://example.org/ontology/SC/OnoffValves-product	Onoff Valves
+http://example.org/ontology/SC/fema-corp_dhs-company-inst	http://example.org/ontology/SC/HydraulicSolenoidValves-product	Hydraulic Solenoid Valves
+http://example.org/ontology/SC/fema-corp_dhs-company-inst	http://example.org/ontology/SC/ProportionalCartridgeValves-product	Proportional Cartridge Valves
+http://example.org/ontology/SC/ferguson_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/fireengineeringco_dhs-company-inst	http://example.org/ontology/SC/ValveHouses-product	Valve Houses
+http://example.org/ontology/SC/fisherutah_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/flodraulic_mskg-company-inst	http://example.org/ontology/SC/CheckValves-product	Check Valves
+http://example.org/ontology/SC/flodraulic_mskg-company-inst	http://example.org/ontology/SC/SolenoidValves-product	Solenoid Valves
+http://example.org/ontology/SC/flodraulic_mskg-company-inst	http://example.org/ontology/SC/FlowValves-product	Flow Valves
+http://example.org/ontology/SC/flodraulic_mskg-company-inst	http://example.org/ontology/SC/RemoteControlValves-product	Remote Control Valves
+http://example.org/ontology/SC/flodraulic_mskg-company-inst	http://example.org/ontology/SC/HydraulicValveProducts-product	Hydraulic Valve Products
+http://example.org/ontology/SC/flodraulic_mskg-company-inst	http://example.org/ontology/SC/MonoblockValveAssemblies-product	Monoblock Valve Assemblies
+http://example.org/ontology/SC/flodraulic_mskg-company-inst	http://example.org/ontology/SC/SectionalValveAssemblies-product	Sectional Valve Assemblies
+http://example.org/ontology/SC/flodraulic_mskg-company-inst	http://example.org/ontology/SC/PressureValves-product	Pressure Valves
+http://example.org/ontology/SC/floteco2_dhs-company-inst	http://example.org/ontology/SC/FlowControlValves-product	Flow Control Valves
+http://example.org/ontology/SC/floteco2_dhs-company-inst	http://example.org/ontology/SC/CheckValve-product	Check Valve
+http://example.org/ontology/SC/floturn_mskg-company-inst	http://example.org/ontology/SC/AirFlowValves-product	Air Flow Valves
+http://example.org/ontology/SC/flowcontrol_dhs-company-inst	http://example.org/ontology/SC/Deltapvalve-product	Deltapvalve
+http://example.org/ontology/SC/flowcontrol_dhs-company-inst	http://example.org/ontology/SC/DeltapSmartvalve-product	Deltap Smartvalve
+http://example.org/ontology/SC/flowcontrol_dhs-company-inst	http://example.org/ontology/SC/PressureIndependentValves-product	Pressure Independent Valves
+http://example.org/ontology/SC/flowcontrolequip_dhs-company-inst	http://example.org/ontology/SC/ControlValves-product	Control Valves
+http://example.org/ontology/SC/flowcontrolequip_dhs-company-inst	http://example.org/ontology/SC/RotaryControlValves-product	Rotary Control Valves
+http://example.org/ontology/SC/flowcontrolequip_dhs-company-inst	http://example.org/ontology/SC/SlidingStemControlValves-product	Sliding Stem Control Valves
+http://example.org/ontology/SC/flowcontrolequip_dhs-company-inst	http://example.org/ontology/SC/DigitalValveControllers-product	Digital Valve Controllers
+http://example.org/ontology/SC/flowserve_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/fluidmaster_dhs-company-inst	http://example.org/ontology/SC/ToiletFillValves-product	Toilet Fill Valves
+http://example.org/ontology/SC/fluidmaster_dhs-company-inst	http://example.org/ontology/SC/ToiletFlushValves-product	Toilet Flush Valves
+http://example.org/ontology/SC/foremantool_mskg-company-inst	http://example.org/ontology/SC/ValvePipe-product	Valve Pipe
+http://example.org/ontology/SC/forespar_dhs-company-inst	http://example.org/ontology/SC/BallValves-product	Ball Valves
+http://example.org/ontology/SC/forestvillemachine_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/forgeresourcesgroup_mskg-company-inst	http://example.org/ontology/SC/ValveSeats-product	Valve Seats
+http://example.org/ontology/SC/forgeresourcesgroup_mskg-company-inst	http://example.org/ontology/SC/PilotValves-product	Pilot Valves
+http://example.org/ontology/SC/formrelief_dhs-company-inst	http://example.org/ontology/SC/CartridgeValveCutters-product	Cartridge Valve Cutters
+http://example.org/ontology/SC/formrelief_dhs-company-inst	http://example.org/ontology/SC/CustomCartridgeValveCutters-product	Custom Cartridge Valve Cutters
+http://example.org/ontology/SC/forstertool_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/foxmfg_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/foxvalleyforge_dhs-company-inst	http://example.org/ontology/SC/SuctionValves-product	Suction Valves
+http://example.org/ontology/SC/foxvalleyforge_dhs-company-inst	http://example.org/ontology/SC/DischargeValves-product	Discharge Valves
+http://example.org/ontology/SC/frazerandjones_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/fresnovalves_dhs-company-inst	http://example.org/ontology/SC/CheckValves-product	Check Valves
+http://example.org/ontology/SC/fresnovalves_dhs-company-inst	http://example.org/ontology/SC/ControlValves-product	Control Valves
+http://example.org/ontology/SC/fresnovalves_dhs-company-inst	http://example.org/ontology/SC/PressureReliefValves-product	Pressure Relief Valves
+http://example.org/ontology/SC/fresnovalves_dhs-company-inst	http://example.org/ontology/SC/ButterflyValves-product	Butterfly Valves
+http://example.org/ontology/SC/fresnovalves_dhs-company-inst	http://example.org/ontology/SC/OverflowValves-product	Overflow Valves
+http://example.org/ontology/SC/fresnovalves_dhs-company-inst	http://example.org/ontology/SC/BrassValves-product	Brass Valves
+http://example.org/ontology/SC/fresnovalves_dhs-company-inst	http://example.org/ontology/SC/PvcValves-product	Pvc Valves
+http://example.org/ontology/SC/fresnovalves_dhs-company-inst	http://example.org/ontology/SC/LineGateValves-product	Line Gate Valves
+http://example.org/ontology/SC/fresnovalves_dhs-company-inst	http://example.org/ontology/SC/ChemigationValves-product	Chemigation Valves
+http://example.org/ontology/SC/fresnovalves_dhs-company-inst	http://example.org/ontology/SC/DairyValves-product	Dairy Valves
+http://example.org/ontology/SC/fuelsafe_mskg-company-inst	http://example.org/ontology/SC/InTankReturnValves-product	In Tank Return Valves
+http://example.org/ontology/SC/fujikin_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/fujikin_dhs-company-inst	http://example.org/ontology/SC/HighPurityValves-product	High Purity Valves
+http://example.org/ontology/SC/fultonindoh_dhs-company-inst	http://example.org/ontology/SC/CheckValves-product	Check Valves
+http://example.org/ontology/SC/fusibond_dhs-company-inst	http://example.org/ontology/SC/BallCheckValve-product	Ball Check Valve
+http://example.org/ontology/SC/fwmurphy_dhs-company-inst	http://example.org/ontology/SC/Bmdvalves-product	Bmdvalves
+http://example.org/ontology/SC/galtmedical_mskg-company-inst	http://example.org/ontology/SC/HemostasisValveIntroducers-product	Hemostasis Valve Introducers
+http://example.org/ontology/SC/galtmedical_mskg-company-inst	http://example.org/ontology/SC/ValvedTearawayIntroducers-product	Valved Tearaway Introducers
+http://example.org/ontology/SC/gartechmfg_dhs-company-inst	http://example.org/ontology/SC/BulkheadPvcBallValve-product	Bulkhead Pvc Ball Valve
+http://example.org/ontology/SC/gartechmfg_dhs-company-inst	http://example.org/ontology/SC/SkinnerValve-product	Skinner Valve
+http://example.org/ontology/SC/gartechmfg_dhs-company-inst	http://example.org/ontology/SC/BallValve-product	Ball Valve
+http://example.org/ontology/SC/gartlandfoundry_mskg-company-inst	http://example.org/ontology/SC/ValveComponents-product	Valve Components
+http://example.org/ontology/SC/gehealthcare_dhs-company-inst	http://example.org/ontology/SC/ExhalationValveAssemblies-product	Exhalation Valve Assemblies
+http://example.org/ontology/SC/geminivalve_mskg-company-inst	http://example.org/ontology/SC/BallValves-product	Ball Valves
+http://example.org/ontology/SC/geminivalve_mskg-company-inst	http://example.org/ontology/SC/SolenoidValves-product	Solenoid Valves
+http://example.org/ontology/SC/geminivalve_mskg-company-inst	http://example.org/ontology/SC/PieceBallValves-product	Piece Ball Valves
+http://example.org/ontology/SC/geminivalve_mskg-company-inst	http://example.org/ontology/SC/PneumaticActuatedBallValves-product	Pneumatic Actuated Ball Valves
+http://example.org/ontology/SC/geminivalve_mskg-company-inst	http://example.org/ontology/SC/ElectricActuatedBallValves-product	Electric Actuated Ball Valves
+http://example.org/ontology/SC/geminivalve_mskg-company-inst	http://example.org/ontology/SC/ManualBallValves-product	Manual Ball Valves
+http://example.org/ontology/SC/geminivalve_mskg-company-inst	http://example.org/ontology/SC/BrassBallValves-product	Brass Ball Valves
+http://example.org/ontology/SC/geminivalve_mskg-company-inst	http://example.org/ontology/SC/StainlessSteelBallValves-product	Stainless Steel Ball Valves
+http://example.org/ontology/SC/geminivalve_mskg-company-inst	http://example.org/ontology/SC/FoodGradeBallValves-product	Food Grade Ball Valves
+http://example.org/ontology/SC/geminivalve_mskg-company-inst	http://example.org/ontology/SC/VacuumBallValves-product	Vacuum Ball Valves
+http://example.org/ontology/SC/geminivalve_mskg-company-inst	http://example.org/ontology/SC/TimerActuatedValves-product	Timer Actuated Valves
+http://example.org/ontology/SC/geminivalve_mskg-company-inst	http://example.org/ontology/SC/WayBallValves-product	Way Ball Valves
+http://example.org/ontology/SC/geminivalve_mskg-company-inst	http://example.org/ontology/SC/DiverterBallValves-product	Diverter Ball Valves
+http://example.org/ontology/SC/geminivalve_mskg-company-inst	http://example.org/ontology/SC/CompressionEndValves-product	Compression End Valves
+http://example.org/ontology/SC/gemtrim_dhs-company-inst	http://example.org/ontology/SC/ValveBodies-product	Valve Bodies
+http://example.org/ontology/SC/gemtrim_dhs-company-inst	http://example.org/ontology/SC/ReplacementControlValveParts-product	Replacement Control Valve Parts
+http://example.org/ontology/SC/gemtrim_dhs-company-inst	http://example.org/ontology/SC/RefurbishedControlValveTrimParts-product	Refurbished Control Valve Trim Parts
+http://example.org/ontology/SC/gemtrim_dhs-company-inst	http://example.org/ontology/SC/ControlValveParts-product	Control Valve Parts
+http://example.org/ontology/SC/gemtrim_dhs-company-inst	http://example.org/ontology/SC/ValveRepairParts-product	Valve Repair Parts
+http://example.org/ontology/SC/general-rubber_dhs-company-inst	http://example.org/ontology/SC/PinchValves-product	Pinch Valves
+http://example.org/ontology/SC/general-rubber_dhs-company-inst	http://example.org/ontology/SC/DuckBillCheckValves-product	Duck Bill Check Valves
+http://example.org/ontology/SC/generalairproducts_mskg-company-inst	http://example.org/ontology/SC/CheckValvesForAirCompressors-product	Check Valves For Air Compressors
+http://example.org/ontology/SC/generalairproducts_mskg-company-inst	http://example.org/ontology/SC/SafetyValvesForAirCompressors-product	Safety Valves For Air Compressors
+http://example.org/ontology/SC/generalairproducts_mskg-company-inst	http://example.org/ontology/SC/CondensateDrainValves-product	Condensate Drain Valves
+http://example.org/ontology/SC/generaldie_mskg-company-inst	http://example.org/ontology/SC/ValveBody-product	Valve Body
+http://example.org/ontology/SC/generalfire_dhs-company-inst	http://example.org/ontology/SC/BallValveFieldServiceKits-product	Ball Valve Field Service Kits
+http://example.org/ontology/SC/generalfire_dhs-company-inst	http://example.org/ontology/SC/DrainValves-product	Drain Valves
+http://example.org/ontology/SC/generalplug_dhs-company-inst	http://example.org/ontology/SC/BallcheckValves-product	Ballcheck Valves
+http://example.org/ontology/SC/ggind_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/gheenirrigation_dhs-company-inst	http://example.org/ontology/SC/ValvesAccessories-product	Valves  Accessories
+http://example.org/ontology/SC/ghxinc_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/gmtgear_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/gouldvalve_dhs-company-inst	http://example.org/ontology/SC/SolenoidValves-product	Solenoid Valves
+http://example.org/ontology/SC/gouldvalve_dhs-company-inst	http://example.org/ontology/SC/StainlessSteelValves-product	Stainless Steel Valves
+http://example.org/ontology/SC/gouldvalve_dhs-company-inst	http://example.org/ontology/SC/ValveParts-product	Valve Parts
+http://example.org/ontology/SC/gouldvalve_dhs-company-inst	http://example.org/ontology/SC/BronzeValves-product	Bronze Valves
+http://example.org/ontology/SC/gouldvalve_dhs-company-inst	http://example.org/ontology/SC/SolenoidValveCoils-product	Solenoid Valve Coils
+http://example.org/ontology/SC/gouldvalve_dhs-company-inst	http://example.org/ontology/SC/CustomValves-product	Custom Valves
+http://example.org/ontology/SC/gracemfg_dhs-company-inst	http://example.org/ontology/SC/FlapperValves-product	Flapper Valves
+http://example.org/ontology/SC/gracemfg_dhs-company-inst	http://example.org/ontology/SC/CompressorValves-product	Compressor Valves
+http://example.org/ontology/SC/greenleaf_mskg-company-inst	http://example.org/ontology/SC/ValveParts-product	Valve Parts
+http://example.org/ontology/SC/grothcorp_dhs-company-inst	http://example.org/ontology/SC/PressureReliefValves-product	Pressure Relief Valves
+http://example.org/ontology/SC/grothcorp_dhs-company-inst	http://example.org/ontology/SC/VacuumReliefValves-product	Vacuum Relief Valves
+http://example.org/ontology/SC/grothcorp_dhs-company-inst	http://example.org/ontology/SC/EmergencyPressureVacuumReliefValves-product	Emergency Pressure Vacuum Relief Valves
+http://example.org/ontology/SC/grothcorp_dhs-company-inst	http://example.org/ontology/SC/ComboValveflameArresters-product	Combo Valveflame Arresters
+http://example.org/ontology/SC/gtiprecision_mskg-company-inst	http://example.org/ontology/SC/ValveBodies-product	Valve Bodies
+http://example.org/ontology/SC/gttechnologies_dhs-company-inst	http://example.org/ontology/SC/ValvetrainComponents-product	Valvetrain Components
+http://example.org/ontology/SC/gulfcoastfabricators_dhs-company-inst	http://example.org/ontology/SC/GateValves-product	Gate Valves
+http://example.org/ontology/SC/gulfcoastfabricators_dhs-company-inst	http://example.org/ontology/SC/SlurryValves-product	Slurry Valves
+http://example.org/ontology/SC/gulfcoastmarine_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/gwtechnical_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/h-j_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/halkeyroberts_dhs-company-inst	http://example.org/ontology/SC/PressureReliefValves-product	Pressure Relief Valves
+http://example.org/ontology/SC/halkeyroberts_dhs-company-inst	http://example.org/ontology/SC/NeedlefreeSwabableValves-product	Needlefree Swabable Valves
+http://example.org/ontology/SC/halkeyroberts_dhs-company-inst	http://example.org/ontology/SC/MaleLuerValves-product	Male Luer Valves
+http://example.org/ontology/SC/halkeyroberts_dhs-company-inst	http://example.org/ontology/SC/LuerLockAccessValves-product	Luer Lock Access Valves
+http://example.org/ontology/SC/halkeyroberts_dhs-company-inst	http://example.org/ontology/SC/LuerActivatedValves-product	Luer Activated Valves
+http://example.org/ontology/SC/halkeyroberts_dhs-company-inst	http://example.org/ontology/SC/OnewayValves-product	Oneway Valves
+http://example.org/ontology/SC/halkeyroberts_dhs-company-inst	http://example.org/ontology/SC/PressureReliefaactivatedValves-product	Pressure Reliefaactivated Valves
+http://example.org/ontology/SC/halkeyroberts_dhs-company-inst	http://example.org/ontology/SC/TubeEndDrainValve-product	Tube End Drain Valve
+http://example.org/ontology/SC/halkeyroberts_dhs-company-inst	http://example.org/ontology/SC/OralTubetubeEndReliefValves-product	Oral Tubetube End Relief Valves
+http://example.org/ontology/SC/halkeyroberts_dhs-company-inst	http://example.org/ontology/SC/InflationValves-product	Inflation Valves
+http://example.org/ontology/SC/halkeyroberts_dhs-company-inst	http://example.org/ontology/SC/BoatValveSystems-product	Boat Valve Systems
+http://example.org/ontology/SC/halkeyroberts_dhs-company-inst	http://example.org/ontology/SC/DualActionBreatherValves-product	Dual Action Breather Valves
+http://example.org/ontology/SC/halkeyroberts_dhs-company-inst	http://example.org/ontology/SC/HighflowReliefValves-product	Highflow Relief Valves
+http://example.org/ontology/SC/halkeyroberts_dhs-company-inst	http://example.org/ontology/SC/PushpullValves-product	Pushpull Valves
+http://example.org/ontology/SC/halkeyroberts_dhs-company-inst	http://example.org/ontology/SC/MetalAirReliefValves-product	Metal Air Relief Valves
+http://example.org/ontology/SC/halkeyroberts_dhs-company-inst	http://example.org/ontology/SC/VinylValves-product	Vinyl Valves
+http://example.org/ontology/SC/halliburton_dhs-company-inst	http://example.org/ontology/SC/FloatValves-product	Float Valves
+http://example.org/ontology/SC/hamillmfg_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/hammond-irving_mskg-company-inst	http://example.org/ontology/SC/ValveComponents-product	Valve Components
+http://example.org/ontology/SC/hammondmachine_dhs-company-inst	http://example.org/ontology/SC/ValveRods-product	Valve Rods
+http://example.org/ontology/SC/hammondmachine_dhs-company-inst	http://example.org/ontology/SC/GoggleValves-product	Goggle Valves
+http://example.org/ontology/SC/harmonycastings_mskg-company-inst	http://example.org/ontology/SC/LargeEngineValveCovers-product	Large Engine Valve Covers
+http://example.org/ontology/SC/hbe-engineering_dhs-company-inst	http://example.org/ontology/SC/AutomaticRecirculationValves-product	Automatic Recirculation Valves
+http://example.org/ontology/SC/hbe-engineering_dhs-company-inst	http://example.org/ontology/SC/AntiflashValves-product	Antiflash Valves
+http://example.org/ontology/SC/hbe-engineering_dhs-company-inst	http://example.org/ontology/SC/FlowCheckValves-product	Flow Check Valves
+http://example.org/ontology/SC/hbproducts_mskg-company-inst	http://example.org/ontology/SC/DirectValveControl-product	Direct Valve Control
+http://example.org/ontology/SC/hbproducts_mskg-company-inst	http://example.org/ontology/SC/MotorizedControlValves-product	Motorized Control Valves
+http://example.org/ontology/SC/helandermetal_dhs-company-inst	http://example.org/ontology/SC/FloatAndFloatValveComponents-product	Float And Float Valve Components
+http://example.org/ontology/SC/henrypratt_dhs-company-inst	http://example.org/ontology/SC/CheckValves-product	Check Valves
+http://example.org/ontology/SC/henrypratt_dhs-company-inst	http://example.org/ontology/SC/PlugValves-product	Plug Valves
+http://example.org/ontology/SC/henrypratt_dhs-company-inst	http://example.org/ontology/SC/ButterflyValves-product	Butterfly Valves
+http://example.org/ontology/SC/henrypratt_dhs-company-inst	http://example.org/ontology/SC/GlobeValves-product	Globe Valves
+http://example.org/ontology/SC/henrypratt_dhs-company-inst	http://example.org/ontology/SC/GateValves-product	Gate Valves
+http://example.org/ontology/SC/henrypratt_dhs-company-inst	http://example.org/ontology/SC/KnifeGateValves-product	Knife Gate Valves
+http://example.org/ontology/SC/henrypratt_dhs-company-inst	http://example.org/ontology/SC/AirValves-product	Air Valves
+http://example.org/ontology/SC/henrypratt_dhs-company-inst	http://example.org/ontology/SC/WaferValves-product	Wafer Valves
+http://example.org/ontology/SC/henrypratt_dhs-company-inst	http://example.org/ontology/SC/TiltingDiscValves-product	Tilting Disc Valves
+http://example.org/ontology/SC/henrypratt_dhs-company-inst	http://example.org/ontology/SC/EnergyDissipatingValves-product	Energy Dissipating Valves
+http://example.org/ontology/SC/herculesindustries_dhs-company-inst	http://example.org/ontology/SC/GasValves-product	Gas Valves
+http://example.org/ontology/SC/herculesindustries_dhs-company-inst	http://example.org/ontology/SC/ZoneValve-product	Zone Valve
+http://example.org/ontology/SC/herringadvancemachine_mskg-company-inst	http://example.org/ontology/SC/BlowDownValves-product	Blow Down Valves
+http://example.org/ontology/SC/herringadvancemachine_mskg-company-inst	http://example.org/ontology/SC/InjectorStartingValves-product	Injector Starting Valves
+http://example.org/ontology/SC/hinzcompany_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/hoke_dhs-company-inst	http://example.org/ontology/SC/BallValves-product	Ball Valves
+http://example.org/ontology/SC/hoke_dhs-company-inst	http://example.org/ontology/SC/PlugValves-product	Plug Valves
+http://example.org/ontology/SC/hoke_dhs-company-inst	http://example.org/ontology/SC/NeedleValves-product	Needle Valves
+http://example.org/ontology/SC/hoke_dhs-company-inst	http://example.org/ontology/SC/HandValves-product	Hand Valves
+http://example.org/ontology/SC/hoke_dhs-company-inst	http://example.org/ontology/SC/WayWayBallValves-product	Way  Way Ball Valves
+http://example.org/ontology/SC/hoke_dhs-company-inst	http://example.org/ontology/SC/InstrumentationValves-product	Instrumentation Valves
+http://example.org/ontology/SC/hoke_dhs-company-inst	http://example.org/ontology/SC/PacklessValves-product	Packless Valves
+http://example.org/ontology/SC/hoke_dhs-company-inst	http://example.org/ontology/SC/MeteringValves-product	Metering Valves
+http://example.org/ontology/SC/hoke_dhs-company-inst	http://example.org/ontology/SC/GaugeValves-product	Gauge Valves
+http://example.org/ontology/SC/hoke_dhs-company-inst	http://example.org/ontology/SC/DoubleBlockBleedValves-product	Double Block  Bleed Valves
+http://example.org/ontology/SC/hoke_dhs-company-inst	http://example.org/ontology/SC/HokeBlockValves-product	Hoke Block Valves
+http://example.org/ontology/SC/hoke_dhs-company-inst	http://example.org/ontology/SC/HokeMonoweldValves-product	Hoke Monoweld Valves
+http://example.org/ontology/SC/hoke_dhs-company-inst	http://example.org/ontology/SC/SamplingCylinderValvesAndAccessories-product	Sampling Cylinder Valves And Accessories
+http://example.org/ontology/SC/honeyvillemetal_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/hortonmfgusa_dhs-company-inst	http://example.org/ontology/SC/HydraulicValves-product	Hydraulic Valves
+http://example.org/ontology/SC/houmavalve_dhs-company-inst	http://example.org/ontology/SC/ControlValves-product	Control Valves
+http://example.org/ontology/SC/houmavalve_dhs-company-inst	http://example.org/ontology/SC/ValveTrim-product	Valve Trim
+http://example.org/ontology/SC/howardtool_mskg-company-inst	http://example.org/ontology/SC/ValveComponents-product	Valve Components
+http://example.org/ontology/SC/howardtool_mskg-company-inst	http://example.org/ontology/SC/ValveSeats-product	Valve Seats
+http://example.org/ontology/SC/hrbindustries_mskg-company-inst	http://example.org/ontology/SC/AutomotiveAcFlapperValve-product	Automotive Ac Flapper Valve
+http://example.org/ontology/SC/htfab_mskg-company-inst	http://example.org/ontology/SC/ValveBankAssemblies-product	Valve Bank Assemblies
+http://example.org/ontology/SC/humphrey-products_dhs-company-inst	http://example.org/ontology/SC/CheckValves-product	Check Valves
+http://example.org/ontology/SC/humphrey-products_dhs-company-inst	http://example.org/ontology/SC/SolenoidValves-product	Solenoid Valves
+http://example.org/ontology/SC/humphrey-products_dhs-company-inst	http://example.org/ontology/SC/MedicalValves-product	Medical Valves
+http://example.org/ontology/SC/humphrey-products_dhs-company-inst	http://example.org/ontology/SC/PneumaticValves-product	Pneumatic Valves
+http://example.org/ontology/SC/humphrey-products_dhs-company-inst	http://example.org/ontology/SC/CustomValves-product	Custom Valves
+http://example.org/ontology/SC/humphrey-products_dhs-company-inst	http://example.org/ontology/SC/ProportionalControlValves-product	Proportional Control Valves
+http://example.org/ontology/SC/humphrey-products_dhs-company-inst	http://example.org/ontology/SC/ShuttleValves-product	Shuttle Valves
+http://example.org/ontology/SC/humphrey-products_dhs-company-inst	http://example.org/ontology/SC/QuickExhaustValves-product	Quick Exhaust Valves
+http://example.org/ontology/SC/humphrey-products_dhs-company-inst	http://example.org/ontology/SC/DiaphragmPoppetValves-product	Diaphragm Poppet Valves
+http://example.org/ontology/SC/humphrey-products_dhs-company-inst	http://example.org/ontology/SC/CartridgeStyleValves-product	Cartridge Style Valves
+http://example.org/ontology/SC/hurleyengineering_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/huroninc_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/huroninc_dhs-company-inst	http://example.org/ontology/SC/PressureReliefValves-product	Pressure Relief Valves
+http://example.org/ontology/SC/huroninc_dhs-company-inst	http://example.org/ontology/SC/BypassValves-product	Bypass Valves
+http://example.org/ontology/SC/hy-matic_dhs-company-inst	http://example.org/ontology/SC/HydraulicValves-product	Hydraulic Valves
+http://example.org/ontology/SC/hydstm_dhs-company-inst	http://example.org/ontology/SC/CheckValves-product	Check Valves
+http://example.org/ontology/SC/hydstm_dhs-company-inst	http://example.org/ontology/SC/PressureReliefValves-product	Pressure Relief Valves
+http://example.org/ontology/SC/hydstm_dhs-company-inst	http://example.org/ontology/SC/NeedleValves-product	Needle Valves
+http://example.org/ontology/SC/hydstm_dhs-company-inst	http://example.org/ontology/SC/ButterflyValves-product	Butterfly Valves
+http://example.org/ontology/SC/hydstm_dhs-company-inst	http://example.org/ontology/SC/PumpControlValves-product	Pump Control Valves
+http://example.org/ontology/SC/hydstm_dhs-company-inst	http://example.org/ontology/SC/PressureReducingValves-product	Pressure Reducing Valves
+http://example.org/ontology/SC/hydstm_dhs-company-inst	http://example.org/ontology/SC/PressureSustainingValves-product	Pressure Sustaining Valves
+http://example.org/ontology/SC/hydstm_dhs-company-inst	http://example.org/ontology/SC/ElectronicControlValves-product	Electronic Control Valves
+http://example.org/ontology/SC/hydstm_dhs-company-inst	http://example.org/ontology/SC/AirCheckValves-product	Air Check Valves
+http://example.org/ontology/SC/hydstm_dhs-company-inst	http://example.org/ontology/SC/ManualBalanceValves-product	Manual Balance Valves
+http://example.org/ontology/SC/hydstm_dhs-company-inst	http://example.org/ontology/SC/AutomaticBalanceValves-product	Automatic Balance Valves
+http://example.org/ontology/SC/hydstm_dhs-company-inst	http://example.org/ontology/SC/HotWaterReliefValves-product	Hot Water Relief Valves
+http://example.org/ontology/SC/hydstm_dhs-company-inst	http://example.org/ontology/SC/RegulatorsControlValves-product	Regulators  Control Valves
+http://example.org/ontology/SC/hyvair_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/hyvair_dhs-company-inst	http://example.org/ontology/SC/BallValves-product	Ball Valves
+http://example.org/ontology/SC/hyvair_dhs-company-inst	http://example.org/ontology/SC/CheckValves-product	Check Valves
+http://example.org/ontology/SC/hyvair_dhs-company-inst	http://example.org/ontology/SC/ReliefValves-product	Relief Valves
+http://example.org/ontology/SC/hyvair_dhs-company-inst	http://example.org/ontology/SC/ManualValves-product	Manual Valves
+http://example.org/ontology/SC/hyvair_dhs-company-inst	http://example.org/ontology/SC/NeedleValves-product	Needle Valves
+http://example.org/ontology/SC/hyvair_dhs-company-inst	http://example.org/ontology/SC/SolenoidValves-product	Solenoid Valves
+http://example.org/ontology/SC/hyvair_dhs-company-inst	http://example.org/ontology/SC/FlowControlValves-product	Flow Control Valves
+http://example.org/ontology/SC/hyvair_dhs-company-inst	http://example.org/ontology/SC/CartridgeValves-product	Cartridge Valves
+http://example.org/ontology/SC/hyvair_dhs-company-inst	http://example.org/ontology/SC/LeverValves-product	Lever Valves
+http://example.org/ontology/SC/hyvair_dhs-company-inst	http://example.org/ontology/SC/ModularValves-product	Modular Valves
+http://example.org/ontology/SC/hyvair_dhs-company-inst	http://example.org/ontology/SC/AirPilotactuatedValves-product	Air Pilotactuated Valves
+http://example.org/ontology/SC/iconmetalcraft_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/icpms_dhs-company-inst	http://example.org/ontology/SC/HighPurityValvesAccessories-product	High Purity Valves  Accessories
+http://example.org/ontology/SC/ilcoind_mskg-company-inst	http://example.org/ontology/SC/ValveAssemblies-product	Valve Assemblies
+http://example.org/ontology/SC/imimachining_dhs-company-inst	http://example.org/ontology/SC/HydraulicpneumaticValves-product	Hydraulicpneumatic Valves
+http://example.org/ontology/SC/impco_dhs-company-inst	http://example.org/ontology/SC/ValveStems-product	Valve Stems
+http://example.org/ontology/SC/improprecision_mskg-company-inst	http://example.org/ontology/SC/ValveBodies-product	Valve Bodies
+http://example.org/ontology/SC/improprecision_mskg-company-inst	http://example.org/ontology/SC/CustomValveSpools-product	Custom Valve Spools
+http://example.org/ontology/SC/indelco_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/indelco_mskg-company-inst	http://example.org/ontology/SC/BallValves-product	Ball Valves
+http://example.org/ontology/SC/indelco_mskg-company-inst	http://example.org/ontology/SC/CheckValves-product	Check Valves
+http://example.org/ontology/SC/indelco_mskg-company-inst	http://example.org/ontology/SC/DiaphragmValves-product	Diaphragm Valves
+http://example.org/ontology/SC/indelco_mskg-company-inst	http://example.org/ontology/SC/NeedleValves-product	Needle Valves
+http://example.org/ontology/SC/indelco_mskg-company-inst	http://example.org/ontology/SC/ButterflyValves-product	Butterfly Valves
+http://example.org/ontology/SC/indelco_mskg-company-inst	http://example.org/ontology/SC/GlobeValves-product	Globe Valves
+http://example.org/ontology/SC/indelco_mskg-company-inst	http://example.org/ontology/SC/GateValves-product	Gate Valves
+http://example.org/ontology/SC/indelco_mskg-company-inst	http://example.org/ontology/SC/FlowControlValves-product	Flow Control Valves
+http://example.org/ontology/SC/indelco_mskg-company-inst	http://example.org/ontology/SC/FloatValves-product	Float Valves
+http://example.org/ontology/SC/indelco_mskg-company-inst	http://example.org/ontology/SC/AngleValves-product	Angle Valves
+http://example.org/ontology/SC/indiansprings_mskg-company-inst	http://example.org/ontology/SC/ChlorineValvesAndAccessories-product	Chlorine Valves And Accessories
+http://example.org/ontology/SC/industriallasers_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/industrialscreen_dhs-company-inst	http://example.org/ontology/SC/ValveDrifts-product	Valve Drifts
+http://example.org/ontology/SC/indvalve_dhs-company-inst	http://example.org/ontology/SC/BallValves-product	Ball Valves
+http://example.org/ontology/SC/indvalve_dhs-company-inst	http://example.org/ontology/SC/ControlValves-product	Control Valves
+http://example.org/ontology/SC/indvalve_dhs-company-inst	http://example.org/ontology/SC/DiaphragmValves-product	Diaphragm Valves
+http://example.org/ontology/SC/indvalve_dhs-company-inst	http://example.org/ontology/SC/SafetyReliefValves-product	Safety Relief Valves
+http://example.org/ontology/SC/indvalve_dhs-company-inst	http://example.org/ontology/SC/SwingCheckValves-product	Swing Check Valves
+http://example.org/ontology/SC/indvalve_dhs-company-inst	http://example.org/ontology/SC/ButterflyValves-product	Butterfly Valves
+http://example.org/ontology/SC/indvalve_dhs-company-inst	http://example.org/ontology/SC/GlobeValves-product	Globe Valves
+http://example.org/ontology/SC/indvalve_dhs-company-inst	http://example.org/ontology/SC/GateValves-product	Gate Valves
+http://example.org/ontology/SC/indvalve_dhs-company-inst	http://example.org/ontology/SC/CastSteelValves-product	Cast Steel Valves
+http://example.org/ontology/SC/indvalve_dhs-company-inst	http://example.org/ontology/SC/StainlessAlloySteelValves-product	Stainless  Alloy Steel Valves
+http://example.org/ontology/SC/indvalve_dhs-company-inst	http://example.org/ontology/SC/CorrosionresistantCheckValves-product	Corrosionresistant Check Valves
+http://example.org/ontology/SC/indvalve_dhs-company-inst	http://example.org/ontology/SC/NozzleCheckValves-product	Nozzle Check Valves
+http://example.org/ontology/SC/indvalve_dhs-company-inst	http://example.org/ontology/SC/NonslamCheckValves-product	Nonslam Check Valves
+http://example.org/ontology/SC/indvalve_dhs-company-inst	http://example.org/ontology/SC/PressureSealValves-product	Pressure Seal Valves
+http://example.org/ontology/SC/indvalve_dhs-company-inst	http://example.org/ontology/SC/AsepticIndustrialDiaphragmValves-product	Aseptic  Industrial Diaphragm Valves
+http://example.org/ontology/SC/indvalve_dhs-company-inst	http://example.org/ontology/SC/HighperformanceCheckValves-product	Highperformance Check Valves
+http://example.org/ontology/SC/indvalve_dhs-company-inst	http://example.org/ontology/SC/ResilientSeatedButterflyValves-product	Resilient Seated Butterfly Valves
+http://example.org/ontology/SC/indvalve_dhs-company-inst	http://example.org/ontology/SC/SlidingstemValves-product	Slidingstem Valves
+http://example.org/ontology/SC/indvalve_dhs-company-inst	http://example.org/ontology/SC/RotaryValves-product	Rotary Valves
+http://example.org/ontology/SC/inpro-seal_dhs-company-inst	http://example.org/ontology/SC/RotaryValves-product	Rotary Valves
+http://example.org/ontology/SC/ipflimited_mskg-company-inst	http://example.org/ontology/SC/ValveBodies-product	Valve Bodies
+http://example.org/ontology/SC/ipolymer_mskg-company-inst	http://example.org/ontology/SC/BallValves-product	Ball Valves
+http://example.org/ontology/SC/ipolymer_mskg-company-inst	http://example.org/ontology/SC/CheckValves-product	Check Valves
+http://example.org/ontology/SC/ipolymer_mskg-company-inst	http://example.org/ontology/SC/PlugValves-product	Plug Valves
+http://example.org/ontology/SC/ipolymer_mskg-company-inst	http://example.org/ontology/SC/ManualValves-product	Manual Valves
+http://example.org/ontology/SC/ipolymer_mskg-company-inst	http://example.org/ontology/SC/SolenoidValves-product	Solenoid Valves
+http://example.org/ontology/SC/ipolymer_mskg-company-inst	http://example.org/ontology/SC/DiverterValves-product	Diverter Valves
+http://example.org/ontology/SC/ipolymer_mskg-company-inst	http://example.org/ontology/SC/PneumaticValves-product	Pneumatic Valves
+http://example.org/ontology/SC/ipolymer_mskg-company-inst	http://example.org/ontology/SC/DrainValves-product	Drain Valves
+http://example.org/ontology/SC/ipolymer_mskg-company-inst	http://example.org/ontology/SC/MeteringValves-product	Metering Valves
+http://example.org/ontology/SC/ipolymer_mskg-company-inst	http://example.org/ontology/SC/PtfeChemicalInjectionControlValves-product	Ptfe Chemical Injection Control Valves
+http://example.org/ontology/SC/ipolymer_mskg-company-inst	http://example.org/ontology/SC/PtfeDiaphragmValves-product	Ptfe Diaphragm Valves
+http://example.org/ontology/SC/ipolymer_mskg-company-inst	http://example.org/ontology/SC/SuckbackValves-product	Suckback Valves
+http://example.org/ontology/SC/ipolymer_mskg-company-inst	http://example.org/ontology/SC/StopcockValves-product	Stopcock Valves
+http://example.org/ontology/SC/ipolymer_mskg-company-inst	http://example.org/ontology/SC/QuickDumpValves-product	Quick Dump Valves
+http://example.org/ontology/SC/ipolymer_mskg-company-inst	http://example.org/ontology/SC/MiniatureSolenoidValves-product	Miniature Solenoid Valves
+http://example.org/ontology/SC/ipscorp_dhs-company-inst	http://example.org/ontology/SC/ValveBoxes-product	Valve Boxes
+http://example.org/ontology/SC/ipscorp_dhs-company-inst	http://example.org/ontology/SC/AirAdmittanceValves-product	Air Admittance Valves
+http://example.org/ontology/SC/ironwood_mskg-company-inst	http://example.org/ontology/SC/InletCheckValves-product	Inlet Check Valves
+http://example.org/ontology/SC/irvinginc_dhs-company-inst	http://example.org/ontology/SC/StainlessSteelValves-product	Stainless Steel Valves
+http://example.org/ontology/SC/isco-pipe_dhs-company-inst	http://example.org/ontology/SC/SteelValves-product	Steel Valves
+http://example.org/ontology/SC/isco-pipe_dhs-company-inst	http://example.org/ontology/SC/HdpeValves-product	Hdpe Valves
+http://example.org/ontology/SC/iseli_dhs-company-inst	http://example.org/ontology/SC/ValveComponents-product	Valve Components
+http://example.org/ontology/SC/jacomfg_mskg-company-inst	http://example.org/ontology/SC/PvdfCheckValves-product	Pvdf Check Valves
+http://example.org/ontology/SC/jacoproducts_mskg-company-inst	http://example.org/ontology/SC/MachinedValves-product	Machined Valves
+http://example.org/ontology/SC/jacoproducts_mskg-company-inst	http://example.org/ontology/SC/CompressorValveParts-product	Compressor Valve Parts
+http://example.org/ontology/SC/jaymfg_mskg-company-inst	http://example.org/ontology/SC/PartsForValves-product	Parts For Valves
+http://example.org/ontology/SC/jbouchard_mskg-company-inst	http://example.org/ontology/SC/ValveBoxes-product	Valve Boxes
+http://example.org/ontology/SC/jccustomscnc_mskg-company-inst	http://example.org/ontology/SC/BilletValveCovers-product	Billet Valve Covers
+http://example.org/ontology/SC/jccustomscnc_mskg-company-inst	http://example.org/ontology/SC/ContinentalAirboatValveCovers-product	Continental Airboat Valve Covers
+http://example.org/ontology/SC/jdmachineco_dhs-company-inst	http://example.org/ontology/SC/HydraulicValves-product	Hydraulic Valves
+http://example.org/ontology/SC/jemtechnical_dhs-company-inst	http://example.org/ontology/SC/HydraulicValves-product	Hydraulic Valves
+http://example.org/ontology/SC/jemtechnical_dhs-company-inst	http://example.org/ontology/SC/CartridgeValves-product	Cartridge Valves
+http://example.org/ontology/SC/jemtechnical_dhs-company-inst	http://example.org/ontology/SC/CustomValveManifolds-product	Custom Valve Manifolds
+http://example.org/ontology/SC/jhequipment_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/jjdrainage_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/jmworks_dhs-company-inst	http://example.org/ontology/SC/JetFlowValve-product	Jet Flow Valve
+http://example.org/ontology/SC/josam_dhs-company-inst	http://example.org/ontology/SC/BackwaterValves-product	Backwater Valves
+http://example.org/ontology/SC/kandkcorp_dhs-company-inst	http://example.org/ontology/SC/ThrottleBodyValves-product	Throttle Body Valves
+http://example.org/ontology/SC/kepner_dhs-company-inst	http://example.org/ontology/SC/CheckValves-product	Check Valves
+http://example.org/ontology/SC/kepner_dhs-company-inst	http://example.org/ontology/SC/ShuttleValves-product	Shuttle Valves
+http://example.org/ontology/SC/kepner_dhs-company-inst	http://example.org/ontology/SC/InlineValves-product	Inline Valves
+http://example.org/ontology/SC/kepner_dhs-company-inst	http://example.org/ontology/SC/ReliefCheckValves-product	Relief Check Valves
+http://example.org/ontology/SC/kepner_dhs-company-inst	http://example.org/ontology/SC/AdjustableReliefValves-product	Adjustable Relief Valves
+http://example.org/ontology/SC/kepner_dhs-company-inst	http://example.org/ontology/SC/BallCheckValves-product	Ball Check Valves
+http://example.org/ontology/SC/kepner_dhs-company-inst	http://example.org/ontology/SC/FlowControlRestrictorValves-product	Flow Control Restrictor Valves
+http://example.org/ontology/SC/kepner_dhs-company-inst	http://example.org/ontology/SC/SplitFlangeCheckValves-product	Split Flange Check Valves
+http://example.org/ontology/SC/kepner_dhs-company-inst	http://example.org/ontology/SC/CartridgeInsertValves-product	Cartridge Insert Valves
+http://example.org/ontology/SC/kepner_dhs-company-inst	http://example.org/ontology/SC/LockValves-product	Lock Valves
+http://example.org/ontology/SC/kepner_dhs-company-inst	http://example.org/ontology/SC/ValveMaterials-product	Valve Materials
+http://example.org/ontology/SC/kerrscrew_mskg-company-inst	http://example.org/ontology/SC/AluminumValveEndCap-product	Aluminum Valve End Cap
+http://example.org/ontology/SC/kerrscrew_mskg-company-inst	http://example.org/ontology/SC/AluminumMeteringStemAirValves-product	Aluminum Metering Stem  Air Valves
+http://example.org/ontology/SC/kerrscrew_mskg-company-inst	http://example.org/ontology/SC/AluminumSpacerCandlestickValves-product	Aluminum Spacer Candlestick  Valves
+http://example.org/ontology/SC/kerrscrew_mskg-company-inst	http://example.org/ontology/SC/AluminumPoppetAirValves-product	Aluminum Poppet  Air Valves
+http://example.org/ontology/SC/kerrscrew_mskg-company-inst	http://example.org/ontology/SC/AluminumValveCapAirValves-product	Aluminum Valve Cap  Air Valves
+http://example.org/ontology/SC/kerrscrew_mskg-company-inst	http://example.org/ontology/SC/ValveCaps-product	Valve Caps
+http://example.org/ontology/SC/kilgoremfg_dhs-company-inst	http://example.org/ontology/SC/CheckValves-product	Check Valves
+http://example.org/ontology/SC/kilgoremfg_dhs-company-inst	http://example.org/ontology/SC/ValveComponents-product	Valve Components
+http://example.org/ontology/SC/kimray_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/kimray_dhs-company-inst	http://example.org/ontology/SC/HighPressureControlValves-product	High Pressure Control Valves
+http://example.org/ontology/SC/kimray_dhs-company-inst	http://example.org/ontology/SC/LiquidDumpValves-product	Liquid Dump Valves
+http://example.org/ontology/SC/kingmachines_dhs-company-inst	http://example.org/ontology/SC/FullyAutomaticValveAssemblyMachine-product	Fully Automatic Valve Assembly Machine
+http://example.org/ontology/SC/kingsa_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/kjsprecision_mskg-company-inst	http://example.org/ontology/SC/NeedleValves-product	Needle Valves
+http://example.org/ontology/SC/kjsprecision_mskg-company-inst	http://example.org/ontology/SC/RotaryValves-product	Rotary Valves
+http://example.org/ontology/SC/kksp_dhs-company-inst	http://example.org/ontology/SC/PneumaticPressureReliefValves-product	Pneumatic Pressure Relief Valves
+http://example.org/ontology/SC/kleinproducts_dhs-company-inst	http://example.org/ontology/SC/DownspoutValve-product	Downspout Valve
+http://example.org/ontology/SC/kleinproducts_dhs-company-inst	http://example.org/ontology/SC/DownspoutValveActuator-product	Downspout Valve Actuator
+http://example.org/ontology/SC/kleinproducts_dhs-company-inst	http://example.org/ontology/SC/DiaphragmactuatedGlobeValves-product	Diaphragmactuated Globe Valves
+http://example.org/ontology/SC/kleinproducts_dhs-company-inst	http://example.org/ontology/SC/RemoteControlDownspoutValve-product	Remote Control Downspout Valve
+http://example.org/ontology/SC/kroyind_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/kroyind_dhs-company-inst	http://example.org/ontology/SC/AquaticValves-product	Aquatic Valves
+http://example.org/ontology/SC/kroyind_dhs-company-inst	http://example.org/ontology/SC/KroyMidwestValves-product	Kroy Midwest Valves
+http://example.org/ontology/SC/kroyind_dhs-company-inst	http://example.org/ontology/SC/ValveAccessories-product	Valve Accessories
+http://example.org/ontology/SC/ksb_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/kshydraulics_mskg-company-inst	http://example.org/ontology/SC/HydraulicValves-product	Hydraulic Valves
+http://example.org/ontology/SC/kshydraulics_mskg-company-inst	http://example.org/ontology/SC/ServoValves-product	Servo Valves
+http://example.org/ontology/SC/ksmcastings_mskg-company-inst	http://example.org/ontology/SC/ValveBodies-product	Valve Bodies
+http://example.org/ontology/SC/lamvalves_dhs-company-inst	http://example.org/ontology/SC/ControlValves-product	Control Valves
+http://example.org/ontology/SC/lamvalves_dhs-company-inst	http://example.org/ontology/SC/SafetyValves-product	Safety Valves
+http://example.org/ontology/SC/lamvalves_dhs-company-inst	http://example.org/ontology/SC/SafetyReliefValves-product	Safety Relief Valves
+http://example.org/ontology/SC/lamvalves_dhs-company-inst	http://example.org/ontology/SC/LiquidReliefValves-product	Liquid Relief Valves
+http://example.org/ontology/SC/lamvalves_dhs-company-inst	http://example.org/ontology/SC/CryogenicValves-product	Cryogenic Valves
+http://example.org/ontology/SC/lamvalves_dhs-company-inst	http://example.org/ontology/SC/PressureReducingValves-product	Pressure Reducing Valves
+http://example.org/ontology/SC/lamvalves_dhs-company-inst	http://example.org/ontology/SC/BackPressureValves-product	Back Pressure Valves
+http://example.org/ontology/SC/lamvalves_dhs-company-inst	http://example.org/ontology/SC/VacuumReliefValves-product	Vacuum Relief Valves
+http://example.org/ontology/SC/lamvalves_dhs-company-inst	http://example.org/ontology/SC/PilotOperatedPressureReducingValves-product	Pilot Operated Pressure Reducing Valves
+http://example.org/ontology/SC/lansemfg_mskg-company-inst	http://example.org/ontology/SC/NaturalGasValves-product	Natural Gas Valves
+http://example.org/ontology/SC/latva_mskg-company-inst	http://example.org/ontology/SC/FlowControlValve-product	Flow Control Valve
+http://example.org/ontology/SC/latva_mskg-company-inst	http://example.org/ontology/SC/ValveComponent-product	Valve Component
+http://example.org/ontology/SC/ldi-industries_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/ldrind_dhs-company-inst	http://example.org/ontology/SC/PlasticValves-product	Plastic Valves
+http://example.org/ontology/SC/leonardmachine_mskg-company-inst	http://example.org/ontology/SC/CommercialValves-product	Commercial Valves
+http://example.org/ontology/SC/lesueurinc_mskg-company-inst	http://example.org/ontology/SC/ValveBodies-product	Valve Bodies
+http://example.org/ontology/SC/lfm-frp_mskg-company-inst	http://example.org/ontology/SC/ValveVaults-product	Valve Vaults
+http://example.org/ontology/SC/licenseframe_dhs-company-inst	http://example.org/ontology/SC/ValveStemCaps-product	Valve Stem Caps
+http://example.org/ontology/SC/liquidsystemsinc_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/ljtechnologies_mskg-company-inst	http://example.org/ontology/SC/SpecialtyValves-product	Specialty Valves
+http://example.org/ontology/SC/lonestarmachineworks_mskg-company-inst	http://example.org/ontology/SC/HydraulicValves-product	Hydraulic Valves
+http://example.org/ontology/SC/loyalmfg_dhs-company-inst	http://example.org/ontology/SC/IndustrialPlumbingValveEnclosures-product	Industrial Plumbing Valve Enclosures
+http://example.org/ontology/SC/lusidarubber_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/machineinc_mskg-company-inst	http://example.org/ontology/SC/ValveComponents-product	Valve Components
+http://example.org/ontology/SC/machinetech_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/machinetechservices_dhs-company-inst	http://example.org/ontology/SC/CheckValve-product	Check Valve
+http://example.org/ontology/SC/macvalves_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/macvalves_dhs-company-inst	http://example.org/ontology/SC/WayValves-product	Way Valves
+http://example.org/ontology/SC/macvalves_dhs-company-inst	http://example.org/ontology/SC/HazardousLocationValves-product	Hazardous Location Valves
+http://example.org/ontology/SC/macvalves_dhs-company-inst	http://example.org/ontology/SC/LiquidValves-product	Liquid Valves
+http://example.org/ontology/SC/macvalves_dhs-company-inst	http://example.org/ontology/SC/PulseValves-product	Pulse Valves
+http://example.org/ontology/SC/macvalves_dhs-company-inst	http://example.org/ontology/SC/IsoValves-product	Iso Valves
+http://example.org/ontology/SC/macvalves_dhs-company-inst	http://example.org/ontology/SC/ProportionalPressureControlValves-product	Proportional Pressure Control Valves
+http://example.org/ontology/SC/macvalves_dhs-company-inst	http://example.org/ontology/SC/LargeWayValves-product	Large Way Valves
+http://example.org/ontology/SC/macvalves_dhs-company-inst	http://example.org/ontology/SC/SmallWayValves-product	Small Way Valves
+http://example.org/ontology/SC/macvalves_dhs-company-inst	http://example.org/ontology/SC/ValveStackmanifoldAssembly-product	Valve Stackmanifold Assembly
+http://example.org/ontology/SC/mantelmachine_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/mantelmachine_dhs-company-inst	http://example.org/ontology/SC/HydraulicValves-product	Hydraulic Valves
+http://example.org/ontology/SC/manufactureparts_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/manvillerubber_mskg-company-inst	http://example.org/ontology/SC/ValveStems-product	Valve Stems
+http://example.org/ontology/SC/mariontool_dhs-company-inst	http://example.org/ontology/SC/ValveComponents-product	Valve Components
+http://example.org/ontology/SC/marspec_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/marspec_dhs-company-inst	http://example.org/ontology/SC/AutomatedValves-product	Automated Valves
+http://example.org/ontology/SC/marspec_dhs-company-inst	http://example.org/ontology/SC/ValveSafetyShields-product	Valve Safety Shields
+http://example.org/ontology/SC/marspec_dhs-company-inst	http://example.org/ontology/SC/TemperatureSensingValves-product	Temperature Sensing Valves
+http://example.org/ontology/SC/masco_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/maxtonvalve_dhs-company-inst	http://example.org/ontology/SC/ControlValves-product	Control Valves
+http://example.org/ontology/SC/maxtonvalve_dhs-company-inst	http://example.org/ontology/SC/OverspeedpipeRuptureValves-product	Overspeedpipe Rupture Valves
+http://example.org/ontology/SC/maxtonvalve_dhs-company-inst	http://example.org/ontology/SC/ElevatorShutOffValves-product	Elevator Shut Off Valves
+http://example.org/ontology/SC/meadmetals_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/meadobrien_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/med-kas_dhs-company-inst	http://example.org/ontology/SC/ValveCavities-product	Valve Cavities
+http://example.org/ontology/SC/mediavalve_dhs-company-inst	http://example.org/ontology/SC/ButterflyValves-product	Butterfly Valves
+http://example.org/ontology/SC/megacorpinc_mskg-company-inst	http://example.org/ontology/SC/SprayHeadValves-product	Spray Head Valves
+http://example.org/ontology/SC/melling_mskg-company-inst	http://example.org/ontology/SC/ValveTrain-product	Valve Train
+http://example.org/ontology/SC/mercervalve_dhs-company-inst	http://example.org/ontology/SC/BallValves-product	Ball Valves
+http://example.org/ontology/SC/mercervalve_dhs-company-inst	http://example.org/ontology/SC/ControlValves-product	Control Valves
+http://example.org/ontology/SC/mercervalve_dhs-company-inst	http://example.org/ontology/SC/PressureReliefValves-product	Pressure Relief Valves
+http://example.org/ontology/SC/mercervalve_dhs-company-inst	http://example.org/ontology/SC/ButterflyValves-product	Butterfly Valves
+http://example.org/ontology/SC/mercervalve_dhs-company-inst	http://example.org/ontology/SC/GateValves-product	Gate Valves
+http://example.org/ontology/SC/mercervalve_dhs-company-inst	http://example.org/ontology/SC/PressureSafetyValves-product	Pressure Safety Valves
+http://example.org/ontology/SC/mercervalve_dhs-company-inst	http://example.org/ontology/SC/VentValves-product	Vent Valves
+http://example.org/ontology/SC/mercervalve_dhs-company-inst	http://example.org/ontology/SC/HatchValves-product	Hatch Valves
+http://example.org/ontology/SC/mercervalve_dhs-company-inst	http://example.org/ontology/SC/DumpValves-product	Dump Valves
+http://example.org/ontology/SC/meridiangrp_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/metraflex_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/mgmill_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/mhes_mskg-company-inst	http://example.org/ontology/SC/ControlValves-product	Control Valves
+http://example.org/ontology/SC/mhes_mskg-company-inst	http://example.org/ontology/SC/PressureSafetyValves-product	Pressure Safety Valves
+http://example.org/ontology/SC/micro-matics_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/micro-matics_dhs-company-inst	http://example.org/ontology/SC/ValveComponents-product	Valve Components
+http://example.org/ontology/SC/micro-matics_dhs-company-inst	http://example.org/ontology/SC/MainValves-product	Main Valves
+http://example.org/ontology/SC/microprecisiongroup_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/microprecisiongroup_mskg-company-inst	http://example.org/ontology/SC/ValveActuators-product	Valve Actuators
+http://example.org/ontology/SC/mikrotech_mskg-company-inst	http://example.org/ontology/SC/MicroassemblyValveAssembly-product	Microassembly Valve Assembly
+http://example.org/ontology/SC/milansmachining_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/milansmachining_dhs-company-inst	http://example.org/ontology/SC/WaterValves-product	Water Valves
+http://example.org/ontology/SC/milansmachining_dhs-company-inst	http://example.org/ontology/SC/ValveHeads-product	Valve Heads
+http://example.org/ontology/SC/milansmachining_dhs-company-inst	http://example.org/ontology/SC/ReducerValves-product	Reducer Valves
+http://example.org/ontology/SC/millercnc_mskg-company-inst	http://example.org/ontology/SC/ControlValves-product	Control Valves
+http://example.org/ontology/SC/millerprecision_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/millerwireworks_dhs-company-inst	http://example.org/ontology/SC/DartValves-product	Dart Valves
+http://example.org/ontology/SC/millriteinc_dhs-company-inst	http://example.org/ontology/SC/ValveStemExtensions-product	Valve Stem Extensions
+http://example.org/ontology/SC/millriteinc_dhs-company-inst	http://example.org/ontology/SC/ValvetoswitchespositionersKits-product	Valvetoswitchespositioners Kits
+http://example.org/ontology/SC/millriteinc_dhs-company-inst	http://example.org/ontology/SC/ValveModifications-product	Valve Modifications
+http://example.org/ontology/SC/milwaukeeforge_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/milwaukeevalve_dhs-company-inst	http://example.org/ontology/SC/BallValves-product	Ball Valves
+http://example.org/ontology/SC/milwaukeevalve_dhs-company-inst	http://example.org/ontology/SC/CheckValves-product	Check Valves
+http://example.org/ontology/SC/milwaukeevalve_dhs-company-inst	http://example.org/ontology/SC/MarineValves-product	Marine Valves
+http://example.org/ontology/SC/milwaukeevalve_dhs-company-inst	http://example.org/ontology/SC/ButterflyValves-product	Butterfly Valves
+http://example.org/ontology/SC/milwaukeevalve_dhs-company-inst	http://example.org/ontology/SC/GlobeValves-product	Globe Valves
+http://example.org/ontology/SC/milwaukeevalve_dhs-company-inst	http://example.org/ontology/SC/GateValves-product	Gate Valves
+http://example.org/ontology/SC/milwaukeevalve_dhs-company-inst	http://example.org/ontology/SC/PlumbingValves-product	Plumbing Valves
+http://example.org/ontology/SC/milwaukeevalve_dhs-company-inst	http://example.org/ontology/SC/HeatingValves-product	Heating Valves
+http://example.org/ontology/SC/milwaukeevalve_dhs-company-inst	http://example.org/ontology/SC/PetrochemicalValves-product	Petrochemical Valves
+http://example.org/ontology/SC/milwaukeevalve_dhs-company-inst	http://example.org/ontology/SC/LeadfreeValves-product	Leadfree Valves
+http://example.org/ontology/SC/milwaukeevalve_dhs-company-inst	http://example.org/ontology/SC/FireProtectionValves-product	Fire Protection Valves
+http://example.org/ontology/SC/milwaukeevalve_dhs-company-inst	http://example.org/ontology/SC/PressValves-product	Press Valves
+http://example.org/ontology/SC/milwaukeevalve_dhs-company-inst	http://example.org/ontology/SC/MedicalGasValves-product	Medical Gas Valves
+http://example.org/ontology/SC/milwaukeevalve_dhs-company-inst	http://example.org/ontology/SC/TankTrailerValves-product	Tank  Trailer Valves
+http://example.org/ontology/SC/milwaukeevalve_dhs-company-inst	http://example.org/ontology/SC/TransformerValves-product	Transformer Valves
+http://example.org/ontology/SC/milwaukeevalve_dhs-company-inst	http://example.org/ontology/SC/UltrapressValves-product	Ultrapress Valves
+http://example.org/ontology/SC/miradaresearch_dhs-company-inst	http://example.org/ontology/SC/PressureReliefValves-product	Pressure Relief Valves
+http://example.org/ontology/SC/miradaresearch_dhs-company-inst	http://example.org/ontology/SC/InflationValves-product	Inflation Valves
+http://example.org/ontology/SC/miradaresearch_dhs-company-inst	http://example.org/ontology/SC/InletCheckValves-product	Inlet Check Valves
+http://example.org/ontology/SC/miradaresearch_dhs-company-inst	http://example.org/ontology/SC/ToppingValves-product	Topping Valves
+http://example.org/ontology/SC/miteytitan_mskg-company-inst	http://example.org/ontology/SC/PositiveAirShutoffValves-product	Positive Air Shutoff Valves
+http://example.org/ontology/SC/mkmanufacturing_mskg-company-inst	http://example.org/ontology/SC/ValveSeats-product	Valve Seats
+http://example.org/ontology/SC/mkti_dhs-company-inst	http://example.org/ontology/SC/ValveBodies-product	Valve Bodies
+http://example.org/ontology/SC/mkti_dhs-company-inst	http://example.org/ontology/SC/ValvePositionIndicators-product	Valve Position Indicators
+http://example.org/ontology/SC/model-products_mskg-company-inst	http://example.org/ontology/SC/BallValves-product	Ball Valves
+http://example.org/ontology/SC/model-products_mskg-company-inst	http://example.org/ontology/SC/ValveComponents-product	Valve Components
+http://example.org/ontology/SC/model-products_mskg-company-inst	http://example.org/ontology/SC/PoppetValves-product	Poppet Valves
+http://example.org/ontology/SC/modernplastics_mskg-company-inst	http://example.org/ontology/SC/PeekValveSeats-product	Peek Valve Seats
+http://example.org/ontology/SC/modquad_dhs-company-inst	http://example.org/ontology/SC/BreatherValves-product	Breather Valves
+http://example.org/ontology/SC/moen_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/moen_dhs-company-inst	http://example.org/ontology/SC/FlushValves-product	Flush Valves
+http://example.org/ontology/SC/moldingdynamics_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/moodycorp_mskg-company-inst	http://example.org/ontology/SC/BallValveSeats-product	Ball Valve Seats
+http://example.org/ontology/SC/moodycorp_mskg-company-inst	http://example.org/ontology/SC/ValveParts-product	Valve Parts
+http://example.org/ontology/SC/moodycorp_mskg-company-inst	http://example.org/ontology/SC/BoilerFeedPumpValveTrim-product	Boiler Feed Pump Valve Trim
+http://example.org/ontology/SC/moodycorp_mskg-company-inst	http://example.org/ontology/SC/ValveDiscs-product	Valve Discs
+http://example.org/ontology/SC/moog_dhs-company-inst	http://example.org/ontology/SC/ProportionalValves-product	Proportional Valves
+http://example.org/ontology/SC/moog_dhs-company-inst	http://example.org/ontology/SC/ServoValves-product	Servo Valves
+http://example.org/ontology/SC/morbros_dhs-company-inst	http://example.org/ontology/SC/SolenoidValves-product	Solenoid Valves
+http://example.org/ontology/SC/morbros_dhs-company-inst	http://example.org/ontology/SC/GateValves-product	Gate Valves
+http://example.org/ontology/SC/morbros_dhs-company-inst	http://example.org/ontology/SC/WaferCheckValves-product	Wafer Check Valves
+http://example.org/ontology/SC/morbros_dhs-company-inst	http://example.org/ontology/SC/BackPressureValves-product	Back Pressure Valves
+http://example.org/ontology/SC/morbros_dhs-company-inst	http://example.org/ontology/SC/InletCheckValves-product	Inlet Check Valves
+http://example.org/ontology/SC/morbros_dhs-company-inst	http://example.org/ontology/SC/OutletCheckValves-product	Outlet Check Valves
+http://example.org/ontology/SC/morbros_dhs-company-inst	http://example.org/ontology/SC/EmergencyValveOperators-product	Emergency Valve Operators
+http://example.org/ontology/SC/morbros_dhs-company-inst	http://example.org/ontology/SC/OilMolassesValves-product	Oil  Molasses Valves
+http://example.org/ontology/SC/morbros_dhs-company-inst	http://example.org/ontology/SC/OverfillPreventionValves-product	Overfill Prevention Valves
+http://example.org/ontology/SC/morbros_dhs-company-inst	http://example.org/ontology/SC/UnionCheckValves-product	Union Check Valves
+http://example.org/ontology/SC/morbros_dhs-company-inst	http://example.org/ontology/SC/WaterDrainValves-product	Water Drain Valves
+http://example.org/ontology/SC/morganbronze_dhs-company-inst	http://example.org/ontology/SC/ValveSeats-product	Valve Seats
+http://example.org/ontology/SC/morganbronze_dhs-company-inst	http://example.org/ontology/SC/ValveStems-product	Valve Stems
+http://example.org/ontology/SC/morganbronze_dhs-company-inst	http://example.org/ontology/SC/ValvePlugs-product	Valve Plugs
+http://example.org/ontology/SC/moxenterprises_mskg-company-inst	http://example.org/ontology/SC/TransformerDrainValves-product	Transformer Drain Valves
+http://example.org/ontology/SC/moxenterprises_mskg-company-inst	http://example.org/ontology/SC/TransformerSamplerValves-product	Transformer Sampler Valves
+http://example.org/ontology/SC/mpiproducts_mskg-company-inst	http://example.org/ontology/SC/ValvePlates-product	Valve Plates
+http://example.org/ontology/SC/msmworks_mskg-company-inst	http://example.org/ontology/SC/PlugValves-product	Plug Valves
+http://example.org/ontology/SC/muellercompany_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/muellercompany_dhs-company-inst	http://example.org/ontology/SC/CurbValves-product	Curb Valves
+http://example.org/ontology/SC/muellerindustries_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/muellerwaterproducts_dhs-company-inst	http://example.org/ontology/SC/CheckValves-product	Check Valves
+http://example.org/ontology/SC/muellerwaterproducts_dhs-company-inst	http://example.org/ontology/SC/ButterflyValves-product	Butterfly Valves
+http://example.org/ontology/SC/muellerwaterproducts_dhs-company-inst	http://example.org/ontology/SC/ValveBoxes-product	Valve Boxes
+http://example.org/ontology/SC/muellerwaterproducts_dhs-company-inst	http://example.org/ontology/SC/SpecialtyValves-product	Specialty Valves
+http://example.org/ontology/SC/muellerwaterproducts_dhs-company-inst	http://example.org/ontology/SC/EngineeredValves-product	Engineered Valves
+http://example.org/ontology/SC/muellerwaterproducts_dhs-company-inst	http://example.org/ontology/SC/IronGateValves-product	Iron Gate Valves
+http://example.org/ontology/SC/muellerwaterproducts_dhs-company-inst	http://example.org/ontology/SC/WaterDistributionValves-product	Water Distribution Valves
+http://example.org/ontology/SC/muellerwaterproducts_dhs-company-inst	http://example.org/ontology/SC/AutomaticControlValves-product	Automatic Control Valves
+http://example.org/ontology/SC/narmco_mskg-company-inst	http://example.org/ontology/SC/ValveCovers-product	Valve Covers
+http://example.org/ontology/SC/ndsglass_mskg-company-inst	http://example.org/ontology/SC/PlugsAndValves-product	Plugs And Valves
+http://example.org/ontology/SC/neff-perkins_mskg-company-inst	http://example.org/ontology/SC/GasControlValves-product	Gas Control Valves
+http://example.org/ontology/SC/newdims_dhs-company-inst	http://example.org/ontology/SC/HydraulicValves-product	Hydraulic Valves
+http://example.org/ontology/SC/newdims_dhs-company-inst	http://example.org/ontology/SC/IndustrialValves-product	Industrial Valves
+http://example.org/ontology/SC/newvisionindustries_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/njmep_mskg-company-inst	http://example.org/ontology/SC/IndustrialValves-product	Industrial Valves
+http://example.org/ontology/SC/nordson_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/nordson_dhs-company-inst	http://example.org/ontology/SC/DispenseValveSystems-product	Dispense Valve Systems
+http://example.org/ontology/SC/nordson_dhs-company-inst	http://example.org/ontology/SC/JettingValveSystems-product	Jetting Valve Systems
+http://example.org/ontology/SC/nordson_dhs-company-inst	http://example.org/ontology/SC/PolymerValves-product	Polymer Valves
+http://example.org/ontology/SC/norgren_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/northernprecisionproducts_dhs-company-inst	http://example.org/ontology/SC/ValveStem-product	Valve Stem
+http://example.org/ontology/SC/northernprecisionproducts_dhs-company-inst	http://example.org/ontology/SC/ScrewForLaboratoryBallValve-product	Screw For Laboratory Ball Valve
+http://example.org/ontology/SC/northernprecisionproducts_dhs-company-inst	http://example.org/ontology/SC/ValveSkirt-product	Valve Skirt
+http://example.org/ontology/SC/northparkmetalworkers_mskg-company-inst	http://example.org/ontology/SC/ValveMounts-product	Valve Mounts
+http://example.org/ontology/SC/northwayproducts_mskg-company-inst	http://example.org/ontology/SC/SpoolValves-product	Spool Valves
+http://example.org/ontology/SC/nottco_mskg-company-inst	http://example.org/ontology/SC/ParkerValves-product	Parker Valves
+http://example.org/ontology/SC/noveltymachine_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/noveltymachine_dhs-company-inst	http://example.org/ontology/SC/SafetyValves-product	Safety Valves
+http://example.org/ontology/SC/noveltymachine_dhs-company-inst	http://example.org/ontology/SC/TemperatureControlValves-product	Temperature Control Valves
+http://example.org/ontology/SC/novispring_dhs-company-inst	http://example.org/ontology/SC/ValveStemSeals-product	Valve Stem Seals
+http://example.org/ontology/SC/nsflamespray_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/nubsplasticsinc_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/oatey_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/oatey_dhs-company-inst	http://example.org/ontology/SC/AirAdmittanceValvesAav-product	Air Admittance Valves Aav
+http://example.org/ontology/SC/oatey_dhs-company-inst	http://example.org/ontology/SC/GasValveBoxes-product	Gas Valve Boxes
+http://example.org/ontology/SC/oceaneering_dhs-company-inst	http://example.org/ontology/SC/NozzleCheckValves-product	Nozzle Check Valves
+http://example.org/ontology/SC/oilair_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/oilair_dhs-company-inst	http://example.org/ontology/SC/CartridgeValves-product	Cartridge Valves
+http://example.org/ontology/SC/oilstates_dhs-company-inst	http://example.org/ontology/SC/MultiportSelectorValveMsv-product	Multiport Selector Valve Msv
+http://example.org/ontology/SC/olsonalum_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/olsonmfg_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/olsonmfg_dhs-company-inst	http://example.org/ontology/SC/HydraulicControlValves-product	Hydraulic Control Valves
+http://example.org/ontology/SC/omahasteel_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/omara-ag_mskg-company-inst	http://example.org/ontology/SC/YkValves-product	Yk Valves
+http://example.org/ontology/SC/orionprecision_mskg-company-inst	http://example.org/ontology/SC/FlowValves-product	Flow Valves
+http://example.org/ontology/SC/orschelnproducts_dhs-company-inst	http://example.org/ontology/SC/ValveControls-product	Valve Controls
+http://example.org/ontology/SC/orschelnproducts_dhs-company-inst	http://example.org/ontology/SC/LeverOperatedValveControls-product	Lever Operated Valve Controls
+http://example.org/ontology/SC/pace-precision_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/pacificmachine_mskg-company-inst	http://example.org/ontology/SC/SolenoidValves-product	Solenoid Valves
+http://example.org/ontology/SC/pacificmachine_mskg-company-inst	http://example.org/ontology/SC/ProportionalValves-product	Proportional Valves
+http://example.org/ontology/SC/pacificmachine_mskg-company-inst	http://example.org/ontology/SC/ModularValves-product	Modular Valves
+http://example.org/ontology/SC/pacificstainless_dhs-company-inst	http://example.org/ontology/SC/GasValveBoxes-product	Gas Valve Boxes
+http://example.org/ontology/SC/paramountmachine_dhs-company-inst	http://example.org/ontology/SC/ValveBodies-product	Valve Bodies
+http://example.org/ontology/SC/patriotforge_mskg-company-inst	http://example.org/ontology/SC/ControlValves-product	Control Valves
+http://example.org/ontology/SC/patriotforge_mskg-company-inst	http://example.org/ontology/SC/ValveBodies-product	Valve Bodies
+http://example.org/ontology/SC/patriotforge_mskg-company-inst	http://example.org/ontology/SC/ValveParts-product	Valve Parts
+http://example.org/ontology/SC/pedalvalve_dhs-company-inst	http://example.org/ontology/SC/PedalValves-product	Pedal Valves
+http://example.org/ontology/SC/performancedesign_dhs-company-inst	http://example.org/ontology/SC/ValveCovers-product	Valve Covers
+http://example.org/ontology/SC/permabrass_dhs-company-inst	http://example.org/ontology/SC/ValveComponents-product	Valve Components
+http://example.org/ontology/SC/pesllconline_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/peterseninc_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/petrovalve_dhs-company-inst	http://example.org/ontology/SC/BallValves-product	Ball Valves
+http://example.org/ontology/SC/petrovalve_dhs-company-inst	http://example.org/ontology/SC/CheckValves-product	Check Valves
+http://example.org/ontology/SC/petrovalve_dhs-company-inst	http://example.org/ontology/SC/ButterflyValves-product	Butterfly Valves
+http://example.org/ontology/SC/petrovalve_dhs-company-inst	http://example.org/ontology/SC/GlobeValves-product	Globe Valves
+http://example.org/ontology/SC/petrovalve_dhs-company-inst	http://example.org/ontology/SC/GateValves-product	Gate Valves
+http://example.org/ontology/SC/petrovalve_dhs-company-inst	http://example.org/ontology/SC/CraneValves-product	Crane Valves
+http://example.org/ontology/SC/petrovalve_dhs-company-inst	http://example.org/ontology/SC/CastSteelValves-product	Cast Steel Valves
+http://example.org/ontology/SC/petrovalve_dhs-company-inst	http://example.org/ontology/SC/ForgedSteelValves-product	Forged Steel Valves
+http://example.org/ontology/SC/petrovalve_dhs-company-inst	http://example.org/ontology/SC/AngleValves-product	Angle Valves
+http://example.org/ontology/SC/petrovalve_dhs-company-inst	http://example.org/ontology/SC/EdwardValves-product	Edward Valves
+http://example.org/ontology/SC/petrovalve_dhs-company-inst	http://example.org/ontology/SC/ForgedStainlessSteelValves-product	Forged Stainless Steel Valves
+http://example.org/ontology/SC/petrovalve_dhs-company-inst	http://example.org/ontology/SC/CastIronValves-product	Cast Iron Valves
+http://example.org/ontology/SC/petrovalve_dhs-company-inst	http://example.org/ontology/SC/CastBronzeValves-product	Cast Bronze Valves
+http://example.org/ontology/SC/petrovalve_dhs-company-inst	http://example.org/ontology/SC/CarbonSteelValves-product	Carbon Steel Valves
+http://example.org/ontology/SC/pfi-plastics_mskg-company-inst	http://example.org/ontology/SC/ShuttleValves-product	Shuttle Valves
+http://example.org/ontology/SC/pfiprecision_mskg-company-inst	http://example.org/ontology/SC/ValveSeats-product	Valve Seats
+http://example.org/ontology/SC/pgmcorp_mskg-company-inst	http://example.org/ontology/SC/HydraulicValveMeteringComponents-product	Hydraulic Valve Metering Components
+http://example.org/ontology/SC/pgmcorp_mskg-company-inst	http://example.org/ontology/SC/HeartValves-product	Heart Valves
+http://example.org/ontology/SC/phygen_dhs-company-inst	http://example.org/ontology/SC/ValveTrainComponentSystems-product	Valve Train Component Systems
+http://example.org/ontology/SC/phylrich_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/phylrich_dhs-company-inst	http://example.org/ontology/SC/PressureBalanceValves-product	Pressure Balance Valves
+http://example.org/ontology/SC/phylrich_dhs-company-inst	http://example.org/ontology/SC/WallLavatorySetValves-product	Wall Lavatory Set Valves
+http://example.org/ontology/SC/phylrich_dhs-company-inst	http://example.org/ontology/SC/AllValveTypes-product	All Valve Types
+http://example.org/ontology/SC/pingelonline_dhs-company-inst	http://example.org/ontology/SC/FuelValves-product	Fuel Valves
+http://example.org/ontology/SC/piolaxusa_dhs-company-inst	http://example.org/ontology/SC/FuelValves-product	Fuel Valves
+http://example.org/ontology/SC/piolaxusa_dhs-company-inst	http://example.org/ontology/SC/IcvValves-product	Icv Valves
+http://example.org/ontology/SC/piolaxusa_dhs-company-inst	http://example.org/ontology/SC/RovValves-product	Rov Valves
+http://example.org/ontology/SC/pipefabricatorsps_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/pipefabricatorsps_dhs-company-inst	http://example.org/ontology/SC/BallValves-product	Ball Valves
+http://example.org/ontology/SC/pipefabricatorsps_dhs-company-inst	http://example.org/ontology/SC/ButterflyValves-product	Butterfly Valves
+http://example.org/ontology/SC/pipefabricatorsps_dhs-company-inst	http://example.org/ontology/SC/GateValves-product	Gate Valves
+http://example.org/ontology/SC/pipingtech_dhs-company-inst	http://example.org/ontology/SC/RotaryValves-product	Rotary Valves
+http://example.org/ontology/SC/plantmachineworks_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/plasidyne_mskg-company-inst	http://example.org/ontology/SC/ValveSeats-product	Valve Seats
+http://example.org/ontology/SC/plasmatec_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/plasmatec_mskg-company-inst	http://example.org/ontology/SC/ValveGates-product	Valve Gates
+http://example.org/ontology/SC/plastecprofiles_mskg-company-inst	http://example.org/ontology/SC/ValveParts-product	Valve Parts
+http://example.org/ontology/SC/plasticmachininginc_mskg-company-inst	http://example.org/ontology/SC/ValveSeats-product	Valve Seats
+http://example.org/ontology/SC/plasticmachininginc_mskg-company-inst	http://example.org/ontology/SC/PumpAndValveComponents-product	Pump And Valve Components
+http://example.org/ontology/SC/plasticstoragetanks_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/pleiger_mskg-company-inst	http://example.org/ontology/SC/PolyurethaneBallCheckValves-product	Polyurethane Ball Check Valves
+http://example.org/ontology/SC/pneumadyne_dhs-company-inst	http://example.org/ontology/SC/ControlValves-product	Control Valves
+http://example.org/ontology/SC/pneumadyne_dhs-company-inst	http://example.org/ontology/SC/SolenoidValves-product	Solenoid Valves
+http://example.org/ontology/SC/pneumadyne_dhs-company-inst	http://example.org/ontology/SC/StainlessSteelValves-product	Stainless Steel Valves
+http://example.org/ontology/SC/pneumadyne_dhs-company-inst	http://example.org/ontology/SC/DirectionalValves-product	Directional Valves
+http://example.org/ontology/SC/polymercomponents_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/precisioncoatings_mskg-company-inst	http://example.org/ontology/SC/PumpValves-product	Pump Valves
+http://example.org/ontology/SC/precisioncomponentsinc_dhs-company-inst	http://example.org/ontology/SC/FlushValves-product	Flush Valves
+http://example.org/ontology/SC/precisioncomponentsinc_dhs-company-inst	http://example.org/ontology/SC/ValveBoxes-product	Valve Boxes
+http://example.org/ontology/SC/precisioncomponentsinc_dhs-company-inst	http://example.org/ontology/SC/ValveBoxRisers-product	Valve Box Risers
+http://example.org/ontology/SC/precisioncomponentsinc_dhs-company-inst	http://example.org/ontology/SC/ValveBoxExtensions-product	Valve Box Extensions
+http://example.org/ontology/SC/precisionglobal_dhs-company-inst	http://example.org/ontology/SC/AerosolValves-product	Aerosol Valves
+http://example.org/ontology/SC/precisionglobal_dhs-company-inst	http://example.org/ontology/SC/BagOnValveSystems-product	Bag On Valve Systems
+http://example.org/ontology/SC/precisionmfg_mskg-company-inst	http://example.org/ontology/SC/XtraValveKit-product	Xtra Valve Kit
+http://example.org/ontology/SC/precisionproduction_dhs-company-inst	http://example.org/ontology/SC/HighpurityValves-product	Highpurity Valves
+http://example.org/ontology/SC/precisiontooltech_mskg-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/preplus_dhs-company-inst	http://example.org/ontology/SC/ValveComponents-product	Valve Components
+http://example.org/ontology/SC/pressuretek_dhs-company-inst	http://example.org/ontology/SC/BallValveSeats-product	Ball Valve Seats
+http://example.org/ontology/SC/prier_dhs-company-inst	http://example.org/ontology/SC/SpecialtyValves-product	Specialty Valves
+http://example.org/ontology/SC/prier_dhs-company-inst	http://example.org/ontology/SC/BackwaterValves-product	Backwater Valves
+http://example.org/ontology/SC/prier_dhs-company-inst	http://example.org/ontology/SC/GardenValves-product	Garden Valves
+http://example.org/ontology/SC/primemachine_dhs-company-inst	http://example.org/ontology/SC/LargeJetValves-product	Large Jet Valves
+http://example.org/ontology/SC/princehyd_dhs-company-inst	http://example.org/ontology/SC/ReliefValves-product	Relief Valves
+http://example.org/ontology/SC/princehyd_dhs-company-inst	http://example.org/ontology/SC/HydraulicValves-product	Hydraulic Valves
+http://example.org/ontology/SC/princehyd_dhs-company-inst	http://example.org/ontology/SC/SelectorValves-product	Selector Valves
+http://example.org/ontology/SC/princehyd_dhs-company-inst	http://example.org/ontology/SC/StackValves-product	Stack Valves
+http://example.org/ontology/SC/princehyd_dhs-company-inst	http://example.org/ontology/SC/FlowControlValves-product	Flow Control Valves
+http://example.org/ontology/SC/princehyd_dhs-company-inst	http://example.org/ontology/SC/MonoBlockValves-product	Mono Block Valves
+http://example.org/ontology/SC/princehyd_dhs-company-inst	http://example.org/ontology/SC/LoaderValves-product	Loader Valves
+http://example.org/ontology/SC/princetonind_dhs-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/princetonind_dhs-company-inst	http://example.org/ontology/SC/CheckValves-product	Check Valves
+http://example.org/ontology/SC/princetonind_dhs-company-inst	http://example.org/ontology/SC/ValveRetainers-product	Valve Retainers
+http://example.org/ontology/SC/processbarron_dhs-company-inst	http://example.org/ontology/SC/DoubleDumpValves-product	Double Dump Valves
+http://example.org/ontology/SC/procircuit_dhs-company-inst	http://example.org/ontology/SC/ValveSpringKits-product	Valve Spring Kits
+http://example.org/ontology/SC/procircuit_dhs-company-inst	http://example.org/ontology/SC/TitaniumExhaustValves-product	Titanium Exhaust Valves
+http://example.org/ontology/SC/procircuit_dhs-company-inst	http://example.org/ontology/SC/TitaniumIntakeValves-product	Titanium Intake Valves
+http://example.org/ontology/SC/procoproducts_dhs-company-inst	http://example.org/ontology/SC/CheckValves-product	Check Valves
+http://example.org/ontology/SC/procoproducts_dhs-company-inst	http://example.org/ontology/SC/RubberDuckbillValves-product	Rubber Duckbill Valves
+http://example.org/ontology/SC/protube_mskg-company-inst	http://example.org/ontology/SC/TubeValveAssembly-product	Tube Valve Assembly
+http://example.org/ontology/SC/psmindustries_mskg-company-inst	http://example.org/ontology/SC/EngineValves-product	Engine Valves
+http://example.org/ontology/SC/psmindustries_mskg-company-inst	http://example.org/ontology/SC/ValveIndustryProducts-product	Valve Industry Products
+http://example.org/ontology/SC/barneysprecision_az-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/barneysprecision_az-company-inst	http://example.org/ontology/SC/MachinedValves-product	Machined Valves
+http://example.org/ontology/SC/fajon_az-company-inst	http://example.org/ontology/SC/ValveAssemblies-product	Valve Assemblies
+http://example.org/ontology/SC/fajon_az-company-inst	http://example.org/ontology/SC/ControlValves-product	Control Valves
+http://example.org/ontology/SC/fajon_az-company-inst	http://example.org/ontology/SC/ValveSeats-product	Valve Seats
+http://example.org/ontology/SC/fajon_az-company-inst	http://example.org/ontology/SC/ValveStems-product	Valve Stems
+http://example.org/ontology/SC/fajon_az-company-inst	http://example.org/ontology/SC/BypassValves-product	Bypass Valves
+http://example.org/ontology/SC/fajon_az-company-inst	http://example.org/ontology/SC/DumpValves-product	Dump Valves
+http://example.org/ontology/SC/fajon_az-company-inst	http://example.org/ontology/SC/ValveDiscs-product	Valve Discs
+http://example.org/ontology/SC/fajon_az-company-inst	http://example.org/ontology/SC/ValveCovers-product	Valve Covers
+http://example.org/ontology/SC/fajon_az-company-inst	http://example.org/ontology/SC/ValveGuides-product	Valve Guides
+http://example.org/ontology/SC/fajon_az-company-inst	http://example.org/ontology/SC/PoppettValves-product	Poppett Valves
+http://example.org/ontology/SC/airbagit_az-company-inst	http://example.org/ontology/SC/CheckValves-product	Check Valves
+http://example.org/ontology/SC/airbagit_az-company-inst	http://example.org/ontology/SC/DrainValves-product	Drain Valves
+http://example.org/ontology/SC/airbagit_az-company-inst	http://example.org/ontology/SC/AirtankSafetyValve-product	Airtank Safety Valve
+http://example.org/ontology/SC/arcalprecision_az-company-inst	http://example.org/ontology/SC/MiniaturePopetValves-product	Miniature Popet Valves
+http://example.org/ontology/SC/craneco_az-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/craneco_az-company-inst	http://example.org/ontology/SC/CheckValves-product	Check Valves
+http://example.org/ontology/SC/craneco_az-company-inst	http://example.org/ontology/SC/ControlValves-product	Control Valves
+http://example.org/ontology/SC/craneco_az-company-inst	http://example.org/ontology/SC/DiaphragmValves-product	Diaphragm Valves
+http://example.org/ontology/SC/craneco_az-company-inst	http://example.org/ontology/SC/SafetyValves-product	Safety Valves
+http://example.org/ontology/SC/craneco_az-company-inst	http://example.org/ontology/SC/ButterflyValves-product	Butterfly Valves
+http://example.org/ontology/SC/craneco_az-company-inst	http://example.org/ontology/SC/GlobeValves-product	Globe Valves
+http://example.org/ontology/SC/craneco_az-company-inst	http://example.org/ontology/SC/SleevedPlugValves-product	Sleeved Plug Valves
+http://example.org/ontology/SC/craneco_az-company-inst	http://example.org/ontology/SC/ProcessBallValves-product	Process Ball Valves
+http://example.org/ontology/SC/craneco_az-company-inst	http://example.org/ontology/SC/MultiQuarterTurnValves-product	MultiQuarterTurn Valves
+http://example.org/ontology/SC/craneco_az-company-inst	http://example.org/ontology/SC/BoilerValves-product	Boiler Valves
+http://example.org/ontology/SC/alicat_az-company-inst	http://example.org/ontology/SC/DualValvePressureControllers-product	DualValve Pressure Controllers
+http://example.org/ontology/SC/pureplastix_az-company-inst	http://example.org/ontology/SC/ValveBoxes-product	Valve Boxes
+http://example.org/ontology/SC/dialmfg_az-company-inst	http://example.org/ontology/SC/FloatValves-product	Float Valves
+http://example.org/ontology/SC/agmcontainer_az-company-inst	http://example.org/ontology/SC/BreatherValves-product	Breather Valves
+http://example.org/ontology/SC/agmcontainer_az-company-inst	http://example.org/ontology/SC/DesiccantHolderwithBreatherValve-product	Desiccant Holder with Breather Valve
+http://example.org/ontology/SC/agmcontainer_az-company-inst	http://example.org/ontology/SC/CustomBreatherValves-product	Custom Breather Valves
+http://example.org/ontology/SC/agmcontainer_az-company-inst	http://example.org/ontology/SC/FillerValves-product	Filler Valves
+http://example.org/ontology/SC/agmcontainer_az-company-inst	http://example.org/ontology/SC/HumidityIndicatingValves-product	Humidity Indicating Valves
+http://example.org/ontology/SC/agmcontainer_az-company-inst	http://example.org/ontology/SC/ManualReliefValves-product	Manual Relief Valves
+http://example.org/ontology/SC/agmcontainer_az-company-inst	http://example.org/ontology/SC/MilSpecValves-product	MilSpec Valves
+http://example.org/ontology/SC/agmcontainer_az-company-inst	http://example.org/ontology/SC/OnewayReliefValves-product	Oneway Relief Valves
+http://example.org/ontology/SC/agmcontainer_az-company-inst	http://example.org/ontology/SC/ThumbtackValves-product	Thumbtack Valves
+http://example.org/ontology/SC/agmcontainer_az-company-inst	http://example.org/ontology/SC/TwowayReliefValves-product	Twoway Relief Valves
+http://example.org/ontology/SC/agmcontainer_az-company-inst	http://example.org/ontology/SC/UltraHighFlowReliefValves-product	Ultra High Flow Relief Valves
+http://example.org/ontology/SC/cleanpart_az-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/silent-aire_az-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/heitek_az-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/heitek_az-company-inst	http://example.org/ontology/SC/PneumaticValves-product	Pneumatic Valves
+http://example.org/ontology/SC/flowmd_az-company-inst	http://example.org/ontology/SC/PressureReliefValve-product	Pressure Relief Valve
+http://example.org/ontology/SC/sargentaerospace_az-company-inst	http://example.org/ontology/SC/HydraulicValves-product	Hydraulic Valves
+http://example.org/ontology/SC/sargentaerospace_az-company-inst	http://example.org/ontology/SC/MarineValves-product	Marine Valves
+http://example.org/ontology/SC/sargentaerospace_az-company-inst	http://example.org/ontology/SC/HydraulicReliefValves-product	Hydraulic Relief Valves
+http://example.org/ontology/SC/genuinemachine_az-company-inst	http://example.org/ontology/SC/Enginevalves-product	Engine valves
+http://example.org/ontology/SC/morpac_az-company-inst	http://example.org/ontology/SC/ElectricValveActuators-product	Electric Valve Actuators
+http://example.org/ontology/SC/methodsmachine_az-company-inst	http://example.org/ontology/SC/ValveSystems-product	Valve Systems
+http://example.org/ontology/SC/ruralelectric_az-company-inst	http://example.org/ontology/SC/ValveTags-product	Valve Tags
+http://example.org/ontology/SC/ruralelectric_az-company-inst	http://example.org/ontology/SC/BrassValveTags-product	Brass Valve Tags
+http://example.org/ontology/SC/lourdesinc_az-company-inst	http://example.org/ontology/SC/SolenoidValves-product	Solenoid Valves
+http://example.org/ontology/SC/lourdesinc_az-company-inst	http://example.org/ontology/SC/ButterflyValves-product	Butterfly Valves
+http://example.org/ontology/SC/lourdesinc_az-company-inst	http://example.org/ontology/SC/AircraftFuelValves-product	Aircraft Fuel Valves
+http://example.org/ontology/SC/prevco_az-company-inst	http://example.org/ontology/SC/PressureReliefValves-product	Pressure Relief Valves
+http://example.org/ontology/SC/spectrum-aero_az-company-inst	http://example.org/ontology/SC/HydraulicReliefValve-product	Hydraulic Relief Valve
+http://example.org/ontology/SC/spectrum-aero_az-company-inst	http://example.org/ontology/SC/VentValveAssembly-product	Vent Valve Assembly
+http://example.org/ontology/SC/spectrum-aero_az-company-inst	http://example.org/ontology/SC/RegulatorValve-product	Regulator Valve
+http://example.org/ontology/SC/spectrum-aero_az-company-inst	http://example.org/ontology/SC/ControlValve-product	Control Valve
+http://example.org/ontology/SC/spectrum-aero_az-company-inst	http://example.org/ontology/SC/ShuttleValve-product	Shuttle Valve
+http://example.org/ontology/SC/herosinc_az-company-inst	http://example.org/ontology/SC/CheckValves-product	Check Valves
+http://example.org/ontology/SC/herosinc_az-company-inst	http://example.org/ontology/SC/ValveSeats-product	Valve Seats
+http://example.org/ontology/SC/herosinc_az-company-inst	http://example.org/ontology/SC/BleedValves-product	Bleed Valves
+http://example.org/ontology/SC/metso_az-company-inst	http://example.org/ontology/SC/HydraulicControlsandValves-product	Hydraulic Controls and Valves
+http://example.org/ontology/SC/rpc-rabrenco_az-company-inst	http://example.org/ontology/SC/CheckValves-product	Check Valves
+http://example.org/ontology/SC/rpc-rabrenco_az-company-inst	http://example.org/ontology/SC/ValveGuides-product	Valve Guides
+http://example.org/ontology/SC/foxgal_az-company-inst	http://example.org/ontology/SC/ValvesandStems-product	Valves and Stems
+http://example.org/ontology/SC/waterlinecontrols_az-company-inst	http://example.org/ontology/SC/ASCORedhatValves-product	ASCO Redhat Valves
+http://example.org/ontology/SC/waterlinecontrols_az-company-inst	http://example.org/ontology/SC/SlowClosingValves-product	Slow Closing Valves
+http://example.org/ontology/SC/waterlinecontrols_az-company-inst	http://example.org/ontology/SC/MotorizedBallValves-product	Motorized Ball Valves
+http://example.org/ontology/SC/techsystems99_az-company-inst	http://example.org/ontology/SC/IndustrialValves-product	Industrial Valves
+http://example.org/ontology/SC/switchsuspension_az-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/switchsuspension_az-company-inst	http://example.org/ontology/SC/ValveManifolds-product	Valve Manifolds
+http://example.org/ontology/SC/totalplastic_az-company-inst	http://example.org/ontology/SC/ValveManifoldBoxesVMBs-product	Valve Manifold Boxes VMBs
+http://example.org/ontology/SC/systems3_az-company-inst	http://example.org/ontology/SC/HydraulicsValveBodyCylinders-product	Hydraulics  Valve Body Cylinders
+http://example.org/ontology/SC/triangleindustrial_az-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/nelsonengineering_az-company-inst	http://example.org/ontology/SC/CastValves-product	Cast Valves
+http://example.org/ontology/SC/jasc-controls_az-company-inst	http://example.org/ontology/SC/ServoValves-product	Servo Valves
+http://example.org/ontology/SC/jasc-controls_az-company-inst	http://example.org/ontology/SC/LiquidFuelCheckValve-product	Liquid Fuel Check Valve
+http://example.org/ontology/SC/jasc-controls_az-company-inst	http://example.org/ontology/SC/PurgeAirCheckValve-product	Purge Air Check Valve
+http://example.org/ontology/SC/jasc-controls_az-company-inst	http://example.org/ontology/SC/ThreeWayClevisServoValve-product	ThreeWay Clevis Servo Valve
+http://example.org/ontology/SC/jasc-controls_az-company-inst	http://example.org/ontology/SC/ThermalReliefValve-product	Thermal Relief Valve
+http://example.org/ontology/SC/jasc-controls_az-company-inst	http://example.org/ontology/SC/FuelSystemValves-product	Fuel System Valves
+http://example.org/ontology/SC/jasc-controls_az-company-inst	http://example.org/ontology/SC/WaterInjectionValves-product	Water Injection Valves
+http://example.org/ontology/SC/jasc-controls_az-company-inst	http://example.org/ontology/SC/FuelMeteringValveFMVA-product	Fuel Metering Valve FMVA
+http://example.org/ontology/SC/jasc-controls_az-company-inst	http://example.org/ontology/SC/ReliefValve-product	Relief Valve
+http://example.org/ontology/SC/jasc-controls_az-company-inst	http://example.org/ontology/SC/ProportionalSolenoidValve-product	Proportional Solenoid Valve
+http://example.org/ontology/SC/jasc-controls_az-company-inst	http://example.org/ontology/SC/CavitatingPintleValve-product	Cavitating Pintle Valve
+http://example.org/ontology/SC/remichel_d&b-company-inst	http://example.org/ontology/SC/Valves,PipeandFittings-product	Valves, Pipe and Fittings
+http://example.org/ontology/SC/refrigerationsystems_d&b-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/ronsfuel_d&b-company-inst	http://example.org/ontology/SC/BarrelValves-product	Barrel Valves
+http://example.org/ontology/SC/sre-engines_d&b-company-inst	http://example.org/ontology/SC/ExhaustValves-product	Exhaust Valves
+http://example.org/ontology/SC/sre-engines_d&b-company-inst	http://example.org/ontology/SC/ValveCovers-product	Valve Covers
+http://example.org/ontology/SC/stewart-mfg_d&b-company-inst	http://example.org/ontology/SC/DirectionalControlValveBodies-product	Directional Control Valve Bodies
+http://example.org/ontology/SC/stewart-mfg_d&b-company-inst	http://example.org/ontology/SC/ValveHousings-product	Valve Housings
+http://example.org/ontology/SC/spsystems_d&b-company-inst	http://example.org/ontology/SC/ValveRegulatedLeadAcidBatteries(VRLA)-product	Valve Regulated Lead Acid Batteries (VRLA)
+http://example.org/ontology/SC/thayermedical_d&b-company-inst	http://example.org/ontology/SC/ValvedTeeÃ%C2%83Â%C2%83Ã%C2%82Â%C2%83Ã%C2%83Â%C2%82Ã%C2%82Â¢Ã%C2%83Â%C2%83Ã%C2%82Â%C2%82Ã%C2%83Â%C2%82Ã%C2%82Â%C2%84Ã%C2%83Â%C2%83Ã%C2%82Â%C2%82Ã%C2%83Â%C2%82Ã%C2%82Â¢-product	Valved TeeÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢
+http://example.org/ontology/SC/showerbuddy_d&b-company-inst	http://example.org/ontology/SC/ShowerValves-product	Shower Valves
+http://example.org/ontology/SC/slatercontrols_d&b-company-inst	http://example.org/ontology/SC/ControlValves-product	Control Valves
+http://example.org/ontology/SC/slatercontrols_d&b-company-inst	http://example.org/ontology/SC/ChokeValves-product	Choke Valves
+http://example.org/ontology/SC/slatercontrols_d&b-company-inst	http://example.org/ontology/SC/SafetyReliefValves-product	Safety Relief Valves
+http://example.org/ontology/SC/slatercontrols_d&b-company-inst	http://example.org/ontology/SC/DumpValve-product	Dump Valve
+http://example.org/ontology/SC/slatercontrols_d&b-company-inst	http://example.org/ontology/SC/GlobeValve-product	Globe Valve
+http://example.org/ontology/SC/sidebarbeverage_d&b-company-inst	http://example.org/ontology/SC/CheckValveAssembly-product	Check Valve Assembly
+http://example.org/ontology/SC/standardaerocomponents_d&b-company-inst	http://example.org/ontology/SC/BallValves-product	Ball Valves
+http://example.org/ontology/SC/standardaerocomponents_d&b-company-inst	http://example.org/ontology/SC/GateValves-product	Gate Valves
+http://example.org/ontology/SC/standardaerocomponents_d&b-company-inst	http://example.org/ontology/SC/ValveStems-product	Valve Stems
+http://example.org/ontology/SC/standardaerocomponents_d&b-company-inst	http://example.org/ontology/SC/GateValveCoatings-product	Gate Valve Coatings
+http://example.org/ontology/SC/turbosdirect_d&b-company-inst	http://example.org/ontology/SC/Blow-offValves-product	Blow-off Valves
+http://example.org/ontology/SC/ucgenergy_d&b-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/wbi72_d&b-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/westernconstructioncomponents_d&b-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/townley_d&b-company-inst	http://example.org/ontology/SC/ButterflyValves-product	Butterfly Valves
+http://example.org/ontology/SC/townley_d&b-company-inst	http://example.org/ontology/SC/KnifeGateValves-product	Knife Gate Valves
+http://example.org/ontology/SC/vanmarckeplumbingsupply_d&b-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/vaporless_d&b-company-inst	http://example.org/ontology/SC/OverfillProtectionValves-product	Overfill Protection Valves
+http://example.org/ontology/SC/universaltowerparts_d&b-company-inst	http://example.org/ontology/SC/SolenoidValves-product	Solenoid Valves
+http://example.org/ontology/SC/universaltowerparts_d&b-company-inst	http://example.org/ontology/SC/FloatValves-product	Float Valves
+http://example.org/ontology/SC/xbroom_d&b-company-inst	http://example.org/ontology/SC/Valve-product	Valve
+http://example.org/ontology/SC/x2industries_d&b-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/jsgasales_d&b-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/ifs-az_d&b-company-inst	http://example.org/ontology/SC/Valve-product	Valve
+http://example.org/ontology/SC/jet-pipe_d&b-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/jet-pipe_d&b-company-inst	http://example.org/ontology/SC/CheckValves-product	Check Valves
+http://example.org/ontology/SC/jet-pipe_d&b-company-inst	http://example.org/ontology/SC/SolenoidValves-product	Solenoid Valves
+http://example.org/ontology/SC/jet-pipe_d&b-company-inst	http://example.org/ontology/SC/ButterflyValves-product	Butterfly Valves
+http://example.org/ontology/SC/jet-pipe_d&b-company-inst	http://example.org/ontology/SC/GateValves-product	Gate Valves
+http://example.org/ontology/SC/jet-pipe_d&b-company-inst	http://example.org/ontology/SC/TrimValves-product	Trim Valves
+http://example.org/ontology/SC/myairlife_d&b-company-inst	http://example.org/ontology/SC/PatientValves-product	Patient Valves
+http://example.org/ontology/SC/myairlife_d&b-company-inst	http://example.org/ontology/SC/ValvedHoldingChambers-product	Valved Holding Chambers
+http://example.org/ontology/SC/motorcyclemachine_d&b-company-inst	http://example.org/ontology/SC/ValveSeats-product	Valve Seats
+http://example.org/ontology/SC/motorcyclemachine_d&b-company-inst	http://example.org/ontology/SC/StainlessSteelValves-product	Stainless Steel Valves
+http://example.org/ontology/SC/motorcyclemachine_d&b-company-inst	http://example.org/ontology/SC/ValveGuides-product	Valve Guides
+http://example.org/ontology/SC/motorcyclemachine_d&b-company-inst	http://example.org/ontology/SC/ValveJobs-product	Valve Jobs
+http://example.org/ontology/SC/mfwater_d&b-company-inst	http://example.org/ontology/SC/PressureReducingValve-product	Pressure Reducing Valve
+http://example.org/ontology/SC/martinic-engineering_d&b-company-inst	http://example.org/ontology/SC/ValveBodies-product	Valve Bodies
+http://example.org/ontology/SC/martinic-engineering_d&b-company-inst	http://example.org/ontology/SC/SurgeValves-product	Surge Valves
+http://example.org/ontology/SC/microdrop_d&b-company-inst	http://example.org/ontology/SC/SolenoidValve-product	Solenoid Valve
+http://example.org/ontology/SC/microdrop_d&b-company-inst	http://example.org/ontology/SC/Piezovalve-product	Piezovalve
+http://example.org/ontology/SC/nelsencorp_d&b-company-inst	http://example.org/ontology/SC/ControlValves-product	Control Valves
+http://example.org/ontology/SC/nmgaerospace_d&b-company-inst	http://example.org/ontology/SC/HydraulicValves-product	Hydraulic Valves
+http://example.org/ontology/SC/nmgaerospace_d&b-company-inst	http://example.org/ontology/SC/SolenoidValves-product	Solenoid Valves
+http://example.org/ontology/SC/nmgaerospace_d&b-company-inst	http://example.org/ontology/SC/FuelValves-product	Fuel Valves
+http://example.org/ontology/SC/nmgaerospace_d&b-company-inst	http://example.org/ontology/SC/PneumaticValves-product	Pneumatic Valves
+http://example.org/ontology/SC/nmgaerospace_d&b-company-inst	http://example.org/ontology/SC/InflationValves-product	Inflation Valves
+http://example.org/ontology/SC/plasticsplus_d&b-company-inst	http://example.org/ontology/SC/Fluid-ControlValves-product	Fluid-Control Valves
+http://example.org/ontology/SC/ppsphx_d&b-company-inst	http://example.org/ontology/SC/Components(e.g.,Manways,Fittings,Valves)-product	Components (e.g., Manways, Fittings, Valves)
+http://example.org/ontology/SC/otcindustrial_d&b-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/phoenixbop_d&b-company-inst	http://example.org/ontology/SC/GateValves-product	Gate Valves
+http://example.org/ontology/SC/oldcastleinfrastructure_d&b-company-inst	http://example.org/ontology/SC/ValveBoxes-product	Valve Boxes
+http://example.org/ontology/SC/neffpower_d&b-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/niconeuro_d&b-company-inst	http://example.org/ontology/SC/SpecimenInfusionValve-product	Specimen Infusion Valve
+http://example.org/ontology/SC/semits_d&b-company-inst	http://example.org/ontology/SC/ThrottleValve-product	Throttle Valve
+http://example.org/ontology/SC/ecotowersystems_d&b-company-inst	http://example.org/ontology/SC/BleedOffAutoValves-product	Bleed Off Auto Valves
+http://example.org/ontology/SC/ejco_d&b-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/ejco_d&b-company-inst	http://example.org/ontology/SC/ValveBoxes,CoversandRisers-product	Valve Boxes, Covers and Risers
+http://example.org/ontology/SC/ecobluecorp_d&b-company-inst	http://example.org/ontology/SC/Pre-RinseSprayValves-product	Pre-Rinse Spray Valves
+http://example.org/ontology/SC/earthwisetechnologies_d&b-company-inst	http://example.org/ontology/SC/Electronicdigitaldemandandvolumetricvalvecontrollers-product	Electronic digital demand and volumetric valve controllers
+http://example.org/ontology/SC/durusindustrial_d&b-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/eurowheelusa_d&b-company-inst	http://example.org/ontology/SC/ValveStems-product	Valve Stems
+http://example.org/ontology/SC/guardianenclosures_d&b-company-inst	http://example.org/ontology/SC/BypassBallValveCovers-product	Bypass Ball Valve Covers
+http://example.org/ontology/SC/euravia_d&b-company-inst	http://example.org/ontology/SC/Valve-product	Valve
+http://example.org/ontology/SC/fusionhpx_d&b-company-inst	http://example.org/ontology/SC/Components(Pipes,Fittings,Valves)-product	Components (Pipes, Fittings, Valves)
+http://example.org/ontology/SC/falcon-aero_d&b-company-inst	http://example.org/ontology/SC/EMV&BleedAirValves-product	EMV & Bleed Air Valves
+http://example.org/ontology/SC/falcon-aero_d&b-company-inst	http://example.org/ontology/SC/ElectromagneticValves-product	Electromagnetic Valves
+http://example.org/ontology/SC/falcon-aero_d&b-company-inst	http://example.org/ontology/SC/HeatModulatingValves-product	Heat Modulating Valves
+http://example.org/ontology/SC/georgeyardley_d&b-company-inst	http://example.org/ontology/SC/ControlValves-product	Control Valves
+http://example.org/ontology/SC/georgeyardley_d&b-company-inst	http://example.org/ontology/SC/Pressure-IndependentValves-product	Pressure-Independent Valves
+http://example.org/ontology/SC/georgeyardley_d&b-company-inst	http://example.org/ontology/SC/ReheatValves-product	Reheat Valves
+http://example.org/ontology/SC/etmpower_d&b-company-inst	http://example.org/ontology/SC/LinearandRotaryValves-product	Linear and Rotary Valves
+http://example.org/ontology/SC/envirosystemsllc_d&b-company-inst	http://example.org/ontology/SC/DiaphragmValve-product	Diaphragm Valve
+http://example.org/ontology/SC/envirosystemsllc_d&b-company-inst	http://example.org/ontology/SC/PilotValveAssembly-product	Pilot Valve Assembly
+http://example.org/ontology/SC/envirosystemsllc_d&b-company-inst	http://example.org/ontology/SC/Air-SignalControlValve-product	Air-Signal Control Valve
+http://example.org/ontology/SC/acsproducts_d&b-company-inst	http://example.org/ontology/SC/FreeFlowCheckValves-product	Free Flow Check Valves
+http://example.org/ontology/SC/aeroabl_d&b-company-inst	http://example.org/ontology/SC/CustomValves-product	Custom Valves
+http://example.org/ontology/SC/appliancepartscompany_d&b-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/allsafe_d&b-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/aquastarintl_d&b-company-inst	http://example.org/ontology/SC/FlowControlValves-product	Flow Control Valves
+http://example.org/ontology/SC/airslamit_d&b-company-inst	http://example.org/ontology/SC/FastBagValves-product	Fast Bag Valves
+http://example.org/ontology/SC/airslamit_d&b-company-inst	http://example.org/ontology/SC/ManifoldValves-product	Manifold Valves
+http://example.org/ontology/SC/ameriflowwater_d&b-company-inst	http://example.org/ontology/SC/CheckValves-product	Check Valves
+http://example.org/ontology/SC/ameriflowwater_d&b-company-inst	http://example.org/ontology/SC/ConserveValves-product	Conserve Valves
+http://example.org/ontology/SC/aeromist_d&b-company-inst	http://example.org/ontology/SC/ElectricDrainValves-product	Electric Drain Valves
+http://example.org/ontology/SC/aircomponents_d&b-company-inst	http://example.org/ontology/SC/ControlValves-product	Control Valves
+http://example.org/ontology/SC/aircomponents_d&b-company-inst	http://example.org/ontology/SC/ControlValve-product	Control Valve
+http://example.org/ontology/SC/aircomponents_d&b-company-inst	http://example.org/ontology/SC/CompressorServiceValves-product	Compressor Service Valves
+http://example.org/ontology/SC/aquaclear_d&b-company-inst	http://example.org/ontology/SC/MotorizedBleedValves-product	Motorized Bleed Valves
+http://example.org/ontology/SC/blacknitride_d&b-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/blacknitride_d&b-company-inst	http://example.org/ontology/SC/ValveTrains-product	Valve Trains
+http://example.org/ontology/SC/azspeed_d&b-company-inst	http://example.org/ontology/SC/BilletThrottleValves-product	Billet Throttle Valves
+http://example.org/ontology/SC/azproperformance_d&b-company-inst	http://example.org/ontology/SC/AirValves-product	Air Valves
+http://example.org/ontology/SC/baghouseamerica_d&b-company-inst	http://example.org/ontology/SC/PulseValves-product	Pulse Valves
+http://example.org/ontology/SC/baghouseamerica_d&b-company-inst	http://example.org/ontology/SC/PulseValveRepairKits-product	Pulse Valve Repair Kits
+http://example.org/ontology/SC/baghouseamerica_d&b-company-inst	http://example.org/ontology/SC/RotaryAirlockValves-product	Rotary Airlock Valves
+http://example.org/ontology/SC/cohonetechnologies_d&b-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/uni-tek_d&b-company-inst	http://example.org/ontology/SC/ButterflyValves-product	Butterfly Valves
+http://example.org/ontology/SC/uni-tek_d&b-company-inst	http://example.org/ontology/SC/ValveBodies-product	Valve Bodies
+http://example.org/ontology/SC/openloop_d&b-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/asco_d&b-company-inst	http://example.org/ontology/SC/SolenoidValves-product	Solenoid Valves
+http://example.org/ontology/SC/asco_d&b-company-inst	http://example.org/ontology/SC/PinchValves-product	Pinch Valves
+http://example.org/ontology/SC/asco_d&b-company-inst	http://example.org/ontology/SC/Fuel&GasValves-product	Fuel & Gas Valves
+http://example.org/ontology/SC/asco_d&b-company-inst	http://example.org/ontology/SC/DustCollectorValves-product	Dust Collector Valves
+http://example.org/ontology/SC/asco_d&b-company-inst	http://example.org/ontology/SC/SeatValves-product	Seat Valves
+http://example.org/ontology/SC/asco_d&b-company-inst	http://example.org/ontology/SC/PressureOperatedPistonValve-product	Pressure Operated Piston Valve
+http://example.org/ontology/SC/asco_d&b-company-inst	http://example.org/ontology/SC/ShutoffValve-product	Shutoff Valve
+http://example.org/ontology/SC/spectrumplastics_d&b-company-inst	http://example.org/ontology/SC/Valves-product	Valves
+http://example.org/ontology/SC/southwestwatersolutions_d&b-company-inst	http://example.org/ontology/SC/BlowdownValves-product	Blowdown Valves
+http://example.org/ontology/SC/turbometrics_d&b-company-inst	http://example.org/ontology/SC/MA-3D/C-5ExpansionValveKit-product	MA-3D/C-5 Expansion Valve Kit
+Total rows output: 1320

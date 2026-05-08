@@ -1,0 +1,3 @@
+state	stateLabel	manufacturerCount
+http://example.org/ontology/SC/Arizona-State	Arizona	3126
+Total rows output: 1

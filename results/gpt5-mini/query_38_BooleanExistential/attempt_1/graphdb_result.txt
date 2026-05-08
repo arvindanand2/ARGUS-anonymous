@@ -1,0 +1,3 @@
+manufacturer
+http://example.org/ontology/SC/101pipe_dhs-company-inst
+Total rows output: 1

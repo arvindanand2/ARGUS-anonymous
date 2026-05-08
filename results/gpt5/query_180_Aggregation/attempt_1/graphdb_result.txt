@@ -1,0 +1,329 @@
+naicsCode	naicsText	manufacturerCount	totalProductCount	avgEmployeeCount
+311111.0	Dog and Cat Food Manufacturing	2	15	2
+311119.0	Other Animal Food Manufacturing	6	73	9.75
+311225.0	Fats and Oils Refining and Blending	3	53	4.666666666666666666666667
+311340.0	Nonchocolate Confectionery Manufacturing	1	3	8
+311412.0	Frozen Specialty Food Manufacturing	2	13	19.5
+311421.0	Fruit and Vegetable Canning	5	57	28
+311422.0	Specialty Canning	7	55	21
+311423.0	Dried and Dehydrated Food Manufacturing	1	11	32
+311511.0	Fluid Milk Manufacturing	3	35	54
+311514.0	Dry, Condensed, and Evaporated Dairy Product Manufacturing	12	136	14.125
+311520.0	Ice Cream and Frozen Dessert Manufacturing	5	64	7
+311611.0	Animal (except Poultry) Slaughtering	2	16	2
+311612.0	Meat Processed from Carcasses	3	53	21.666666666666666666666667
+311613.0	Rendering and Meat Byproduct Processing	2	29	23
+311710.0	Seafood Product Preparation and Packaging	2	25	2
+311812.0	Commercial Bakeries	10	82	34.75
+311813.0	Frozen Cakes, Pies, and Other Pastries Manufacturing	2	10	75
+311821.0	Cookie and Cracker Manufacturing	2	14	1
+311830.0	Tortilla Manufacturing	5	54	72
+311919.0	Other Snack Food Manufacturing	2	12	0.0
+311920.0	Coffee and Tea Manufacturing	3	15	6.333333333333333333333333
+311941.0	Mayonnaise, Dressing, and Other Prepared Sauce Manufacturing	1	7	25
+311942.0	Spice and Extract Manufacturing	3	36	7.666666666666666666666667
+311999.0	All Other Miscellaneous Food Manufacturing	13	159	15
+312111.0	Soft Drink Manufacturing	6	56	209
+312112.0	Bottled Water Manufacturing	7	62	7.4
+312113.0	Ice Manufacturing	3	24	8.333333333333333333333333
+312120.0	Breweries	3	27	7.333333333333333333333333
+312130.0	Wineries	9	80	6.666666666666666666666667
+312140.0	Distilleries	2	9	10.5
+313110.0	Fiber, Yarn, and Thread Mills	5	40	3.5
+313210.0	Broadwoven Fabric Mills	12	134	5.857142857142857142857143
+313310.0	Textile and Fabric Finishing Mills	3	19	6
+314110.0	Carpet and Rug Mills	3	32	3
+314120.0	Curtain and Linen Mills	7	74	5.666666666666666666666667
+314910.0	Textile Bag and Canvas Mills	13	195	25.7
+314994.0	Rope, Cordage, Twine, Tire Cord, and Tire Fabric Mills	5	95	11.4
+314999.0	All Other Miscellaneous Textile Product Mills	23	262	8.4
+315120.0	Apparel Knitting Mills	4	21	3
+315250.0	Cut and Sew Apparel Manufacturing (except Contractors)	13	126	7
+315990.0	Apparel Accessories and Other Apparel Manufacturing	6	48	5
+316110.0	Leather and Hide Tanning and Finishing	2	21	3.5
+316210.0	Footwear Manufacturing	1	14	46
+316990.0	Other Leather and Allied Product Manufacturing	15	143	6.888888888888888888888889
+321113.0	Sawmills	2	19	9.5
+321114.0	Wood Preservation	1	6	2
+321215.0	Engineered Wood Member Manufacturing	6	15	75.333333333333333333333333
+321911.0	Wood Window and Door Manufacturing	14	139	29.9
+321912.0	Cut Stock, Resawing Lumber, and Planing	3	58	15
+321918.0	Other Millwork (including Flooring)	42	484	24.529411764705882352941176
+321920.0	Wood Container and Pallet Manufacturing	14	87	49.222222222222222222222222
+321991.0	Manufactured Home (Mobile Home) Manufacturing	7	41	3501
+321992.0	Prefabricated Wood Building Manufacturing	7	100	88.333333333333333333333333
+321999.0	All Other Miscellaneous Wood Product Manufacturing	9	87	19
+322110.0	Pulp Mills	2	19	11
+322120.0	Paper Mills	5	58	131.5
+322130.0	Paperboard Mills	1	9	3
+322211.0	Corrugated and Solid Fiber Box Manufacturing	2	25	27.5
+322219.0	Other Paperboard Container Manufacturing	3	19	5
+322220.0	Paper Bag and Coated and Treated Paper Manufacturing	5	56	14
+322230.0	Stationery Product Manufacturing	1	7	3
+322291.0	Sanitary Paper Product Manufacturing	1	9	48
+322299.0	All Other Converted Paper Product Manufacturing	7	64	8
+323111.0	Commercial Printing (except Screen and Books)	126	1124	26.769230769230769230769231
+323113.0	Commercial Screen Printing	22	142	11
+323117.0	Books Printing	2	26	10.5
+323120.0	Support Activities for Printing	13	172	22.363636363636363636363636
+324110.0	Petroleum Refineries	7	74	12.6
+324121.0	Asphalt Paving Mixture and Block Manufacturing	10	108	9.142857142857142857142857
+324122.0	Asphalt Shingle and Coating Materials Manufacturing	4	49	3
+324191.0	Petroleum Lubricating Oil and Grease Manufacturing	2	11	13.5
+325110.0	Petrochemical Manufacturing	2	31	2.5
+325120.0	Industrial Gas Manufacturing	5	65	5
+325180.0	Other Basic Inorganic Chemical Manufacturing	7	121	13.5
+325199.0	All Other Basic Organic Chemical Manufacturing	3	27	52.5
+325211.0	Plastics Material and Resin Manufacturing	9	142	186.166666666666666666666667
+325311.0	Nitrogenous Fertilizer Manufacturing	7	52	43
+325312.0	Phosphatic Fertilizer Manufacturing	1	14	46
+325314.0	Fertilizer (Mixing Only) Manufacturing	1	22	138
+325315.0	Compost Manufacturing	2	14	2.5
+325320.0	Pesticide and Other Agricultural Chemical Manufacturing	8	75	63.571428571428571428571429
+325411.0	Medicinal and Botanical Manufacturing	11	146	76.222222222222222222222222
+325412.0	Pharmaceutical Preparation Manufacturing	47	409	60.8
+325413.0	In-Vitro Diagnostic Substance Manufacturing	1	7	1
+325414.0	Biological Product (except Diagnostic) Manufacturing	10	70	8.857142857142857142857143
+325510.0	Paint and Coating Manufacturing	16	201	11.923076923076923076923077
+325520.0	Adhesive Manufacturing	6	61	13.666666666666666666666667
+325611.0	Soap and Other Detergent Manufacturing	7	118	18.142857142857142857142857
+325612.0	Polish and Other Sanitation Good Manufacturing	12	138	301.125
+325620.0	Toilet Preparation Manufacturing	28	328	56
+325910.0	Printing Ink Manufacturing	1	8	0.0
+325920.0	Explosives Manufacturing	1	12	15
+325992.0	Photographic Film, Paper, Plate, Chemical, and Copy Toner Manufacturing	1	6	10
+325998.0	All Other Miscellaneous Chemical Product and Preparation Manufacturing	17	253	13.857142857142857142857143
+326111.0	Plastics Bag and Pouch Manufacturing	3	29	2
+326112.0	Plastics Packaging Film and Sheet (including Laminated) Manufacturing	2	31	6
+326121.0	Unlaminated Plastics Profile Shape Manufacturing	1	32	200
+326122.0	Plastics Pipe and Pipe Fitting Manufacturing	4	51	0.0
+326130.0	Laminated Plastics Plate, Sheet (except Packaging), and Shape Manufacturing	1	4	50
+326150.0	Urethane and Other Foam Product (except Polystyrene) Manufacturing	8	67	23.25
+326160.0	Plastics Bottle Manufacturing	1	7	6
+326199.0	All Other Plastics Product Manufacturing	56	702	29.964285714285714285714286
+326211.0	Tire Manufacturing (except Retreading)	2	18	69
+326220.0	Rubber and Plastics Hoses and Belting Manufacturing	1	12	3
+326299.0	All Other Rubber Product Manufacturing	8	168	16.375
+327110.0	Pottery, Ceramics, and Plumbing Fixture Manufacturing	5	47	5.2
+327120.0	Clay Building Material and Refractories Manufacturing	5	63	3.666666666666666666666667
+327211.0	Flat Glass Manufacturing	1	8	0.0
+327212.0	Other Pressed and Blown Glass and Glassware Manufacturing	3	69	8.666666666666666666666667
+327213.0	Glass Container Manufacturing	1	6	3
+327215.0	Glass Product Manufacturing Made of Purchased Glass	7	73	6
+327310.0	Cement Manufacturing	3	49	12
+327320.0	Ready-Mix Concrete Manufacturing	19	160	41.076923076923076923076923
+327331.0	Concrete Block and Brick Manufacturing	7	66	17
+327332.0	Concrete Pipe Manufacturing	1	18	1
+327390.0	Other Concrete Product Manufacturing	31	419	36.5
+327420.0	Gypsum Product Manufacturing	8	98	9.8
+327910.0	Abrasive Product Manufacturing	1	9	10
+327991.0	Cut Stone and Stone Product Manufacturing	12	127	17.777777777777777777777778
+327992.0	Ground or Treated Mineral and Earth Manufacturing	4	44	16
+327993.0	Mineral Wool Manufacturing	3	29	27
+327999.0	All Other Miscellaneous Nonmetallic Mineral Product Manufacturing	2	22	1050.5
+331110.0	Iron and Steel Mills and Ferroalloy Manufacturing	8	71	14.833333333333333333333333
+331210.0	Iron and Steel Pipe and Tube Manufacturing from Purchased Steel	2	28	60
+331222.0	Steel Wire Drawing	1	10	43
+331313.0	Alumina Refining and Primary Aluminum Production	1	9	7
+331318.0	Other Aluminum Rolling, Drawing, and Extruding	4	69	3
+331410.0	Nonferrous Metal (except Aluminum) Smelting and Refining	7	79	27.75
+331420.0	Copper Rolling, Drawing, Extruding, and Alloying	2	15	28
+331491.0	Nonferrous Metal (except Copper and Aluminum) Rolling, Drawing, and Extruding	4	36	16.75
+331492.0	Secondary Smelting, Refining, and Alloying of Nonferrous Metal (except Copper and Aluminum)	1	20	50
+331511.0	Iron Foundries	2	25	1
+331512.0	Steel Investment Foundries	3	23	28.666666666666666666666667
+331524.0	Aluminum Foundries (except Die-Casting)	1	4	2
+331529.0	Other Nonferrous Metal Foundries (except Die-Casting)	1	10	3
+332111.0	IRON AND STEEL FORGING	69	682	98.2
+332111.0	Iron and Steel Forging	69	682	98.2
+332112.0	NONFERROUS FORGING	5	16	0.0
+332114.0	CUSTOM ROLL FORMING	10	45	0.0
+332115.0	CROWN AND CLOSURE MANUFACTURING	2	7	0.0
+332116.0	METAL STAMPING	338	1794	8
+332117.0	POWDER METALLURGY PART MANUFACTURING	13	104	0.0
+332119.0	Metal Crown, Closure, and Other Metal Stamping (except Automotive)	6	80	5.25
+332211.0	CUTLERY AND FLATWARE (EXCEPT PRECIOUS) MANUFACTURING	14	150	0.0
+332212.0	HAND AND EDGE TOOL MANUFACTURING	89	911	17
+332213.0	SAW BLADE AND HANDSAW MANUFACTURING	17	201	0.0
+332214.0	KITCHEN UTENSIL, POT, AND PAN MANUFACTURING	23	231	0.0
+332215.0	Metal Kitchen Cookware, Utensil, Cutlery, and Flatware (except Precious) Manufacturing	5	56	3.5
+332216.0	Saw Blade and Handtool Manufacturing	8	80	8
+332311.0	PREFABRICATED METAL BUILDING AND COMPONENT MANUFACTURING	119	841	8.333333333333333333333333
+332311.0	Prefabricated Metal Building and Component Manufacturing	119	841	8.333333333333333333333333
+332312.0	FABRICATED STRUCTURAL METAL MANUFACTURING	235	1477	36.157894736842105263157895
+332312.0	Fabricated Structural Metal Manufacturing	235	1477	36.157894736842105263157895
+332313.0	PLATE WORK MANUFACTURING	14	133	70.5
+332313.0	Plate Work Manufacturing	14	133	70.5
+332321.0	METAL WINDOW AND DOOR MANUFACTURING	193	1161	40.214285714285714285714286
+332321.0	Metal Window and Door Manufacturing	193	1161	40.214285714285714285714286
+332322.0	SHEET METAL WORK MANUFACTURING	535	2972	32.95
+332322.0	Sheet Metal Work Manufacturing	535	2972	32.95
+332323.0	ORNAMENTAL AND ARCHITECTURAL METAL WORK MANUFACTURING	128	1102	27.705882352941176470588235
+332323.0	Ornamental and Architectural Metal Work Manufacturing	128	1102	27.705882352941176470588235
+332410.0	POWER BOILER AND HEAT EXCHANGER MANUFACTURING	83	726	40
+332410.0	Power Boiler and Heat Exchanger Manufacturing	83	726	40
+332420.0	METAL TANK (HEAVY GAUGE) MANUFACTURING	80	798	13.333333333333333333333333
+332420.0	Metal Tank (Heavy Gauge) Manufacturing	80	798	13.333333333333333333333333
+332431.0	METAL CAN MANUFACTURING	15	61	3
+332431.0	Metal Can Manufacturing	15	61	3
+332439.0	OTHER METAL CONTAINER MANUFACTURING	49	425	0.0
+332510.0	HARDWARE MANUFACTURING	116	1121	33.6
+332510.0	Hardware Manufacturing	116	1121	33.6
+332611.0	SPRING (HEAVY GAUGE) MANUFACTURING	64	188	0.0
+332612.0	SPRING (LIGHT GAUGE) MANUFACTURING	3	3	0.0
+332613.0	Spring Manufacturing	2	21	2.5
+332618.0	OTHER FABRICATED WIRE PRODUCT MANUFACTURING	199	1501	101.571428571428571428571429
+332618.0	Other Fabricated Wire Product Manufacturing	199	1501	101.571428571428571428571429
+332710.0	MACHINE SHOPS	1624	7996	85.410256410256410256410256
+332710.0	Machine Shops	1624	7996	85.410256410256410256410256
+332721.0	PRECISION TURNED PRODUCT MANUFACTURING	34	192	24
+332721.0	Precision Turned Product Manufacturing	34	192	24
+332722.0	BOLT, NUT, SCREW, RIVET, AND WASHER MANUFACTURING	100	717	12.6
+332722.0	Bolt, Nut, Screw, Rivet, and Washer Manufacturing	100	717	12.6
+332811.0	METAL HEAT TREATING	80	167	42
+332811.0	Metal Heat Treating	80	167	42
+332812.0	METAL COATING, ENGRAVING (EXCEPT JEWELRY AND SILVERWARE), AND ALLIED SERVICES TO MANUFACTURERS	166	854	54.5625
+332812.0	Metal Coating, Engraving (except Jewelry and Silverware), and Allied Services to Manufacturers	166	854	54.5625
+332813.0	ELECTROPLATING, PLATING, POLISHING, ANODIZING AND COLORING	311	701	27.888888888888888888888889
+332813.0	Electroplating, Plating, Polishing, Anodizing, and Coloring	311	701	27.888888888888888888888889
+332911.0	INDUSTRIAL VALVE MANUFACTURING	74	590	85
+332911.0	Industrial Valve Manufacturing	74	590	85
+332912.0	FLUID POWER VALVE AND HOSE FITTING MANUFACTURING	71	719	6
+332912.0	Fluid Power Valve and Hose Fitting Manufacturing	71	719	6
+332913.0	PLUMBING FIXTURE FITTING AND TRIM MANUFACTURING	12	131	17.4
+332913.0	Plumbing Fixture Fitting and Trim Manufacturing	12	131	17.4
+332919.0	OTHER METAL VALVE AND PIPE FITTING MANUFACTURING	125	973	3
+332919.0	Other Metal Valve and Pipe Fitting Manufacturing	125	973	3
+332991.0	BALL AND ROLLER BEARING MANUFACTURING	30	152	0.0
+332992.0	SMALL ARMS AMMUNITION MANUFACTURING	19	151	100.25
+332992.0	Small Arms Ammunition Manufacturing	19	151	100.25
+332994.0	SMALL ARMS MANUFACTURING	58	551	10.111111111111111111111111
+332994.0	Small Arms, Ordnance, and Ordnance Accessories Manufacturing	58	551	10.111111111111111111111111
+332995.0	OTHER ORDNANCE AND ACCESSORIES MANUFACTURING	4	41	0.0
+332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING	119	738	25.166666666666666666666667
+332996.0	Fabricated Pipe and Pipe Fitting Manufacturing	119	738	25.166666666666666666666667
+332997.0	INDUSTRIAL PATTERN MANUFACTURING	36	210	10
+332998.0	ENAMELED IRON AND METAL SANITARY WARE MANUFACTURING	15	218	0.0
+332999.0	ALL OTHER MISCELLANEOUS FABRICATED METAL PRODUCT MANUFACTURING	500	3724	23.75
+332999.0	All Other Miscellaneous Fabricated Metal Product Manufacturing	500	3724	23.75
+333111.0	Farm Machinery and Equipment Manufacturing	6	90	104
+333112.0	Lawn and Garden Tractor and Home Lawn and Garden Equipment Manufacturing	3	53	220.666666666666666666666667
+333120.0	Construction Machinery Manufacturing	13	153	21.1
+333131.0	Mining Machinery and Equipment Manufacturing	5	100	13
+333132.0	Oil and Gas Field Machinery and Equipment Manufacturing	1	10	0.0
+333241.0	Food Product Machinery Manufacturing	1	9	2
+333242.0	Semiconductor Machinery Manufacturing	6	81	13.5
+333243.0	Sawmill, Woodworking, and Paper Machinery Manufacturing	1	25	2
+333248.0	All Other Industrial Machinery Manufacturing	16	197	7.888888888888888888888889
+333310.0	Commercial and Service Industry Machinery Manufacturing	69	727	17.269230769230769230769231
+333413.0	Industrial and Commercial Fan and Blower and Air Purification Equipment Manufacturing	8	95	9.666666666666666666666667
+333414.0	Heating Equipment (except Warm Air Furnaces) Manufacturing	4	46	8
+333415.0	Air-Conditioning and Warm Air Heating Equipment and Commercial and Industrial Refrigeration Equipment Manufacturing	15	224	28.777777777777777777777778
+333511.0	Industrial Mold Manufacturing	1	7	20
+333514.0	Special Die and Tool, Die Set, Jig, and Fixture Manufacturing	5	52	10.75
+333515.0	Cutting Tool and Machine Tool Accessory Manufacturing	7	84	13.333333333333333333333333
+333517.0	Machine Tool Manufacturing	12	167	65.625
+333519.0	Rolling Mill and Other Metalworking Machinery Manufacturing	3	43	35.5
+333611.0	Turbine and Turbine Generator Set Units Manufacturing	4	35	27
+333618.0	Other Engine Equipment Manufacturing	1	8	2
+333912.0	Air and Gas Compressor Manufacturing	1	20	304
+333914.0	Measuring, Dispensing, and Other Pumping Equipment Manufacturing	6	49	5.5
+333922.0	Conveyor and Conveying Equipment Manufacturing	5	73	8.666666666666666666666667
+333923.0	Overhead Traveling Crane, Hoist, and Monorail System Manufacturing	1	10	0.0
+333924.0	Industrial Truck, Tractor, Trailer, and Stacker Machinery Manufacturing	3	24	3
+333991.0	Power-Driven Handtool Manufacturing	1	22	650
+333992.0	Welding and Soldering Equipment Manufacturing	2	31	25
+333993.0	Packaging Machinery Manufacturing	2	19	33.5
+333994.0	Industrial Process Furnace and Oven Manufacturing	1	15	6
+333996.0	Fluid Power Pump and Motor Manufacturing	2	22	4
+333998.0	All Other Miscellaneous General Purpose Machinery Manufacturing	20	252	23
+334111.0	Electronic Computer Manufacturing	8	83	7
+334112.0	Computer Storage Device Manufacturing	8	75	15.666666666666666666666667
+334118.0	Computer Terminal and Other Computer Peripheral Equipment Manufacturing	18	216	206.909090909090909090909091
+334210.0	Telephone Apparatus Manufacturing	5	45	5.5
+334220.0	Radio and Television Broadcasting and Wireless Communications Equipment Manufacturing	27	286	17
+334290.0	Other Communications Equipment Manufacturing	11	99	76.333333333333333333333333
+334310.0	Audio and Video Equipment Manufacturing	13	194	526.125
+334412.0	Bare Printed Circuit Board Manufacturing	2	21	25
+334413.0	Semiconductor and Related Device Manufacturing	48	543	1220.041666666666666666666667
+334416.0	Capacitor, Resistor, Coil, Transformer, and Other Inductor Manufacturing	5	39	11.75
+334417.0	Electronic Connector Manufacturing	5	65	194.8
+334418.0	Printed Circuit Assembly (Electronic Assembly) Manufacturing	15	149	14.75
+334419.0	Other Electronic Component Manufacturing	33	307	813.357142857142857142857143
+334510.0	Electromedical and Electrotherapeutic Apparatus Manufacturing	14	104	26.363636363636363636363636
+334511.0	Search, Detection, Navigation, Guidance, Aeronautical, and Nautical System and Instrument Manufacturing	25	284	78.272727272727272727272727
+334512.0	Automatic Environmental Control Manufacturing for Residential, Commercial, and Appliance Use	9	90	16
+334513.0	Instruments and Related Products Manufacturing for Measuring, Displaying, and Controlling Industrial Process Variables	13	191	13.222222222222222222222222
+334514.0	Totalizing Fluid Meter and Counting Device Manufacturing	1	25	0.0
+334515.0	Instrument Manufacturing for Measuring and Testing Electricity and Electrical Signals	13	199	116.875
+334516.0	Analytical Laboratory Instrument Manufacturing	15	179	40.7
+334519.0	Other Measuring and Controlling Device Manufacturing	16	144	9.375
+334610.0	Manufacturing and Reproducing Magnetic and Optical Media	8	59	4.666666666666666666666667
+335131.0	Residential Electric Lighting Fixture Manufacturing	3	60	5.666666666666666666666667
+335132.0	Commercial, Industrial, and Institutional Electric Lighting Fixture Manufacturing	8	93	24.25
+335139.0	Electric Lamp Bulb and Other Lighting Equipment Manufacturing	18	311	20.818181818181818181818182
+335210.0	Small Electrical Appliance Manufacturing	5	43	14.5
+335220.0	Major Household Appliance Manufacturing	6	55	7.666666666666666666666667
+335311.0	Power, Distribution, and Specialty Transformer Manufacturing	3	27	10.666666666666666666666667
+335312.0	Motor and Generator Manufacturing	15	201	18.125
+335313.0	Switchgear and Switchboard Apparatus Manufacturing	3	22	18
+335314.0	Relay and Industrial Control Manufacturing	14	176	52.833333333333333333333333
+335910.0	Battery Manufacturing	4	41	9
+335921.0	Fiber Optic Cable Manufacturing	1	1	3
+335929.0	Other Communication and Energy Wire Manufacturing	4	89	5.5
+335931.0	Current-Carrying Wiring Device Manufacturing	4	81	527.5
+335932.0	Noncurrent-Carrying Wiring Device Manufacturing	2	25	6
+335991.0	Carbon and Graphite Product Manufacturing	1	10	0.0
+335999.0	All Other Miscellaneous Electrical Equipment and Component Manufacturing	30	369	44.866666666666666666666667
+336110.0	Automobile and Light Duty Motor Vehicle Manufacturing	7	121	22.833333333333333333333333
+336120.0	Heavy Duty Truck Manufacturing	4	65	49.666666666666666666666667
+336211.0	Motor Vehicle Body Manufacturing	5	65	12.8
+336212.0	Truck Trailer Manufacturing	5	46	5.5
+336214.0	Travel Trailer and Camper Manufacturing	4	51	16.25
+336310.0	Motor Vehicle Gasoline Engine and Engine Parts Manufacturing	5	67	11.2
+336320.0	Motor Vehicle Electrical and Electronic Equipment Manufacturing	9	128	294.142857142857142857142857
+336330.0	Motor Vehicle Steering and Suspension Components (except Spring) Manufacturing	1	6	2
+336340.0	Motor Vehicle Brake System Manufacturing	2	63	85
+336350.0	Motor Vehicle Transmission and Power Train Parts Manufacturing	4	38	12.5
+336360.0	Motor Vehicle Seating and Interior Trim Manufacturing	4	75	65
+336370.0	Motor Vehicle Metal Stamping	1	20	24
+336390.0	Other Motor Vehicle Parts Manufacturing	43	544	20.470588235294117647058824
+336411.0	Aircraft Manufacturing	16	108	77.875
+336412.0	Aircraft Engine and Engine Parts Manufacturing	10	93	145.25
+336413.0	Other Aircraft Parts and Auxiliary Equipment Manufacturing	22	231	30
+336414.0	Guided Missile and Space Vehicle Manufacturing	2	19	3
+336415.0	Guided Missile and Space Vehicle Propulsion Unit and Propulsion Unit Parts Manufacturing	2	20	1
+336419.0	Other Guided Missile and Space Vehicle Parts and Auxiliary Equipment Manufacturing	1	14	20
+336510.0	Railroad Rolling Stock Manufacturing	1	8	0.0
+336611.0	Ship Building and Repairing	1	18	2
+336612.0	Boat Building	9	75	12.285714285714285714285714
+336991.0	Motorcycle, Bicycle, and Parts Manufacturing	10	115	10.125
+336992.0	Military Armored Vehicle, Tank, and Tank Component Manufacturing	1	11	175
+336999.0	All Other Transportation Equipment Manufacturing	5	67	3.666666666666666666666667
+337110.0	Wood Kitchen Cabinet and Countertop Manufacturing	28	248	10.0625
+337121.0	Upholstered Household Furniture Manufacturing	3	27	17.333333333333333333333333
+337122.0	Nonupholstered Wood Household Furniture Manufacturing	8	118	61.714285714285714285714286
+337126.0	Household Furniture (except Wood and Upholstered) Manufacturing	6	103	17.4
+337127.0	Institutional Furniture Manufacturing	8	117	11.333333333333333333333333
+337211.0	Wood Office Furniture Manufacturing	1	7	50
+337212.0	Custom Architectural Woodwork and Millwork Manufacturing	4	31	14.5
+337214.0	Office Furniture (except Wood) Manufacturing	2	54	8
+337215.0	Showcase, Partition, Shelving, and Locker Manufacturing	3	29	11
+337910.0	Mattress Manufacturing	7	74	26.2
+337920.0	Blind and Shade Manufacturing	14	107	9.142857142857142857142857
+339112.0	Surgical and Medical Instrument Manufacturing	39	411	131.578947368421052631578947
+339113.0	Surgical Appliance and Supplies Manufacturing	22	334	15.0625
+339114.0	Dental Equipment and Supplies Manufacturing	13	161	12
+339115.0	Ophthalmic Goods Manufacturing	7	90	8
+339116.0	Dental Laboratories	1	15	0.0
+339910.0	Jewelry and Silverware Manufacturing	17	226	5.5
+339920.0	Sporting and Athletic Goods Manufacturing	45	509	30.461538461538461538461538
+339930.0	Doll, Toy, and Game Manufacturing	11	165	14.375
+339940.0	Office Supplies (except Paper) Manufacturing	9	81	17.2
+339950.0	Sign Manufacturing	137	1252	15.217391304347826086956522
+339991.0	Gasket, Packing, and Sealing Device Manufacturing	1	10	2
+339992.0	Musical Instrument Manufacturing	5	62	2.5
+339994.0	Broom, Brush, and Mop Manufacturing	5	76	16
+339995.0	Burial Casket Manufacturing	1	15	14
+339999.0	All Other Miscellaneous Manufacturing	128	1530	29.576923076923076923076923
+Total rows output: 327

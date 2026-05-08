@@ -1,0 +1,102 @@
+cap	label
+http://example.org/ontology/SC/101pipe_dhs-StainlessSteel-inst	Stainless Steel
+http://example.org/ontology/SC/101pipe_dhs-Steel-inst	Steel
+http://example.org/ontology/SC/1776fabrication_mskg-StainlessSteel-inst	Stainless Steel
+http://example.org/ontology/SC/1776fabrication_mskg-Steel-inst	Steel
+http://example.org/ontology/SC/1dietech_mskg-Steel-inst	Steel
+http://example.org/ontology/SC/1dietech_mskg-StainlessSteel-inst	Stainless Steel
+http://example.org/ontology/SC/2riversupply_mskg-StainlessSteel-inst	Stainless Steel
+http://example.org/ontology/SC/2riversupply_mskg-Steel-inst	Steel
+http://example.org/ontology/SC/3d-cam_mskg-Steel-inst	Steel
+http://example.org/ontology/SC/3d-cam_mskg-StainlessSteel-inst	Stainless Steel
+http://example.org/ontology/SC/3dimensional_mskg-StainlessSteel-inst	Stainless Steel
+http://example.org/ontology/SC/3dimensional_mskg-AlloySteel-inst	Alloy Steel
+http://example.org/ontology/SC/3dimensional_mskg-Steel-inst	Steel
+http://example.org/ontology/SC/3dmach_mskg-StainlessSteel-inst	Stainless Steel
+http://example.org/ontology/SC/3dmach_mskg-Steel-inst	Steel
+http://example.org/ontology/SC/3dxindustries_mskg-Steel-inst	Steel
+http://example.org/ontology/SC/3dxindustries_mskg-StainlessSteel-inst	Stainless Steel
+http://example.org/ontology/SC/4frontes_dhs-Steel-inst	Steel
+http://example.org/ontology/SC/4jomar_mskg-Steel-inst	Steel
+http://example.org/ontology/SC/4mmc_mskg-StainlessSteel-inst	Stainless Steel
+http://example.org/ontology/SC/4mmc_mskg-Steel-inst	Steel
+http://example.org/ontology/SC/4peabody_mskg-Steel-inst	Steel
+http://example.org/ontology/SC/4peabody_mskg-StainlessSteel-inst	Stainless Steel
+http://example.org/ontology/SC/5axis-cnc_mskg-Steel-inst	Steel
+http://example.org/ontology/SC/5axis-cnc_mskg-StainlessSteel-inst	Stainless Steel
+http://example.org/ontology/SC/800toolbox_dhs-StainlessSteel-inst	Stainless Steel
+http://example.org/ontology/SC/800toolbox_dhs-Steel-inst	Steel
+http://example.org/ontology/SC/a-1precision_dhs-CastSteel-inst	Cast Steel
+http://example.org/ontology/SC/a-1precision_dhs-Steel-inst	Steel
+http://example.org/ontology/SC/a-1precision_dhs-StainlessSteel-inst	Stainless Steel
+http://example.org/ontology/SC/a-1sheetmetal_dhs-StainlessSteel-inst	Stainless Steel
+http://example.org/ontology/SC/a-1sheetmetal_dhs-Steel-inst	Steel
+http://example.org/ontology/SC/a-1sheetmetal_dhs-AlloySteel-inst	Alloy Steel
+http://example.org/ontology/SC/a-i-corp_mskg-Steel-inst	Steel
+http://example.org/ontology/SC/a-i-corp_mskg-StainlessSteel-inst	Stainless Steel
+http://example.org/ontology/SC/a-i-mfg_mskg-StainlessSteel-inst	Stainless Steel
+http://example.org/ontology/SC/a-i-mfg_mskg-Steel-inst	Steel
+http://example.org/ontology/SC/a-jsheetmetal_dhs-Steel-inst	Steel
+http://example.org/ontology/SC/a-m-w_dhs-StainlessSteel-inst	Stainless Steel
+http://example.org/ontology/SC/a-m-w_dhs-Steel-inst	Steel
+http://example.org/ontology/SC/a-t-m_mskg-StainlessSteel-inst	Stainless Steel
+http://example.org/ontology/SC/a-t-m_mskg-Steel-inst	Steel
+http://example.org/ontology/SC/a1fabricators_mskg-Steel-inst	Steel
+http://example.org/ontology/SC/a1fabricators_mskg-StainlessSteel-inst	Stainless Steel
+http://example.org/ontology/SC/a1jays_dhs-Steel-inst	Steel
+http://example.org/ontology/SC/a1jays_dhs-StainlessSteel-inst	Stainless Steel
+http://example.org/ontology/SC/a1machining_mskg-StainlessSteel-inst	Stainless Steel
+http://example.org/ontology/SC/a1machining_mskg-AlloySteel-inst	Alloy Steel
+http://example.org/ontology/SC/a1mfab_mskg-StainlessSteel-inst	Stainless Steel
+http://example.org/ontology/SC/a1mfab_mskg-Steel-inst	Steel
+http://example.org/ontology/SC/a1mfab_mskg-AlloySteel-inst	Alloy Steel
+http://example.org/ontology/SC/a1roll_dhs-Steel-inst	Steel
+http://example.org/ontology/SC/a1screwmachine_mskg-StainlessSteel-inst	Stainless Steel
+http://example.org/ontology/SC/a1screwmachine_mskg-Steel-inst	Steel
+http://example.org/ontology/SC/aaafenceak_dhs-Steel-inst	Steel
+http://example.org/ontology/SC/aaaind_dhs-StainlessSteel-inst	Stainless Steel
+http://example.org/ontology/SC/aaaind_dhs-Steel-inst	Steel
+http://example.org/ontology/SC/aaamineservice_mskg-Steel-inst	Steel
+http://example.org/ontology/SC/aaamineservice_mskg-StainlessSteel-inst	Stainless Steel
+http://example.org/ontology/SC/aaase_dhs-Steel-inst	Steel
+http://example.org/ontology/SC/aaase_dhs-StainlessSteel-inst	Stainless Steel
+http://example.org/ontology/SC/aaaswis_dhs-Steel-inst	Steel
+http://example.org/ontology/SC/aaatech_dhs-StainlessSteel-inst	Stainless Steel
+http://example.org/ontology/SC/aaatech_dhs-Steel-inst	Steel
+http://example.org/ontology/SC/aae-mfg_mskg-Steel-inst	Steel
+http://example.org/ontology/SC/aae-mfg_mskg-StainlessSteel-inst	Stainless Steel
+http://example.org/ontology/SC/aaengraving_dhs-Steel-inst	Steel
+http://example.org/ontology/SC/aaengraving_dhs-StainlessSteel-inst	Stainless Steel
+http://example.org/ontology/SC/aaeroswiss_mskg-StainlessSteel-inst	Stainless Steel
+http://example.org/ontology/SC/aaeroswiss_mskg-Steel-inst	Steel
+http://example.org/ontology/SC/aagroup_dhs-Steel-inst	Steel
+http://example.org/ontology/SC/aagroup_dhs-StainlessSteel-inst	Stainless Steel
+http://example.org/ontology/SC/aamach_dhs-StainlessSteel-inst	Stainless Steel
+http://example.org/ontology/SC/aamach_dhs-Steel-inst	Steel
+http://example.org/ontology/SC/aamachineco_mskg-StainlessSteel-inst	Stainless Steel
+http://example.org/ontology/SC/aamachineco_mskg-Steel-inst	Steel
+http://example.org/ontology/SC/aamcompetition_mskg-Steel-inst	Steel
+http://example.org/ontology/SC/aamroco_dhs-StainlessSteel-inst	Stainless Steel
+http://example.org/ontology/SC/aamroco_dhs-Steel-inst	Steel
+http://example.org/ontology/SC/aandbmachine_dhs-StainlessSteel-inst	Stainless Steel
+http://example.org/ontology/SC/aandbmachine_dhs-Steel-inst	Steel
+http://example.org/ontology/SC/aard_dhs-StainlessSteel-inst	Stainless Steel
+http://example.org/ontology/SC/aard_dhs-Steel-inst	Steel
+http://example.org/ontology/SC/aaronornamental_dhs-Steel-inst	Steel
+http://example.org/ontology/SC/abacorpcnc_mskg-StainlessSteel-inst	Stainless Steel
+http://example.org/ontology/SC/abarthmachining_mskg-StainlessSteel-inst	Stainless Steel
+http://example.org/ontology/SC/abbcoinc_mskg-StainlessSteel-inst	Stainless Steel
+http://example.org/ontology/SC/abbcoinc_mskg-Steel-inst	Steel
+http://example.org/ontology/SC/abbott-tool_mskg-ColdRolledSteel-inst	Cold Rolled Steel
+http://example.org/ontology/SC/abbott-tool_mskg-StainlessSteel-inst	Stainless Steel
+http://example.org/ontology/SC/abbott-tool_mskg-Steel-inst	Steel
+http://example.org/ontology/SC/abbotttool_mskg-StainlessSteel-inst	Stainless Steel
+http://example.org/ontology/SC/abbotttool_mskg-Steel-inst	Steel
+http://example.org/ontology/SC/abcfactories_mskg-Steel-inst	Steel
+http://example.org/ontology/SC/abcfactories_mskg-StainlessSteel-inst	Stainless Steel
+http://example.org/ontology/SC/abcmetalroofing_dhs-Steel-inst	Steel
+http://example.org/ontology/SC/abcncinc_mskg-StainlessSteel-inst	Stainless Steel
+http://example.org/ontology/SC/abcomolds_mskg-StainlessSteel-inst	Stainless Steel
+http://example.org/ontology/SC/abcsheetmetal_dhs-StainlessSteel-inst	Stainless Steel
+http://example.org/ontology/SC/abcsheetmetal_dhs-Steel-inst	Steel
+Total rows output: 100

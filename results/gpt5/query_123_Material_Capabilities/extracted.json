@@ -1,0 +1,56 @@
+{
+  "clauses": [
+    {
+      "connective": "AND",
+      "type": "spo",
+      "enum_values": [
+        "Aluminum"
+      ],
+      "subject_hint": "manufacturers",
+      "relation_hint": "has material capability"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "Aluminum",
+      "iri": "http://example.org/ontology/SC/AluminumProcessingCapability"
+    },
+    {
+      "label": "aluminum",
+      "iri": "http://example.org/ontology/SC/AluminumProcessingCapability"
+    },
+    {
+      "label": "Super Alloy",
+      "iri": "http://example.org/ontology/SC/SuperAlloyProcessingCapability"
+    },
+    {
+      "label": "Metal Additive Manufacturing",
+      "iri": "http://example.org/ontology/SC/AdditiveManufacturingCapability"
+    },
+    {
+      "label": "Magnesium Alloy",
+      "iri": "http://example.org/ontology/SC/MagnesiumAlloyProcessingCapability"
+    },
+    {
+      "label": "Alloy Steel",
+      "iri": "http://example.org/ontology/SC/AlloySteelProcessingCapability"
+    },
+    {
+      "label": "Alloy",
+      "iri": "http://example.org/ontology/SC/AlloyProcessingCapability"
+    },
+    {
+      "label": "Carbon Fiber",
+      "iri": "http://example.org/ontology/SC/CarbonFiberProcessingCapability"
+    },
+    {
+      "label": "AWS Welder",
+      "iri": "http://example.org/ontology/SC/AWSWelder"
+    },
+    {
+      "label": "Low Alloy Steel Lead",
+      "iri": "http://example.org/ontology/SC/LowAlloySteelLeadProcessingCapability"
+    }
+  ]
+}

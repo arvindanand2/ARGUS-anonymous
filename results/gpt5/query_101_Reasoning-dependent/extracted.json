@@ -1,0 +1,42 @@
+{
+  "clauses": [
+    {
+      "object_hint": "Abrasive Finishing",
+      "connective": "AND",
+      "type": "spo",
+      "subject_hint": "manufacturers",
+      "relation_hint": "has process capability subclass of"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "Grinding",
+      "iri": "http://example.org/ontology/SC/GrindingCapability"
+    },
+    {
+      "label": "Lapping",
+      "iri": "http://example.org/ontology/SC/LappingCapability"
+    },
+    {
+      "label": "Abrasive Machining",
+      "iri": "http://example.org/ontology/SC/AbrassiveMachiningCapability"
+    },
+    {
+      "label": "Diamond Machining",
+      "iri": "http://example.org/ontology/SC/DiamondMachiningCapability"
+    },
+    {
+      "label": "Machining",
+      "iri": "http://example.org/ontology/SC/MachiningCapability"
+    },
+    {
+      "label": "Specialized Machining",
+      "iri": "http://example.org/ontology/SC/SpecializedMachiningCapability"
+    },
+    {
+      "label": "CNC Cylindrical Grinding",
+      "iri": "http://example.org/ontology/SC/CNCCylindricalGrindingCapability"
+    }
+  ]
+}

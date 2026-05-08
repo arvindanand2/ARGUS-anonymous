@@ -1,0 +1,40 @@
+{
+  "clauses": [],
+  "mapping": [
+    "Request specifies a regex match for state names ('^New'), which cannot be represented using the allowed filter operators in the clause schema. Returning empty array per instructions."
+  ],
+  "relevant_iris": [
+    {
+      "label": "NIST",
+      "iri": "http://example.org/ontology/SC/nist"
+    },
+    {
+      "label": "FDA",
+      "iri": "http://example.org/ontology/SC/FDA"
+    },
+    {
+      "label": "BABA",
+      "iri": "http://example.org/ontology/SC/BABA"
+    },
+    {
+      "label": "LEED",
+      "iri": "http://example.org/ontology/SC/LEED"
+    },
+    {
+      "label": "Kosher Approved",
+      "iri": "http://example.org/ontology/SC/KosherApproved"
+    },
+    {
+      "label": "ASME",
+      "iri": "http://example.org/ontology/SC/ASME"
+    },
+    {
+      "label": "Professional",
+      "iri": "http://example.org/ontology/SC/Professional"
+    },
+    {
+      "label": "FDA GMP",
+      "iri": "http://example.org/ontology/SC/FDAGMP"
+    }
+  ]
+}

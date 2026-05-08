@@ -1,0 +1,50 @@
+{
+  "clauses": [
+    {
+      "object_hint": "Pipe",
+      "connective": "AND",
+      "type": "spo",
+      "subject_hint": "products",
+      "relation_hint": "name contains"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "Pipe Bending",
+      "iri": "http://example.org/ontology/SC/BendingCapability"
+    },
+    {
+      "label": "PVC",
+      "iri": "http://example.org/ontology/SC/PVCProcessingCapability"
+    },
+    {
+      "label": "Tubing",
+      "iri": "http://example.org/ontology/SC/TubingCapability"
+    },
+    {
+      "label": "CPVC",
+      "iri": "http://example.org/ontology/SC/CPVCProcessingCapability"
+    },
+    {
+      "label": "HDPE",
+      "iri": "http://example.org/ontology/SC/HDPEProcessingCapability"
+    },
+    {
+      "label": "Hypodermic Tubing",
+      "iri": "http://example.org/ontology/SC/HypodermicTubingCapability"
+    },
+    {
+      "label": "Custom Tubing",
+      "iri": "http://example.org/ontology/SC/CustomTubingCapability"
+    },
+    {
+      "label": "ASME",
+      "iri": "http://example.org/ontology/SC/ASME"
+    },
+    {
+      "label": "Tube Drawing",
+      "iri": "http://example.org/ontology/SC/TubeDrawingCapability"
+    }
+  ]
+}

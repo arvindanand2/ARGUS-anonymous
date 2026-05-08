@@ -1,0 +1,56 @@
+{
+  "clauses": [
+    {
+      "type": "spo",
+      "subject_hint": "manufacturers",
+      "connective": "AND",
+      "relation_hint": "company name term",
+      "object_hint": "Coating"
+    },
+    {
+      "type": "spo",
+      "subject_hint": "manufacturers",
+      "connective": "AND",
+      "relation_hint": "has business description"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "Coating",
+      "iri": "http://example.org/ontology/SC/CoatingCapability"
+    },
+    {
+      "label": "Surface Coating",
+      "iri": "http://example.org/ontology/SC/CoatingCapability"
+    },
+    {
+      "label": "Metal Coating",
+      "iri": "http://example.org/ontology/SC/VaporizedMetalCoatingCapability"
+    },
+    {
+      "label": "Chemical Coating",
+      "iri": "http://example.org/ontology/SC/ChemicalCoatingCapability"
+    },
+    {
+      "label": "Mechanical Coating",
+      "iri": "http://example.org/ontology/SC/MechanicalCoatingCapability"
+    },
+    {
+      "label": "Thermal Coating",
+      "iri": "http://example.org/ontology/SC/ThermalCoatingCapability"
+    },
+    {
+      "label": "Phosphate Coating",
+      "iri": "http://example.org/ontology/SC/PhosphateCoatingCapability"
+    },
+    {
+      "label": "Roll Coating",
+      "iri": "http://example.org/ontology/SC/CoatingCapability"
+    },
+    {
+      "label": "Electrocoating",
+      "iri": "http://example.org/ontology/SC/CoatingCapability"
+    }
+  ]
+}

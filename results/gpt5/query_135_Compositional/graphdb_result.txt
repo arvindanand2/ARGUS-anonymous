@@ -1,0 +1,11 @@
+manufacturer	label
+http://example.org/ontology/SC/trademarkvisual_az-company-inst	Trademark Visual
+http://example.org/ontology/SC/trendwood_d&b-company-inst	Trendwood
+http://example.org/ontology/SC/confluentmedical_d&b-company-inst	Confluent Medical Technologies
+http://example.org/ontology/SC/entrepix_d&b-company-inst	entrepix, inc.
+http://example.org/ontology/SC/eyetechds_d&b-company-inst	Eyetech Digital Systems
+http://example.org/ontology/SC/farnam_d&b-company-inst	Farnam Companies, Inc.
+http://example.org/ontology/SC/archglobalprecision_d&b-company-inst	Arch Global Precision
+http://example.org/ontology/SC/aatcinc_d&b-company-inst	American Aerospace Technical Castings, Inc.
+http://example.org/ontology/SC/artisancolour_d&b-company-inst	Artisan Colour
+Total rows output: 9

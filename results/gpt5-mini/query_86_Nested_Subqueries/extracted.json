@@ -1,0 +1,67 @@
+{
+  "clauses": [
+    {
+      "type": "spo",
+      "subject_hint": "manufacturers",
+      "connective": "AND",
+      "relation_hint": "manufactures",
+      "object_hint": "product name contains Pipe"
+    },
+    {
+      "modifier": {
+        "kind": "group",
+        "k": null,
+        "by": "state"
+      },
+      "type": "modifier",
+      "subject_hint": "manufacturers",
+      "connective": "IMPLIED"
+    },
+    {
+      "modifier": {
+        "kind": "order",
+        "k": null,
+        "by": "average"
+      },
+      "type": "modifier",
+      "subject_hint": "manufacturers",
+      "connective": "IMPLIED",
+      "relation_hint": "number of employees"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "Pipe Bending",
+      "iri": "http://example.org/ontology/SC/BendingCapability"
+    },
+    {
+      "label": "ASME",
+      "iri": "http://example.org/ontology/SC/ASME"
+    },
+    {
+      "label": "Professional",
+      "iri": "http://example.org/ontology/SC/Professional"
+    },
+    {
+      "label": "AWS Welder",
+      "iri": "http://example.org/ontology/SC/AWSWelder"
+    },
+    {
+      "label": "BABA",
+      "iri": "http://example.org/ontology/SC/BABA"
+    },
+    {
+      "label": "Tubing",
+      "iri": "http://example.org/ontology/SC/TubingCapability"
+    },
+    {
+      "label": "HDPE",
+      "iri": "http://example.org/ontology/SC/HDPEProcessingCapability"
+    },
+    {
+      "label": "Packing",
+      "iri": "http://example.org/ontology/SC/PackingCapability"
+    }
+  ]
+}

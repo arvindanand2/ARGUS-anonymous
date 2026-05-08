@@ -1,0 +1,68 @@
+{
+  "clauses": [
+    {
+      "object_hint": "NAICS",
+      "connective": "AND",
+      "type": "spo",
+      "subject_hint": "classifiers",
+      "relation_hint": "has classification system"
+    },
+    {
+      "object_hint": "332996",
+      "connective": "AND",
+      "type": "spo",
+      "filter": {
+        "op": "eq",
+        "value": "332996",
+        "unit": "",
+        "min": null,
+        "max": null
+      },
+      "subject_hint": "classifiers",
+      "relation_hint": "has code"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "ASME",
+      "iri": "http://example.org/ontology/SC/ASME"
+    },
+    {
+      "label": "Specialized Machining",
+      "iri": "http://example.org/ontology/SC/SpecializedMachiningCapability"
+    },
+    {
+      "label": "AWS Welder",
+      "iri": "http://example.org/ontology/SC/AWSWelder"
+    },
+    {
+      "label": "NADCAP",
+      "iri": "http://example.org/ontology/SC/NADCAP"
+    },
+    {
+      "label": "NIST",
+      "iri": "http://example.org/ontology/SC/nist"
+    },
+    {
+      "label": "Sheet Metal Processing",
+      "iri": "http://example.org/ontology/SC/SheetMetalProcessingProcessingCapability"
+    },
+    {
+      "label": "ISO 9001",
+      "iri": "http://example.org/ontology/SC/ISO9001"
+    },
+    {
+      "label": "NIST 800171",
+      "iri": "http://example.org/ontology/SC/NIST800171"
+    },
+    {
+      "label": "Professional",
+      "iri": "http://example.org/ontology/SC/Professional"
+    },
+    {
+      "label": "LEED",
+      "iri": "http://example.org/ontology/SC/LEED"
+    }
+  ]
+}

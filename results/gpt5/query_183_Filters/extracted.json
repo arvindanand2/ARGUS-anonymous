@@ -1,0 +1,53 @@
+{
+  "clauses": [
+    {
+      "connective": "AND",
+      "type": "spo",
+      "enum_values": [
+        "Tube Bending",
+        "Punching"
+      ],
+      "subject_hint": "manufacturers",
+      "relation_hint": "manufactures"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "Tube Bending",
+      "iri": "http://example.org/ontology/SC/TubeBendingCapability"
+    },
+    {
+      "label": "Tubing",
+      "iri": "http://example.org/ontology/SC/TubingCapability"
+    },
+    {
+      "label": "Pipe Bending",
+      "iri": "http://example.org/ontology/SC/BendingCapability"
+    },
+    {
+      "label": "Sheet Bending",
+      "iri": "http://example.org/ontology/SC/BendingCapability"
+    },
+    {
+      "label": "Bending",
+      "iri": "http://example.org/ontology/SC/BendingCapability"
+    },
+    {
+      "label": "Custom Tubing",
+      "iri": "http://example.org/ontology/SC/CustomTubingCapability"
+    },
+    {
+      "label": "Bulge Forming",
+      "iri": "http://example.org/ontology/SC/BulgeFormingCapability"
+    },
+    {
+      "label": "Tube Drawing",
+      "iri": "http://example.org/ontology/SC/TubeDrawingCapability"
+    },
+    {
+      "label": "Punching",
+      "iri": "http://example.org/ontology/SC/PunchingCapability"
+    }
+  ]
+}

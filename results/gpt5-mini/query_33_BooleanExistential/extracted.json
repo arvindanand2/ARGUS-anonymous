@@ -1,0 +1,63 @@
+{
+  "clauses": [
+    {
+      "type": "spo",
+      "subject_hint": "manufacturers",
+      "connective": "AND",
+      "filter": {
+        "op": "near",
+        "value": "contains Pipe",
+        "unit": "",
+        "min": null,
+        "max": null
+      },
+      "relation_hint": "company name term",
+      "object_hint": "Pipe"
+    },
+    {
+      "type": "spo",
+      "subject_hint": "manufacturers",
+      "connective": "AND",
+      "relation_hint": "has primary NAICS"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "ASME",
+      "iri": "http://example.org/ontology/SC/ASME"
+    },
+    {
+      "label": "NADCAP",
+      "iri": "http://example.org/ontology/SC/NADCAP"
+    },
+    {
+      "label": "AWS Welder",
+      "iri": "http://example.org/ontology/SC/AWSWelder"
+    },
+    {
+      "label": "Pipe Bending",
+      "iri": "http://example.org/ontology/SC/BendingCapability"
+    },
+    {
+      "label": "Quality",
+      "iri": "http://example.org/ontology/SC/QualityCertificate"
+    },
+    {
+      "label": "ISO Quality",
+      "iri": "http://example.org/ontology/SC/ISOQualityCertificate"
+    },
+    {
+      "label": "Professional",
+      "iri": "http://example.org/ontology/SC/Professional"
+    },
+    {
+      "label": "NIST",
+      "iri": "http://example.org/ontology/SC/nist"
+    },
+    {
+      "label": "ISO 9001",
+      "iri": "http://example.org/ontology/SC/ISO9001"
+    }
+  ]
+}

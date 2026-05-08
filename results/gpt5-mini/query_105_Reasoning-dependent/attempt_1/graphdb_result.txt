@@ -1,0 +1,20 @@
+manufacturer	manufacturerLabel
+http://example.org/ontology/SC/c-axis_dhs-company-inst	C-Axis
+http://example.org/ontology/SC/emachineshop_mskg-company-inst	emachineshop
+http://example.org/ontology/SC/kastalon_mskg-company-inst	Kastalon
+http://example.org/ontology/SC/masterlinedesign_dhs-company-inst	masterline design & manufacturing
+http://example.org/ontology/SC/maxpaxllc_mskg-company-inst	MaxPax, LLC
+http://example.org/ontology/SC/raymor_mskg-company-inst	Raymor Industries Inc.
+http://example.org/ontology/SC/secdesign_dhs-company-inst	SEC Design Technologies, Inc.
+http://example.org/ontology/SC/unitedmsg_mskg-company-inst	United Metal Solutions Group
+http://example.org/ontology/SC/woodenmallet_dhs-company-inst	Wooden Mallet
+http://example.org/ontology/SC/bmc_az-company-inst	Bespoke Manufacturing Company (BMC)
+http://example.org/ontology/SC/rubies_az-company-inst	Rubies II LLC
+http://example.org/ontology/SC/mechnano_az-company-inst	Mechnano
+http://example.org/ontology/SC/trimaco_d&b-company-inst	Trimaco
+http://example.org/ontology/SC/ink-spot_d&b-company-inst	The Ink Spot Graphics Co.
+http://example.org/ontology/SC/microndental_d&b-company-inst	Micron Dental
+http://example.org/ontology/SC/ohmmu_d&b-company-inst	Ohmmu Energy
+http://example.org/ontology/SC/epicsigns_d&b-company-inst	Epic Signs
+http://example.org/ontology/SC/fikesbraceandlimb_d&b-company-inst	Fikes Brace & Limb
+Total rows output: 18

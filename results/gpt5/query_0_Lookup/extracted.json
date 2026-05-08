@@ -1,0 +1,60 @@
+{
+  "clauses": [
+    {
+      "object_hint": "Steel",
+      "connective": "AND",
+      "type": "spo",
+      "subject_hint": "companies",
+      "relation_hint": "company name term"
+    },
+    {
+      "connective": "AND",
+      "type": "spo",
+      "subject_hint": "companies",
+      "relation_hint": "has number of employees"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "Steel",
+      "iri": "http://example.org/ontology/SC/SteelProcessingCapability"
+    },
+    {
+      "label": "Cast Steel",
+      "iri": "http://example.org/ontology/SC/CastSteelProcessingCapability"
+    },
+    {
+      "label": "Alloy Steel",
+      "iri": "http://example.org/ontology/SC/AlloySteelProcessingCapability"
+    },
+    {
+      "label": "Blue Temp Steel",
+      "iri": "http://example.org/ontology/SC/BlueTempSteelProcessingCapability"
+    },
+    {
+      "label": "Stainless Steel",
+      "iri": "http://example.org/ontology/SC/StainlessSteelProcessingCapability"
+    },
+    {
+      "label": "Cold Rolled Steel",
+      "iri": "http://example.org/ontology/SC/ColdRolledSteelProcessingCapability"
+    },
+    {
+      "label": "Low Alloy Steel Lead",
+      "iri": "http://example.org/ontology/SC/LowAlloySteelLeadProcessingCapability"
+    },
+    {
+      "label": "Super Alloy",
+      "iri": "http://example.org/ontology/SC/SuperAlloyProcessingCapability"
+    },
+    {
+      "label": "AWS Welder",
+      "iri": "http://example.org/ontology/SC/AWSWelder"
+    },
+    {
+      "label": "Sheet Metal Processing",
+      "iri": "http://example.org/ontology/SC/SheetMetalProcessingProcessingCapability"
+    }
+  ]
+}

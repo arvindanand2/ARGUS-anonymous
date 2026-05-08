@@ -1,0 +1,58 @@
+{
+  "clauses": [
+    {
+      "connective": "AND",
+      "type": "spo",
+      "enum_values": [
+        "Forging",
+        "Rolling",
+        "Extrusion"
+      ],
+      "subject_hint": "manufacturers",
+      "relation_hint": "has process capability"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "Metal Forming",
+      "iri": "http://example.org/ontology/SC/PowderMetalFormingCapability"
+    },
+    {
+      "label": "Forming",
+      "iri": "http://example.org/ontology/SC/FormingCapability"
+    },
+    {
+      "label": "Sheet Forming",
+      "iri": "http://example.org/ontology/SC/FormingCapability"
+    },
+    {
+      "label": "Flow Forming",
+      "iri": "http://example.org/ontology/SC/FormingCapability"
+    },
+    {
+      "label": "Forging",
+      "iri": "http://example.org/ontology/SC/ForgingCapability"
+    },
+    {
+      "label": "Roll Forging",
+      "iri": "http://example.org/ontology/SC/RollForgingCapability"
+    },
+    {
+      "label": "Superplastic Forming",
+      "iri": "http://example.org/ontology/SC/FormingCapability"
+    },
+    {
+      "label": "Ring Rolling",
+      "iri": "http://example.org/ontology/SC/RollingCapability"
+    },
+    {
+      "label": "Hot Forming",
+      "iri": "http://example.org/ontology/SC/FormingCapability"
+    },
+    {
+      "label": "Spin Forming",
+      "iri": "http://example.org/ontology/SC/FormingCapability"
+    }
+  ]
+}

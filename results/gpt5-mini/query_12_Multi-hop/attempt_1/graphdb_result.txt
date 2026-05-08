@@ -1,0 +1,170 @@
+product	productLabel	company	companyLabel
+http://example.org/ontology/SC/Molds-product	Molds	http://example.org/ontology/SC/acetooling_mskg-company-inst	A.C.E. Tooling, Inc.
+http://example.org/ontology/SC/Fixtures-product	Fixtures	http://example.org/ontology/SC/acetooling_mskg-company-inst	A.C.E. Tooling, Inc.
+http://example.org/ontology/SC/Gauges-product	Gauges	http://example.org/ontology/SC/acetooling_mskg-company-inst	A.C.E. Tooling, Inc.
+http://example.org/ontology/SC/TestSpecimens-product	Test Specimens	http://example.org/ontology/SC/acetooling_mskg-company-inst	A.C.E. Tooling, Inc.
+http://example.org/ontology/SC/StructuralFabrication-product	Structural Fabrication	http://example.org/ontology/SC/c-i-t_mskg-company-inst	Contract Industrial Tooling (CIT)
+http://example.org/ontology/SC/AerospaceAndDefenseContainers-product	Aerospace And Defense Containers	http://example.org/ontology/SC/c-i-t_mskg-company-inst	Contract Industrial Tooling (CIT)
+http://example.org/ontology/SC/CustomEnginecomponentContainers-product	Custom Enginecomponent Containers	http://example.org/ontology/SC/c-i-t_mskg-company-inst	Contract Industrial Tooling (CIT)
+http://example.org/ontology/SC/AluminumFabrication-product	Aluminum Fabrication	http://example.org/ontology/SC/c-i-t_mskg-company-inst	Contract Industrial Tooling (CIT)
+http://example.org/ontology/SC/MediumAndLargeWeldingProjects-product	Medium And Large Welding Projects	http://example.org/ontology/SC/c-i-t_mskg-company-inst	Contract Industrial Tooling (CIT)
+http://example.org/ontology/SC/ContainerRefurbishment-product	Container Refurbishment	http://example.org/ontology/SC/c-i-t_mskg-company-inst	Contract Industrial Tooling (CIT)
+http://example.org/ontology/SC/SteelShippingRacks-product	Steel Shipping Racks	http://example.org/ontology/SC/c-i-t_mskg-company-inst	Contract Industrial Tooling (CIT)
+http://example.org/ontology/SC/LiftGates-product	Lift Gates	http://example.org/ontology/SC/c-i-t_mskg-company-inst	Contract Industrial Tooling (CIT)
+http://example.org/ontology/SC/Cabs-product	Cabs	http://example.org/ontology/SC/c-i-t_mskg-company-inst	Contract Industrial Tooling (CIT)
+http://example.org/ontology/SC/ReturnableContainers-product	Returnable Containers	http://example.org/ontology/SC/c-i-t_mskg-company-inst	Contract Industrial Tooling (CIT)
+http://example.org/ontology/SC/WeldingEquipment-product	Welding Equipment	http://example.org/ontology/SC/caudells_dhs-company-inst	Caudell's Machine & Tooling, Inc.
+http://example.org/ontology/SC/Saws-product	Saws	http://example.org/ontology/SC/caudells_dhs-company-inst	Caudell's Machine & Tooling, Inc.
+http://example.org/ontology/SC/TurningEquipment-product	Turning Equipment	http://example.org/ontology/SC/caudells_dhs-company-inst	Caudell's Machine & Tooling, Inc.
+http://example.org/ontology/SC/QualityControlEquipment-product	Quality Control Equipment	http://example.org/ontology/SC/caudells_dhs-company-inst	Caudell's Machine & Tooling, Inc.
+http://example.org/ontology/SC/MiscellaneousEquipment-product	Miscellaneous Equipment	http://example.org/ontology/SC/caudells_dhs-company-inst	Caudell's Machine & Tooling, Inc.
+http://example.org/ontology/SC/HardnessTester-product	Hardness Tester	http://example.org/ontology/SC/caudells_dhs-company-inst	Caudell's Machine & Tooling, Inc.
+http://example.org/ontology/SC/MachiningEquipment-product	Machining Equipment	http://example.org/ontology/SC/caudells_dhs-company-inst	Caudell's Machine & Tooling, Inc.
+http://example.org/ontology/SC/OpticalComparator-product	Optical Comparator	http://example.org/ontology/SC/caudells_dhs-company-inst	Caudell's Machine & Tooling, Inc.
+http://example.org/ontology/SC/GrindingEquipment-product	Grinding Equipment	http://example.org/ontology/SC/caudells_dhs-company-inst	Caudell's Machine & Tooling, Inc.
+http://example.org/ontology/SC/FabricationEquipment-product	Fabrication Equipment	http://example.org/ontology/SC/caudells_dhs-company-inst	Caudell's Machine & Tooling, Inc.
+http://example.org/ontology/SC/CNCMachiningServices-product	CNC Machining Services	http://example.org/ontology/SC/caudells_dhs-company-inst	Caudell's Machine & Tooling, Inc.
+http://example.org/ontology/SC/ManualMachiningServices-product	Manual Machining Services	http://example.org/ontology/SC/caudells_dhs-company-inst	Caudell's Machine & Tooling, Inc.
+http://example.org/ontology/SC/MillingEquipment-product	Milling Equipment	http://example.org/ontology/SC/caudells_dhs-company-inst	Caudell's Machine & Tooling, Inc.
+http://example.org/ontology/SC/GaugeEquipment-product	Gauge Equipment	http://example.org/ontology/SC/caudells_dhs-company-inst	Caudell's Machine & Tooling, Inc.
+http://example.org/ontology/SC/EdmEquipment-product	Edm Equipment	http://example.org/ontology/SC/caudells_dhs-company-inst	Caudell's Machine & Tooling, Inc.
+http://example.org/ontology/SC/SurfacePlates-product	Surface Plates	http://example.org/ontology/SC/caudells_dhs-company-inst	Caudell's Machine & Tooling, Inc.
+http://example.org/ontology/SC/CNCMachinedParts-product	CNC Machined Parts	http://example.org/ontology/SC/compactingtooling_mskg-company-inst	Compacting Tooling Inc
+http://example.org/ontology/SC/MachinedParts-product	Machined Parts	http://example.org/ontology/SC/compactingtooling_mskg-company-inst	Compacting Tooling Inc
+http://example.org/ontology/SC/InspectionEquipment-product	Inspection Equipment	http://example.org/ontology/SC/compactingtooling_mskg-company-inst	Compacting Tooling Inc
+http://example.org/ontology/SC/ElectricalDischargeMachiningEdmComponents-product	Electrical Discharge Machining Edm Components	http://example.org/ontology/SC/compactingtooling_mskg-company-inst	Compacting Tooling Inc
+http://example.org/ontology/SC/JigGrindingComponents-product	Jig Grinding Components	http://example.org/ontology/SC/compactingtooling_mskg-company-inst	Compacting Tooling Inc
+http://example.org/ontology/SC/OdidGroundComponents-product	Odid Ground Components	http://example.org/ontology/SC/compactingtooling_mskg-company-inst	Compacting Tooling Inc
+http://example.org/ontology/SC/SurfaceGroundComponents-product	Surface Ground Components	http://example.org/ontology/SC/compactingtooling_mskg-company-inst	Compacting Tooling Inc
+http://example.org/ontology/SC/PneumaticChucks-product	Pneumatic Chucks	http://example.org/ontology/SC/compactingtooling_mskg-company-inst	Compacting Tooling Inc
+http://example.org/ontology/SC/IndustrialParts-product	Industrial Parts	http://example.org/ontology/SC/creativeblowmold_mskg-company-inst	Creative Blow Mold Tooling
+http://example.org/ontology/SC/Containers-product	Containers	http://example.org/ontology/SC/creativeblowmold_mskg-company-inst	Creative Blow Mold Tooling
+http://example.org/ontology/SC/MedicalProducts-product	Medical Products	http://example.org/ontology/SC/creativeblowmold_mskg-company-inst	Creative Blow Mold Tooling
+http://example.org/ontology/SC/PlasticBottleBlowMolds-product	Plastic Bottle Blow Molds	http://example.org/ontology/SC/creativeblowmold_mskg-company-inst	Creative Blow Mold Tooling
+http://example.org/ontology/SC/HealthcareProducts-product	Healthcare Products	http://example.org/ontology/SC/creativeblowmold_mskg-company-inst	Creative Blow Mold Tooling
+http://example.org/ontology/SC/PersonalHygieneProducts-product	Personal Hygiene Products	http://example.org/ontology/SC/creativeblowmold_mskg-company-inst	Creative Blow Mold Tooling
+http://example.org/ontology/SC/HouseholdCleaningProducts-product	Household Cleaning Products	http://example.org/ontology/SC/creativeblowmold_mskg-company-inst	Creative Blow Mold Tooling
+http://example.org/ontology/SC/FoodAndBeveragesContainers-product	Food And Beverages Containers	http://example.org/ontology/SC/creativeblowmold_mskg-company-inst	Creative Blow Mold Tooling
+http://example.org/ontology/SC/IndustrialChemicalsContainers-product	Industrial Chemicals Containers	http://example.org/ontology/SC/creativeblowmold_mskg-company-inst	Creative Blow Mold Tooling
+http://example.org/ontology/SC/AgriculturalChemicalsContainers-product	Agricultural Chemicals Containers	http://example.org/ontology/SC/creativeblowmold_mskg-company-inst	Creative Blow Mold Tooling
+http://example.org/ontology/SC/MotorOilContainers-product	Motor Oil Containers	http://example.org/ontology/SC/creativeblowmold_mskg-company-inst	Creative Blow Mold Tooling
+http://example.org/ontology/SC/ToyMolds-product	Toy Molds	http://example.org/ontology/SC/creativeblowmold_mskg-company-inst	Creative Blow Mold Tooling
+http://example.org/ontology/SC/Baskets-product	Baskets	http://example.org/ontology/SC/csrack_dhs-company-inst	Cornerstone Rack & Tooling LLC
+http://example.org/ontology/SC/ElectroplatingRacks-product	Electroplating Racks	http://example.org/ontology/SC/csrack_dhs-company-inst	Cornerstone Rack & Tooling LLC
+http://example.org/ontology/SC/PaintRacks-product	Paint Racks	http://example.org/ontology/SC/csrack_dhs-company-inst	Cornerstone Rack & Tooling LLC
+http://example.org/ontology/SC/ConveyorRacks-product	Conveyor Racks	http://example.org/ontology/SC/csrack_dhs-company-inst	Cornerstone Rack & Tooling LLC
+http://example.org/ontology/SC/StampingDies-product	Stamping Dies	http://example.org/ontology/SC/diversifiedtoolinggroup_mskg-company-inst	Diversified Tooling Group
+http://example.org/ontology/SC/Components-product	Components	http://example.org/ontology/SC/diversifiedtoolinggroup_mskg-company-inst	Diversified Tooling Group
+http://example.org/ontology/SC/Assemblies-product	Assemblies	http://example.org/ontology/SC/diversifiedtoolinggroup_mskg-company-inst	Diversified Tooling Group
+http://example.org/ontology/SC/Fabrications-product	Fabrications	http://example.org/ontology/SC/diversifiedtoolinggroup_mskg-company-inst	Diversified Tooling Group
+http://example.org/ontology/SC/StampedParts-product	Stamped Parts	http://example.org/ontology/SC/diversifiedtoolinggroup_mskg-company-inst	Diversified Tooling Group
+http://example.org/ontology/SC/SheetMetalParts-product	Sheet Metal Parts	http://example.org/ontology/SC/diversifiedtoolinggroup_mskg-company-inst	Diversified Tooling Group
+http://example.org/ontology/SC/ToolAndDie-product	Tool And Die	http://example.org/ontology/SC/diversifiedtoolinggroup_mskg-company-inst	Diversified Tooling Group
+http://example.org/ontology/SC/Patterns-product	Patterns	http://example.org/ontology/SC/diversifiedtoolinggroup_mskg-company-inst	Diversified Tooling Group
+http://example.org/ontology/SC/HotStampingParts-product	Hot Stamping Parts	http://example.org/ontology/SC/diversifiedtoolinggroup_mskg-company-inst	Diversified Tooling Group
+http://example.org/ontology/SC/StampingDies-product	Stamping Dies	http://example.org/ontology/SC/novatecmachining_mskg-company-inst	Novatec Machining & Tooling Inc.
+http://example.org/ontology/SC/AutomotiveParts-product	Automotive Parts	http://example.org/ontology/SC/novatecmachining_mskg-company-inst	Novatec Machining & Tooling Inc.
+http://example.org/ontology/SC/Prototypes-product	Prototypes	http://example.org/ontology/SC/novatecmachining_mskg-company-inst	Novatec Machining & Tooling Inc.
+http://example.org/ontology/SC/PrecisionMachinedComponents-product	Precision Machined Components	http://example.org/ontology/SC/novatecmachining_mskg-company-inst	Novatec Machining & Tooling Inc.
+http://example.org/ontology/SC/InjectionMolds-product	Injection Molds	http://example.org/ontology/SC/novatecmachining_mskg-company-inst	Novatec Machining & Tooling Inc.
+http://example.org/ontology/SC/AerospaceComponents-product	Aerospace Components	http://example.org/ontology/SC/novatecmachining_mskg-company-inst	Novatec Machining & Tooling Inc.
+http://example.org/ontology/SC/AluminumParts-product	Aluminum Parts	http://example.org/ontology/SC/novatecmachining_mskg-company-inst	Novatec Machining & Tooling Inc.
+http://example.org/ontology/SC/SteelFabrications-product	Steel Fabrications	http://example.org/ontology/SC/novatecmachining_mskg-company-inst	Novatec Machining & Tooling Inc.
+http://example.org/ontology/SC/CustomParts-product	Custom Parts	http://example.org/ontology/SC/novatecmachining_mskg-company-inst	Novatec Machining & Tooling Inc.
+http://example.org/ontology/SC/Jigs-product	Jigs	http://example.org/ontology/SC/novatecmachining_mskg-company-inst	Novatec Machining & Tooling Inc.
+http://example.org/ontology/SC/DieSets-product	Die Sets	http://example.org/ontology/SC/novatecmachining_mskg-company-inst	Novatec Machining & Tooling Inc.
+http://example.org/ontology/SC/NuclearComponents-product	Nuclear Components	http://example.org/ontology/SC/novatecmachining_mskg-company-inst	Novatec Machining & Tooling Inc.
+http://example.org/ontology/SC/ComplexMachinery-product	Complex Machinery	http://example.org/ontology/SC/novatecmachining_mskg-company-inst	Novatec Machining & Tooling Inc.
+http://example.org/ontology/SC/TestMachinesEquipment-product	Test Machines  Equipment	http://example.org/ontology/SC/novatecmachining_mskg-company-inst	Novatec Machining & Tooling Inc.
+http://example.org/ontology/SC/MassAssemblyParts-product	Mass Assembly Parts	http://example.org/ontology/SC/novatecmachining_mskg-company-inst	Novatec Machining & Tooling Inc.
+http://example.org/ontology/SC/FixturesComponents-product	Fixtures  Components	http://example.org/ontology/SC/novatecmachining_mskg-company-inst	Novatec Machining & Tooling Inc.
+http://example.org/ontology/SC/ThermalPowerComponents-product	Thermal Power Components	http://example.org/ontology/SC/novatecmachining_mskg-company-inst	Novatec Machining & Tooling Inc.
+http://example.org/ontology/SC/OilComponents-product	Oil Components	http://example.org/ontology/SC/novatecmachining_mskg-company-inst	Novatec Machining & Tooling Inc.
+http://example.org/ontology/SC/MachinedSteelPlates-product	Machined Steel Plates	http://example.org/ontology/SC/novatecmachining_mskg-company-inst	Novatec Machining & Tooling Inc.
+http://example.org/ontology/SC/ComponentsForToolDie-product	Components For Tool  Die	http://example.org/ontology/SC/novatecmachining_mskg-company-inst	Novatec Machining & Tooling Inc.
+http://example.org/ontology/SC/Dies-product	Dies	http://example.org/ontology/SC/pemtool_mskg-company-inst	P.E.M. Tooling, Inc.
+http://example.org/ontology/SC/Tools-product	Tools	http://example.org/ontology/SC/pemtool_mskg-company-inst	P.E.M. Tooling, Inc.
+http://example.org/ontology/SC/InjectionMolds-product	Injection Molds	http://example.org/ontology/SC/pemtool_mskg-company-inst	P.E.M. Tooling, Inc.
+http://example.org/ontology/SC/Fixtures-product	Fixtures	http://example.org/ontology/SC/pemtool_mskg-company-inst	P.E.M. Tooling, Inc.
+http://example.org/ontology/SC/ComplexPrecisionParts-product	Complex Precision Parts	http://example.org/ontology/SC/pemtool_mskg-company-inst	P.E.M. Tooling, Inc.
+http://example.org/ontology/SC/PrecisionProducts-product	Precision Products	http://example.org/ontology/SC/pemtool_mskg-company-inst	P.E.M. Tooling, Inc.
+http://example.org/ontology/SC/EdmComponents-product	Edm Components	http://example.org/ontology/SC/pemtool_mskg-company-inst	P.E.M. Tooling, Inc.
+http://example.org/ontology/SC/CNCComponents-product	CNC Components	http://example.org/ontology/SC/pemtool_mskg-company-inst	P.E.M. Tooling, Inc.
+http://example.org/ontology/SC/ManufacturedAssemblies-product	Manufactured Assemblies	http://example.org/ontology/SC/pemtool_mskg-company-inst	P.E.M. Tooling, Inc.
+http://example.org/ontology/SC/CNCMachinedParts-product	CNC Machined Parts	http://example.org/ontology/SC/plastechtooling_mskg-company-inst	Plas-Tech Tooling
+http://example.org/ontology/SC/Prototypes-product	Prototypes	http://example.org/ontology/SC/plastechtooling_mskg-company-inst	Plas-Tech Tooling
+http://example.org/ontology/SC/KittedProducts-product	Kitted Products	http://example.org/ontology/SC/plastechtooling_mskg-company-inst	Plas-Tech Tooling
+http://example.org/ontology/SC/Fasteners-product	Fasteners	http://example.org/ontology/SC/plastechtooling_mskg-company-inst	Plas-Tech Tooling
+http://example.org/ontology/SC/AssemblyComponents-product	Assembly Components	http://example.org/ontology/SC/plastechtooling_mskg-company-inst	Plas-Tech Tooling
+http://example.org/ontology/SC/LaserEngravedParts-product	Laser Engraved Parts	http://example.org/ontology/SC/plastechtooling_mskg-company-inst	Plas-Tech Tooling
+http://example.org/ontology/SC/WeldedParts-product	Welded Parts	http://example.org/ontology/SC/plastechtooling_mskg-company-inst	Plas-Tech Tooling
+http://example.org/ontology/SC/HeatTreatedParts-product	Heat Treated Parts	http://example.org/ontology/SC/plastechtooling_mskg-company-inst	Plas-Tech Tooling
+http://example.org/ontology/SC/CoatedParts-product	Coated Parts	http://example.org/ontology/SC/plastechtooling_mskg-company-inst	Plas-Tech Tooling
+http://example.org/ontology/SC/PlasticInjectionMoldingParts-product	Plastic Injection Molding Parts	http://example.org/ontology/SC/plastechtooling_mskg-company-inst	Plas-Tech Tooling
+http://example.org/ontology/SC/CorrosionResistantMaterials-product	Corrosion Resistant Materials	http://example.org/ontology/SC/plastechtooling_mskg-company-inst	Plas-Tech Tooling
+http://example.org/ontology/SC/Weldments-product	Weldments	http://example.org/ontology/SC/precisetooling_mskg-company-inst	Precise Tooling Solutions, Inc.
+http://example.org/ontology/SC/DieSets-product	Die Sets	http://example.org/ontology/SC/precisetooling_mskg-company-inst	Precise Tooling Solutions, Inc.
+http://example.org/ontology/SC/LiftTables-product	Lift Tables	http://example.org/ontology/SC/precisetooling_mskg-company-inst	Precise Tooling Solutions, Inc.
+http://example.org/ontology/SC/OpticalLightingTools-product	Optical Lighting Tools	http://example.org/ontology/SC/precisetooling_mskg-company-inst	Precise Tooling Solutions, Inc.
+http://example.org/ontology/SC/ThermosetMolds-product	Thermoset Molds	http://example.org/ontology/SC/precisetooling_mskg-company-inst	Precise Tooling Solutions, Inc.
+http://example.org/ontology/SC/CNCMachiningProjects-product	CNC Machining Projects	http://example.org/ontology/SC/precisetooling_mskg-company-inst	Precise Tooling Solutions, Inc.
+http://example.org/ontology/SC/AdjustableheightWorkstations-product	Adjustableheight Workstations	http://example.org/ontology/SC/precisetooling_mskg-company-inst	Precise Tooling Solutions, Inc.
+http://example.org/ontology/SC/MoldForBiodegradableSpoons-product	Mold For Biodegradable Spoons	http://example.org/ontology/SC/precisetooling_mskg-company-inst	Precise Tooling Solutions, Inc.
+http://example.org/ontology/SC/SlideInjectionParts-product	Slide Injection Parts	http://example.org/ontology/SC/precisetooling_mskg-company-inst	Precise Tooling Solutions, Inc.
+http://example.org/ontology/SC/MoldForChildSafetySeat-product	Mold For Child Safety Seat	http://example.org/ontology/SC/precisetooling_mskg-company-inst	Precise Tooling Solutions, Inc.
+http://example.org/ontology/SC/AutomotiveHeadlightMold-product	Automotive Headlight Mold	http://example.org/ontology/SC/precisetooling_mskg-company-inst	Precise Tooling Solutions, Inc.
+http://example.org/ontology/SC/ReflectorLens-product	Reflector Lens	http://example.org/ontology/SC/precisetooling_mskg-company-inst	Precise Tooling Solutions, Inc.
+http://example.org/ontology/SC/LawnMowerWheel-product	Lawn Mower Wheel	http://example.org/ontology/SC/precisetooling_mskg-company-inst	Precise Tooling Solutions, Inc.
+http://example.org/ontology/SC/AutomotiveAirFiltrationPart-product	Automotive Air Filtration Part	http://example.org/ontology/SC/precisetooling_mskg-company-inst	Precise Tooling Solutions, Inc.
+http://example.org/ontology/SC/FloralVase-product	Floral Vase	http://example.org/ontology/SC/precisetooling_mskg-company-inst	Precise Tooling Solutions, Inc.
+http://example.org/ontology/SC/RadiatorFanShroud-product	Radiator Fan Shroud	http://example.org/ontology/SC/precisetooling_mskg-company-inst	Precise Tooling Solutions, Inc.
+http://example.org/ontology/SC/LedLightPipe-product	Led Light Pipe	http://example.org/ontology/SC/precisetooling_mskg-company-inst	Precise Tooling Solutions, Inc.
+http://example.org/ontology/SC/ErgonomicTables-product	Ergonomic Tables	http://example.org/ontology/SC/precisetooling_mskg-company-inst	Precise Tooling Solutions, Inc.
+http://example.org/ontology/SC/SpecialtyProjects-product	Specialty Projects	http://example.org/ontology/SC/precisetooling_mskg-company-inst	Precise Tooling Solutions, Inc.
+http://example.org/ontology/SC/MachineGear-product	Machine Gear	http://example.org/ontology/SC/precisetooling_mskg-company-inst	Precise Tooling Solutions, Inc.
+http://example.org/ontology/SC/VbandClamps-product	Vband Clamps	http://example.org/ontology/SC/precisetooling_mskg-company-inst	Precise Tooling Solutions, Inc.
+http://example.org/ontology/SC/EjectorPlate-product	Ejector Plate	http://example.org/ontology/SC/precisetooling_mskg-company-inst	Precise Tooling Solutions, Inc.
+http://example.org/ontology/SC/ToolDesign-product	Tool Design	http://example.org/ontology/SC/premiertools_dhs-company-inst	Premier Tooling & Manufacturing, LLC
+http://example.org/ontology/SC/StampingPresses-product	Stamping Presses	http://example.org/ontology/SC/premiertools_dhs-company-inst	Premier Tooling & Manufacturing, LLC
+http://example.org/ontology/SC/CustomProduction-product	Custom Production	http://example.org/ontology/SC/premiertools_dhs-company-inst	Premier Tooling & Manufacturing, LLC
+http://example.org/ontology/SC/DieBuild-product	Die Build	http://example.org/ontology/SC/premiertools_dhs-company-inst	Premier Tooling & Manufacturing, LLC
+http://example.org/ontology/SC/DieCastToolBuild-product	Die Cast Tool Build	http://example.org/ontology/SC/premiertools_dhs-company-inst	Premier Tooling & Manufacturing, LLC
+http://example.org/ontology/SC/PlasticMoldBuild-product	Plastic Mold Build	http://example.org/ontology/SC/premiertools_dhs-company-inst	Premier Tooling & Manufacturing, LLC
+http://example.org/ontology/SC/HydraulicPress-product	Hydraulic Press	http://example.org/ontology/SC/bartinotooling_az-company-inst	Bartino Tooling & Machine, LLC
+http://example.org/ontology/SC/SurfaceGrinder-product	Surface Grinder	http://example.org/ontology/SC/bartinotooling_az-company-inst	Bartino Tooling & Machine, LLC
+http://example.org/ontology/SC/DustCollectors-product	Dust Collectors	http://example.org/ontology/SC/bartinotooling_az-company-inst	Bartino Tooling & Machine, LLC
+http://example.org/ontology/SC/TurningCenter-product	Turning Center	http://example.org/ontology/SC/bartinotooling_az-company-inst	Bartino Tooling & Machine, LLC
+http://example.org/ontology/SC/OpticalComparator-product	Optical Comparator	http://example.org/ontology/SC/bartinotooling_az-company-inst	Bartino Tooling & Machine, LLC
+http://example.org/ontology/SC/GageBlocks-product	Gage Blocks	http://example.org/ontology/SC/bartinotooling_az-company-inst	Bartino Tooling & Machine, LLC
+http://example.org/ontology/SC/GagePins-product	Gage Pins	http://example.org/ontology/SC/bartinotooling_az-company-inst	Bartino Tooling & Machine, LLC
+http://example.org/ontology/SC/BeltSander-product	Belt Sander	http://example.org/ontology/SC/bartinotooling_az-company-inst	Bartino Tooling & Machine, LLC
+http://example.org/ontology/SC/CNCMill-product	CNC Mill	http://example.org/ontology/SC/bartinotooling_az-company-inst	Bartino Tooling & Machine, LLC
+http://example.org/ontology/SC/SurfacePlate-product	Surface Plate	http://example.org/ontology/SC/bartinotooling_az-company-inst	Bartino Tooling & Machine, LLC
+http://example.org/ontology/SC/CADCAMSoftware-product	CAD CAM Software	http://example.org/ontology/SC/bartinotooling_az-company-inst	Bartino Tooling & Machine, LLC
+http://example.org/ontology/SC/CNCBandsaw-product	CNC Bandsaw	http://example.org/ontology/SC/bartinotooling_az-company-inst	Bartino Tooling & Machine, LLC
+http://example.org/ontology/SC/ManualMill-product	Manual Mill	http://example.org/ontology/SC/bartinotooling_az-company-inst	Bartino Tooling & Machine, LLC
+http://example.org/ontology/SC/ManualLathe-product	Manual Lathe	http://example.org/ontology/SC/bartinotooling_az-company-inst	Bartino Tooling & Machine, LLC
+http://example.org/ontology/SC/ForkLift-product	Fork Lift	http://example.org/ontology/SC/bartinotooling_az-company-inst	Bartino Tooling & Machine, LLC
+http://example.org/ontology/SC/OverheadElectricCrane-product	Overhead Electric Crane	http://example.org/ontology/SC/bartinotooling_az-company-inst	Bartino Tooling & Machine, LLC
+http://example.org/ontology/SC/HighSpeedMachiningCenter-product	High Speed Machining Center	http://example.org/ontology/SC/bartinotooling_az-company-inst	Bartino Tooling & Machine, LLC
+http://example.org/ontology/SC/CoordinateMeasuringMachineCMM-product	Coordinate Measuring Machine CMM	http://example.org/ontology/SC/bartinotooling_az-company-inst	Bartino Tooling & Machine, LLC
+http://example.org/ontology/SC/PrototypeComponents-product	Prototype Components	http://example.org/ontology/SC/pgage_d&b-company-inst	Precision Gage Tooling LLC
+http://example.org/ontology/SC/CNCLathes-product	CNC Lathes	http://example.org/ontology/SC/pgage_d&b-company-inst	Precision Gage Tooling LLC
+http://example.org/ontology/SC/SurfaceGrinders-product	Surface Grinders	http://example.org/ontology/SC/pgage_d&b-company-inst	Precision Gage Tooling LLC
+http://example.org/ontology/SC/CNCMachiningCenters-product	CNC Machining Centers	http://example.org/ontology/SC/pgage_d&b-company-inst	Precision Gage Tooling LLC
+http://example.org/ontology/SC/VerticalMills-product	Vertical Mills	http://example.org/ontology/SC/pgage_d&b-company-inst	Precision Gage Tooling LLC
+http://example.org/ontology/SC/EngineeringComponents-product	Engineering Components	http://example.org/ontology/SC/pgage_d&b-company-inst	Precision Gage Tooling LLC
+http://example.org/ontology/SC/Gages-product	Gages	http://example.org/ontology/SC/pgage_d&b-company-inst	Precision Gage Tooling LLC
+http://example.org/ontology/SC/WireEDM-product	Wire EDM	http://example.org/ontology/SC/pgage_d&b-company-inst	Precision Gage Tooling LLC
+http://example.org/ontology/SC/PrecisionMachining-product	Precision Machining	http://example.org/ontology/SC/pgage_d&b-company-inst	Precision Gage Tooling LLC
+http://example.org/ontology/SC/SinkerEDM-product	Sinker EDM	http://example.org/ontology/SC/pgage_d&b-company-inst	Precision Gage Tooling LLC
+http://example.org/ontology/SC/ProductionManufacturing-product	Production Manufacturing	http://example.org/ontology/SC/pgage_d&b-company-inst	Precision Gage Tooling LLC
+http://example.org/ontology/SC/QuickTurnComponents-product	Quick Turn Components	http://example.org/ontology/SC/pgage_d&b-company-inst	Precision Gage Tooling LLC
+http://example.org/ontology/SC/OpticalMeasuringEquipment-product	Optical Measuring Equipment	http://example.org/ontology/SC/pgage_d&b-company-inst	Precision Gage Tooling LLC
+http://example.org/ontology/SC/Dies-product	Dies	http://example.org/ontology/SC/tmwinc_d&b-company-inst	Tooling Molds West, Inc.
+http://example.org/ontology/SC/Fixtures-product	Fixtures	http://example.org/ontology/SC/tmwinc_d&b-company-inst	Tooling Molds West, Inc.
+http://example.org/ontology/SC/PrototypeParts-product	Prototype Parts	http://example.org/ontology/SC/tmwinc_d&b-company-inst	Tooling Molds West, Inc.
+http://example.org/ontology/SC/PlasticInjectionMolds-product	Plastic Injection Molds	http://example.org/ontology/SC/tmwinc_d&b-company-inst	Tooling Molds West, Inc.
+http://example.org/ontology/SC/Gages-product	Gages	http://example.org/ontology/SC/tmwinc_d&b-company-inst	Tooling Molds West, Inc.
+http://example.org/ontology/SC/PlasticInjectionParts-product	Plastic Injection Parts	http://example.org/ontology/SC/tmwinc_d&b-company-inst	Tooling Molds West, Inc.
+Total rows output: 168

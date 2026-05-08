@@ -1,0 +1,53 @@
+{
+  "clauses": [
+    {
+      "object_hint": "Suite",
+      "connective": "AND",
+      "type": "spo",
+      "subject_hint": "sites",
+      "relation_hint": "has postal address"
+    }
+  ],
+  "mapping": [
+    "Used equality filter placeholder for a substring intent ('contains Suite'); adjust to a text-contains operator in downstream mapping.",
+    "Projection for ZIP/Postal Code is implied by the question and not encoded as a clause."
+  ],
+  "relevant_iris": [
+    {
+      "label": "Square Tubing",
+      "iri": "http://example.org/ontology/SC/SquareTubingCapability"
+    },
+    {
+      "label": "NIST 800171",
+      "iri": "http://example.org/ontology/SC/NIST800171"
+    },
+    {
+      "label": "foodservice",
+      "iri": "http://example.org/ontology/SC/FoodIndustry"
+    },
+    {
+      "label": "Zelux",
+      "iri": "http://example.org/ontology/SC/ZeluxProcessingCapability"
+    },
+    {
+      "label": "Zinc Alloy",
+      "iri": "http://example.org/ontology/SC/ZincAlloyProcessingCapability"
+    },
+    {
+      "label": "LEED",
+      "iri": "http://example.org/ontology/SC/LEED"
+    },
+    {
+      "label": "AS 9003",
+      "iri": "http://example.org/ontology/SC/AS9003"
+    },
+    {
+      "label": "AS 9120",
+      "iri": "http://example.org/ontology/SC/AS9120"
+    },
+    {
+      "label": "PPS",
+      "iri": "http://example.org/ontology/SC/PPSProcessingCapability"
+    }
+  ]
+}

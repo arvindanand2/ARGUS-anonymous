@@ -1,0 +1,59 @@
+{
+  "clauses": [
+    {
+      "connective": "AND",
+      "type": "spo",
+      "filter": {
+        "op": "eq",
+        "value": "Ceramics",
+        "unit": "",
+        "min": null,
+        "max": null
+      },
+      "enum_values": [
+        "Ceramics"
+      ],
+      "subject_hint": "companies",
+      "relation_hint": "has material capability"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "Ceramic",
+      "iri": "http://example.org/ontology/SC/CeramicProcessingCapability"
+    },
+    {
+      "label": "Ceramic Mold Casting",
+      "iri": "http://example.org/ontology/SC/CeramicMoldCastingCapability"
+    },
+    {
+      "label": "NADCAP",
+      "iri": "http://example.org/ontology/SC/NADCAP"
+    },
+    {
+      "label": "LEED",
+      "iri": "http://example.org/ontology/SC/LEED"
+    },
+    {
+      "label": "ASME",
+      "iri": "http://example.org/ontology/SC/ASME"
+    },
+    {
+      "label": "AWS Welder",
+      "iri": "http://example.org/ontology/SC/AWSWelder"
+    },
+    {
+      "label": "Specialized Machining",
+      "iri": "http://example.org/ontology/SC/SpecializedMachiningCapability"
+    },
+    {
+      "label": "Investment Casting",
+      "iri": "http://example.org/ontology/SC/InvestmentCastingCapability"
+    },
+    {
+      "label": "Casting",
+      "iri": "http://example.org/ontology/SC/CastingCapability"
+    }
+  ]
+}

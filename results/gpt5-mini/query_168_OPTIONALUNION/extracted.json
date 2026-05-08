@@ -1,0 +1,62 @@
+{
+  "clauses": [
+    {
+      "type": "spo",
+      "subject_hint": "manufacturers",
+      "connective": "AND",
+      "relation_hint": "has process capability"
+    },
+    {
+      "type": "spo",
+      "subject_hint": "manufacturers",
+      "connective": "AND",
+      "relation_hint": "has material capability"
+    },
+    {
+      "modifier": {
+        "kind": "group",
+        "k": null,
+        "by": "group by manufacturer; aggregate capability names (process + material) into one column"
+      },
+      "type": "modifier",
+      "subject_hint": "manufacturers",
+      "connective": "IMPLIED",
+      "relation_hint": "has capability name"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "Quality",
+      "iri": "http://example.org/ontology/SC/QualityCertificate"
+    },
+    {
+      "label": "NADCAP",
+      "iri": "http://example.org/ontology/SC/NADCAP"
+    },
+    {
+      "label": "ISO 9001",
+      "iri": "http://example.org/ontology/SC/ISO9001"
+    },
+    {
+      "label": "AS 9102",
+      "iri": "http://example.org/ontology/SC/AS9102"
+    },
+    {
+      "label": "Machining",
+      "iri": "http://example.org/ontology/SC/MachiningCapability"
+    },
+    {
+      "label": "ISO Quality",
+      "iri": "http://example.org/ontology/SC/ISOQualityCertificate"
+    },
+    {
+      "label": "Professional",
+      "iri": "http://example.org/ontology/SC/Professional"
+    },
+    {
+      "label": "Textile Process",
+      "iri": "http://example.org/ontology/SC/TextileProcessCapability"
+    }
+  ]
+}

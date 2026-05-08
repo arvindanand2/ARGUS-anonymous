@@ -1,0 +1,57 @@
+{
+  "clauses": [
+    {
+      "connective": "AND",
+      "type": "spo",
+      "enum_values": [
+        "Machining",
+        "Coating"
+      ],
+      "subject_hint": "manufacturers",
+      "relation_hint": "has process capability"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "Machining",
+      "iri": "http://example.org/ontology/SC/MachiningCapability"
+    },
+    {
+      "label": "NADCAP",
+      "iri": "http://example.org/ontology/SC/NADCAP"
+    },
+    {
+      "label": "Specialized Machining",
+      "iri": "http://example.org/ontology/SC/SpecializedMachiningCapability"
+    },
+    {
+      "label": "Quality",
+      "iri": "http://example.org/ontology/SC/QualityCertificate"
+    },
+    {
+      "label": "Standard Machining",
+      "iri": "http://example.org/ontology/SC/MachiningCapability"
+    },
+    {
+      "label": "ISO 9001",
+      "iri": "http://example.org/ontology/SC/ISO9001"
+    },
+    {
+      "label": "Mechanical Coating",
+      "iri": "http://example.org/ontology/SC/MechanicalCoatingCapability"
+    },
+    {
+      "label": "Chemical Processing",
+      "iri": "http://example.org/ontology/SC/ChemicalProcessingCapability"
+    },
+    {
+      "label": "Milling",
+      "iri": "http://example.org/ontology/SC/MillingCapability"
+    },
+    {
+      "label": "Nonconventional Machining",
+      "iri": "http://example.org/ontology/SC/MachiningCapability"
+    }
+  ]
+}

@@ -1,0 +1,591 @@
+product	name
+http://example.org/ontology/SC/LinePipe-product	Line Pipe
+http://example.org/ontology/SC/StructuralGradeSteelPipe-product	Structural Grade Steel Pipe
+http://example.org/ontology/SC/CarbonSteelPipe-product	Carbon Steel Pipe
+http://example.org/ontology/SC/StainlessSteelPipe-product	Stainless Steel Pipe
+http://example.org/ontology/SC/EngineeredPipelines-product	Engineered Pipelines
+http://example.org/ontology/SC/PipeFabrication-product	Pipe Fabrication
+http://example.org/ontology/SC/ThinWallPipe-product	Thin Wall Pipe
+http://example.org/ontology/SC/HeavyWallPipe-product	Heavy Wall Pipe
+http://example.org/ontology/SC/MiteredPipe-product	Mitered Pipe
+http://example.org/ontology/SC/SteelForPipeRacks-product	Steel For Pipe Racks
+http://example.org/ontology/SC/StandardBoltPipeClamp-product	Standard  Bolt Pipe Clamp
+http://example.org/ontology/SC/HeavyBoltPipeClamp-product	Heavy  Bolt Pipe Clamp
+http://example.org/ontology/SC/StandardBoltAlloyPipeClamp-product	Standard  Bolt Alloy Pipe Clamp
+http://example.org/ontology/SC/HeavyAlloyYokePipeClamp-product	Heavy Alloy Yoke Pipe Clamp
+http://example.org/ontology/SC/ExtensionPipeOrRiserClamp-product	Extension Pipe Or Riser Clamp
+http://example.org/ontology/SC/PipeRollerChair-product	Pipe Roller Chair
+http://example.org/ontology/SC/PipeRollerAndStand-product	Pipe Roller And Stand
+http://example.org/ontology/SC/AdjustablePipeRollerAndStand-product	Adjustable Pipe Roller And Stand
+http://example.org/ontology/SC/PipeCoveringProtectionSaddle-product	Pipe Covering Protection Saddle
+http://example.org/ontology/SC/PipeSaddleUBolt-product	Pipe Saddle U Bolt
+http://example.org/ontology/SC/AdjustablePipeSaddleSupport-product	Adjustable Pipe Saddle Support
+http://example.org/ontology/SC/ThreadedStandPipe-product	Threaded Stand Pipe
+http://example.org/ontology/SC/PipeShoes-product	Pipe Shoes
+http://example.org/ontology/SC/AdjustablePipeStands-product	Adjustable Pipe Stands
+http://example.org/ontology/SC/PipeSupportHardware-product	Pipe Support Hardware
+http://example.org/ontology/SC/PipeClamps-product	Pipe Clamps
+http://example.org/ontology/SC/PipeRollers-product	Pipe Rollers
+http://example.org/ontology/SC/ColdShoePipeSupports-product	Cold Shoe Pipe Supports
+http://example.org/ontology/SC/DuraPipeEpoxy-product	Dura Pipe Epoxy
+http://example.org/ontology/SC/PipePlugs-product	Pipe Plugs
+http://example.org/ontology/SC/DownspoutPipesRound-product	Downspout Pipes Round
+http://example.org/ontology/SC/DownspoutPipesRectangular-product	Downspout Pipes Rectangular
+http://example.org/ontology/SC/DownspoutPipesCorrugated-product	Downspout Pipes Corrugated
+http://example.org/ontology/SC/PipeSupport-product	Pipe Support
+http://example.org/ontology/SC/SpiralPipe-product	Spiral Pipe
+http://example.org/ontology/SC/LongseamPipe-product	Longseam Pipe
+http://example.org/ontology/SC/CompositeDrillPipe-product	Composite Drill Pipe
+http://example.org/ontology/SC/HollowPipes-product	Hollow Pipes
+http://example.org/ontology/SC/Pipe-product	Pipe
+http://example.org/ontology/SC/HalfpipeJackets-product	Halfpipe Jackets
+http://example.org/ontology/SC/PipeHangers-product	Pipe Hangers
+http://example.org/ontology/SC/BurnerPipes-product	Burner Pipes
+http://example.org/ontology/SC/Pipes-product	Pipes
+http://example.org/ontology/SC/PipeCentralizers-product	Pipe Centralizers
+http://example.org/ontology/SC/PrefabricatedPipe-product	Prefabricated Pipe
+http://example.org/ontology/SC/CopperPipe-product	Copper Pipe
+http://example.org/ontology/SC/AluminumPipe-product	Aluminum Pipe
+http://example.org/ontology/SC/CoppernickelPipe-product	Coppernickel Pipe
+http://example.org/ontology/SC/StainlessSteelPipes-product	Stainless Steel Pipes
+http://example.org/ontology/SC/PipeProcessingEquipment-product	Pipe Processing Equipment
+http://example.org/ontology/SC/SchedulePipe-product	Schedule  Pipe
+http://example.org/ontology/SC/SchedulePipe-product	Schedule Pipe
+http://example.org/ontology/SC/PipeSupports-product	Pipe Supports
+http://example.org/ontology/SC/PipesAndStacks-product	Pipes And Stacks
+http://example.org/ontology/SC/FingerboardLatchPipe-product	Fingerboard Latch Pipe
+http://example.org/ontology/SC/JacketedPipe-product	Jacketed Pipe
+http://example.org/ontology/SC/SpecialtyPipeFabrications-product	Specialty Pipe Fabrications
+http://example.org/ontology/SC/ChromemolyPipe-product	Chromemoly Pipe
+http://example.org/ontology/SC/HighAlloyPipeSpools-product	High Alloy Pipe Spools
+http://example.org/ontology/SC/PipeHoleFormers-product	Pipe Hole Formers
+http://example.org/ontology/SC/PipeBrackets-product	Pipe Brackets
+http://example.org/ontology/SC/ExhaustPipeTips-product	Exhaust Pipe Tips
+http://example.org/ontology/SC/PipeCutter-product	Pipe Cutter
+http://example.org/ontology/SC/PipeBends-product	Pipe Bends
+http://example.org/ontology/SC/TrumpetMouthpipes-product	Trumpet Mouthpipes
+http://example.org/ontology/SC/CornetMouthpipes-product	Cornet Mouthpipes
+http://example.org/ontology/SC/BassoonMouthpipes-product	Bassoon Mouthpipes
+http://example.org/ontology/SC/PipeExtrusions-product	Pipe Extrusions
+http://example.org/ontology/SC/PipeShapes-product	Pipe Shapes
+http://example.org/ontology/SC/PipeReactors-product	Pipe Reactors
+http://example.org/ontology/SC/InsulatedPipeSleeves-product	Insulated Pipe Sleeves
+http://example.org/ontology/SC/MetallizedPolyesterPipeSleeve-product	Metallized Polyester Pipe Sleeve
+http://example.org/ontology/SC/OnshoreCompositePipe-product	Onshore Composite Pipe
+http://example.org/ontology/SC/FlexiblePipeSystems-product	Flexible Pipe Systems
+http://example.org/ontology/SC/VentPipes-product	Vent Pipes
+http://example.org/ontology/SC/PipeSmokers-product	Pipe Smokers
+http://example.org/ontology/SC/PipeImpactGuard-product	Pipe Impact Guard
+http://example.org/ontology/SC/PipeSupportSystems-product	Pipe Support Systems
+http://example.org/ontology/SC/Pipelines-product	Pipelines
+http://example.org/ontology/SC/SpecialCoatedPipeAndLanceTips-product	Special Coated Pipe And Lance Tips
+http://example.org/ontology/SC/PipeBridges-product	Pipe Bridges
+http://example.org/ontology/SC/SteelRoundPipeCaps-product	Steel Round Pipe Caps
+http://example.org/ontology/SC/SteelHexPipeCaps-product	Steel Hex Pipe Caps
+http://example.org/ontology/SC/AutomotiveAndTruckTailpipes-product	Automotive And Truck Tailpipes
+http://example.org/ontology/SC/PipeGuards-product	Pipe Guards
+http://example.org/ontology/SC/Pipettes-product	Pipettes
+http://example.org/ontology/SC/PlasticPipeStraps-product	Plastic Pipe Straps
+http://example.org/ontology/SC/CopperPipeStraps-product	Copper Pipe Straps
+http://example.org/ontology/SC/GalvanizedPipeHangers-product	Galvanized Pipe Hangers
+http://example.org/ontology/SC/GalvanizedPipeStraps-product	Galvanized Pipe Straps
+http://example.org/ontology/SC/PipeHooks-product	Pipe Hooks
+http://example.org/ontology/SC/PipeInsulators-product	Pipe Insulators
+http://example.org/ontology/SC/PipeSupportBrackets-product	Pipe Support Brackets
+http://example.org/ontology/SC/PipeInsulation-product	Pipe Insulation
+http://example.org/ontology/SC/PolyPipeInsulation-product	Poly Pipe Insulation
+http://example.org/ontology/SC/RubberPipeInsulation-product	Rubber Pipe Insulation
+http://example.org/ontology/SC/PipeRepairClamps-product	Pipe Repair Clamps
+http://example.org/ontology/SC/StampedMetalToProtectPipe-product	Stamped Metal To Protect Pipe
+http://example.org/ontology/SC/PipeSpools-product	Pipe Spools
+http://example.org/ontology/SC/PipeManifolds-product	Pipe Manifolds
+http://example.org/ontology/SC/InsulatedPipeSupportSystems-product	Insulated Pipe Support Systems
+http://example.org/ontology/SC/PipeInsulationProtectionShields-product	Pipe Insulation Protection Shields
+http://example.org/ontology/SC/CooldryInsulatedPipeSupports-product	Cooldry Insulated Pipe Supports
+http://example.org/ontology/SC/PipeAndTube-product	Pipe And Tube
+http://example.org/ontology/SC/WeldedSteelStandpipes-product	Welded Steel Standpipes
+http://example.org/ontology/SC/PipePile-product	Pipe Pile
+http://example.org/ontology/SC/SprinklerPipeAa-product	Sprinkler Pipe Aa
+http://example.org/ontology/SC/Reddipipe-product	Reddipipe
+http://example.org/ontology/SC/DuctileIronPipe-product	Ductile Iron Pipe
+http://example.org/ontology/SC/DiWallPenetrationPipe-product	Di Wall Penetration Pipe
+http://example.org/ontology/SC/GroovedFabricatedDiPipe-product	Grooved Fabricated Di Pipe
+http://example.org/ontology/SC/FlangedJointDuctileIronPipeSpools-product	Flanged Joint Ductile Iron Pipe Spools
+http://example.org/ontology/SC/PipeEnds-product	Pipe Ends
+http://example.org/ontology/SC/PvcPipe-product	Pvc Pipe
+http://example.org/ontology/SC/PipePullers-product	Pipe Pullers
+http://example.org/ontology/SC/PipeNipples-product	Pipe Nipples
+http://example.org/ontology/SC/PipeDrivers-product	Pipe Drivers
+http://example.org/ontology/SC/PipeFlashers-product	Pipe Flashers
+http://example.org/ontology/SC/PipeHangerClamps-product	Pipe Hanger Clamps
+http://example.org/ontology/SC/ServiceweightPipe-product	Serviceweight Pipe
+http://example.org/ontology/SC/ExtraHeavyPipe-product	Extra Heavy Pipe
+http://example.org/ontology/SC/FoamCorePipe-product	Foam Core Pipe
+http://example.org/ontology/SC/PressurePipe-product	Pressure Pipe
+http://example.org/ontology/SC/LightPipes-product	Light Pipes
+http://example.org/ontology/SC/StainlessPipe-product	Stainless Pipe
+http://example.org/ontology/SC/MatchedTaperForPipeThreads-product	Matched Taper For Pipe Threads
+http://example.org/ontology/SC/CorrugatedSteelPipe-product	Corrugated Steel Pipe
+http://example.org/ontology/SC/PolyethylenePipe-product	Polyethylene Pipe
+http://example.org/ontology/SC/SingleWallSpiralPipe-product	Single Wall Spiral Pipe
+http://example.org/ontology/SC/DoubleWallSpiralPipe-product	Double Wall Spiral Pipe
+http://example.org/ontology/SC/InternallyInsulatedSpiralPipe-product	Internally Insulated Spiral Pipe
+http://example.org/ontology/SC/FlatOvalPipe-product	Flat Oval Pipe
+http://example.org/ontology/SC/LowPressurePipe-product	Low Pressure Pipe
+http://example.org/ontology/SC/AdapterPipes-product	Adapter Pipes
+http://example.org/ontology/SC/PipeRacks-product	Pipe Racks
+http://example.org/ontology/SC/HorizontalDirectionalDrillPipe-product	Horizontal Directional Drill Pipe
+http://example.org/ontology/SC/PipeStands-product	Pipe Stands
+http://example.org/ontology/SC/SpiralPipeMachines-product	Spiral Pipe Machines
+http://example.org/ontology/SC/PipeRack-product	Pipe Rack
+http://example.org/ontology/SC/MedicalCoilPipes-product	Medical Coil Pipes
+http://example.org/ontology/SC/Washpipe-product	Washpipe
+http://example.org/ontology/SC/ConcretePipe-product	Concrete Pipe
+http://example.org/ontology/SC/CpvcPipe-product	Cpvc Pipe
+http://example.org/ontology/SC/FiberglassPipe-product	Fiberglass Pipe
+http://example.org/ontology/SC/PipetteTips-product	Pipette Tips
+http://example.org/ontology/SC/PipeRackModules-product	Pipe Rack Modules
+http://example.org/ontology/SC/PipeConnections-product	Pipe Connections
+http://example.org/ontology/SC/SeamlessPipeConnections-product	Seamless Pipe Connections
+http://example.org/ontology/SC/DuctileIronPipeFabrication-product	Ductile Iron Pipe Fabrication
+http://example.org/ontology/SC/SmallSizePipeCutter-product	Small Size Pipe Cutter
+http://example.org/ontology/SC/CustomStainlessSteelPipeJoints-product	Custom Stainless Steel Pipe Joints
+http://example.org/ontology/SC/SmartpipeAluminumPipingSystem-product	Smartpipe Aluminum Piping System
+http://example.org/ontology/SC/PlasticPipe-product	Plastic Pipe
+http://example.org/ontology/SC/PipeBendingMachines-product	Pipe Bending Machines
+http://example.org/ontology/SC/PipeBendingMandrels-product	Pipe Bending Mandrels
+http://example.org/ontology/SC/PipeRollerCradles-product	Pipe Roller Cradles
+http://example.org/ontology/SC/PipeFacingMachines-product	Pipe Facing Machines
+http://example.org/ontology/SC/PipelineSupplies-product	Pipeline Supplies
+http://example.org/ontology/SC/MetalPipes-product	Metal Pipes
+http://example.org/ontology/SC/WetPipeSystems-product	Wet Pipe Systems
+http://example.org/ontology/SC/DryPipeSystems-product	Dry Pipe Systems
+http://example.org/ontology/SC/SewagePipeCamera-product	Sewage Pipe Camera
+http://example.org/ontology/SC/RolledAndWeldedSteelPipe-product	Rolled And Welded Steel Pipe
+http://example.org/ontology/SC/PipelineBendingMachines-product	Pipeline Bending Machines
+http://example.org/ontology/SC/DrillPipeFloatValve-product	Drill Pipe Float Valve
+http://example.org/ontology/SC/RivetedPipes-product	Riveted Pipes
+http://example.org/ontology/SC/HelicalLockseamPipes-product	Helical Lockseam Pipes
+http://example.org/ontology/SC/SpiralRibPipes-product	Spiral Rib Pipes
+http://example.org/ontology/SC/CorrugatedSteelPipes-product	Corrugated Steel Pipes
+http://example.org/ontology/SC/AluminizedSteelPipes-product	Aluminized Steel Pipes
+http://example.org/ontology/SC/PolymercoatedCorrugatedSteelPipes-product	Polymercoated Corrugated Steel Pipes
+http://example.org/ontology/SC/HdpePipes-product	Hdpe Pipes
+http://example.org/ontology/SC/PipelineValvePitsAndCovers-product	Pipeline Valve Pits And Covers
+http://example.org/ontology/SC/Stovepipe-product	Stovepipe
+http://example.org/ontology/SC/SteelPipeNipples-product	Steel Pipe Nipples
+http://example.org/ontology/SC/BrassPipeNipples-product	Brass Pipe Nipples
+http://example.org/ontology/SC/PlasticPipeNipples-product	Plastic Pipe Nipples
+http://example.org/ontology/SC/AluminumPipeNipples-product	Aluminum Pipe Nipples
+http://example.org/ontology/SC/PipeFlanges-product	Pipe Flanges
+http://example.org/ontology/SC/PipeAndProbePenetrationSeals-product	Pipe And Probe Penetration Seals
+http://example.org/ontology/SC/MetalPipelineExpansionJoints-product	Metal Pipeline Expansion Joints
+http://example.org/ontology/SC/RubberPipelineExpansionJoints-product	Rubber Pipeline Expansion Joints
+http://example.org/ontology/SC/StandpipeEquipment-product	Standpipe Equipment
+http://example.org/ontology/SC/TubePipeCleaners-product	Tube  Pipe Cleaners
+http://example.org/ontology/SC/PipeRattlingEquipment-product	Pipe Rattling Equipment
+http://example.org/ontology/SC/FillerFuelPipes-product	Filler Fuel Pipes
+http://example.org/ontology/SC/ExhaustPipes-product	Exhaust Pipes
+http://example.org/ontology/SC/HeatPipes-product	Heat Pipes
+http://example.org/ontology/SC/PipelineGateValves-product	Pipeline Gate Valves
+http://example.org/ontology/SC/StandardPipeFlangeGasket-product	Standard Pipe Flange Gasket
+http://example.org/ontology/SC/PipeClampAssemblies-product	Pipe Clamp Assemblies
+http://example.org/ontology/SC/AdjustablePipeSupport-product	Adjustable Pipe Support
+http://example.org/ontology/SC/CustomizedPipeClamps-product	Customized Pipe Clamps
+http://example.org/ontology/SC/StructuralSteelPipeRacks-product	Structural Steel Pipe Racks
+http://example.org/ontology/SC/PipeAndTankWraps-product	Pipe And Tank Wraps
+http://example.org/ontology/SC/WindingSystemForFoamPipesAndProfiles-product	Winding System For Foam Pipes And Profiles
+http://example.org/ontology/SC/DrawingAndCuttingSystemsForPipesTubesAndProfiles-product	Drawing And Cutting Systems For Pipes Tubes And Profiles
+http://example.org/ontology/SC/TubularDrainPipeConnector-product	Tubular Drain Pipe Connector
+http://example.org/ontology/SC/AirConditioningPipe-product	Air Conditioning Pipe
+http://example.org/ontology/SC/HoseAndStandpipeSystems-product	Hose And Standpipe Systems
+http://example.org/ontology/SC/SprinklerPipeSystemsSteelCpvcPex-product	Sprinkler Pipe Systems Steel Cpvc Pex
+http://example.org/ontology/SC/DrainagePipes-product	Drainage Pipes
+http://example.org/ontology/SC/PipelineStrainers-product	Pipeline Strainers
+http://example.org/ontology/SC/PipesealWallSeals-product	Pipeseal Wall Seals
+http://example.org/ontology/SC/PipeTube-product	Pipe  Tube
+http://example.org/ontology/SC/InsulatedPipe-product	Insulated Pipe
+http://example.org/ontology/SC/ValvePipe-product	Valve Pipe
+http://example.org/ontology/SC/Lightpipe-product	Lightpipe
+http://example.org/ontology/SC/TaperPipeReamers-product	Taper Pipe Reamers
+http://example.org/ontology/SC/BritishStandardParallelPipe-product	British Standard Parallel Pipe
+http://example.org/ontology/SC/CustomPipeReamers-product	Custom Pipe Reamers
+http://example.org/ontology/SC/CustomParallelPipes-product	Custom Parallel Pipes
+http://example.org/ontology/SC/PipeCoveringsAndSidewallSaws-product	Pipe Coverings And Sidewall Saws
+http://example.org/ontology/SC/PipeGrinderrouter-product	Pipe Grinderrouter
+http://example.org/ontology/SC/ForgedTubePipe-product	Forged Tube  Pipe
+http://example.org/ontology/SC/ApiXLinePipe-product	Api X Line Pipe
+http://example.org/ontology/SC/AstmAbPipe-product	Astm Ab Pipe
+http://example.org/ontology/SC/AerationPipes-product	Aeration Pipes
+http://example.org/ontology/SC/DipPipes-product	Dip Pipes
+http://example.org/ontology/SC/LargeDiameterPlasticLinedPipe-product	Large Diameter Plastic Lined Pipe
+http://example.org/ontology/SC/YPipes-product	Y Pipes
+http://example.org/ontology/SC/XPipes-product	X Pipes
+http://example.org/ontology/SC/SpecialtyPipe-product	Specialty Pipe
+http://example.org/ontology/SC/PipeGuides-product	Pipe Guides
+http://example.org/ontology/SC/RubberFlangedPipe-product	Rubber Flanged Pipe
+http://example.org/ontology/SC/VaporPipeShield-product	Vapor Pipe Shield
+http://example.org/ontology/SC/VentPipe-product	Vent Pipe
+http://example.org/ontology/SC/SteelPipeCaps-product	Steel Pipe Caps
+http://example.org/ontology/SC/AlloySteelHexSocketPipePlugs-product	Alloy Steel Hex Socket Pipe Plugs
+http://example.org/ontology/SC/IronRoundPipeCaps-product	Iron Round Pipe Caps
+http://example.org/ontology/SC/IronBarHeadPipePlugs-product	Iron Bar Head Pipe Plugs
+http://example.org/ontology/SC/BlackPipe-product	Black Pipe
+http://example.org/ontology/SC/UniversalPipeGaskets-product	Universal Pipe Gaskets
+http://example.org/ontology/SC/PipeThreader-product	Pipe Threader
+http://example.org/ontology/SC/RiserpipeClamps-product	Riserpipe Clamps
+http://example.org/ontology/SC/PipeSupportsaddlesstraps-product	Pipe Supportsaddlesstraps
+http://example.org/ontology/SC/StainlessSteelPipeHangers-product	Stainless Steel Pipe Hangers
+http://example.org/ontology/SC/PipeAndTubeComponents-product	Pipe And Tube Components
+http://example.org/ontology/SC/PipeBoot-product	Pipe Boot
+http://example.org/ontology/SC/PipeElbows-product	Pipe Elbows
+http://example.org/ontology/SC/PipeSkids-product	Pipe Skids
+http://example.org/ontology/SC/PipeRackSupportSteel-product	Pipe Rack Support Steel
+http://example.org/ontology/SC/BeadedHoseBarbsToMalePipe-product	Beaded Hose Barbs To Male Pipe
+http://example.org/ontology/SC/EngineeredPipeSupports-product	Engineered Pipe Supports
+http://example.org/ontology/SC/PipeRackSystems-product	Pipe Rack Systems
+http://example.org/ontology/SC/CoatingsForPipeTanksAndVessels-product	Coatings For Pipe Tanks And Vessels
+http://example.org/ontology/SC/CorrugatedPipe-product	Corrugated Pipe
+http://example.org/ontology/SC/ShorePipeTaperEnds-product	Shore Pipe Taper Ends
+http://example.org/ontology/SC/PipeTubingTools-product	Pipe  Tubing Tools
+http://example.org/ontology/SC/EngineeredPipelineProducts-product	Engineered Pipeline Products
+http://example.org/ontology/SC/EductionPipes-product	Eduction Pipes
+http://example.org/ontology/SC/TubingPipe-product	Tubing  Pipe
+http://example.org/ontology/SC/PipeAndPipingSystems-product	Pipe And Piping Systems
+http://example.org/ontology/SC/GasVentPipe-product	Gas Vent Pipe
+http://example.org/ontology/SC/SanitaryPipes-product	Sanitary Pipes
+http://example.org/ontology/SC/MainlinePipe-product	Mainline Pipe
+http://example.org/ontology/SC/PvcSewerPipe-product	Pvc Sewer Pipe
+http://example.org/ontology/SC/PvcPerforatedPipe-product	Pvc Perforated Pipe
+http://example.org/ontology/SC/SpecialtyPvcPipeProducts-product	Specialty Pvc Pipe Products
+http://example.org/ontology/SC/CustomFabricatedPvcPipe-product	Custom Fabricated Pvc Pipe
+http://example.org/ontology/SC/FadedPvcPipeRecoveryProgram-product	Faded Pvc Pipe Recovery Program
+http://example.org/ontology/SC/DSewerDrainPipe-product	D Sewer  Drain Pipe
+http://example.org/ontology/SC/SchPvcPipe-product	Sch Pvc Pipe
+http://example.org/ontology/SC/DehumidificationHeatPipes-product	Dehumidification Heat Pipes
+http://example.org/ontology/SC/EnergyRecoveryHeatPipes-product	Energy Recovery Heat Pipes
+http://example.org/ontology/SC/TubePipeNotcher-product	Tube  Pipe Notcher
+http://example.org/ontology/SC/StandardLinePipe-product	Standard Line Pipe
+http://example.org/ontology/SC/PipeThreads-product	Pipe Threads
+http://example.org/ontology/SC/BlowMoldedPipe-product	Blow Molded Pipe
+http://example.org/ontology/SC/SandpiperSpreader-product	Sandpiper Spreader
+http://example.org/ontology/SC/HobasPipe-product	Hobas Pipe
+http://example.org/ontology/SC/FiberglassReinforcedPolymerFrpPipes-product	Fiberglass Reinforced Polymer Frp Pipes
+http://example.org/ontology/SC/PotableWaterPipes-product	Potable Water Pipes
+http://example.org/ontology/SC/DrillPipe-product	Drill Pipe
+http://example.org/ontology/SC/HeavyWeightDrillPipe-product	Heavy Weight Drill Pipe
+http://example.org/ontology/SC/PipeTrussKits-product	Pipe Truss Kits
+http://example.org/ontology/SC/WeldedPipe-product	Welded Pipe
+http://example.org/ontology/SC/PipelineComponents-product	Pipeline Components
+http://example.org/ontology/SC/PipeAndTubeStandardExtrusions-product	Pipe And Tube Standard Extrusions
+http://example.org/ontology/SC/GeorgFischerFusealCorrosiveWastePpPipeSystem-product	Georg Fischer Fuseal Corrosive Waste Pp Pipe System
+http://example.org/ontology/SC/GeorgFischerFusealCorrosiveWastePvdfPipeSystem-product	Georg Fischer Fuseal Corrosive Waste Pvdf Pipe System
+http://example.org/ontology/SC/GeorgFischerPprosealNaturalPpPipeSystem-product	Georg Fischer Pproseal Natural Pp Pipe System
+http://example.org/ontology/SC/GeorgFischerProgefStandardPipeSystem-product	Georg Fischer Progef Standard Pipe System
+http://example.org/ontology/SC/HazmatPipePatchingKits-product	Hazmat Pipe Patching Kits
+http://example.org/ontology/SC/UrethaneLinedPipe-product	Urethane Lined Pipe
+http://example.org/ontology/SC/PipeDrifts-product	Pipe Drifts
+http://example.org/ontology/SC/PipePigs-product	Pipe Pigs
+http://example.org/ontology/SC/DrillPipeScreensStrainers-product	Drill Pipe Screens  Strainers
+http://example.org/ontology/SC/TemporaryPipelineScreens-product	Temporary Pipeline Screens
+http://example.org/ontology/SC/PipeTubeFabrication-product	Pipe  Tube Fabrication
+http://example.org/ontology/SC/SeamlessPipe-product	Seamless Pipe
+http://example.org/ontology/SC/ErwPipe-product	Erw Pipe
+http://example.org/ontology/SC/PipeProtectionProducts-product	Pipe Protection Products
+http://example.org/ontology/SC/HdpePipe-product	Hdpe Pipe
+http://example.org/ontology/SC/LargeDiameterPipe-product	Large Diameter Pipe
+http://example.org/ontology/SC/HightempPertPipe-product	Hightemp Pert Pipe
+http://example.org/ontology/SC/ProfileWallPipe-product	Profile Wall Pipe
+http://example.org/ontology/SC/PipeProducts-product	Pipe Products
+http://example.org/ontology/SC/HighStrengthPipe-product	High Strength Pipe
+http://example.org/ontology/SC/ThePipeViper-product	The Pipe Viper
+http://example.org/ontology/SC/DrainPipeSystems-product	Drain Pipe Systems
+http://example.org/ontology/SC/CorrugatedPlasticPipe-product	Corrugated Plastic Pipe
+http://example.org/ontology/SC/DropPipes-product	Drop Pipes
+http://example.org/ontology/SC/CustomPipeSupports-product	Custom Pipe Supports
+http://example.org/ontology/SC/JovePipeSupports-product	Jove Pipe Supports
+http://example.org/ontology/SC/PipeAngleThreadedRodStrut-product	Pipe Angle Threaded Rod  Strut
+http://example.org/ontology/SC/PipeToPipeConnections-product	Pipe To Pipe Connections
+http://example.org/ontology/SC/PipeMounts-product	Pipe Mounts
+http://example.org/ontology/SC/TarmsSinglePipeSupportArms-product	Tarms Single Pipe Support Arms
+http://example.org/ontology/SC/DoublePipeSupportArms-product	Double Pipe Support Arms
+http://example.org/ontology/SC/CableToPipeMolds-product	Cable To Pipe Molds
+http://example.org/ontology/SC/PipeRodChannelStrut-product	Pipe Rod Channel Strut
+http://example.org/ontology/SC/DoublePipeHeatExchangers-product	Double Pipe Heat Exchangers
+http://example.org/ontology/SC/PipeShields-product	Pipe Shields
+http://example.org/ontology/SC/CalpipeSecurityBollards-product	Calpipe Security Bollards
+http://example.org/ontology/SC/PipettePullers-product	Pipette Pullers
+http://example.org/ontology/SC/AluminumIndustrialPipe-product	Aluminum Industrial Pipe
+http://example.org/ontology/SC/AluminumIrrigationPipe-product	Aluminum Irrigation Pipe
+http://example.org/ontology/SC/PipeAssemblies-product	Pipe Assemblies
+http://example.org/ontology/SC/ModularPipeSkids-product	Modular Pipe Skids
+http://example.org/ontology/SC/CustomPipeSleeveSizes-product	Custom Pipe Sleeve Sizes
+http://example.org/ontology/SC/PipeWeldments-product	Pipe Weldments
+http://example.org/ontology/SC/InletWaterPipe-product	Inlet Water Pipe
+http://example.org/ontology/SC/PipeStraps-product	Pipe Straps
+http://example.org/ontology/SC/SewerDrainPipe-product	Sewer  Drain Pipe
+http://example.org/ontology/SC/TaperPipeThreadGages-product	Taper Pipe Thread Gages
+http://example.org/ontology/SC/StraightPipeGages-product	Straight Pipe Gages
+http://example.org/ontology/SC/PoolPipeInspectionCamera-product	Pool Pipe Inspection Camera
+http://example.org/ontology/SC/PipelineTestingEquipment-product	Pipeline Testing Equipment
+http://example.org/ontology/SC/PipeAndDuctingSystems-product	Pipe And Ducting Systems
+http://example.org/ontology/SC/RoundPipeRolls-product	Round Pipe Rolls
+http://example.org/ontology/SC/BlackRoundPipe-product	Black Round Pipe
+http://example.org/ontology/SC/GalvanizedRoundPipe-product	Galvanized Round Pipe
+http://example.org/ontology/SC/PlasticPipeCaps-product	Plastic Pipe Caps
+http://example.org/ontology/SC/PipeChocks-product	Pipe Chocks
+http://example.org/ontology/SC/DrillPipeThreadProtectors-product	Drill Pipe Thread Protectors
+http://example.org/ontology/SC/HeavyWallRigidPipe-product	Heavy Wall Rigid Pipe
+http://example.org/ontology/SC/AlloyPipeSpools-product	Alloy Pipe Spools
+http://example.org/ontology/SC/HalfpipeJacketedReactors-product	Halfpipe Jacketed Reactors
+http://example.org/ontology/SC/InternalPipeCoils-product	Internal Pipe Coils
+http://example.org/ontology/SC/PlasticLinedPipe-product	Plastic Lined Pipe
+http://example.org/ontology/SC/AluminumPipes-product	Aluminum Pipes
+http://example.org/ontology/SC/OverspeedpipeRuptureValves-product	Overspeedpipe Rupture Valves
+http://example.org/ontology/SC/ExtrudedLeadBarpipewire-product	Extruded Lead  Barpipewire
+http://example.org/ontology/SC/TubeAndPipeCuttingMachines-product	Tube And Pipe Cutting Machines
+http://example.org/ontology/SC/OvalPipe-product	Oval Pipe
+http://example.org/ontology/SC/PipeCaps-product	Pipe Caps
+http://example.org/ontology/SC/CarbonSteelPipes-product	Carbon Steel Pipes
+http://example.org/ontology/SC/CorrugatedMetalPipe-product	Corrugated Metal Pipe
+http://example.org/ontology/SC/CorrugatedAluminumPipe-product	Corrugated Aluminum Pipe
+http://example.org/ontology/SC/PipeAndVesselProfiles-product	Pipe And Vessel Profiles
+http://example.org/ontology/SC/CurvedPipe-product	Curved Pipe
+http://example.org/ontology/SC/OneHolePipeStraps-product	One Hole Pipe Straps
+http://example.org/ontology/SC/TwoHolePipeStraps-product	Two Hole Pipe Straps
+http://example.org/ontology/SC/VentPipeHangers-product	Vent Pipe Hangers
+http://example.org/ontology/SC/WirePipeHangers-product	Wire Pipe Hangers
+http://example.org/ontology/SC/WirePipeHooks-product	Wire Pipe Hooks
+http://example.org/ontology/SC/RoundPipe-product	Round Pipe
+http://example.org/ontology/SC/MildSteelPipes-product	Mild Steel Pipes
+http://example.org/ontology/SC/StructuralSteelPipe-product	Structural Steel Pipe
+http://example.org/ontology/SC/StandardBlackPipe-product	Standard Black Pipe
+http://example.org/ontology/SC/PipeGuidesAndAnchors-product	Pipe Guides And Anchors
+http://example.org/ontology/SC/PipeLiners-product	Pipe Liners
+http://example.org/ontology/SC/PipeWrenches-product	Pipe Wrenches
+http://example.org/ontology/SC/VitrifiedClayGravitySewerPipe-product	Vitrified Clay Gravity Sewer Pipe
+http://example.org/ontology/SC/BandSealPipe-product	Band Seal Pipe
+http://example.org/ontology/SC/BellSpigotJointedClayPipe-product	Bell  Spigot Jointed Clay Pipe
+http://example.org/ontology/SC/PipeBenders-product	Pipe Benders
+http://example.org/ontology/SC/PilePipes-product	Pile Pipes
+http://example.org/ontology/SC/SteelPipes-product	Steel Pipes
+http://example.org/ontology/SC/AluminumPipettes-product	Aluminum Pipettes
+http://example.org/ontology/SC/GalvanizedRoundSnaplockPipe-product	Galvanized Round Snaplock Pipe
+http://example.org/ontology/SC/PipeRackBents-product	Pipe Rack Bents
+http://example.org/ontology/SC/HdpePressurePipe-product	Hdpe Pressure Pipe
+http://example.org/ontology/SC/ProcessPipeSystems-product	Process Pipe Systems
+http://example.org/ontology/SC/ExtractorPipeCaps-product	Extractor Pipe Caps
+http://example.org/ontology/SC/FillPipeExtensions-product	Fill Pipe Extensions
+http://example.org/ontology/SC/PipeVaporizers-product	Pipe Vaporizers
+http://example.org/ontology/SC/ConduitRiserPipeStraps-product	Conduit Riser Pipe Straps
+http://example.org/ontology/SC/FusedPolyPipe-product	Fused Poly Pipe
+http://example.org/ontology/SC/TubingAndPipe-product	Tubing And Pipe
+http://example.org/ontology/SC/PipeRepairProducts-product	Pipe Repair Products
+http://example.org/ontology/SC/PipeConnectionProducts-product	Pipe Connection Products
+http://example.org/ontology/SC/PipeConditionAssessmentProducts-product	Pipe Condition Assessment Products
+http://example.org/ontology/SC/PipeFittingsAdapters-product	Pipe Fittings  Adapters
+http://example.org/ontology/SC/PlasticCorrugatedPipe-product	Plastic Corrugated Pipe
+http://example.org/ontology/SC/SmoothPipe-product	Smooth Pipe
+http://example.org/ontology/SC/ReducingPipeFlanges-product	Reducing Pipe Flanges
+http://example.org/ontology/SC/ThreadedPipeFlanges-product	Threaded Pipe Flanges
+http://example.org/ontology/SC/BlindPipeFlanges-product	Blind Pipe Flanges
+http://example.org/ontology/SC/SliponPipeFlanges-product	Slipon Pipe Flanges
+http://example.org/ontology/SC/PipeCleaningEquipment-product	Pipe Cleaning Equipment
+http://example.org/ontology/SC/PipeServiceEquipment-product	Pipe Service Equipment
+http://example.org/ontology/SC/PipeThreadCleaningEquipment-product	Pipe Thread Cleaning Equipment
+http://example.org/ontology/SC/Blowpipe-product	Blowpipe
+http://example.org/ontology/SC/PipeThread-product	Pipe Thread
+http://example.org/ontology/SC/PipelineSupportStructures-product	Pipeline Support Structures
+http://example.org/ontology/SC/EngineeredSteelWaterPipe-product	Engineered Steel Water Pipe
+http://example.org/ontology/SC/TrenchlessPipe-product	Trenchless Pipe
+http://example.org/ontology/SC/PermalokSteelCasingPipe-product	Permalok Steel Casing Pipe
+http://example.org/ontology/SC/ConcreteJackingPipe-product	Concrete Jacking Pipe
+http://example.org/ontology/SC/RcpReinforcedConcretePipe-product	Rcp Reinforced Concrete Pipe
+http://example.org/ontology/SC/PerfectPipe-product	Perfect Pipe
+http://example.org/ontology/SC/BarwrappedConcretePipe-product	Barwrapped Concrete Pipe
+http://example.org/ontology/SC/ConcretePipeReinforcement-product	Concrete Pipe Reinforcement
+http://example.org/ontology/SC/PipeWipers-product	Pipe Wipers
+http://example.org/ontology/SC/DrillPipecasingProtector-product	Drill Pipecasing Protector
+http://example.org/ontology/SC/SubseaPipelineProducts-product	Subsea Pipeline Products
+http://example.org/ontology/SC/TitaniumTubeAndPipe-product	Titanium Tube And Pipe
+http://example.org/ontology/SC/CopperRoundTubeAndPipe-product	Copper Round Tube And Pipe
+http://example.org/ontology/SC/SteelPipe-product	Steel Pipe
+http://example.org/ontology/SC/ResinPipe-product	Resin Pipe
+http://example.org/ontology/SC/PipeGages-product	Pipe Gages
+http://example.org/ontology/SC/SprinklerPipe-product	Sprinkler Pipe
+http://example.org/ontology/SC/StandardPipe-product	Standard Pipe
+http://example.org/ontology/SC/PipePiles-product	Pipe Piles
+http://example.org/ontology/SC/TransferPipets-product	Transfer Pipets
+http://example.org/ontology/SC/PipeRollerSupports-product	Pipe Roller Supports
+http://example.org/ontology/SC/PipeCurbAssemblies-product	Pipe Curb Assemblies
+http://example.org/ontology/SC/PipeSeals-product	Pipe Seals
+http://example.org/ontology/SC/PipePenetrationProducts-product	Pipe Penetration Products
+http://example.org/ontology/SC/ExtrudedSeamlessPipe-product	Extruded Seamless Pipe
+http://example.org/ontology/SC/CorrugatedPolyethylenePipe-product	Corrugated Polyethylene Pipe
+http://example.org/ontology/SC/SteelPipeAccessories-product	Steel Pipe Accessories
+http://example.org/ontology/SC/PlasticPipeAccessories-product	Plastic Pipe Accessories
+http://example.org/ontology/SC/DoubleContainmentPipeSystem-product	Double Containment Pipe System
+http://example.org/ontology/SC/StainlessSteelConduitPipe-product	Stainless Steel Conduit Pipe
+http://example.org/ontology/SC/HalfpipeCoils-product	Halfpipe Coils
+http://example.org/ontology/SC/PipeAdaptors-product	Pipe Adaptors
+http://example.org/ontology/SC/BrassPipe-product	Brass Pipe
+http://example.org/ontology/SC/PipeDope-product	Pipe Dope
+http://example.org/ontology/SC/PipeAndCableLocators-product	Pipe And Cable Locators
+http://example.org/ontology/SC/GuidedPreinsulatedPipeSupports-product	Guided Preinsulated Pipe Supports
+http://example.org/ontology/SC/InsulatedPipeSupports-product	Insulated Pipe Supports
+http://example.org/ontology/SC/CryogenicInsulatedPipeSupports-product	Cryogenic Insulated Pipe Supports
+http://example.org/ontology/SC/CustomHolddownPipeClamps-product	Custom Holddown Pipe Clamps
+http://example.org/ontology/SC/SwayStrutAndPipeClampAssemblies-product	Sway Strut And Pipe Clamp Assemblies
+http://example.org/ontology/SC/PreinsulatedPipeSupports-product	Preinsulated Pipe Supports
+http://example.org/ontology/SC/PipingAlignmentAndPipeStrainSolutions-product	Piping Alignment And Pipe Strain Solutions
+http://example.org/ontology/SC/SteelCasingPipe-product	Steel Casing Pipe
+http://example.org/ontology/SC/LargeDiameterRwSteelPipe-product	Large Diameter Rw Steel Pipe
+http://example.org/ontology/SC/SteelPilePipe-product	Steel Pile Pipe
+http://example.org/ontology/SC/RatholeCasingPipe-product	Rathole Casing Pipe
+http://example.org/ontology/SC/SoilfreezingPipe-product	Soilfreezing Pipe
+http://example.org/ontology/SC/GeothermalPipe-product	Geothermal Pipe
+http://example.org/ontology/SC/ThreadedCoupledSteelCasingPipe-product	Threaded  Coupled Steel Casing Pipe
+http://example.org/ontology/SC/PipelineReinforcementSleeves-product	Pipeline Reinforcement Sleeves
+http://example.org/ontology/SC/PlasticPipePlugs-product	Plastic Pipe Plugs
+http://example.org/ontology/SC/LedLightPipe-product	Led Light Pipe
+http://example.org/ontology/SC/StandardPipePlugs-product	Standard Pipe Plugs
+http://example.org/ontology/SC/SpecialPipePlugs-product	Special Pipe Plugs
+http://example.org/ontology/SC/MsMilitaryPipePlugs-product	Ms Military Pipe Plugs
+http://example.org/ontology/SC/PipeAdapters-product	Pipe Adapters
+http://example.org/ontology/SC/ShallowWaterPipelines-product	Shallow Water Pipelines
+http://example.org/ontology/SC/WorksPipe-product	Works Pipe
+http://example.org/ontology/SC/PlatinumPipes-product	Platinum Pipes
+http://example.org/ontology/SC/StainlessSteelHeadPipes-product	Stainless Steel Head Pipes
+http://example.org/ontology/SC/StrokePlatinumPipesAtv-product	Stroke Platinum Pipes Atv
+http://example.org/ontology/SC/BraidedPipeConnectors-product	Braided Pipe Connectors
+http://example.org/ontology/SC/PipePenetrationSeals-product	Pipe Penetration Seals
+http://example.org/ontology/SC/OvalSpiralPipe-product	Oval Spiral Pipe
+http://example.org/ontology/SC/RepairPipeParts-product	Repair Pipe Parts
+http://example.org/ontology/SC/FlexibleLightPipes-product	Flexible Light Pipes
+http://example.org/ontology/SC/CustomLightPipes-product	Custom Light Pipes
+http://example.org/ontology/SC/LightPipeEvaluationKits-product	Light Pipe Evaluation Kits
+http://example.org/ontology/SC/CarbonsealPipeVesselRepair-product	Carbonseal Pipe  Vessel Repair
+http://example.org/ontology/SC/CarbonsealPipelineRepair-product	Carbonseal Pipeline Repair
+http://example.org/ontology/SC/GlasssealMCUPipeRepair-product	Glassseal MCU Pipe Repair
+http://example.org/ontology/SC/LinedPipe-product	Lined Pipe
+http://example.org/ontology/SC/PipeConnectors-product	Pipe Connectors
+http://example.org/ontology/SC/PipeandVesselSystems-product	Pipe and Vessel Systems
+http://example.org/ontology/SC/PipeMedicRepairSystems-product	PipeMedic Repair Systems
+http://example.org/ontology/SC/StifPipe-product	StifPipe
+http://example.org/ontology/SC/InfinitPipe-product	InfinitPipe
+http://example.org/ontology/SC/HeatPipeTechnology-product	Heat Pipe Technology
+http://example.org/ontology/SC/DualHeatPipeTechnologyDHP-product	Dual Heat Pipe Technology DHP
+http://example.org/ontology/SC/ACOStainlessSteelPipe-product	ACO Stainless Steel Pipe
+http://example.org/ontology/SC/VitrifiedClayPipeVCP-product	Vitrified Clay Pipe VCP
+http://example.org/ontology/SC/ASteelPipeGradeB-product	A Steel Pipe Grade B
+http://example.org/ontology/SC/ASteelPipeGradeC-product	A Steel Pipe Grade C
+http://example.org/ontology/SC/Extrudedseamlesspipe-product	Extruded seamless pipe
+http://example.org/ontology/SC/IntercoolerPipes-product	Intercooler Pipes
+http://example.org/ontology/SC/PipeGaskets-product	Pipe Gaskets
+http://example.org/ontology/SC/PipeWrap-product	Pipe Wrap
+http://example.org/ontology/SC/ExternalStaticPipes-product	External Static Pipes
+http://example.org/ontology/SC/InternalStaticPipes-product	Internal Static Pipes
+http://example.org/ontology/SC/PipeLiningSystems-product	Pipe Lining Systems
+http://example.org/ontology/SC/Valves,PipeandFittings-product	Valves, Pipe and Fittings
+http://example.org/ontology/SC/PipeLagging-product	Pipe Lagging
+http://example.org/ontology/SC/PipeBeddingSand-product	Pipe Bedding Sand
+http://example.org/ontology/SC/Bagpipes-product	Bagpipes
+http://example.org/ontology/SC/PipeBendingEquipment-product	Pipe Bending Equipment
+http://example.org/ontology/SC/Cured-in-PlacePipeLining(CIPP)-product	Cured-in-Place Pipe Lining (CIPP)
+http://example.org/ontology/SC/ProcessPipe-product	Process Pipe
+http://example.org/ontology/SC/Pipes/Tubes-product	Pipes/Tubes
+http://example.org/ontology/SC/FillPipeTags-product	Fill Pipe Tags
+http://example.org/ontology/SC/PVCGravitySewerPipe-product	PVC Gravity Sewer Pipe
+http://example.org/ontology/SC/PVCPressurePipe-product	PVC Pressure Pipe
+http://example.org/ontology/SC/FoamCorePVCPipe-product	Foam Core PVC Pipe
+http://example.org/ontology/SC/PVCSewer&DrainPipe-product	PVC Sewer & Drain Pipe
+http://example.org/ontology/SC/PVCIrrigationPipe-product	PVC Irrigation Pipe
+http://example.org/ontology/SC/PVCDropPipeSystems-product	PVC Drop Pipe Systems
+http://example.org/ontology/SC/MagneticUrethanePipePatches-product	Magnetic Urethane Pipe Patches
+http://example.org/ontology/SC/Pipettetips-product	Pipette tips
+http://example.org/ontology/SC/Serologicalpipettes-product	Serological pipettes
+http://example.org/ontology/SC/RubberLinedPipe-product	Rubber Lined Pipe
+http://example.org/ontology/SC/PipeFittings-product	Pipe Fittings
+http://example.org/ontology/SC/CodePipe-product	Code Pipe
+http://example.org/ontology/SC/StandpipeLock-product	Standpipe Lock
+http://example.org/ontology/SC/CPVCPipe-product	CPVC Pipe
+http://example.org/ontology/SC/PipeWelding-product	Pipe Welding
+http://example.org/ontology/SC/SewerPipes-product	Sewer Pipes
+http://example.org/ontology/SC/PipeBlasters-product	Pipe Blasters
+http://example.org/ontology/SC/AutodropPipettes-product	Autodrop Pipettes
+http://example.org/ontology/SC/TubeandPipeSystems-product	Tube and Pipe Systems
+http://example.org/ontology/SC/CementMortarLinedPipe-product	Cement Mortar Lined Pipe
+http://example.org/ontology/SC/CNCPipe-product	CNC Pipe
+http://example.org/ontology/SC/APUExhaustTailpipe-product	APU Exhaust Tailpipe
+http://example.org/ontology/SC/PlasticPipeSystems-product	Plastic Pipe Systems
+http://example.org/ontology/SC/PVCPipe-product	PVC Pipe
+http://example.org/ontology/SC/PVDFPipe-product	PVDF Pipe
+http://example.org/ontology/SC/ABSPipe-product	ABS Pipe
+http://example.org/ontology/SC/PolypropylenePipe-product	Polypropylene Pipe
+http://example.org/ontology/SC/PipeSpools(Manifolds)-product	Pipe Spools (Manifolds)
+http://example.org/ontology/SC/PlasticPipeandFittings-product	Plastic Pipe and Fittings
+http://example.org/ontology/SC/Pipettes/PipetteTips-product	Pipettes/Pipette Tips
+http://example.org/ontology/SC/WaterPipes-product	Water Pipes
+http://example.org/ontology/SC/SewagePipes-product	Sewage Pipes
+http://example.org/ontology/SC/PerforatedPipe-product	Perforated Pipe
+http://example.org/ontology/SC/LinedandCoatedPipe-product	Lined and Coated Pipe
+http://example.org/ontology/SC/GaugePipe-product	Gauge Pipe
+http://example.org/ontology/SC/RolledandWeldedCarbonSteelPipe-product	Rolled and Welded Carbon Steel Pipe
+http://example.org/ontology/SC/Schedule40PVCPipe-product	Schedule 40 PVC Pipe
+http://example.org/ontology/SC/Schedule80PVCPipe-product	Schedule 80 PVC Pipe
+http://example.org/ontology/SC/IndianPeacePipePerformanceExhaust-product	Indian Peace Pipe Performance Exhaust
+http://example.org/ontology/SC/RoboticPipettingPlatforms-product	Robotic Pipetting Platforms
+http://example.org/ontology/SC/VolumeVerifiedPipetting(VVP)Tools-product	Volume Verified Pipetting (VVP) Tools
+http://example.org/ontology/SC/StandardTechnology(ST)PipettingTools-product	Standard Technology (ST) Pipetting Tools
+http://example.org/ontology/SC/PolyethyleneFlexiblePipe-product	Polyethylene Flexible Pipe
+http://example.org/ontology/SC/Drain,Waste,andVentPipe-product	Drain, Waste, and Vent Pipe
+http://example.org/ontology/SC/PVCDrainandSewerPipe-product	PVC Drain and Sewer Pipe
+http://example.org/ontology/SC/FlowguardGoldCPVCPipe-product	Flowguard Gold CPVC Pipe
+http://example.org/ontology/SC/PVCWellCasingandThreadedDropPipe-product	PVC Well Casing and Threaded Drop Pipe
+http://example.org/ontology/SC/PVCGasketPressurePipe-product	PVC Gasket Pressure Pipe
+http://example.org/ontology/SC/PVCElectricalConduitPipe-product	PVC Electrical Conduit Pipe
+http://example.org/ontology/SC/PVCSchedule80PressurePipe-product	PVC Schedule 80 Pressure Pipe
+http://example.org/ontology/SC/PVCSewerPipe-product	PVC Sewer Pipe
+http://example.org/ontology/SC/Solid-WallPVCPipe-product	Solid-Wall PVC Pipe
+http://example.org/ontology/SC/GasketedPVCPipe-product	Gasketed PVC Pipe
+http://example.org/ontology/SC/Sani-21Ã%C2%83Â%C2%83Ã%C2%82Â%C2%83Ã%C2%83Â%C2%82Ã%C2%82Â¢Ã%C2%83Â%C2%83Ã%C2%82Â%C2%82Ã%C2%83Â%C2%82Ã%C2%82Â%C2%84Ã%C2%83Â%C2%83Ã%C2%82Â%C2%82Ã%C2%83Â%C2%82Ã%C2%82Â¢SewerPipe-product	Sani-21ÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ Sewer Pipe
+http://example.org/ontology/SC/C900PressurePipe-product	C900 Pressure Pipe
+http://example.org/ontology/SC/C900/Trans-21Ã%C2%83Â%C2%83Ã%C2%82Â%C2%83Ã%C2%83Â%C2%82Ã%C2%82Â¢Ã%C2%83Â%C2%83Ã%C2%82Â%C2%82Ã%C2%83Â%C2%82Ã%C2%82Â%C2%84Ã%C2%83Â%C2%83Ã%C2%82Â%C2%82Ã%C2%83Â%C2%82Ã%C2%82Â¢Pipe-product	C900/Trans-21ÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ Pipe
+http://example.org/ontology/SC/Lok-21Ã%C2%83Â%C2%83Ã%C2%82Â%C2%83Ã%C2%83Â%C2%82Ã%C2%82Â¢Ã%C2%83Â%C2%83Ã%C2%82Â%C2%82Ã%C2%83Â%C2%82Ã%C2%82Â%C2%84Ã%C2%83Â%C2%83Ã%C2%82Â%C2%82Ã%C2%83Â%C2%82Ã%C2%82Â¢Pipe-product	Lok-21ÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ Pipe
+http://example.org/ontology/SC/PIP(PlasticIrrigationPipe)-product	PIP (Plastic Irrigation Pipe)
+http://example.org/ontology/SC/Components(Pipes,Fittings,Valves)-product	Components (Pipes, Fittings, Valves)
+http://example.org/ontology/SC/PipeJacks-product	Pipe Jacks
+http://example.org/ontology/SC/FRPPipeHeaders-product	FRP Pipe Headers
+http://example.org/ontology/SC/WaterworksPipe-product	Waterworks Pipe
+http://example.org/ontology/SC/HDPEPressurePipe-product	HDPE Pressure Pipe
+http://example.org/ontology/SC/IrrigationPipe-product	Irrigation Pipe
+http://example.org/ontology/SC/SewerPipeandFittings-product	Sewer Pipe and Fittings
+http://example.org/ontology/SC/PlumbingPipe-product	Plumbing Pipe
+http://example.org/ontology/SC/PolyvinylChloride(PVC)Pipe-product	Polyvinyl Chloride (PVC) Pipe
+http://example.org/ontology/SC/Polyethylene(PE)Pipe-product	Polyethylene (PE) Pipe
+http://example.org/ontology/SC/GravitySewerPipe-product	Gravity Sewer Pipe
+http://example.org/ontology/SC/GasSleevePipe-product	Gas Sleeve Pipe
+http://example.org/ontology/SC/HDPEWaterServicePipe-product	HDPE Water Service Pipe
+http://example.org/ontology/SC/HDPEGasDistributionPipe-product	HDPE Gas Distribution Pipe
+http://example.org/ontology/SC/PipeFence-product	Pipe Fence
+http://example.org/ontology/SC/DrillPipeFencing-product	Drill Pipe Fencing
+http://example.org/ontology/SC/PipeTubing&Insulation-product	Pipe Tubing & Insulation
+http://example.org/ontology/SC/PipeTapes-product	Pipe Tapes
+http://example.org/ontology/SC/PipeThreadSealant-product	Pipe Thread Sealant
+http://example.org/ontology/SC/RiserPipes&WireGuards-product	Riser Pipes & Wire Guards
+http://example.org/ontology/SC/DuctandPipe-product	Duct and Pipe
+http://example.org/ontology/SC/AbrasionResistantPipe-product	Abrasion Resistant Pipe
+http://example.org/ontology/SC/TrenchlessPipeReplacement-product	Trenchless Pipe Replacement
+http://example.org/ontology/SC/Cat/TestPipes-product	Cat/Test Pipes
+http://example.org/ontology/SC/PolyflexPressurePipe-product	Polyflex Pressure Pipe
+http://example.org/ontology/SC/UtilityIPSPipe-product	Utility IPS Pipe
+http://example.org/ontology/SC/PotableIPSPipe-product	Potable IPS Pipe
+http://example.org/ontology/SC/SteelDrillingPipe-product	Steel Drilling Pipe
+http://example.org/ontology/SC/ExhaustManifold/PipeKits-product	Exhaust Manifold / Pipe Kits
+http://example.org/ontology/SC/PipeLocks-product	Pipe Locks
+http://example.org/ontology/SC/SanitarySewerPipe-product	Sanitary Sewer Pipe
+http://example.org/ontology/SC/StormSewerPipe-product	Storm Sewer Pipe
+http://example.org/ontology/SC/SolidWallPipe-product	Solid Wall Pipe
+http://example.org/ontology/SC/SteelReinforcedPolyethylenePipe-product	Steel Reinforced Polyethylene Pipe
+http://example.org/ontology/SC/DuromaxxPipe-product	Duromaxx Pipe
+Total rows output: 589

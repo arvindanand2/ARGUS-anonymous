@@ -1,0 +1,3 @@
+company	companyLabel	productCount
+http://example.org/ontology/SC/hydstm_dhs-company-inst	Hydronic & Steam Equipment Co., Inc.	118
+Total rows output: 1

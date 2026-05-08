@@ -1,0 +1,5 @@
+stateLabel	manufacturerCount
+Texas	600
+Florida	183
+New York	121
+Total rows output: 3

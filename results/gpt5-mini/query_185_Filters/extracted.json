@@ -1,0 +1,71 @@
+{
+  "clauses": [
+    {
+      "type": "spo",
+      "subject_hint": "manufacturers",
+      "connective": "OR",
+      "filter": {
+        "op": "on",
+        "value": "Company",
+        "unit": "term",
+        "min": null,
+        "max": null
+      },
+      "relation_hint": "company name term",
+      "object_hint": "Company"
+    },
+    {
+      "type": "spo",
+      "subject_hint": "manufacturers",
+      "connective": "OR",
+      "filter": {
+        "op": "on",
+        "value": "Company",
+        "unit": "term",
+        "min": null,
+        "max": null
+      },
+      "relation_hint": "has description term",
+      "object_hint": "Company"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "Professional",
+      "iri": "http://example.org/ontology/SC/Professional"
+    },
+    {
+      "label": "BABA",
+      "iri": "http://example.org/ontology/SC/BABA"
+    },
+    {
+      "label": "ISO Quality",
+      "iri": "http://example.org/ontology/SC/ISOQualityCertificate"
+    },
+    {
+      "label": "ASME",
+      "iri": "http://example.org/ontology/SC/ASME"
+    },
+    {
+      "label": "Quality",
+      "iri": "http://example.org/ontology/SC/QualityCertificate"
+    },
+    {
+      "label": "FDA",
+      "iri": "http://example.org/ontology/SC/FDA"
+    },
+    {
+      "label": "ISO 9001",
+      "iri": "http://example.org/ontology/SC/ISO9001"
+    },
+    {
+      "label": "NIST",
+      "iri": "http://example.org/ontology/SC/nist"
+    },
+    {
+      "label": "QS Quality",
+      "iri": "http://example.org/ontology/SC/QSQuality"
+    }
+  ]
+}

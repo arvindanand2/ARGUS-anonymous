@@ -1,0 +1,50 @@
+{
+  "clauses": [
+    {
+      "object_hint": "Abrasive Machining",
+      "connective": "AND",
+      "type": "spo",
+      "subject_hint": "manufacturers",
+      "relation_hint": "has process capability in class subtree"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "Abrasive Machining",
+      "iri": "http://example.org/ontology/SC/AbrassiveMachiningCapability"
+    },
+    {
+      "label": "Machining",
+      "iri": "http://example.org/ontology/SC/MachiningCapability"
+    },
+    {
+      "label": "Diamond Machining",
+      "iri": "http://example.org/ontology/SC/DiamondMachiningCapability"
+    },
+    {
+      "label": "Grinding",
+      "iri": "http://example.org/ontology/SC/GrindingCapability"
+    },
+    {
+      "label": "Specialized Machining",
+      "iri": "http://example.org/ontology/SC/SpecializedMachiningCapability"
+    },
+    {
+      "label": "Carbide Machining",
+      "iri": "http://example.org/ontology/SC/CarbideMachiningCapability"
+    },
+    {
+      "label": "Standard Machining",
+      "iri": "http://example.org/ontology/SC/MachiningCapability"
+    },
+    {
+      "label": "Nonconventional Machining",
+      "iri": "http://example.org/ontology/SC/MachiningCapability"
+    },
+    {
+      "label": "Laser Machining",
+      "iri": "http://example.org/ontology/SC/MachiningCapability"
+    }
+  ]
+}

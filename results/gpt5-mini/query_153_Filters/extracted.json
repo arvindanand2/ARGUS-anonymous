@@ -1,0 +1,44 @@
+{
+  "clauses": [],
+  "mapping": [
+    "Input requires a length filter on a literal field (business description). The clause schema supports a filter, but callers should map 'has business description' with a 'gt 20 characters' filter to the appropriate literal-length check during planning."
+  ],
+  "relevant_iris": [
+    {
+      "label": "Quality",
+      "iri": "http://example.org/ontology/SC/QualityCertificate"
+    },
+    {
+      "label": "NIST",
+      "iri": "http://example.org/ontology/SC/nist"
+    },
+    {
+      "label": "Professional",
+      "iri": "http://example.org/ontology/SC/Professional"
+    },
+    {
+      "label": "TL Quality",
+      "iri": "http://example.org/ontology/SC/TLQuality"
+    },
+    {
+      "label": "ISO Quality",
+      "iri": "http://example.org/ontology/SC/ISOQualityCertificate"
+    },
+    {
+      "label": "ISO 14000",
+      "iri": "http://example.org/ontology/SC/ISO14000"
+    },
+    {
+      "label": "ISO 9001",
+      "iri": "http://example.org/ontology/SC/ISO9001"
+    },
+    {
+      "label": "TL 9000",
+      "iri": "http://example.org/ontology/SC/TL9000"
+    },
+    {
+      "label": "BABA",
+      "iri": "http://example.org/ontology/SC/BABA"
+    }
+  ]
+}

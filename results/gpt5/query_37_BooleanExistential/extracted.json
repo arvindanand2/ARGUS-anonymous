@@ -1,0 +1,57 @@
+{
+  "clauses": [
+    {
+      "connective": "AND",
+      "type": "spo",
+      "enum_values": [
+        "Bronze",
+        "Steel"
+      ],
+      "subject_hint": "manufacturers",
+      "relation_hint": "has material capability"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "Cast Steel",
+      "iri": "http://example.org/ontology/SC/CastSteelProcessingCapability"
+    },
+    {
+      "label": "Alloy Steel",
+      "iri": "http://example.org/ontology/SC/AlloySteelProcessingCapability"
+    },
+    {
+      "label": "Bronze",
+      "iri": "http://example.org/ontology/SC/BronzeProcessingCapability"
+    },
+    {
+      "label": "Low Alloy Steel Lead",
+      "iri": "http://example.org/ontology/SC/LowAlloySteelLeadProcessingCapability"
+    },
+    {
+      "label": "Brass",
+      "iri": "http://example.org/ontology/SC/BrassProcessingCapability"
+    },
+    {
+      "label": "Super Alloy",
+      "iri": "http://example.org/ontology/SC/SuperAlloyProcessingCapability"
+    },
+    {
+      "label": "Steel",
+      "iri": "http://example.org/ontology/SC/SteelProcessingCapability"
+    },
+    {
+      "label": "Blue Temp Steel",
+      "iri": "http://example.org/ontology/SC/BlueTempSteelProcessingCapability"
+    },
+    {
+      "label": "Stainless Steel",
+      "iri": "http://example.org/ontology/SC/StainlessSteelProcessingCapability"
+    },
+    {
+      "label": "Phosphor Bronze",
+      "iri": "http://example.org/ontology/SC/PhosphorBronzeProcessingCapability"
+    }
+  ]
+}

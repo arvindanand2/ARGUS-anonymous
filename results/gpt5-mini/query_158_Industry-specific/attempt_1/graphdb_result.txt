@@ -1,0 +1,6 @@
+org
+http://example.org/ontology/SC/101pipe_dhs-company-inst
+http://example.org/ontology/SC/coblaco_dhs-company-inst
+http://example.org/ontology/SC/low-wind_az-company-inst
+http://example.org/ontology/SC/suntech-power_d&b-company-inst
+Total rows output: 4

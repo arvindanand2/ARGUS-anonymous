@@ -1,0 +1,53 @@
+{
+  "clauses": [
+    {
+      "object_hint": "city",
+      "connective": "IMPLIED",
+      "type": "spo",
+      "subject_hint": "manufacturers",
+      "relation_hint": "located in"
+    },
+    {
+      "object_hint": "ZIP code",
+      "connective": "IMPLIED",
+      "type": "spo",
+      "subject_hint": "manufacturers",
+      "relation_hint": "has zip code"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "ISO Quality",
+      "iri": "http://example.org/ontology/SC/ISOQualityCertificate"
+    },
+    {
+      "label": "ISO 9001",
+      "iri": "http://example.org/ontology/SC/ISO9001"
+    },
+    {
+      "label": "FDA",
+      "iri": "http://example.org/ontology/SC/FDA"
+    },
+    {
+      "label": "NIST",
+      "iri": "http://example.org/ontology/SC/nist"
+    },
+    {
+      "label": "LEED",
+      "iri": "http://example.org/ontology/SC/LEED"
+    },
+    {
+      "label": "Quality",
+      "iri": "http://example.org/ontology/SC/QualityCertificate"
+    },
+    {
+      "label": "VDA",
+      "iri": "http://example.org/ontology/SC/VDA"
+    },
+    {
+      "label": "ASME",
+      "iri": "http://example.org/ontology/SC/ASME"
+    }
+  ]
+}

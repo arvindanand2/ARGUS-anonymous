@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "type": "spo",
+      "subject_hint": "manufacturers",
+      "connective": "AND",
+      "filter": {
+        "op": "eq",
+        "value": "^A",
+        "unit": "",
+        "min": null,
+        "max": null
+      },
+      "relation_hint": "company name term",
+      "object_hint": "^A"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "BABA",
+      "iri": "http://example.org/ontology/SC/BABA"
+    },
+    {
+      "label": "ASME",
+      "iri": "http://example.org/ontology/SC/ASME"
+    },
+    {
+      "label": "Kosher Approved",
+      "iri": "http://example.org/ontology/SC/KosherApproved"
+    },
+    {
+      "label": "FDA",
+      "iri": "http://example.org/ontology/SC/FDA"
+    },
+    {
+      "label": "AWS Welder",
+      "iri": "http://example.org/ontology/SC/AWSWelder"
+    },
+    {
+      "label": "VDA",
+      "iri": "http://example.org/ontology/SC/VDA"
+    },
+    {
+      "label": "FDA PMA",
+      "iri": "http://example.org/ontology/SC/FDAPMA"
+    },
+    {
+      "label": "AS 9102",
+      "iri": "http://example.org/ontology/SC/AS9102"
+    },
+    {
+      "label": "AS 9000",
+      "iri": "http://example.org/ontology/SC/AS9000"
+    },
+    {
+      "label": "ISO 9001",
+      "iri": "http://example.org/ontology/SC/ISO9001"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+manufacturer	label
+http://example.org/ontology/SC/actionpowdercoating_dhs-company-inst	Action Powder Coating
+http://example.org/ontology/SC/advancedcoating_mskg-company-inst	Advanced Coating
+http://example.org/ontology/SC/americanpowder_dhs-company-inst	American Powder Coatings
+http://example.org/ontology/SC/augustacoating_dhs-company-inst	Augusta Coating & Manufacturing, LLC
+http://example.org/ontology/SC/augustafiberglass_mskg-company-inst	Augusta Fiberglass Coatings, Inc.
+http://example.org/ontology/SC/carbinite_mskg-company-inst	Carbinite Metal Coatings
+http://example.org/ontology/SC/classiccoatings_dhs-company-inst	Classic Coatings Inc.
+http://example.org/ontology/SC/coatingsystems_mskg-company-inst	Coating Systems, Inc.
+http://example.org/ontology/SC/creativecoatingsco_mskg-company-inst	Creative Coatings Company, Inc.
+http://example.org/ontology/SC/crestcoating_mskg-company-inst	Crest Coating, Inc.
+http://example.org/ontology/SC/dlpcoatings_dhs-company-inst	DLP Coatings, Inc.
+http://example.org/ontology/SC/dynamiccoatingsinc_mskg-company-inst	Dynamic Coatings, Inc.
+http://example.org/ontology/SC/electro-coatings_dhs-company-inst	Electro-Coatings
+http://example.org/ontology/SC/expertcoating-mi_mskg-company-inst	Expert Coating Company, Inc.
+http://example.org/ontology/SC/gartnercoatings_dhs-company-inst	Gartner Coatings
+http://example.org/ontology/SC/georgiapowdercoating_dhs-company-inst	Georgia Powder Coating
+http://example.org/ontology/SC/haleyindustrial_dhs-company-inst	Haley Industrial Coatings & Linings Inc.
+http://example.org/ontology/SC/houstonplating_dhs-company-inst	Houston Plating & Coatings
+http://example.org/ontology/SC/inlandpowder_dhs-company-inst	Inland Powder Coating
+http://example.org/ontology/SC/jitpowdercoating_dhs-company-inst	JIT Powder Coating
+http://example.org/ontology/SC/jnsglass_mskg-company-inst	JNS Glass & Coatings
+http://example.org/ontology/SC/kettlemorainecoatings_dhs-company-inst	Kettle Moraine Coatings
+http://example.org/ontology/SC/klingecoatings_dhs-company-inst	Klinge Coatings
+http://example.org/ontology/SC/lvpcp_dhs-company-inst	Powder Coating Plus
+http://example.org/ontology/SC/marchcoatings_dhs-company-inst	March Coatings Ventures, LLC.
+http://example.org/ontology/SC/matrixcoat_mskg-company-inst	Matrix Coatings Corp.
+http://example.org/ontology/SC/metalcoatingcompany_dhs-company-inst	Metal Coating Company
+http://example.org/ontology/SC/mobilepipewrappers_dhs-company-inst	Mobile Coating Solutions, Inc.
+http://example.org/ontology/SC/natcoat_mskg-company-inst	National Coating Corporation
+http://example.org/ontology/SC/niskucoatings_mskg-company-inst	Nisku Industrial Coatings
+http://example.org/ontology/SC/ocplating_dhs-company-inst	Orange County Powder Coating
+http://example.org/ontology/SC/olympicpowdercoating_dhs-company-inst	OLYMPIC POWDER COATING, INC.
+http://example.org/ontology/SC/ourpowdercoating_dhs-company-inst	Our Powder Coating, Inc.
+http://example.org/ontology/SC/pacpowder_dhs-company-inst	Pacific Powder Coating & Manufacturing
+http://example.org/ontology/SC/perfectionpowdercoating_dhs-company-inst	Perfection Powder Coating
+http://example.org/ontology/SC/performancecoating_dhs-company-inst	STP Performance Coating, LLC
+http://example.org/ontology/SC/portlandpowder_dhs-company-inst	Portland Powder Coating, Inc
+http://example.org/ontology/SC/powdercoatingspecialties_dhs-company-inst	Powder Coating Specialties, Inc.
+http://example.org/ontology/SC/precisioncoating_mskg-company-inst	Precision Coating Company, LLC
+http://example.org/ontology/SC/precisioncoatings_mskg-company-inst	Precision Coatings, Inc.
+http://example.org/ontology/SC/precisioncoatingtech_mskg-company-inst	Precision Coating Technology & Manufacturing Inc.
+http://example.org/ontology/SC/progressive-coating_dhs-company-inst	Progressive Coating
+http://example.org/ontology/SC/proteccoating_dhs-company-inst	Pro-Tec Coating Company
+http://example.org/ontology/SC/riecoatings_mskg-company-inst	RIE Coatings
+http://example.org/ontology/SC/scscoatings_dhs-company-inst	Specialty Coating Systems Inc.
+http://example.org/ontology/SC/steelcoatings_dhs-company-inst	Steel Coatings
+http://example.org/ontology/SC/sunkotecoatings_mskg-company-inst	Sunkote Coatings, Inc.
+http://example.org/ontology/SC/tciinc_mskg-company-inst	Technical Coating International Inc.
+http://example.org/ontology/SC/tfcplating_dhs-company-inst	TFC - Technical Finishes and Coatings, Inc.
+http://example.org/ontology/SC/tmicoatings_dhs-company-inst	TMI Coatings, Inc.
+http://example.org/ontology/SC/toefco_dhs-company-inst	Toefco Engineered Coating Systems, LLC
+http://example.org/ontology/SC/turnkeycoatings_dhs-company-inst	Turn-Key Coatings
+http://example.org/ontology/SC/universalcoating_dhs-company-inst	Universal Coating, Inc.
+http://example.org/ontology/SC/westerncoating_dhs-company-inst	Western Coating, Inc.
+http://example.org/ontology/SC/winonapowder_dhs-company-inst	Winona Powder Coating
+http://example.org/ontology/SC/sunlandcoatingsmfg_az-company-inst	Sunland Coatings MFG
+http://example.org/ontology/SC/staticcustomcoatings_az-company-inst	Static Custom Coatings
+http://example.org/ontology/SC/desertcoating_az-company-inst	Desert Coating Solutions
+http://example.org/ontology/SC/suntechcoatings_d&b-company-inst	Sun Tech Coatings
+http://example.org/ontology/SC/vynepowdercoating_d&b-company-inst	vyne powder coating
+http://example.org/ontology/SC/jmlcoating_d&b-company-inst	JML Coating LLC
+http://example.org/ontology/SC/mc-crystalcoatings_d&b-company-inst	MC Crystal Coatings
+http://example.org/ontology/SC/pcazpowdercoating_d&b-company-inst	Powder Coating AZ
+http://example.org/ontology/SC/phoenixalliedasphalt_d&b-company-inst	allied asphalt paving and sealcoating, inc
+http://example.org/ontology/SC/powdercoatphoenix_d&b-company-inst	Phoenix Powder Coating
+http://example.org/ontology/SC/newagecabinetryandcoatings_d&b-company-inst	New Age Cabinetry & Coatings, Inc.
+http://example.org/ontology/SC/conformalcoating_d&b-company-inst	Conformal Coating Technologies
+http://example.org/ontology/SC/diamondcoatings_d&b-company-inst	Diamond Coatings Inc.
+http://example.org/ontology/SC/gorillaindustrial_d&b-company-inst	Gorilla Industrial Coatings
+http://example.org/ontology/SC/intrepidcoatings_d&b-company-inst	Intrepid Coatings, Inc.
+http://example.org/ontology/SC/arcpowdercoating_d&b-company-inst	ARC Coatings
+http://example.org/ontology/SC/alphatechcoatings_d&b-company-inst	Desert Coating Solutions
+http://example.org/ontology/SC/azcustomcoatings_d&b-company-inst	AZ Custom Coatings
+http://example.org/ontology/SC/bestfloorcoatingsaz_d&b-company-inst	Best Floor Coatings LLC
+http://example.org/ontology/SC/coatingtechnologiesllc_d&b-company-inst	Coating Technologies LLC
+http://example.org/ontology/SC/cabinetcoatings_d&b-company-inst	Cabinet Coatings of America
+http://example.org/ontology/SC/prestigeprotectivecoatings_d&b-company-inst	Prestige Protective Coatings
+http://example.org/ontology/SC/controlledcoatings_d&b-company-inst	ControlledCoatings.com
+Total rows output: 78

@@ -1,0 +1,3 @@
+product	productLabel	numManufacturers
+http://example.org/ontology/SC/Accessories-product	Accessories	345
+Total rows output: 1

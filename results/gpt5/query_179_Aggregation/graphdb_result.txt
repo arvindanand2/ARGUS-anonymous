@@ -1,0 +1,93 @@
+state	stateLabel	totalProcessCapabilities	totalMaterialCapabilities
+http://example.org/ontology/SC/28054-State	28054	4	2
+http://example.org/ontology/SC/74523-State	74523	7	15
+http://example.org/ontology/SC/90763-State	90763	7	14
+http://example.org/ontology/SC/Ala.-State	Ala.	1	1
+http://example.org/ontology/SC/Alabama-State	Alabama	634	660
+http://example.org/ontology/SC/Alaska-State	Alaska	27	37
+http://example.org/ontology/SC/Arizona-State	Arizona	5366	9127
+http://example.org/ontology/SC/Arkansas-State	Arkansas	252	307
+http://example.org/ontology/SC/Baden-WÃ%C2%83Â%C2%83Ã%C2%82Â%C2%83Ã%C2%83Â%C2%82Ã%C2%82Â%C2%83Ã%C2%83Â%C2%83Ã%C2%82Â%C2%82Ã%C2%83Â%C2%82Ã%C2%82Â£Ã%C2%83Â%C2%83Ã%C2%82Â%C2%83Ã%C2%83Â%C2%82Ã%C2%82Â%C2%85Ã%C2%83Â%C2%83Ã%C2%82Â%C2%82Ã%C2%83Â%C2%82Ã%C2%82Â%C2%93rttemberg-State	Baden-WÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ£ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂrttemberg	0	0
+http://example.org/ontology/SC/Bo-State	Bo	4	13
+http://example.org/ontology/SC/California-State	California	5104	5948
+http://example.org/ontology/SC/China-State	China	10	5
+http://example.org/ontology/SC/Colorado-State	Colorado	548	610
+http://example.org/ontology/SC/Connecticut-State	Connecticut	502	539
+http://example.org/ontology/SC/Dc-State	Dc	9	14
+http://example.org/ontology/SC/Delaware-State	Delaware	72	63
+http://example.org/ontology/SC/Delhi-State	Delhi	6	16
+http://example.org/ontology/SC/Estado%20De%20MÃ%C2%83Â%C2%83Ã%C2%82Â%C2%83Ã%C2%83Â%C2%82Ã%C2%82Â%C2%83Ã%C2%83Â%C2%83Ã%C2%82Â%C2%82Ã%C2%83Â%C2%82Ã%C2%82Â£Ã%C2%83Â%C2%83Ã%C2%82Â%C2%83Ã%C2%83Â%C2%82Ã%C2%82Â¢Ã%C2%83Â%C2%83Ã%C2%82Â%C2%82Ã%C2%83Â%C2%82Ã%C2%82Â%C2%80Ã%C2%83Â%C2%83Ã%C2%82Â%C2%82Ã%C2%83Â%C2%82Ã%C2%82Â°Xico-State	Estado De MÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ£ÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ°Xico	0	0
+http://example.org/ontology/SC/Florida-State	Florida	1016	1018
+http://example.org/ontology/SC/France-State	France	5	21
+http://example.org/ontology/SC/Fujian-State	Fujian	21	9
+http://example.org/ontology/SC/Georgia-State	Georgia	817	942
+http://example.org/ontology/SC/Guangdong-State	Guangdong	12	7
+http://example.org/ontology/SC/Guja-State	Guja	19	23
+http://example.org/ontology/SC/Hawaii-State	Hawaii	51	57
+http://example.org/ontology/SC/Hebei-State	Hebei	4	10
+http://example.org/ontology/SC/Humb-State	Humb	4	2
+http://example.org/ontology/SC/Idaho-State	Idaho	133	213
+http://example.org/ontology/SC/Illinois-State	Illinois	4482	4679
+http://example.org/ontology/SC/Ind-State	Ind	0	4
+http://example.org/ontology/SC/India-State	India	30	36
+http://example.org/ontology/SC/Indiana-State	Indiana	1938	1984
+http://example.org/ontology/SC/Iowa-State	Iowa	638	609
+http://example.org/ontology/SC/Jiangsu%20P.R.China-State	Jiangsu P.R.China	2	3
+http://example.org/ontology/SC/Kansas-State	Kansas	368	359
+http://example.org/ontology/SC/Karnataka-State	Karnataka	1	14
+http://example.org/ontology/SC/Kentucky-State	Kentucky	349	384
+http://example.org/ontology/SC/Louisiana-State	Louisiana	408	543
+http://example.org/ontology/SC/Maine-State	Maine	101	115
+http://example.org/ontology/SC/Malaysia-State	Malaysia	3	7
+http://example.org/ontology/SC/Maryland-State	Maryland	131	105
+http://example.org/ontology/SC/Massachusetts-State	Massachusetts	509	571
+http://example.org/ontology/SC/Mb-State	Mb	0	0
+http://example.org/ontology/SC/Michigan-State	Michigan	3593	3465
+http://example.org/ontology/SC/Minnesota-State	Minnesota	2015	2200
+http://example.org/ontology/SC/Mississippi-State	Mississippi	136	182
+http://example.org/ontology/SC/Missouri-State	Missouri	1000	1172
+http://example.org/ontology/SC/Montana-State	Montana	78	77
+http://example.org/ontology/SC/N.C.-State	N.C.	17	6
+http://example.org/ontology/SC/Nebraska-State	Nebraska	333	318
+http://example.org/ontology/SC/Nevada-State	Nevada	184	272
+http://example.org/ontology/SC/New%20Hampshire-State	New Hampshire	242	233
+http://example.org/ontology/SC/New%20Jersey-State	New Jersey	652	612
+http://example.org/ontology/SC/New%20Mexico-State	New Mexico	171	172
+http://example.org/ontology/SC/New%20York-State	New York	788	756
+http://example.org/ontology/SC/North%20Carolina-State	North Carolina	455	480
+http://example.org/ontology/SC/North%20Dakota-State	North Dakota	100	103
+http://example.org/ontology/SC/Ohio-State	Ohio	3032	2980
+http://example.org/ontology/SC/Oklahoma-State	Oklahoma	425	576
+http://example.org/ontology/SC/Oregon-State	Oregon	765	877
+http://example.org/ontology/SC/P.R.%20China-State	P.R. China	2	7
+http://example.org/ontology/SC/P.R.China-State	P.R.China	4	15
+http://example.org/ontology/SC/Pennsylvania-State	Pennsylvania	1290	1388
+http://example.org/ontology/SC/Pennsylvanie-State	Pennsylvanie	0	0
+http://example.org/ontology/SC/Pr-State	Pr	6	7
+http://example.org/ontology/SC/Prc-State	Prc	19	19
+http://example.org/ontology/SC/Qro-State	Qro	7	2
+http://example.org/ontology/SC/QuerÃ%C2%83Â%C2%83Ã%C2%82Â%C2%83Ã%C2%83Â%C2%82Ã%C2%82Â%C2%83Ã%C2%83Â%C2%83Ã%C2%82Â%C2%82Ã%C2%83Â%C2%82Ã%C2%82Â£Ã%C2%83Â%C2%83Ã%C2%82Â%C2%83Ã%C2%83Â%C2%82Ã%C2%82Â%C2%82Ã%C2%83Â%C2%83Ã%C2%82Â%C2%82Ã%C2%83Â%C2%82Ã%C2%82Â©Taro-State	QuerÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ£ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©Taro	2	1
+http://example.org/ontology/SC/Rhode%20Island-State	Rhode Island	68	81
+http://example.org/ontology/SC/Rn-State	Rn	10	3
+http://example.org/ontology/SC/Shanghai-State	Shanghai	16	18
+http://example.org/ontology/SC/Singapore-State	Singapore	23	38
+http://example.org/ontology/SC/South%20Carolina-State	South Carolina	369	364
+http://example.org/ontology/SC/South%20Dakota-State	South Dakota	143	155
+http://example.org/ontology/SC/Sp-State	Sp	5	12
+http://example.org/ontology/SC/Surrey-State	Surrey	8	2
+http://example.org/ontology/SC/Tamil%20Nadu-State	Tamil Nadu	12	20
+http://example.org/ontology/SC/Tennessee-State	Tennessee	752	800
+http://example.org/ontology/SC/Texas-State	Texas	2741	3023
+http://example.org/ontology/SC/Tun-State	Tun	14	17
+http://example.org/ontology/SC/Ukraine-State	Ukraine	0	0
+http://example.org/ontology/SC/Ut.-State	Ut.	8	3
+http://example.org/ontology/SC/Utah-State	Utah	381	447
+http://example.org/ontology/SC/Uttar%20Pradesh-State	Uttar Pradesh	0	0
+http://example.org/ontology/SC/Vermont-State	Vermont	40	31
+http://example.org/ontology/SC/Virginia-State	Virginia	253	279
+http://example.org/ontology/SC/Washington-State	Washington	707	792
+http://example.org/ontology/SC/Wc1E%207Bt,%20Uk-State	Wc1E 7Bt, Uk	5	5
+http://example.org/ontology/SC/West%20Virginia-State	West Virginia	8	6
+http://example.org/ontology/SC/Wisconsin-State	Wisconsin	3288	3075
+http://example.org/ontology/SC/Wyoming-State	Wyoming	38	56
+Total rows output: 91

@@ -1,0 +1,42 @@
+{
+  "clauses": [],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "ITAR",
+      "iri": "http://example.org/ontology/SC/ITAR"
+    },
+    {
+      "label": "Aerospace Quality",
+      "iri": "http://example.org/ontology/SC/AerospaceQualityCertificate"
+    },
+    {
+      "label": "NIST",
+      "iri": "http://example.org/ontology/SC/nist"
+    },
+    {
+      "label": "QS Quality",
+      "iri": "http://example.org/ontology/SC/QSQuality"
+    },
+    {
+      "label": "Quality",
+      "iri": "http://example.org/ontology/SC/QualityCertificate"
+    },
+    {
+      "label": "ISO Quality",
+      "iri": "http://example.org/ontology/SC/ISOQualityCertificate"
+    },
+    {
+      "label": "Professional",
+      "iri": "http://example.org/ontology/SC/Professional"
+    },
+    {
+      "label": "NIST 800171",
+      "iri": "http://example.org/ontology/SC/NIST800171"
+    },
+    {
+      "label": "TL 9000",
+      "iri": "http://example.org/ontology/SC/TL9000"
+    }
+  ]
+}

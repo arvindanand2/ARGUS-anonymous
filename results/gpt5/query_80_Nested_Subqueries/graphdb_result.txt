@@ -1,0 +1,5 @@
+stateName	manufacturerCount
+Florida	183
+New York	121
+Texas	600
+Total rows output: 3

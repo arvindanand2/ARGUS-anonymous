@@ -1,0 +1,53 @@
+{
+  "clauses": [
+    {
+      "type": "spo",
+      "subject_hint": "manufacturers",
+      "connective": "AND",
+      "relation_hint": "has primary NAICS"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "NIST",
+      "iri": "http://example.org/ontology/SC/nist"
+    },
+    {
+      "label": "NADCAP",
+      "iri": "http://example.org/ontology/SC/NADCAP"
+    },
+    {
+      "label": "ISO Quality",
+      "iri": "http://example.org/ontology/SC/ISOQualityCertificate"
+    },
+    {
+      "label": "ITAR",
+      "iri": "http://example.org/ontology/SC/ITAR"
+    },
+    {
+      "label": "NIST 800171",
+      "iri": "http://example.org/ontology/SC/NIST800171"
+    },
+    {
+      "label": "ISO 9001",
+      "iri": "http://example.org/ontology/SC/ISO9001"
+    },
+    {
+      "label": "QS Quality",
+      "iri": "http://example.org/ontology/SC/QSQuality"
+    },
+    {
+      "label": "AS 9102",
+      "iri": "http://example.org/ontology/SC/AS9102"
+    },
+    {
+      "label": "ASME",
+      "iri": "http://example.org/ontology/SC/ASME"
+    },
+    {
+      "label": "Quality",
+      "iri": "http://example.org/ontology/SC/QualityCertificate"
+    }
+  ]
+}

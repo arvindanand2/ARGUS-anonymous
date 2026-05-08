@@ -1,0 +1,54 @@
+{
+  "clauses": [
+    {
+      "object_hint": "Casting",
+      "connective": "AND",
+      "type": "spo",
+      "subject_hint": "manufacturers",
+      "relation_hint": "has process capability"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "Sand Casting",
+      "iri": "http://example.org/ontology/SC/SandCastingCapability"
+    },
+    {
+      "label": "Die Casting",
+      "iri": "http://example.org/ontology/SC/DieCastingCapability"
+    },
+    {
+      "label": "Casting",
+      "iri": "http://example.org/ontology/SC/CastingCapability"
+    },
+    {
+      "label": "Gravity Casting",
+      "iri": "http://example.org/ontology/SC/GravityCastingCapability"
+    },
+    {
+      "label": "Permanent Mold Casting",
+      "iri": "http://example.org/ontology/SC/PermanentMoldCastingCapability"
+    },
+    {
+      "label": "Ceramic Mold Casting",
+      "iri": "http://example.org/ontology/SC/CeramicMoldCastingCapability"
+    },
+    {
+      "label": "Investment Casting",
+      "iri": "http://example.org/ontology/SC/InvestmentCastingCapability"
+    },
+    {
+      "label": "Machining Of Casting",
+      "iri": "http://example.org/ontology/SC/MachiningOfCastingCapability"
+    },
+    {
+      "label": "Squeeze Casting",
+      "iri": "http://example.org/ontology/SC/SqueezeCastingCapability"
+    },
+    {
+      "label": "Hot Chamber Die Casting",
+      "iri": "http://example.org/ontology/SC/HotChamberDieCastingCapability"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+site	latitude
+http://example.org/ontology/SC/boydaluminum_dhs-site-Springfield-65802.0	37.2239201
+http://example.org/ontology/SC/custom-metalcraft_dhs-site-Springfield-65803.0	37.2247904
+http://example.org/ontology/SC/elpruitt_dhs-site-Springfield-62707.0	39.8442341
+http://example.org/ontology/SC/esterlineandsons_mskg-site-Springfield-45502.0	39.860825
+http://example.org/ontology/SC/kansasmfg_mskg-site-Springfield-62704.0	39.772463
+http://example.org/ontology/SC/metalproducts_dhs-site-Springfield-97478.0	44.0596797
+http://example.org/ontology/SC/nashmanufacturing_mskg-site-Springfield-1109.0	42.119293
+http://example.org/ontology/SC/pentaflex_mskg-site-Springfield-45502.0	39.860825
+http://example.org/ontology/SC/polyfabplastics_mskg-site-Springfield-65802.0	37.20745
+http://example.org/ontology/SC/presstechnology_mskg-site-Springfield-45504.0	39.946846
+http://example.org/ontology/SC/quadjay_mskg-site-Springfield-37172.0	36.51351
+http://example.org/ontology/SC/rmc-bigcnc_dhs-site-Springfield-62704.0	39.7871224
+http://example.org/ontology/SC/rosemetalproducts_dhs-site-Springfield-65803.0	37.2256988
+http://example.org/ontology/SC/selvaggiosteel_dhs-site-Springfield-62702.0	39.8119971
+http://example.org/ontology/SC/tankcomponents_dhs-site-Springfield-65803.0	37.2414305
+http://example.org/ontology/SC/taylor-mfg_mskg-site-Springfield-45504.0	39.946846
+http://example.org/ontology/SC/teamd3_mskg-site-Springfield-65803.0	37.299377
+http://example.org/ontology/SC/voith_dhs-site-Springfield-97478.0	44.0590792
+http://example.org/ontology/SC/wellbiltind_mskg-site-Springfield-7081.0	40.701101
+http://example.org/ontology/SC/wyliesteel_dhs-site-Springfield-37172	36.4970346
+Total rows output: 20

@@ -1,0 +1,53 @@
+{
+  "clauses": [
+    {
+      "object_hint": "Robotics",
+      "connective": "AND",
+      "type": "spo",
+      "subject_hint": "companies",
+      "relation_hint": "company name term"
+    },
+    {
+      "object_hint": "city",
+      "connective": "AND",
+      "type": "spo",
+      "subject_hint": "companies",
+      "relation_hint": "located in"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "Techtron",
+      "iri": "http://example.org/ontology/SC/TechtronProcessingCapability"
+    },
+    {
+      "label": "Professional",
+      "iri": "http://example.org/ontology/SC/Professional"
+    },
+    {
+      "label": "Five Axis Machining",
+      "iri": "http://example.org/ontology/SC/FiveAxisMachiningCapability"
+    },
+    {
+      "label": "Rotary Broaching",
+      "iri": "http://example.org/ontology/SC/RotaryBroachingCapability"
+    },
+    {
+      "label": "NIST",
+      "iri": "http://example.org/ontology/SC/nist"
+    },
+    {
+      "label": "CNC Cylindrical Grinding",
+      "iri": "http://example.org/ontology/SC/CNCCylindricalGrindingCapability"
+    },
+    {
+      "label": "CNC Laser Cutting",
+      "iri": "http://example.org/ontology/SC/CNCLaserCuttingCapability"
+    },
+    {
+      "label": "Seven Axis Machining",
+      "iri": "http://example.org/ontology/SC/SevenAxisMachiningCapability"
+    }
+  ]
+}

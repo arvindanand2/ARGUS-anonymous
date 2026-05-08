@@ -1,0 +1,69 @@
+{
+  "clauses": [
+    {
+      "object_hint": "Metal",
+      "connective": "AND",
+      "type": "spo",
+      "filter": {
+        "op": "eq",
+        "value": "contains",
+        "unit": "substring",
+        "min": null,
+        "max": null
+      },
+      "subject_hint": "companies",
+      "relation_hint": "company name term"
+    },
+    {
+      "connective": "AND",
+      "type": "spo",
+      "subject_hint": "companies",
+      "relation_hint": "has material capability"
+    }
+  ],
+  "mapping": [
+    "Assumed substring match for company name term"
+  ],
+  "relevant_iris": [
+    {
+      "label": "Metal",
+      "iri": "http://example.org/ontology/SC/MetalProcessingCapability"
+    },
+    {
+      "label": "Metal Joining",
+      "iri": "http://example.org/ontology/SC/JoiningCapability"
+    },
+    {
+      "label": "Sheet Metal Processing",
+      "iri": "http://example.org/ontology/SC/SheetMetalProcessingProcessingCapability"
+    },
+    {
+      "label": "Super Alloy",
+      "iri": "http://example.org/ontology/SC/SuperAlloyProcessingCapability"
+    },
+    {
+      "label": "Metal Additive Manufacturing",
+      "iri": "http://example.org/ontology/SC/AdditiveManufacturingCapability"
+    },
+    {
+      "label": "Exotic Material",
+      "iri": "http://example.org/ontology/SC/ExoticMaterialProcessingCapability"
+    },
+    {
+      "label": "Metal Coating",
+      "iri": "http://example.org/ontology/SC/VaporizedMetalCoatingCapability"
+    },
+    {
+      "label": "Alloy",
+      "iri": "http://example.org/ontology/SC/AlloyProcessingCapability"
+    },
+    {
+      "label": "Metal Forming",
+      "iri": "http://example.org/ontology/SC/PowderMetalFormingCapability"
+    },
+    {
+      "label": "NADCAP",
+      "iri": "http://example.org/ontology/SC/NADCAP"
+    }
+  ]
+}

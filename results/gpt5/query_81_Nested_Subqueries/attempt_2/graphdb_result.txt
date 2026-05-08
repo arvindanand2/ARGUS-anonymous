@@ -1,0 +1,24 @@
+state	stateLabel	manufacturer	manufacturerLabel	employees
+http://example.org/ontology/SC/Arizona-State	Arizona	http://example.org/ontology/SC/carlisleit_d&b-company-inst	Amphenol CIT	8533
+http://example.org/ontology/SC/Arizona-State	Arizona	http://example.org/ontology/SC/cavco_d&b-company-inst	cavco	7000
+http://example.org/ontology/SC/California-State	California	http://example.org/ontology/SC/responsiblemetal_dhs-company-inst	Responsible Metal Fab, Inc.	44
+http://example.org/ontology/SC/California-State	California	http://example.org/ontology/SC/bonelli_dhs-company-inst	Bonelli Doors + Windows	25
+http://example.org/ontology/SC/Illinois-State	Illinois	http://example.org/ontology/SC/mppgroup_dhs-company-inst	MPP Group	66
+http://example.org/ontology/SC/Illinois-State	Illinois	http://example.org/ontology/SC/pwathletic_az-company-inst	PW Athletic	25
+http://example.org/ontology/SC/Kansas-State	Kansas	http://example.org/ontology/SC/missionclay_dhs-company-inst	Mission Clay Products, LLC	30
+http://example.org/ontology/SC/Louisiana-State	Louisiana	http://example.org/ontology/SC/ashindustries_mskg-company-inst	Ash Industries	2
+http://example.org/ontology/SC/Maryland-State	Maryland	http://example.org/ontology/SC/bearcatpumps_az-company-inst	Bearcat Pumps	9
+http://example.org/ontology/SC/Maryland-State	Maryland	http://example.org/ontology/SC/pac-clad_dhs-company-inst	PETERSEN ALUMINUM CORP.	8
+http://example.org/ontology/SC/Minnesota-State	Minnesota	http://example.org/ontology/SC/actionfabricating_dhs-company-inst	Action Fabricating, Inc.	6
+http://example.org/ontology/SC/Missouri-State	Missouri	http://example.org/ontology/SC/spartech_az-company-inst	Spartech, LLC	10
+http://example.org/ontology/SC/New%20Hampshire-State	New Hampshire	http://example.org/ontology/SC/lasercomponents_az-company-inst	Lasercomponents	5
+http://example.org/ontology/SC/Oregon-State	Oregon	http://example.org/ontology/SC/gratingpacific_dhs-company-inst	GRATING PACIFIC, INC.	6
+http://example.org/ontology/SC/Tamil%20Nadu-State	Tamil Nadu	http://example.org/ontology/SC/flex_mskg-company-inst	Flex Ltd.	5
+http://example.org/ontology/SC/Tennessee-State	Tennessee	http://example.org/ontology/SC/kennametal_dhs-company-inst	KENNAMETAL, INC., WHITE HOUSE GAGE DIV	17
+http://example.org/ontology/SC/Texas-State	Texas	http://example.org/ontology/SC/editraffic_az-company-inst	Eberle Design, Inc.	43
+http://example.org/ontology/SC/Utah-State	Utah	http://example.org/ontology/SC/eurocontempo_az-company-inst	Euro Contempo	8
+http://example.org/ontology/SC/Washington-State	Washington	http://example.org/ontology/SC/silent-aire_az-company-inst	Silent-Aire	150
+http://example.org/ontology/SC/Washington-State	Washington	http://example.org/ontology/SC/prototech_mskg-company-inst	Proto Technologies Inc.	22
+http://example.org/ontology/SC/Wisconsin-State	Wisconsin	http://example.org/ontology/SC/machiningconcepts_dhs-company-inst	Machining Concepts	2
+http://example.org/ontology/SC/Wisconsin-State	Wisconsin	http://example.org/ontology/SC/preplus_dhs-company-inst	Precision Plus	2
+Total rows output: 22

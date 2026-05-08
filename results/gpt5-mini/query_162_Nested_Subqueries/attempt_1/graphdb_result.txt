@@ -1,0 +1,36 @@
+state	stateLabel	org	orgLabel	headcountNum
+http://example.org/ontology/SC/Alabama-State	Alabama	http://example.org/ontology/SC/nucor_dhs-company-inst	Nucor Corporation	16
+http://example.org/ontology/SC/Arizona-State	Arizona	http://example.org/ontology/SC/microchip_d&b-company-inst	Microchip Technology Inc.	22600
+http://example.org/ontology/SC/California-State	California	http://example.org/ontology/SC/sav-onplating_dhs-company-inst	Sav-On Plating	80
+http://example.org/ontology/SC/Illinois-State	Illinois	http://example.org/ontology/SC/ulsinc_az-company-inst	Universal Laser Systems, Inc.	82
+http://example.org/ontology/SC/Indiana-State	Indiana	http://example.org/ontology/SC/superiormetals_dhs-company-inst	Superior Metal Technologies	3
+http://example.org/ontology/SC/Iowa-State	Iowa	http://example.org/ontology/SC/pxg_az-company-inst	Pxg	65
+http://example.org/ontology/SC/Kansas-State	Kansas	http://example.org/ontology/SC/coreslab_az-company-inst	Coreslab Structures	150
+http://example.org/ontology/SC/Karnataka-State	Karnataka	http://example.org/ontology/SC/dopsys_az-company-inst	Doppler Systems, LLC	3
+http://example.org/ontology/SC/Kentucky-State	Kentucky	http://example.org/ontology/SC/atlasmachine_dhs-company-inst	Atlas Machine and Supply, Inc.	1
+http://example.org/ontology/SC/Louisiana-State	Louisiana	http://example.org/ontology/SC/digitalmachining_dhs-company-inst	Digital Machining Systems	4
+http://example.org/ontology/SC/Maine-State	Maine	http://example.org/ontology/SC/asml_az-company-inst	Asml	6690
+http://example.org/ontology/SC/Maryland-State	Maryland	http://example.org/ontology/SC/comtechefdata_az-company-inst	Comtech EF Data	600
+http://example.org/ontology/SC/Massachusetts-State	Massachusetts	http://example.org/ontology/SC/advancedenergy_mskg-company-inst	Advanced Energy Industries Inc.	23000
+http://example.org/ontology/SC/Minnesota-State	Minnesota	http://example.org/ontology/SC/standardaero_az-company-inst	Standardaero	6000
+http://example.org/ontology/SC/Missouri-State	Missouri	http://example.org/ontology/SC/machinesolutions_az-company-inst	Machine Solutions	80
+http://example.org/ontology/SC/Nebraska-State	Nebraska	http://example.org/ontology/SC/bd_dhs-company-inst	BECTON, DICKINSON & CO.	300
+http://example.org/ontology/SC/Nevada-State	Nevada	http://example.org/ontology/SC/ericksoncompanies_az-company-inst	Erickson Companies	1074
+http://example.org/ontology/SC/New%20Hampshire-State	New Hampshire	http://example.org/ontology/SC/dermspectra_az-company-inst	Dermspectra	6
+http://example.org/ontology/SC/New%20Jersey-State	New Jersey	http://example.org/ontology/SC/acme-aero_mskg-company-inst	Acme Aero	70
+http://example.org/ontology/SC/New%20Mexico-State	New Mexico	http://example.org/ontology/SC/alstatesteel_az-company-inst	Alstate Steel	13
+http://example.org/ontology/SC/Ohio-State	Ohio	http://example.org/ontology/SC/brooklynbedding_az-company-inst	Brooklyn Bedding	2
+http://example.org/ontology/SC/Oregon-State	Oregon	http://example.org/ontology/SC/mgcpure_az-company-inst	MGC Pure Chemicals America	106
+http://example.org/ontology/SC/South%20Dakota-State	South Dakota	http://example.org/ontology/SC/jmcorp_az-company-inst	JMC Corporation	42
+http://example.org/ontology/SC/Tamil%20Nadu-State	Tamil Nadu	http://example.org/ontology/SC/taseglobal_az-company-inst	Tase Global	69
+http://example.org/ontology/SC/Tennessee-State	Tennessee	http://example.org/ontology/SC/globalthermoforming_az-company-inst	Global Thermoforming, Inc.	100
+http://example.org/ontology/SC/Texas-State	Texas	http://example.org/ontology/SC/radiusaerospace_az-company-inst	Radius Aerospace, Inc.	160
+http://example.org/ontology/SC/Ukraine-State	Ukraine	http://example.org/ontology/SC/pof-usa_az-company-inst	Pof-Usa	30
+http://example.org/ontology/SC/Utah-State	Utah	http://example.org/ontology/SC/hpmold_az-company-inst	Harris Precision Mold	30
+http://example.org/ontology/SC/Virginia-State	Virginia	http://example.org/ontology/SC/amsafe_az-company-inst	Amsafe Inc.	99
+http://example.org/ontology/SC/Washington-State	Washington	http://example.org/ontology/SC/crafco_az-company-inst	Crafco, Inc.	350
+http://example.org/ontology/SC/Wc1E%207Bt,%20Uk-State	Wc1E 7Bt, Uk	http://example.org/ontology/SC/forms-surfaces_az-company-inst	Forms+Surfaces	15
+http://example.org/ontology/SC/Wisconsin-State	Wisconsin	http://example.org/ontology/SC/gardnermfg_dhs-company-inst	Gardner Manufacturing	2
+http://example.org/ontology/SC/Wisconsin-State	Wisconsin	http://example.org/ontology/SC/machiningconcepts_dhs-company-inst	Machining Concepts	2
+http://example.org/ontology/SC/Wisconsin-State	Wisconsin	http://example.org/ontology/SC/preplus_dhs-company-inst	Precision Plus	2
+Total rows output: 34

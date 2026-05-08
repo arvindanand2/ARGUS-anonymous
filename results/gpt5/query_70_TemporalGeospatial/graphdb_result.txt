@@ -1,0 +1,38 @@
+manufacturer	manufacturerLabel	city	cityLabel
+http://example.org/ontology/SC/accurategauge_dhs-company-inst	Accurate Gauge & Mfg.	http://example.org/ontology/SC/accurategauge_dhs-site-RochesterHills-48309.0-city	Rochester Hills
+http://example.org/ontology/SC/advancemag_dhs-company-inst	Ad-Vance Magnetics	http://example.org/ontology/SC/advancemag_dhs-site-Rochester-46975.0-city	Rochester
+http://example.org/ontology/SC/addisonprec_mskg-company-inst	Addison Precision Manufacturing	http://example.org/ontology/SC/addisonprec_mskg-site-Rochester-14606.0-city	Rochester
+http://example.org/ontology/SC/advantechindustries_mskg-company-inst	Advantech Industries Inc.	http://example.org/ontology/SC/advantechindustries_mskg-site-Rochester-14624.0-city	Rochester
+http://example.org/ontology/SC/azotic_dhs-company-inst	Azotic LLC	http://example.org/ontology/SC/azotic_dhs-site-Rochester-55901.0-city	Rochester
+http://example.org/ontology/SC/bodycote_dhs-company-inst	BODYCOTE THERMAL PROCESSING, INC.	http://example.org/ontology/SC/bodycote_dhs-site-Rochester-14611.0-city	Rochester
+http://example.org/ontology/SC/bushingsinc_mskg-company-inst	Bushings Inc.	http://example.org/ontology/SC/bushingsinc_mskg-site-RochesterHills-48309.0-city	Rochester Hills
+http://example.org/ontology/SC/clymertool_mskg-company-inst	Clymer Precision	http://example.org/ontology/SC/clymertool_mskg-site-RochesterHills-48309.0-city	Rochester Hills
+http://example.org/ontology/SC/damick_dhs-company-inst	Damick Enterprises, Inc.	http://example.org/ontology/SC/damick_dhs-site-RochesterHills-48309.0-city	Rochester Hills
+http://example.org/ontology/SC/domailleengineering_dhs-company-inst	Domaille Engineering	http://example.org/ontology/SC/domailleengineering_dhs-site-Rochester-55906.0-city	Rochester
+http://example.org/ontology/SC/faroindustries_mskg-company-inst	Faro Industries	http://example.org/ontology/SC/faroindustries_mskg-site-Rochester-14606.0-city	Rochester
+http://example.org/ontology/SC/filtrosltd_mskg-company-inst	Filtros Limited	http://example.org/ontology/SC/filtrosltd_mskg-site-EastRochester-14445.0-city	East Rochester
+http://example.org/ontology/SC/fraserfab_dhs-company-inst	Fraser Fab and Machine Inc.	http://example.org/ontology/SC/fraserfab_dhs-site-RochesterHills-48309.0-city	Rochester Hills
+http://example.org/ontology/SC/fultonindustries_dhs-company-inst	Fulton Industries, Inc.	http://example.org/ontology/SC/fultonindustries_dhs-site-Rochester-46975.0-city	Rochester
+http://example.org/ontology/SC/gauthind_dhs-company-inst	Gauthier Industries	http://example.org/ontology/SC/gauthind_dhs-site-Rochester-55901.0-city	Rochester
+http://example.org/ontology/SC/glassfab_mskg-company-inst	Glass Fab Inc.	http://example.org/ontology/SC/glassfab_mskg-site-Rochester-14605.0-city	Rochester
+http://example.org/ontology/SC/harmancorp_mskg-company-inst	Harman Corporation	http://example.org/ontology/SC/harmancorp_mskg-site-Rochester-48307.0-city	Rochester
+http://example.org/ontology/SC/hotmelt-tech_dhs-company-inst	Hot Melt Technologies, Inc.	http://example.org/ontology/SC/hotmelt-tech_dhs-site-Rochester-48309.0-city	Rochester
+http://example.org/ontology/SC/jobsitemobileoffices_dhs-company-inst	Jobsite Mobile Offices	http://example.org/ontology/SC/jobsitemobileoffices_dhs-site-Rochester-46975.0-city	Rochester
+http://example.org/ontology/SC/lexingtonmachining_mskg-company-inst	Lexington Machining LLC	http://example.org/ontology/SC/lexingtonmachining_mskg-site-Rochester-14611.0-city	Rochester
+http://example.org/ontology/SC/microinst_mskg-company-inst	Micro Instrument Corp	http://example.org/ontology/SC/microinst_mskg-site-Rochester-14606.0-city	Rochester
+http://example.org/ontology/SC/micronindustries_mskg-company-inst	Micron Industries	http://example.org/ontology/SC/micronindustries_mskg-site-Rochester-14624.0-city	Rochester
+http://example.org/ontology/SC/millenniummachinery_mskg-company-inst	Millennium Machinery	http://example.org/ontology/SC/millenniummachinery_mskg-site-Rochester-14623.0-city	Rochester
+http://example.org/ontology/SC/pgmcorp_mskg-company-inst	PGM Corporation	http://example.org/ontology/SC/pgmcorp_mskg-site-Rochester-14606.0-city	Rochester
+http://example.org/ontology/SC/ptlengineering_dhs-company-inst	PTL Engineering	http://example.org/ontology/SC/ptlengineering_dhs-site-Rochester-48306.0-city	Rochester
+http://example.org/ontology/SC/pekoprecision_mskg-company-inst	Peko Precision Products	http://example.org/ontology/SC/pekoprecision_mskg-site-Rochester-14606.0-city	Rochester
+http://example.org/ontology/SC/pierceindustries_mskg-company-inst	Pierce Industries	http://example.org/ontology/SC/pierceindustries_mskg-site-Rochester-14624.0-city	Rochester
+http://example.org/ontology/SC/quasar_mskg-company-inst	Quasar Industries	http://example.org/ontology/SC/quasar_mskg-site-RochesterHills-48309.0-city	Rochester Hills
+http://example.org/ontology/SC/rochcnc_dhs-company-inst	Rochester Precision Machine	http://example.org/ontology/SC/rochcnc_dhs-site-Rochester-55904.0-city	Rochester
+http://example.org/ontology/SC/syntecoptics_mskg-company-inst	SYNTECOPTICS	http://example.org/ontology/SC/syntecoptics_mskg-site-Rochester-14606.0-city	Rochester
+http://example.org/ontology/SC/schwickerts_dhs-company-inst	SchwickertÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂs Tecta America	http://example.org/ontology/SC/schwickerts_dhs-site-Rochester-55902.0-city	Rochester
+http://example.org/ontology/SC/ultra-mfg_mskg-company-inst	Ultra Tool and Manufacturing Inc	http://example.org/ontology/SC/ultra-mfg_mskg-site-Rochester-14613.0-city	Rochester
+http://example.org/ontology/SC/unifabplastic_mskg-company-inst	Unifab Inc.	http://example.org/ontology/SC/unifabplastic_mskg-site-Rochester-14608.0-city	Rochester
+http://example.org/ontology/SC/xlionline_mskg-company-inst	XLI Manufacturing	http://example.org/ontology/SC/xlionline_mskg-site-Rochester-14624-city	Rochester
+http://example.org/ontology/SC/allianceppc_mskg-company-inst	alliance precision plastics	http://example.org/ontology/SC/allianceppc_mskg-site-Rochester-14606.0-city	Rochester
+http://example.org/ontology/SC/comptech-edm_mskg-company-inst	comptech-edm, llc	http://example.org/ontology/SC/comptech-edm_mskg-site-Rochester-55906.0-city	Rochester
+Total rows output: 36

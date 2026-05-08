@@ -1,0 +1,63 @@
+{
+  "clauses": [
+    {
+      "type": "spo",
+      "subject_hint": "manufacturers",
+      "connective": "IMPLIED",
+      "relation_hint": "has business description"
+    },
+    {
+      "type": "spo",
+      "subject_hint": "manufacturers",
+      "connective": "AND",
+      "filter": {
+        "op": "eq",
+        "value": "Fabrication",
+        "unit": "",
+        "min": null,
+        "max": null
+      },
+      "relation_hint": "company name term",
+      "object_hint": "Fabrication"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "Fabricating",
+      "iri": "http://example.org/ontology/SC/FabricatingCapability"
+    },
+    {
+      "label": "Semiconductor Fabricating",
+      "iri": "http://example.org/ontology/SC/SemiconductorFabricatingCapability"
+    },
+    {
+      "label": "Professional",
+      "iri": "http://example.org/ontology/SC/Professional"
+    },
+    {
+      "label": "Machining",
+      "iri": "http://example.org/ontology/SC/MachiningCapability"
+    },
+    {
+      "label": "Forming",
+      "iri": "http://example.org/ontology/SC/FormingCapability"
+    },
+    {
+      "label": "Metal Forming",
+      "iri": "http://example.org/ontology/SC/PowderMetalFormingCapability"
+    },
+    {
+      "label": "Sheet Metal Processing",
+      "iri": "http://example.org/ontology/SC/SheetMetalProcessingProcessingCapability"
+    },
+    {
+      "label": "Textile Process",
+      "iri": "http://example.org/ontology/SC/TextileProcessCapability"
+    },
+    {
+      "label": "AS 9102",
+      "iri": "http://example.org/ontology/SC/AS9102"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+manufacturer	label
+http://example.org/ontology/SC/admiraleng_mskg-company-inst	Admiral Engineering & Manufacturing Company, Inc.
+http://example.org/ontology/SC/dimfg_mskg-company-inst	Davis Industries
+http://example.org/ontology/SC/mcmfamily_dhs-company-inst	Mcmillan
+http://example.org/ontology/SC/osbornproducts_dhs-company-inst	Osborn Products, Inc.
+http://example.org/ontology/SC/powill_dhs-company-inst	Powill Manufacturing & Engineering Inc.
+http://example.org/ontology/SC/stewartmfg_dhs-company-inst	Stewart Precision Manufacturing
+Total rows output: 6

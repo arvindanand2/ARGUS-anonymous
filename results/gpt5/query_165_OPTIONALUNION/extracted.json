@@ -1,0 +1,72 @@
+{
+  "clauses": [
+    {
+      "connective": "IMPLIED",
+      "type": "spo",
+      "modifier": {
+        "kind": "order",
+        "k": null,
+        "by": "fallback priority: postal code > postal address text > company name"
+      },
+      "subject_hint": "manufacturers",
+      "relation_hint": "has postal code"
+    },
+    {
+      "connective": "OR",
+      "type": "spo",
+      "modifier": {
+        "kind": "order",
+        "k": null,
+        "by": "fallback priority: postal code > postal address text > company name"
+      },
+      "subject_hint": "manufacturers",
+      "relation_hint": "has postal address text"
+    },
+    {
+      "connective": "OR",
+      "type": "spo",
+      "modifier": {
+        "kind": "order",
+        "k": null,
+        "by": "fallback priority: postal code > postal address text > company name"
+      },
+      "subject_hint": "manufacturers",
+      "relation_hint": "has company name"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "ISO Quality",
+      "iri": "http://example.org/ontology/SC/ISOQualityCertificate"
+    },
+    {
+      "label": "VDA",
+      "iri": "http://example.org/ontology/SC/VDA"
+    },
+    {
+      "label": "ISO 9001",
+      "iri": "http://example.org/ontology/SC/ISO9001"
+    },
+    {
+      "label": "AS 9102",
+      "iri": "http://example.org/ontology/SC/AS9102"
+    },
+    {
+      "label": "HACCP",
+      "iri": "http://example.org/ontology/SC/HACCP"
+    },
+    {
+      "label": "Quality",
+      "iri": "http://example.org/ontology/SC/QualityCertificate"
+    },
+    {
+      "label": "Professional",
+      "iri": "http://example.org/ontology/SC/Professional"
+    },
+    {
+      "label": "Zinc Alloy",
+      "iri": "http://example.org/ontology/SC/ZincAlloyProcessingCapability"
+    }
+  ]
+}

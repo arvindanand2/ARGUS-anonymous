@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "enum_values": [
+        "Texas",
+        "New York",
+        "Florida"
+      ],
+      "type": "scope",
+      "subject_hint": "manufacturers",
+      "connective": "IMPLIED",
+      "relation_hint": "located in"
+    },
+    {
+      "modifier": {
+        "kind": "group",
+        "k": null,
+        "by": "located in"
+      },
+      "type": "modifier",
+      "subject_hint": "manufacturers",
+      "connective": "IMPLIED",
+      "relation_hint": "number of manufacturers"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "QS Quality",
+      "iri": "http://example.org/ontology/SC/QSQuality"
+    },
+    {
+      "label": "NIST",
+      "iri": "http://example.org/ontology/SC/nist"
+    },
+    {
+      "label": "ITAR",
+      "iri": "http://example.org/ontology/SC/ITAR"
+    },
+    {
+      "label": "IATF",
+      "iri": "http://example.org/ontology/SC/IATF"
+    },
+    {
+      "label": "QS 9000",
+      "iri": "http://example.org/ontology/SC/QS9000"
+    },
+    {
+      "label": "FDA",
+      "iri": "http://example.org/ontology/SC/FDA"
+    },
+    {
+      "label": "BABA",
+      "iri": "http://example.org/ontology/SC/BABA"
+    },
+    {
+      "label": "VDA",
+      "iri": "http://example.org/ontology/SC/VDA"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+manufacturer	manufacturerLabel	cityName
+http://example.org/ontology/SC/accurategauge_dhs-company-inst	Accurate Gauge & Mfg.	Rochester Hills
+http://example.org/ontology/SC/addisonprec_mskg-company-inst	Addison Precision Manufacturing	Rochester
+http://example.org/ontology/SC/advancemag_dhs-company-inst	Ad-Vance Magnetics	Rochester
+http://example.org/ontology/SC/advantechindustries_mskg-company-inst	Advantech Industries Inc.	Rochester
+http://example.org/ontology/SC/allianceppc_mskg-company-inst	alliance precision plastics	Rochester
+http://example.org/ontology/SC/azotic_dhs-company-inst	Azotic LLC	Rochester
+http://example.org/ontology/SC/bodycote_dhs-company-inst	BODYCOTE THERMAL PROCESSING, INC.	Rochester
+http://example.org/ontology/SC/bushingsinc_mskg-company-inst	Bushings Inc.	Rochester Hills
+http://example.org/ontology/SC/clymertool_mskg-company-inst	Clymer Precision	Rochester Hills
+http://example.org/ontology/SC/comptech-edm_mskg-company-inst	comptech-edm, llc	Rochester
+http://example.org/ontology/SC/damick_dhs-company-inst	Damick Enterprises, Inc.	Rochester Hills
+http://example.org/ontology/SC/domailleengineering_dhs-company-inst	Domaille Engineering	Rochester
+http://example.org/ontology/SC/faroindustries_mskg-company-inst	Faro Industries	Rochester
+http://example.org/ontology/SC/filtrosltd_mskg-company-inst	Filtros Limited	East Rochester
+http://example.org/ontology/SC/fraserfab_dhs-company-inst	Fraser Fab and Machine Inc.	Rochester Hills
+http://example.org/ontology/SC/fultonindustries_dhs-company-inst	Fulton Industries, Inc.	Rochester
+http://example.org/ontology/SC/gauthind_dhs-company-inst	Gauthier Industries	Rochester
+http://example.org/ontology/SC/glassfab_mskg-company-inst	Glass Fab Inc.	Rochester
+http://example.org/ontology/SC/harmancorp_mskg-company-inst	Harman Corporation	Rochester
+http://example.org/ontology/SC/hotmelt-tech_dhs-company-inst	Hot Melt Technologies, Inc.	Rochester
+http://example.org/ontology/SC/jobsitemobileoffices_dhs-company-inst	Jobsite Mobile Offices	Rochester
+http://example.org/ontology/SC/lexingtonmachining_mskg-company-inst	Lexington Machining LLC	Rochester
+http://example.org/ontology/SC/microinst_mskg-company-inst	Micro Instrument Corp	Rochester
+http://example.org/ontology/SC/micronindustries_mskg-company-inst	Micron Industries	Rochester
+http://example.org/ontology/SC/millenniummachinery_mskg-company-inst	Millennium Machinery	Rochester
+http://example.org/ontology/SC/pekoprecision_mskg-company-inst	Peko Precision Products	Rochester
+http://example.org/ontology/SC/pgmcorp_mskg-company-inst	PGM Corporation	Rochester
+http://example.org/ontology/SC/pierceindustries_mskg-company-inst	Pierce Industries	Rochester
+http://example.org/ontology/SC/ptlengineering_dhs-company-inst	PTL Engineering	Rochester
+http://example.org/ontology/SC/quasar_mskg-company-inst	Quasar Industries	Rochester Hills
+http://example.org/ontology/SC/rochcnc_dhs-company-inst	Rochester Precision Machine	Rochester
+http://example.org/ontology/SC/schwickerts_dhs-company-inst	SchwickertÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂs Tecta America	Rochester
+http://example.org/ontology/SC/syntecoptics_mskg-company-inst	SYNTECOPTICS	Rochester
+http://example.org/ontology/SC/ultra-mfg_mskg-company-inst	Ultra Tool and Manufacturing Inc	Rochester
+http://example.org/ontology/SC/unifabplastic_mskg-company-inst	Unifab Inc.	Rochester
+http://example.org/ontology/SC/xlionline_mskg-company-inst	XLI Manufacturing	Rochester
+Total rows output: 36

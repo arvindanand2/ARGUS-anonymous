@@ -1,0 +1,280 @@
+org	orgLabel	state	stateName
+http://example.org/ontology/SC/2riversupply_mskg-company-inst	2 River Supply, LLC	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/4mprototype_mskg-company-inst	4m Instrument & Tool LLC	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/abcfactories_mskg-company-inst	ABC Factories	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/abqmfg_mskg-company-inst	abq manufacturing	http://example.org/ontology/SC/New%20Mexico-State	New Mexico
+http://example.org/ontology/SC/accufabinc_mskg-company-inst	Accufab Inc.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/accurateforming_mskg-company-inst	Accurate Forming	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/accusealrubber_mskg-company-inst	Accuseal Rubber Inc.	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/acme-aero_mskg-company-inst	Acme Aero	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/addisonprec_mskg-company-inst	Addison Precision Manufacturing	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/advantechindustries_mskg-company-inst	Advantech Industries Inc.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/aeroparts_dhs-company-inst	Aeroparts Manufacturing & Repair, Inc.	http://example.org/ontology/SC/New%20Mexico-State	New Mexico
+http://example.org/ontology/SC/agstech_mskg-company-inst	AGS-Tech, Inc.	http://example.org/ontology/SC/New%20Mexico-State	New Mexico
+http://example.org/ontology/SC/aim-mfg_mskg-company-inst	Advanced Interconnect Manufacturing	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/albany_mskg-company-inst	University at Albany	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/allianceppc_mskg-company-inst	alliance precision plastics	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/amanet_mskg-company-inst	American Management Association	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/andersonbuildingco_dhs-company-inst	Anderson Building Company	http://example.org/ontology/SC/New%20Mexico-State	New Mexico
+http://example.org/ontology/SC/arcadiamfg_mskg-company-inst	Arcadia Manufacturing	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/aremco_mskg-company-inst	Aremco Products Inc.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/armotool_mskg-company-inst	Armo Tool	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/armstrongrm_mskg-company-inst	Armstrong RM	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/asmfab_mskg-company-inst	Ascension Industries	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/astratool_mskg-company-inst	Astra Tool & Instrument	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/avfco_mskg-company-inst	auburn vacuum forming co., inc.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/aztecmachinenm_dhs-company-inst	Aztec Machine & Repair, Inc.	http://example.org/ontology/SC/New%20Mexico-State	New Mexico
+http://example.org/ontology/SC/bachtoolprecision_mskg-company-inst	Bach Tool Precision	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/baronmachine_mskg-company-inst	Baron Machine Company	http://example.org/ontology/SC/New%20Hampshire-State	New Hampshire
+http://example.org/ontology/SC/bauerprecision_mskg-company-inst	Bauer Precision	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/bbprecision_mskg-company-inst	B&B Precision Manufacturing, Inc.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/bestmachineinc_mskg-company-inst	Best Machine Inc.	http://example.org/ontology/SC/New%20Hampshire-State	New Hampshire
+http://example.org/ontology/SC/betar_mskg-company-inst	Betar, Inc.	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/bgatechnology_mskg-company-inst	BGA Test & Technology	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/blissmachine_mskg-company-inst	Bliss Machine, Inc.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/bodycote_dhs-company-inst	BODYCOTE THERMAL PROCESSING, INC.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/boguemachine_dhs-company-inst	Bogue Machine Company	http://example.org/ontology/SC/New%20Mexico-State	New Mexico
+http://example.org/ontology/SC/brakewell_mskg-company-inst	Brakewell Steel, Inc.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/brewster-washers_mskg-company-inst	Brewster Washers	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/brunnerent_mskg-company-inst	Brunner Enterprises Inc.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/candk_dhs-company-inst	Chalmers & Kubeck	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/car-eng_mskg-company-inst	Car Engineering and Manufacturing	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/ccautomatics_mskg-company-inst	C&C Automatics, Inc.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/cgms_dhs-company-inst	Clay-Groomer Machine Shop	http://example.org/ontology/SC/New%20Mexico-State	New Mexico
+http://example.org/ontology/SC/checkmateindustries_mskg-company-inst	Check-Mate Industries	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/cladmetal_mskg-company-inst	Clad Metal Specialties	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/classictube_mskg-company-inst	Classic Tube	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/cmgplastics_mskg-company-inst	CMG Plastics	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/cmprecisiontech_mskg-company-inst	C&M Precision Tech	http://example.org/ontology/SC/New%20Hampshire-State	New Hampshire
+http://example.org/ontology/SC/cncwerx_mskg-company-inst	CNC Werx	http://example.org/ontology/SC/New%20Hampshire-State	New Hampshire
+http://example.org/ontology/SC/coining_mskg-company-inst	Coining MFG	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/comstockindustries_mskg-company-inst	Comstock Industries	http://example.org/ontology/SC/New%20Hampshire-State	New Hampshire
+http://example.org/ontology/SC/continentalmachiningco_mskg-company-inst	Continental Machining Company	http://example.org/ontology/SC/New%20Mexico-State	New Mexico
+http://example.org/ontology/SC/contracts-unlimited_mskg-company-inst	Contracts Unlimited, Inc.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/crosbycompany_mskg-company-inst	The Crosby Company	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/crystexcompositesllc_mskg-company-inst	Crystex Composites, LLC	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/ctm-corp_mskg-company-inst	CTM Corporation	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/currierplastics_mskg-company-inst	Currier Plastics	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/datron_mskg-company-inst	Datron Dynamics, Inc.	http://example.org/ontology/SC/New%20Hampshire-State	New Hampshire
+http://example.org/ontology/SC/dcfab_mskg-company-inst	DC Fabricators Inc.	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/derickssheetmetal_mskg-company-inst	Dericks Sheet Metal	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/diacom_mskg-company-inst	Diacom Corporation	http://example.org/ontology/SC/New%20Hampshire-State	New Hampshire
+http://example.org/ontology/SC/eaglealloy_mskg-company-inst	Eagle Alloy	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/easternmarble_mskg-company-inst	Eastern Marble & Granite, Inc.	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/echomolding_mskg-company-inst	Echo Molding, Inc.	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/elliottmfg_mskg-company-inst	Elliott Manufacturing	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/elmcotwoinc_mskg-company-inst	Elmco Two, Inc.	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/emachineshop_mskg-company-inst	emachineshop	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/emitechnologies_dhs-company-inst	EMI Technologies, Inc.	http://example.org/ontology/SC/New%20Mexico-State	New Mexico
+http://example.org/ontology/SC/emstech_mskg-company-inst	EMS Technologies, Inc.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/energybeams_mskg-company-inst	Energy Beams, Inc.	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/epcast_mskg-company-inst	Engineered Precision Casting Co., Inc.	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/evsmetal_mskg-company-inst	EVS Metal	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/excelco_mskg-company-inst	Excelco/Newbrook, Inc. (eni)	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/excelmanufacturing_dhs-company-inst	Excel Manufacturing Inc.	http://example.org/ontology/SC/New%20Mexico-State	New Mexico
+http://example.org/ontology/SC/falsoindustries_mskg-company-inst	Falso Industries	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/fancort_mskg-company-inst	Fancort Industries	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/farmingtonheating_dhs-company-inst	Farmington Heating & Metal Company	http://example.org/ontology/SC/New%20Mexico-State	New Mexico
+http://example.org/ontology/SC/faroindustries_mskg-company-inst	Faro Industries	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/fibrematerials_mskg-company-inst	Fibre Materials Corp.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/filtrosltd_mskg-company-inst	Filtros Limited	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/fmprecise_mskg-company-inst	F&M Precise Metals	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/forbes_mskg-company-inst	FORBES	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/fordatlantic_mskg-company-inst	Ford Atlantic	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/framtrak_mskg-company-inst	Fram Trak Industries, Inc.	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/franklowe_mskg-company-inst	Frank Lowe Ltd.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/gauermetal_mskg-company-inst	Gauer Metal Products, Inc.	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/geigertool_mskg-company-inst	Geiger Tool & Manufacturing Company	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/geminivalve_mskg-company-inst	Gemini Valve	http://example.org/ontology/SC/New%20Hampshire-State	New Hampshire
+http://example.org/ontology/SC/glascouv_mskg-company-inst	Glasco UV	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/glass-rite_dhs-company-inst	Glass-rite	http://example.org/ontology/SC/New%20Mexico-State	New Mexico
+http://example.org/ontology/SC/glassfab_mskg-company-inst	Glass Fab Inc.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/glpscorp_mskg-company-inst	Great Lakes Pressed Steel Corporation	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/gmfco_mskg-company-inst	Gilchrist Metal Fabricating Company (GMFCO)	http://example.org/ontology/SC/New%20Hampshire-State	New Hampshire
+http://example.org/ontology/SC/gmroot_mskg-company-inst	G. M. Root, Inc.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/gompc_mskg-company-inst	Micro Precision Components, Inc.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/gotownsend_mskg-company-inst	Townsend Machine, Inc.	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/gpsheetmetal_mskg-company-inst	GP Precision, Inc.	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/granitestateplastics_mskg-company-inst	Granite State Plastics	http://example.org/ontology/SC/New%20Hampshire-State	New Hampshire
+http://example.org/ontology/SC/graphicast_mskg-company-inst	Graphicast	http://example.org/ontology/SC/New%20Hampshire-State	New Hampshire
+http://example.org/ontology/SC/greenercorp_dhs-company-inst	Greener Corporation	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/greenfieldmfg_mskg-company-inst	Greenfield Manufacturing Incorporated	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/gurley_mskg-company-inst	Gurley Precision Instruments	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/hammond-irving_mskg-company-inst	Hammond & Irving, Inc.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/harva_mskg-company-inst	Harva Company, Inc.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/hbpllc_mskg-company-inst	Horschel Brothers Precision, LLC	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/helixindustries_mskg-company-inst	Helix Industries	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/homeseer_mskg-company-inst	Homeseer Technologies LLC	http://example.org/ontology/SC/New%20Hampshire-State	New Hampshire
+http://example.org/ontology/SC/howemachine_mskg-company-inst	Howe Machine & Tool Corp	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/hoytmeter_mskg-company-inst	Hoyt Megginson, LLC	http://example.org/ontology/SC/New%20Hampshire-State	New Hampshire
+http://example.org/ontology/SC/hpcnorthamerican_mskg-company-inst	HPC North American Corp.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/hudsonvalleyplastics_mskg-company-inst	Hudson Valley Plastics	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/huntermfg_mskg-company-inst	Hunter Manufacturing	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/imcquality_dhs-company-inst	Integrated Machining Company	http://example.org/ontology/SC/New%20Mexico-State	New Mexico
+http://example.org/ontology/SC/indiansprings_mskg-company-inst	Indian Springs Manufacturing	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/indimet_mskg-company-inst	Indimet Inc	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/indusmfg_mskg-company-inst	Indus Precision Manufacturing Inc.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/industrialsupportinc_mskg-company-inst	Industrial Support Inc.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/inertiaswitch_mskg-company-inst	Inertia Switch Inc.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/intechpower_mskg-company-inst	Intech Power Corporation	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/integrityironworksnj_mskg-company-inst	Integrity Ironworks, Inc.	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/international-inc_mskg-company-inst	International Tool and Manufacturing	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/jamestownplastics_mskg-company-inst	Jamestown Plastics	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/jerhel_mskg-company-inst	Jerhel Plastics, Inc.	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/jfmachine_mskg-company-inst	JF Machine Inc.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/johnsontooldesign_mskg-company-inst	Johnson Tool Design	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/kellerplastics_mskg-company-inst	Keller Products Inc.	http://example.org/ontology/SC/New%20Hampshire-State	New Hampshire
+http://example.org/ontology/SC/kellerproducts_mskg-company-inst	Keller Products	http://example.org/ontology/SC/New%20Hampshire-State	New Hampshire
+http://example.org/ontology/SC/keyelco_mskg-company-inst	Keystone Electronics Corp.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/keymarkcorp_mskg-company-inst	Keymark Corporation	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/keyspinmfg_mskg-company-inst	Keyspin Manufacturing	http://example.org/ontology/SC/New%20Hampshire-State	New Hampshire
+http://example.org/ontology/SC/kheinmachines_mskg-company-inst	K. Hein Machines, Inc.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/kivortsteel_mskg-company-inst	Kivort Steel	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/laurelbrookrehab_mskg-company-inst	Laurel Brook Rehabilitation & Healthcare Center	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/lexingtonmachining_mskg-company-inst	Lexington Machining LLC	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/libertybrass_mskg-company-inst	Liberty Brass	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/lilandglobal_mskg-company-inst	Liland Global	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/lodolce_mskg-company-inst	Lodolce Machine Co. Inc.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/lpbuilding_dhs-company-inst	L&P Building Supply	http://example.org/ontology/SC/New%20Mexico-State	New Mexico
+http://example.org/ontology/SC/machineshopnm_mskg-company-inst	Hand Precision Machining, Inc.	http://example.org/ontology/SC/New%20Mexico-State	New Mexico
+http://example.org/ontology/SC/macyindustries_mskg-company-inst	Macy Industries	http://example.org/ontology/SC/New%20Hampshire-State	New Hampshire
+http://example.org/ontology/SC/madeinnyc_mskg-company-inst	Made in NYC	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/mae_mskg-company-inst	Department of Mechanical and Aerospace Engineering	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/magneticmetals_mskg-company-inst	Magnetic Metals Corporation	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/mandsmachine_mskg-company-inst	M & S Machine & Tool Corp.	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/marinoware_mskg-company-inst	Marino/Ware	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/marsint_mskg-company-inst	Mars International, Inc.	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/mastercraftmetals_dhs-company-inst	Mastercraft Metals	http://example.org/ontology/SC/New%20Mexico-State	New Mexico
+http://example.org/ontology/SC/materialtech_mskg-company-inst	Material Technology Solutions LLC	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/mechanicalprecision_mskg-company-inst	Mechanical Precision Inc.	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/mediray_mskg-company-inst	Medi-Ray, Inc.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/melanson_mskg-company-inst	The Melanson Company, Inc.	http://example.org/ontology/SC/New%20Hampshire-State	New Hampshire
+http://example.org/ontology/SC/metalineproducts_mskg-company-inst	Metaline Products	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/meteorfoundry_mskg-company-inst	Meteor Foundry Co.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/micro-co_mskg-company-inst	Micro	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/microinst_mskg-company-inst	Micro Instrument Corp	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/micronindustries_mskg-company-inst	Micron Industries	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/millenniummachinery_mskg-company-inst	Millennium Machinery	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/millenniumprecision_mskg-company-inst	Millennium Precision	http://example.org/ontology/SC/New%20Hampshire-State	New Hampshire
+http://example.org/ontology/SC/mimfactories_mskg-company-inst	mimfactories	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/minorrubber_mskg-company-inst	Minor Rubber	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/model-products_mskg-company-inst	Model Products, Inc.	http://example.org/ontology/SC/New%20Mexico-State	New Mexico
+http://example.org/ontology/SC/moldtechrubber_mskg-company-inst	Moldtech, Inc.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/montrosemolders_mskg-company-inst	Montrose Molders Corp.	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/morengmetal_mskg-company-inst	Moreng Metal Products	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/morganmfg_mskg-company-inst	Morgan Manufacturing, Inc.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/mossmantebbs_mskg-company-inst	Mossman Tebbs LLC	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/nationalheat_dhs-company-inst	National Heating and Ventilating	http://example.org/ontology/SC/New%20Mexico-State	New Mexico
+http://example.org/ontology/SC/nbplating_mskg-company-inst	New Brunswick Plating	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/ndsglass_mskg-company-inst	NDS Technologies, Inc.	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/newenglandtubing_mskg-company-inst	New England Tubing	http://example.org/ontology/SC/New%20Hampshire-State	New Hampshire
+http://example.org/ontology/SC/nhbb_dhs-company-inst	New Hampshire Ball Bearings, Inc.	http://example.org/ontology/SC/New%20Hampshire-State	New Hampshire
+http://example.org/ontology/SC/njmep_mskg-company-inst	New Jersey Manufacturing Extension Program (NJMEP)	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/njpt_mskg-company-inst	New Jersey Precision Technologies, Inc.	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/northeastmachine_mskg-company-inst	Northeast Machine & Motor Supply, Inc.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/northeastmetalspinning_mskg-company-inst	Northeast Metal Spinning	http://example.org/ontology/SC/New%20Hampshire-State	New Hampshire
+http://example.org/ontology/SC/northeastprecisioncnc_mskg-company-inst	North East Precision CNC	http://example.org/ontology/SC/New%20Hampshire-State	New Hampshire
+http://example.org/ontology/SC/northernmachininginc_mskg-company-inst	Northern Machining Inc.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/ondrivesus_mskg-company-inst	ondrives.us	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/optimation_mskg-company-inst	Optimation Technology, Inc.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/palmatool_mskg-company-inst	Palma Tool & Die Inc.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/paramountmetalfinishing_mskg-company-inst	Paramount Metal Finishing	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/parkviewmetal_dhs-company-inst	Parkview Metal	http://example.org/ontology/SC/New%20Mexico-State	New Mexico
+http://example.org/ontology/SC/pekoprecision_mskg-company-inst	Peko Precision Products	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/pgmcorp_mskg-company-inst	PGM Corporation	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/pierceindustries_mskg-company-inst	Pierce Industries	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/plantech_mskg-company-inst	Plan Tech, Inc.	http://example.org/ontology/SC/New%20Hampshire-State	New Hampshire
+http://example.org/ontology/SC/podmoremfg_mskg-company-inst	Podmore Manufacturing, Inc.	http://example.org/ontology/SC/New%20Hampshire-State	New Hampshire
+http://example.org/ontology/SC/polymerconversions_mskg-company-inst	Polymer Conversions	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/posimech_mskg-company-inst	Posimech, Inc.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/powerdrivecomponentsinc_mskg-company-inst	Power Drive Components, Inc.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/powers_dhs-company-inst	Dewalt	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/praxisti_mskg-company-inst	Praxis Powder Technology	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/precipart_mskg-company-inst	Precipart	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/precisecomponents_mskg-company-inst	Precise Components & Tool Design, Inc.	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/precisionmachineproducts_mskg-company-inst	Precision Machine Products (PMP)	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/prgprototyping_mskg-company-inst	PRG Prototyping	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/production-tooling-and-parts_mskg-company-inst	Proto Part Inc.	http://example.org/ontology/SC/New%20Hampshire-State	New Hampshire
+http://example.org/ontology/SC/prototek_mskg-company-inst	Prototek	http://example.org/ontology/SC/New%20Hampshire-State	New Hampshire
+http://example.org/ontology/SC/quadprecisiontool_mskg-company-inst	Quad Precision Tool	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/queencitymanufacturing_mskg-company-inst	Queen City Manufacturing Inc.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/ranallmetal_mskg-company-inst	Ranall Metal Technology Inc.	http://example.org/ontology/SC/New%20Hampshire-State	New Hampshire
+http://example.org/ontology/SC/rbcbearings_dhs-company-inst	RBC BEARINGS INCORPORATED	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/redskyplating_dhs-company-inst	Red Sky Plating	http://example.org/ontology/SC/New%20Mexico-State	New Mexico
+http://example.org/ontology/SC/rehtek_mskg-company-inst	Rehtek Machine Co.	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/rentoolmfg_mskg-company-inst	ren tool & mfg. co. inc.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/resinsystems_mskg-company-inst	Resin Systems Corporation	http://example.org/ontology/SC/New%20Hampshire-State	New Hampshire
+http://example.org/ontology/SC/richlandglass_mskg-company-inst	Richland Glass	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/rileyindustrial_dhs-company-inst	Riley Industrial Services, Inc.	http://example.org/ontology/SC/New%20Mexico-State	New Mexico
+http://example.org/ontology/SC/riogrande_dhs-company-inst	Rio Grande	http://example.org/ontology/SC/New%20Mexico-State	New Mexico
+http://example.org/ontology/SC/ripley-machine_mskg-company-inst	Ripley Machine & Tool Company	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/ritehite_dhs-company-inst	Rite-Hite	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/rivet_mskg-company-inst	RIVET	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/rltool_mskg-company-inst	R.L. Tool and Die Co.	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/rollform_mskg-company-inst	Precision Rollform Technologies	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/romanfountains_dhs-company-inst	Roman Fountains	http://example.org/ontology/SC/New%20Mexico-State	New Mexico
+http://example.org/ontology/SC/rotechtool_mskg-company-inst	Rotech Tool & Mold	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/rsprecision_mskg-company-inst	RS Precision Industries, Inc.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/ruggierimachine_mskg-company-inst	Ruggieri Precision Machine	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/ruoffandsons_mskg-company-inst	Ruoff & Sons, Inc.	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/saturnedm_mskg-company-inst	Saturn Industries	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/scottsfencing_dhs-company-inst	Scott's Fencing Company, Inc.	http://example.org/ontology/SC/New%20Mexico-State	New Mexico
+http://example.org/ontology/SC/sefortek_mskg-company-inst	Sefortek Inc.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/serbinmachining_mskg-company-inst	Serbin Machining, Inc.	http://example.org/ontology/SC/New%20Mexico-State	New Mexico
+http://example.org/ontology/SC/sharpusa_mskg-company-inst	Sharp Electronics Corporation	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/shookustools_mskg-company-inst	Shookus Special Tools, Inc.	http://example.org/ontology/SC/New%20Hampshire-State	New Hampshire
+http://example.org/ontology/SC/shoreprecisionmfg_mskg-company-inst	Shore Precision Manufacturing	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/silganplastics_mskg-company-inst	Silgan Plastics	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/simachine_mskg-company-inst	Staten Island Machine Shop Inc	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/sisnerosbros_dhs-company-inst	Sisneros Bros. MFG.	http://example.org/ontology/SC/New%20Mexico-State	New Mexico
+http://example.org/ontology/SC/skf_dhs-company-inst	SKF AEROENGINE NORTH AMERICA	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/southwestglass_dhs-company-inst	Southwest Glass & Glazing	http://example.org/ontology/SC/New%20Mexico-State	New Mexico
+http://example.org/ontology/SC/squaredealinc_mskg-company-inst	Square Deal Machining, Inc.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/stcf_mskg-company-inst	Southerntier Custom Fabricators, Inc.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/steelforge_mskg-company-inst	All Metals & Forge Group	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/suncountryindustries_dhs-company-inst	Sun Country Industries	http://example.org/ontology/SC/New%20Mexico-State	New Mexico
+http://example.org/ontology/SC/superiorwasher_mskg-company-inst	Superior Washer & Gasket Corp.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/swepcotube_mskg-company-inst	Swepco Tube, LLC.	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/symcoinc_mskg-company-inst	Symco Inc.	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/syntecoptics_mskg-company-inst	SYNTECOPTICS	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/tandcplastics_mskg-company-inst	T&C Plastics	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/taycar_mskg-company-inst	Taycar Enterprises, Inc.	http://example.org/ontology/SC/New%20Mexico-State	New Mexico
+http://example.org/ontology/SC/tcs-industries_dhs-company-inst	TCS Industries	http://example.org/ontology/SC/New%20Mexico-State	New Mexico
+http://example.org/ontology/SC/technh_mskg-company-inst	Technh	http://example.org/ontology/SC/New%20Hampshire-State	New Hampshire
+http://example.org/ontology/SC/thompsonmachineinc_dhs-company-inst	Thompson Machine, The Tool & Die Group, Inc.	http://example.org/ontology/SC/New%20Mexico-State	New Mexico
+http://example.org/ontology/SC/tifab_mskg-company-inst	Titanium Fabrication Corporation	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/tigerfoam_mskg-company-inst	Tiger Foam	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/travers_mskg-company-inst	Travers Tool Co., Inc.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/triadtool_mskg-company-inst	Triad Tool Company Inc.	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/trianglemfg_mskg-company-inst	Triangle Manufacturing Company, Inc.	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/tritechtool_mskg-company-inst	tri-tech tool & design	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/tuffshed_dhs-company-inst	Tuff Shed, Inc.	http://example.org/ontology/SC/New%20Mexico-State	New Mexico
+http://example.org/ontology/SC/turbocam_mskg-company-inst	Turbocam, Inc.	http://example.org/ontology/SC/New%20Hampshire-State	New Hampshire
+http://example.org/ontology/SC/ultra-mfg_mskg-company-inst	Ultra Tool and Manufacturing Inc	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/unifabplastic_mskg-company-inst	Unifab Inc.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/universalmoldandtool_mskg-company-inst	Universal Mold & Tool, Inc.	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/usheco_mskg-company-inst	USHECO, Inc.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/uspipe_dhs-company-inst	U.S. Pipe	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/valleprecision_mskg-company-inst	valle precision machine, inc.	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/vepmfg_dhs-company-inst	V.E.P. Manufacturing	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/versatile-us_mskg-company-inst	Versatile Welding Group LLC	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/websterprecision_mskg-company-inst	Webster Precision Products	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/wellbiltind_mskg-company-inst	Well Bilt Industrial, Inc.	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/whiterail_mskg-company-inst	White Rail	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/winnspeedlock_mskg-company-inst	Winn Manufacturing, Inc.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/wrightcutedm_mskg-company-inst	Wrightcut EDM & Machine Inc.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/wsj_mskg-company-inst	WSJ	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/xlionline_mskg-company-inst	XLI Manufacturing	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/tech_az-company-inst	Hyrel Technologies	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/moveras_az-company-inst	Moveras	http://example.org/ontology/SC/New%20Hampshire-State	New Hampshire
+http://example.org/ontology/SC/cavuaerospace_az-company-inst	CAVU Aerospace	http://example.org/ontology/SC/New%20Mexico-State	New Mexico
+http://example.org/ontology/SC/decon7_az-company-inst	Decon7 Systems, Inc.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/conaxtechnologies_az-company-inst	Conax Technologies	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/samsung_az-company-inst	Samsung	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/alstatesteel_az-company-inst	Alstate Steel	http://example.org/ontology/SC/New%20Mexico-State	New Mexico
+http://example.org/ontology/SC/dermspectra_az-company-inst	Dermspectra	http://example.org/ontology/SC/New%20Hampshire-State	New Hampshire
+http://example.org/ontology/SC/inteplast_az-company-inst	Inteplast Group	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/lourdesinc_az-company-inst	Lourdes Industries, Inc.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/rubies_az-company-inst	Rubies II LLC	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/lasercomponents_az-company-inst	Lasercomponents	http://example.org/ontology/SC/New%20Hampshire-State	New Hampshire
+Total rows output: 278

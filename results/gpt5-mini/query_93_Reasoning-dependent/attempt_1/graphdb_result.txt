@@ -1,0 +1,1371 @@
+manufacturer	manufacturerLabel
+http://example.org/ontology/SC/4mprototype_mskg-company-inst	4m Instrument & Tool LLC
+http://example.org/ontology/SC/aaaplating_dhs-company-inst	AAA Plating & Inspection, Inc.
+http://example.org/ontology/SC/aaase_dhs-company-inst	AAA Sales & Engineering
+http://example.org/ontology/SC/aae-mfg_mskg-company-inst	All-American Engineering & Manufacturing, Inc.
+http://example.org/ontology/SC/aamroco_dhs-company-inst	Aamro Corporation
+http://example.org/ontology/SC/abbott-tool_mskg-company-inst	Abbott Tool & Die
+http://example.org/ontology/SC/abc-aluminum_mskg-company-inst	ABC Aluminum
+http://example.org/ontology/SC/abifoundry_dhs-company-inst	AB&I Foundry
+http://example.org/ontology/SC/abilityengineering_dhs-company-inst	Ability Engineering Technology, Inc.
+http://example.org/ontology/SC/ablebar_mskg-company-inst	Able Barmilling & Mfg. Co., Inc.
+http://example.org/ontology/SC/ablproducts_dhs-company-inst	ABL Products, Inc.
+http://example.org/ontology/SC/absolutemfg_dhs-company-inst	Absolute Manufacturing
+http://example.org/ontology/SC/accumatics_mskg-company-inst	Accumatics, Inc.
+http://example.org/ontology/SC/accumation_dhs-company-inst	Accumation Swiss
+http://example.org/ontology/SC/accurateforming_mskg-company-inst	Accurate Forming
+http://example.org/ontology/SC/accuratesteeltreating_dhs-company-inst	Accurate Steel Treating, Incorporated
+http://example.org/ontology/SC/accuratewelding_mskg-company-inst	Accurate Welding, Inc.
+http://example.org/ontology/SC/accutechlaser_dhs-company-inst	Accu-Tech Laser Processing, Inc.
+http://example.org/ontology/SC/accutube_mskg-company-inst	Accu-Tube, LLC
+http://example.org/ontology/SC/aceco_dhs-company-inst	Aceco
+http://example.org/ontology/SC/acrylicart_mskg-company-inst	Acrylic Art
+http://example.org/ontology/SC/acs-parts_mskg-company-inst	Aviation Component Solutions (ACS)
+http://example.org/ontology/SC/actiontoolmachine_dhs-company-inst	Action Tool & Machine, Inc.
+http://example.org/ontology/SC/adametal_dhs-company-inst	Ada Metal Products, Inc.
+http://example.org/ontology/SC/adamsmagnetic_dhs-company-inst	Adams Magnetic Products, LLC
+http://example.org/ontology/SC/addleyprecision_mskg-company-inst	Addley Precision Inc.
+http://example.org/ontology/SC/advancedcoating_mskg-company-inst	Advanced Coating
+http://example.org/ontology/SC/advancedindustriesinc_dhs-company-inst	Advanced Industries Inc.
+http://example.org/ontology/SC/advancedmetalsmachining_mskg-company-inst	Advanced Metals Machining, LLC
+http://example.org/ontology/SC/advancedtech_mskg-company-inst	Advanced Technology Services, Inc.
+http://example.org/ontology/SC/advancemag_dhs-company-inst	Ad-Vance Magnetics
+http://example.org/ontology/SC/advantagesintered_dhs-company-inst	Advantage Sintered Metals, Inc.
+http://example.org/ontology/SC/aerocraft-ht_mskg-company-inst	Aerocraft Heat Treating
+http://example.org/ontology/SC/aerographite_mskg-company-inst	Aero Industries LLC
+http://example.org/ontology/SC/aerometalfinishing_dhs-company-inst	Aero Metal Finishing
+http://example.org/ontology/SC/aerospacecomponents_mskg-company-inst	Aerospace Components Manufacturers (ACM)
+http://example.org/ontology/SC/aerospec_mskg-company-inst	Aero Specialties Material Corporation
+http://example.org/ontology/SC/afc-holcroft_mskg-company-inst	AFC-Holcroft
+http://example.org/ontology/SC/afco-products_dhs-company-inst	AFCO Products, Inc.
+http://example.org/ontology/SC/afsinc_mskg-company-inst	American Foundry Society
+http://example.org/ontology/SC/agrati_mskg-company-inst	Agrati Group
+http://example.org/ontology/SC/aiceramics_mskg-company-inst	Advanced Industrial Ceramics, LLC
+http://example.org/ontology/SC/aj-racks_dhs-company-inst	A&J Manufacturing
+http://example.org/ontology/SC/ajaxmetal_dhs-company-inst	Ajax Metal Processing, Inc.
+http://example.org/ontology/SC/ajaxtocco_dhs-company-inst	Ajax Tocco Magnethermic
+http://example.org/ontology/SC/ajrindustries_dhs-company-inst	AJR Industries, Inc.
+http://example.org/ontology/SC/alaark_mskg-company-inst	Alaark
+http://example.org/ontology/SC/alaskancopper_dhs-company-inst	Alaskan Copper & Brass Company
+http://example.org/ontology/SC/albion-swords_dhs-company-inst	Albion Swords
+http://example.org/ontology/SC/alecto_dhs-company-inst	Alecto Industries
+http://example.org/ontology/SC/alliantmetals_mskg-company-inst	Alliant Metals Inc.
+http://example.org/ontology/SC/alliedprecisionusa_mskg-company-inst	Allied Precision, Inc.
+http://example.org/ontology/SC/alliedsinterings_mskg-company-inst	Allied Sinterings, Inc.
+http://example.org/ontology/SC/alloycasting_mskg-company-inst	Alloy Casting Industries Ltd.
+http://example.org/ontology/SC/alloyengineering_mskg-company-inst	Alloy Engineering
+http://example.org/ontology/SC/allpointstool_mskg-company-inst	All Points Tool & Manufacturing Inc.
+http://example.org/ontology/SC/allrite_dhs-company-inst	All-Rite Spring Company
+http://example.org/ontology/SC/allriteindustries_dhs-company-inst	All-Rite Industries
+http://example.org/ontology/SC/almag_mskg-company-inst	Almag Aluminum
+http://example.org/ontology/SC/alphaprecisionpm_mskg-company-inst	Alpha Precision Group
+http://example.org/ontology/SC/alta-eng_mskg-company-inst	Alta Design and Manufacturing, Inc.
+http://example.org/ontology/SC/altairusa_mskg-company-inst	Altair Technologies, Inc.
+http://example.org/ontology/SC/altec-us_dhs-company-inst	Alpha Technology Corporation
+http://example.org/ontology/SC/altek-inc_mskg-company-inst	Altek, Inc.
+http://example.org/ontology/SC/alternativecomponents_mskg-company-inst	Alternative Components, LLC
+http://example.org/ontology/SC/altinc_dhs-company-inst	Applied Laser Technology, Inc.
+http://example.org/ontology/SC/alumco_mskg-company-inst	Alumco
+http://example.org/ontology/SC/amacent_dhs-company-inst	Amac Enterprises, Inc.
+http://example.org/ontology/SC/ameco-usa_mskg-company-inst	American Manufacturing & Engineering Co.
+http://example.org/ontology/SC/americangrinding_dhs-company-inst	American Grinding & Machine Company
+http://example.org/ontology/SC/americanhydroformers_dhs-company-inst	American Hydroformers
+http://example.org/ontology/SC/americanjebco_mskg-company-inst	American Jebco Corporation
+http://example.org/ontology/SC/americanvalmark_mskg-company-inst	American Valmark
+http://example.org/ontology/SC/amitydie_dhs-company-inst	Amity Die & Stamping LLC
+http://example.org/ontology/SC/amkad_mskg-company-inst	Amkad Metal Components Inc.
+http://example.org/ontology/SC/amnsmfg_mskg-company-inst	AM&S Manufacturing
+http://example.org/ontology/SC/ampexmetal_dhs-company-inst	Ampex Metal Products
+http://example.org/ontology/SC/ampht_dhs-company-inst	American Metal Processing
+http://example.org/ontology/SC/amsted_dhs-company-inst	Amsted Industries
+http://example.org/ontology/SC/amt-wi_dhs-company-inst	Advanced Manufacturing Technologies, Inc.
+http://example.org/ontology/SC/amtecgrips_mskg-company-inst	Amtec Corp
+http://example.org/ontology/SC/amtechmachine_mskg-company-inst	Amtech Machine
+http://example.org/ontology/SC/analyticstress_dhs-company-inst	Analytic Stress
+http://example.org/ontology/SC/anchordanly_dhs-company-inst	Anchor Danly
+http://example.org/ontology/SC/anchorharvey_dhs-company-inst	Anchor Harvey
+http://example.org/ontology/SC/ancointernational_dhs-company-inst	Anco International
+http://example.org/ontology/SC/andersonautomatics_dhs-company-inst	Anderson Automatics Inc.
+http://example.org/ontology/SC/andersonshumaker_dhs-company-inst	Anderson Shumaker Company
+http://example.org/ontology/SC/anocometal_mskg-company-inst	Anoco Metal Services, Inc.
+http://example.org/ontology/SC/apftulsa_dhs-company-inst	Advanced Precision Fabricators, Inc.
+http://example.org/ontology/SC/apipm_dhs-company-inst	API Precision Machining Inc.
+http://example.org/ontology/SC/appiusa_mskg-company-inst	Aero Precision Products, Inc.
+http://example.org/ontology/SC/appliedthermaltechnologies_dhs-company-inst	Applied Thermal Technologies, Inc.
+http://example.org/ontology/SC/aremac_dhs-company-inst	Aremac Heat Treating East, LLC
+http://example.org/ontology/SC/argospringmfg_dhs-company-inst	Argo Spring Manufacturing Co., Inc.
+http://example.org/ontology/SC/arktechno_dhs-company-inst	Ark Technologies, Inc.
+http://example.org/ontology/SC/armormachine_mskg-company-inst	Armor Machine
+http://example.org/ontology/SC/armstrongmachine_mskg-company-inst	Armstrong Machine Company
+http://example.org/ontology/SC/arnoldmachinery_dhs-company-inst	Arnold Machinery Company
+http://example.org/ontology/SC/arrowsprings_dhs-company-inst	Arrow Springs
+http://example.org/ontology/SC/arrowtank_dhs-company-inst	Arrow Tank & Engineering Co., Inc.
+http://example.org/ontology/SC/arsprecision_mskg-company-inst	ARS Precision
+http://example.org/ontology/SC/ash-tec_mskg-company-inst	Ashland Technologies, Inc.
+http://example.org/ontology/SC/ashindustries_mskg-company-inst	Ash Industries
+http://example.org/ontology/SC/ashlandaluminumcompany_mskg-company-inst	Ashland Aluminum Company
+http://example.org/ontology/SC/ashlandfoundrymachineworks_mskg-company-inst	Ashland Foundry & Machine Works, LLC
+http://example.org/ontology/SC/associatedmachinists_mskg-company-inst	Associated Machinists
+http://example.org/ontology/SC/astratool_mskg-company-inst	Astra Tool & Instrument
+http://example.org/ontology/SC/astroaluminum_dhs-company-inst	Astro Aluminum Treating Co.
+http://example.org/ontology/SC/atcoflex_dhs-company-inst	Atco Rubber Products, Inc.
+http://example.org/ontology/SC/atlanticmachining_mskg-company-inst	Atlantic Machining Inc.
+http://example.org/ontology/SC/atlanticstainless_mskg-company-inst	Atlantic Stainless Co., Inc.
+http://example.org/ontology/SC/atlasfasteners_dhs-company-inst	Atlas Building Products
+http://example.org/ontology/SC/atmfg_dhs-company-inst	Accu-Tech Manufacturing
+http://example.org/ontology/SC/atscott_dhs-company-inst	Atscott Manufacturing, Inc.
+http://example.org/ontology/SC/auburnmanufacturing_dhs-company-inst	Auburn Manufacturing
+http://example.org/ontology/SC/auburnmfg_mskg-company-inst	Auburn Manufacturing, Inc.
+http://example.org/ontology/SC/ausmanufacturing_dhs-company-inst	aus manufacturing, inc.
+http://example.org/ontology/SC/austemperinc_dhs-company-inst	Austemper, Inc.
+http://example.org/ontology/SC/austindynamics_dhs-company-inst	Austin Dynamics
+http://example.org/ontology/SC/automaticspring_dhs-company-inst	Automatic Spring Products Corp.
+http://example.org/ontology/SC/badgetts_dhs-company-inst	Badgett Corp
+http://example.org/ontology/SC/bakertankhead_dhs-company-inst	Baker Tankhead, Inc.
+http://example.org/ontology/SC/bandbmachineshop_dhs-company-inst	B&B Machine and Grinding Service Corporation
+http://example.org/ontology/SC/bardonsoliver_mskg-company-inst	Bardons & Oliver
+http://example.org/ontology/SC/barko_dhs-company-inst	Barko Hydraulics, LLC
+http://example.org/ontology/SC/barnesmfg_dhs-company-inst	Barnes Manufacturing Services
+http://example.org/ontology/SC/baronmachine_mskg-company-inst	Baron Machine Company
+http://example.org/ontology/SC/barrelsunlimited_dhs-company-inst	Barrels Unlimited
+http://example.org/ontology/SC/bassettmechanical_dhs-company-inst	Bassett Mechanical
+http://example.org/ontology/SC/bbprecision_mskg-company-inst	B&B Precision Manufacturing, Inc.
+http://example.org/ontology/SC/bbtoolcompany_dhs-company-inst	B&B Tool Company
+http://example.org/ontology/SC/bc-instruments_mskg-company-inst	b.c. instruments
+http://example.org/ontology/SC/bdeinc_mskg-company-inst	BDE Manufacturing Technologies
+http://example.org/ontology/SC/bdmach_mskg-company-inst	B&D Machine Works, Inc.
+http://example.org/ontology/SC/beadenscreen_dhs-company-inst	beaden screen, inc.
+http://example.org/ontology/SC/bearandsoncutlery_dhs-company-inst	Bear & Son Cutlery
+http://example.org/ontology/SC/beckermachine_dhs-company-inst	Becker Machine Co., Inc
+http://example.org/ontology/SC/belisletool_dhs-company-inst	Belisle Machine & Tool, Inc.
+http://example.org/ontology/SC/bellows-systems_mskg-company-inst	Bellows Systems, Inc.
+http://example.org/ontology/SC/bellwether_mskg-company-inst	Bellwether Inc.
+http://example.org/ontology/SC/bendtec_dhs-company-inst	Bendtec
+http://example.org/ontology/SC/bentonfoundry_mskg-company-inst	Benton Foundry, Inc.
+http://example.org/ontology/SC/benzspring_dhs-company-inst	Benz Spring Company
+http://example.org/ontology/SC/bericvalves_dhs-company-inst	Beric Valves
+http://example.org/ontology/SC/berkseng_mskg-company-inst	berks engineering co.
+http://example.org/ontology/SC/beststainless_mskg-company-inst	Best Stainless and Alloys
+http://example.org/ontology/SC/bhamfast_dhs-company-inst	Birmingham Fastener
+http://example.org/ontology/SC/bigskyprecision_dhs-company-inst	Big Sky Precision, Inc.
+http://example.org/ontology/SC/bindermetal_dhs-company-inst	Binder Metal Products, Inc.
+http://example.org/ontology/SC/bjamagnetics_mskg-company-inst	BJA Magnetics
+http://example.org/ontology/SC/blaschceramics_mskg-company-inst	Blasch Precision Ceramics
+http://example.org/ontology/SC/blenderproducts_mskg-company-inst	Blender Products, Inc.
+http://example.org/ontology/SC/bluemachine_mskg-company-inst	blue machine llc
+http://example.org/ontology/SC/bluewaterthermal_dhs-company-inst	Bluewater Thermal Solutions
+http://example.org/ontology/SC/blusadefense_mskg-company-inst	Blusa Defense Manufacturing
+http://example.org/ontology/SC/bmcbil-mac_dhs-company-inst	BMC Bil-Mac Corporation
+http://example.org/ontology/SC/bmp_mskg-company-inst	Berrien Metal Products, Inc.
+http://example.org/ontology/SC/bmrgroup_dhs-company-inst	BMR Group
+http://example.org/ontology/SC/boedeker_mskg-company-inst	Boedeker Plastics, Inc.
+http://example.org/ontology/SC/bogarenterprises_dhs-company-inst	Bo/Gar Enterprises
+http://example.org/ontology/SC/boguemachine_dhs-company-inst	Bogue Machine Company
+http://example.org/ontology/SC/bolttechmannings_mskg-company-inst	Bolttech Mannings, Inc.
+http://example.org/ontology/SC/bonal_mskg-company-inst	Bonal Technologies, Inc.
+http://example.org/ontology/SC/bothe_dhs-company-inst	Bothe Associates Inc.
+http://example.org/ontology/SC/bowmanvillefoundry_mskg-company-inst	The Bowmanville Foundry Company Limited
+http://example.org/ontology/SC/braddockmt_dhs-company-inst	Braddock Metallurgical, Inc.
+http://example.org/ontology/SC/brannonsteel_mskg-company-inst	Brannon Steel
+http://example.org/ontology/SC/brazospipe_dhs-company-inst	Brazos Pipe & Steel Fabricators, Inc.
+http://example.org/ontology/SC/bremermfg_mskg-company-inst	Bremer Manufacturing Company
+http://example.org/ontology/SC/brewermachine_dhs-company-inst	Brewer Machine & Manufacturing Inc.
+http://example.org/ontology/SC/brgear_dhs-company-inst	B&R Machine and Gear Corporation
+http://example.org/ontology/SC/brixon_dhs-company-inst	Brixon Manufacturing
+http://example.org/ontology/SC/brmacfab_dhs-company-inst	B&R Machining and Fabrication, Inc.
+http://example.org/ontology/SC/brmachineinc_mskg-company-inst	B&R Machine, Inc.
+http://example.org/ontology/SC/brodeurmachine_mskg-company-inst	Brodeur Machine Company, Inc.
+http://example.org/ontology/SC/brogan-patrick_mskg-company-inst	Brogan & Patrick Mfg. Corp.
+http://example.org/ontology/SC/bromac_mskg-company-inst	BrooksÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ Machine Products, Ltd.
+http://example.org/ontology/SC/brunner-inc_dhs-company-inst	Brunner Manufacturing Co., Inc.
+http://example.org/ontology/SC/bryantpro_mskg-company-inst	Bryant Products
+http://example.org/ontology/SC/brycocnc_dhs-company-inst	Bryco Machine, Inc.
+http://example.org/ontology/SC/bsmachineshop_dhs-company-inst	B&S Machine Shop
+http://example.org/ontology/SC/bulaforge_dhs-company-inst	Bula Forge & Machine, Inc.
+http://example.org/ontology/SC/bulawwelding_dhs-company-inst	Bulaw Welding
+http://example.org/ontology/SC/buntingbearings_dhs-company-inst	Bunting Bearings, LLC
+http://example.org/ontology/SC/burbanksteel_dhs-company-inst	Burbank Steel Treating Inc
+http://example.org/ontology/SC/burgessnorton_dhs-company-inst	Burgess-Norton
+http://example.org/ontology/SC/burhoemachineworks_mskg-company-inst	Burhoe Machine Works
+http://example.org/ontology/SC/burlingtoneng_dhs-company-inst	Burlington Engineering, Inc.
+http://example.org/ontology/SC/buschprecision_dhs-company-inst	Busch Precision, Inc.
+http://example.org/ontology/SC/butlergear_mskg-company-inst	Butler Gear Enterprises
+http://example.org/ontology/SC/byingtonsteel_dhs-company-inst	Byington Steel Treating, Inc.
+http://example.org/ontology/SC/c-hmachine_dhs-company-inst	C&H Machine, Inc.
+http://example.org/ontology/SC/calawton_mskg-company-inst	C.A. Lawton Co.
+http://example.org/ontology/SC/calhounfoundry_mskg-company-inst	Calhoun Foundry Company
+http://example.org/ontology/SC/callhti_dhs-company-inst	HTI
+http://example.org/ontology/SC/calmachine_dhs-company-inst	California Machine Specialties
+http://example.org/ontology/SC/cameronmachineshop_dhs-company-inst	Cameron Machine
+http://example.org/ontology/SC/candk_dhs-company-inst	Chalmers & Kubeck
+http://example.org/ontology/SC/cappsmfg_mskg-company-inst	Capps Manufacturing, Inc.
+http://example.org/ontology/SC/capstanatlantic_mskg-company-inst	Capstan Atlantic
+http://example.org/ontology/SC/carbinite_mskg-company-inst	Carbinite Metal Coatings
+http://example.org/ontology/SC/cardinalcomponents_dhs-company-inst	Cardinal Components, Inc.
+http://example.org/ontology/SC/cardinalmfg_mskg-company-inst	Cardinal Manufacturing
+http://example.org/ontology/SC/castlemetalfinishing_dhs-company-inst	Castle Metal Finishing Corp.
+http://example.org/ontology/SC/castlemetals_dhs-company-inst	A.M. Castle & Co.
+http://example.org/ontology/SC/cat-wood_mskg-company-inst	Cat-Wood Metalworks
+http://example.org/ontology/SC/catiglass_mskg-company-inst	Cat-i Glass
+http://example.org/ontology/SC/caudells_dhs-company-inst	Caudell's Machine & Tooling, Inc.
+http://example.org/ontology/SC/cemti_dhs-company-inst	Cutting Edge Machine and Tool, Inc.
+http://example.org/ontology/SC/centerline-inc_dhs-company-inst	Centerline Inc.
+http://example.org/ontology/SC/centralunitedcorp_dhs-company-inst	Central United Corporation
+http://example.org/ontology/SC/century-brass_dhs-company-inst	Century Brass Works
+http://example.org/ontology/SC/century-sun_dhs-company-inst	Century Sun Metal Treating
+http://example.org/ontology/SC/centuryspring_dhs-company-inst	Century Spring Corp.
+http://example.org/ontology/SC/ceramicmanufacturing_mskg-company-inst	LSP Industrial Ceramics, Inc.
+http://example.org/ontology/SC/ceramicsrefractories_mskg-company-inst	Saint-Gobain Performance Ceramics & Refractories
+http://example.org/ontology/SC/certacraft_mskg-company-inst	Certa Craft Inc.
+http://example.org/ontology/SC/certifiedmetalcraft_dhs-company-inst	Certified Metal Craft
+http://example.org/ontology/SC/cflame_dhs-company-inst	Chicago Flame Hardening
+http://example.org/ontology/SC/cghill_dhs-company-inst	C.G. Hill & Sons
+http://example.org/ontology/SC/cgindustrialglass_mskg-company-inst	Cincinnati Industrial Glass
+http://example.org/ontology/SC/challengemachine_mskg-company-inst	Challenge Machine and Manufacturing, Inc.
+http://example.org/ontology/SC/chap2_mskg-company-inst	Chapter 2, Inc.
+http://example.org/ontology/SC/chapcoinc_mskg-company-inst	Chapco, Inc.
+http://example.org/ontology/SC/charlestonmetal_dhs-company-inst	Charleston Metal Products, Inc.
+http://example.org/ontology/SC/chaseng_dhs-company-inst	Charles Engineering, Inc.
+http://example.org/ontology/SC/chemplateindustries_dhs-company-inst	Chem-Plate Industries
+http://example.org/ontology/SC/chicagogrinding_dhs-company-inst	Chicago Grinding & Machine
+http://example.org/ontology/SC/chicagorivet_dhs-company-inst	Chicago Rivet & Machine Co.
+http://example.org/ontology/SC/chicagotube_mskg-company-inst	Chicago Tube and Iron
+http://example.org/ontology/SC/chickmachine_mskg-company-inst	Chick Machine Co.
+http://example.org/ontology/SC/ckytool_mskg-company-inst	Central Kentucky Tool
+http://example.org/ontology/SC/cladmetal_mskg-company-inst	Clad Metal Specialties
+http://example.org/ontology/SC/claironmetals_dhs-company-inst	Clairon Metals Corporation
+http://example.org/ontology/SC/clarkkennedy_mskg-company-inst	Clark Kennedy Co. Inc.
+http://example.org/ontology/SC/clarksvillefoundry_dhs-company-inst	Clarksville Foundry
+http://example.org/ontology/SC/classic-sheet-metal_dhs-company-inst	Classic Sheet Metal, Inc.
+http://example.org/ontology/SC/clayprecision_dhs-company-inst	Clay Precision, Ltd.
+http://example.org/ontology/SC/clevelandcityforge_dhs-company-inst	Cleveland City Forge
+http://example.org/ontology/SC/clevelandgear_mskg-company-inst	Cleveland Gear Company, Inc.
+http://example.org/ontology/SC/clingansteel_mskg-company-inst	Clingan Steel
+http://example.org/ontology/SC/cloyes_dhs-company-inst	Cloyes Gear & Products, Inc.
+http://example.org/ontology/SC/cmmusa_dhs-company-inst	CMM, Inc.
+http://example.org/ontology/SC/cmpinc_mskg-company-inst	Certified Metal Products, Inc.
+http://example.org/ontology/SC/cmprecisiontech_mskg-company-inst	C&M Precision Tech
+http://example.org/ontology/SC/cncprecisionmachining_dhs-company-inst	CNC Precision Machining
+http://example.org/ontology/SC/cncspecialtiesmfg_mskg-company-inst	CNC Specialties Mfg., Inc.
+http://example.org/ontology/SC/cnmfginc_dhs-company-inst	C & N Manufacturing Inc.
+http://example.org/ontology/SC/coilingtech_dhs-company-inst	Coiling Technologies, Inc.
+http://example.org/ontology/SC/coirubber_mskg-company-inst	Coi Rubber Products, Inc.
+http://example.org/ontology/SC/colbertmfg_mskg-company-inst	Colbert Manufacturing
+http://example.org/ontology/SC/coldheading_dhs-company-inst	Cold Heading Company
+http://example.org/ontology/SC/coldice_dhs-company-inst	Cold Ice, Inc.
+http://example.org/ontology/SC/colonialmachine_mskg-company-inst	Colonial Machine & Tool, Inc.
+http://example.org/ontology/SC/colonialtool_mskg-company-inst	Colonial Tool Group
+http://example.org/ontology/SC/columbiamachine_mskg-company-inst	Columbia Machine, Inc.
+http://example.org/ontology/SC/columbiamanufacturing_mskg-company-inst	Columbia Manufacturing, Inc.
+http://example.org/ontology/SC/cometmetals_mskg-company-inst	Comet Metals, Inc.
+http://example.org/ontology/SC/commercialforged_dhs-company-inst	Commercial Forged Products
+http://example.org/ontology/SC/compaxinc_dhs-company-inst	Compax, Inc.
+http://example.org/ontology/SC/compprecisiontooling_mskg-company-inst	Comp Precision Tooling Inc.
+http://example.org/ontology/SC/comtecmfg_mskg-company-inst	Comtec MFG, LLC
+http://example.org/ontology/SC/conardcorp_mskg-company-inst	Conard Corporation
+http://example.org/ontology/SC/conformancefasteners_mskg-company-inst	Conformance Fasteners
+http://example.org/ontology/SC/conmet_dhs-company-inst	Conmet
+http://example.org/ontology/SC/connerindustriestx_dhs-company-inst	Conner Industries
+http://example.org/ontology/SC/contourhardening_dhs-company-inst	Contour
+http://example.org/ontology/SC/cookinduction_dhs-company-inst	Cook Induction Heating Co.
+http://example.org/ontology/SC/copperstate_dhs-company-inst	Copper State Bolt & Nut Co.
+http://example.org/ontology/SC/coralind_dhs-company-inst	Coral Industries, Inc.
+http://example.org/ontology/SC/corbittmfg_mskg-company-inst	Corbitt Manufacturing Company
+http://example.org/ontology/SC/cornwelltools_dhs-company-inst	Cornwell Quality Tools
+http://example.org/ontology/SC/coronainc_mskg-company-inst	Corona Metals LLC
+http://example.org/ontology/SC/coronetmachinery_mskg-company-inst	Coronet Machinery Corporation
+http://example.org/ontology/SC/corrugated-metals_mskg-company-inst	Corrugated Metals, Inc.
+http://example.org/ontology/SC/coulter-forge_dhs-company-inst	Coulter Forge Technology, Inc.
+http://example.org/ontology/SC/coxmhp_dhs-company-inst	CoxMHP
+http://example.org/ontology/SC/craftmachine_mskg-company-inst	Craft Machine Works
+http://example.org/ontology/SC/craftpattern_dhs-company-inst	Craft Pattern and Mold, Inc.
+http://example.org/ontology/SC/cranenuclear_dhs-company-inst	Crane Nuclear
+http://example.org/ontology/SC/crescentblades_dhs-company-inst	Crescent Manufacturing Company
+http://example.org/ontology/SC/crimachining_mskg-company-inst	CRI Machining
+http://example.org/ontology/SC/crowcomponents_mskg-company-inst	Crow Precision Components
+http://example.org/ontology/SC/crownplastics_mskg-company-inst	Crown Plastics
+http://example.org/ontology/SC/crushmastergrinding_dhs-company-inst	Crush Master Grinding
+http://example.org/ontology/SC/cryomagnetics_dhs-company-inst	Cryomagnetics, Inc.
+http://example.org/ontology/SC/crystalcraft_mskg-company-inst	Crystal Craft
+http://example.org/ontology/SC/csharpsarms_dhs-company-inst	C. Sharps Arms Co., Inc.
+http://example.org/ontology/SC/csmachineco_dhs-company-inst	C&S Machine Co.
+http://example.org/ontology/SC/csmachinemfg_mskg-company-inst	C & S Machine & Manufacturing Corporation
+http://example.org/ontology/SC/csprecisionmfg_dhs-company-inst	CS Precision Manufacturing, Inc.
+http://example.org/ontology/SC/cumberlandmachine_dhs-company-inst	Cumberland Machine Company
+http://example.org/ontology/SC/cumberlandtool_mskg-company-inst	Cumberland Tool & Die, Inc.
+http://example.org/ontology/SC/curtisprod_mskg-company-inst	Curtis Products
+http://example.org/ontology/SC/customalloy_mskg-company-inst	Custom Alloy Corporation
+http://example.org/ontology/SC/customiron_dhs-company-inst	Custom Iron
+http://example.org/ontology/SC/custommach_dhs-company-inst	Custom Machine & Fabrication, Inc.
+http://example.org/ontology/SC/cwgrinding_mskg-company-inst	C&W Grinding
+http://example.org/ontology/SC/cygnusaero_dhs-company-inst	Cygnus, Inc.
+http://example.org/ontology/SC/daco-precision_dhs-company-inst	Daco Precision-Tool
+http://example.org/ontology/SC/dajaco_mskg-company-inst	Dajaco Industries, Inc.
+http://example.org/ontology/SC/dakotafoundry_dhs-company-inst	Dakota Foundry
+http://example.org/ontology/SC/daltonind_dhs-company-inst	Dalton Industries
+http://example.org/ontology/SC/damarkmfg_mskg-company-inst	Damark MFG
+http://example.org/ontology/SC/dancoprecision_mskg-company-inst	Danco Precision
+http://example.org/ontology/SC/danvillemetal_dhs-company-inst	Danville Metal Stamping Co., Inc.
+http://example.org/ontology/SC/darmo-enterprises-l-l-c_mskg-company-inst	Darmo Enterprises, L.L.C.
+http://example.org/ontology/SC/dascopro_dhs-company-inst	Dasco Pro, Inc.
+http://example.org/ontology/SC/davistool_mskg-company-inst	Davis Tool & Die
+http://example.org/ontology/SC/davlan_dhs-company-inst	Davlan Engineering, Inc.
+http://example.org/ontology/SC/daytonrogers_dhs-company-inst	Dayton Rogers Manufacturing Co.
+http://example.org/ontology/SC/daytonsuperior_dhs-company-inst	Dayton Superior Corporation
+http://example.org/ontology/SC/dbqscrewproducts_dhs-company-inst	Dubuque Screw Products
+http://example.org/ontology/SC/decaturfoundry_mskg-company-inst	Decatur Foundry, Inc.
+http://example.org/ontology/SC/decimal_mskg-company-inst	Decimal Engineering, Inc.
+http://example.org/ontology/SC/deltahi-tech_dhs-company-inst	Delta Hi-Tech Group
+http://example.org/ontology/SC/demachine_mskg-company-inst	D&E Machine Company
+http://example.org/ontology/SC/demcogroupinc_mskg-company-inst	Demco Group, Inc.
+http://example.org/ontology/SC/dencomfg_dhs-company-inst	Denco Manufacturing
+http://example.org/ontology/SC/dendoff_mskg-company-inst	Dendoff Springs Ltd.
+http://example.org/ontology/SC/dentechindustrial_mskg-company-inst	Dentech Industrial
+http://example.org/ontology/SC/denvermachine_mskg-company-inst	Denver Machine Shop
+http://example.org/ontology/SC/denvermetalfinishing_dhs-company-inst	Denver Metal Finishing
+http://example.org/ontology/SC/desoto-eng_mskg-company-inst	Desoto Engineering, Inc.
+http://example.org/ontology/SC/detroitedge_mskg-company-inst	Detroit Edge Tool Company
+http://example.org/ontology/SC/dextermag_mskg-company-inst	Dexter Magnetic Technologies
+http://example.org/ontology/SC/diamondblast_dhs-company-inst	Diamond Blast Corporation
+http://example.org/ontology/SC/dickson-dev_mskg-company-inst	ÃÂÃÂÃÂÃÂ§ÃÂÃÂÃÂÃÂ¦ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¥ÃÂÃÂÃÂÃÂ»ÃÂÃÂÃÂÃÂºÃÂÃÂÃÂÃÂ§ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¦ÃÂÃÂÃÂÃÂ³ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¥ÃÂÃÂÃÂÃÂ·ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¥ÃÂÃÂÃÂÃÂ¨ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¥ÃÂÃÂÃÂÃÂ°ÃÂÃÂÃÂÃÂ¼ÃÂÃÂÃÂÃÂ¦ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¯ÃÂÃÂÃÂÃÂ¦ÃÂÃÂÃÂÃÂ¬ÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂ¤ÃÂÃÂÃÂÃÂ¹ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¥ÃÂÃÂÃÂÃÂ¨ÃÂÃÂÃÂÃÂ±ÃÂÃÂÃÂÃÂ¤ÃÂÃÂÃÂÃÂºÃÂÃÂÃÂÃÂºÃÂÃÂÃÂÃÂ¥ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ3328ÃÂÃÂÃÂÃÂ¦ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¥ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¬ÃÂÃÂÃÂÃÂ¥ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¸
+http://example.org/ontology/SC/die-namic_mskg-company-inst	Die-Namic Inc.
+http://example.org/ontology/SC/diemakersmfg_dhs-company-inst	Die Makers Manufacturing Corp.
+http://example.org/ontology/SC/diligence-inc_mskg-company-inst	Diligence, Inc.
+http://example.org/ontology/SC/dipbraze_dhs-company-inst	Dip Braze, Inc.
+http://example.org/ontology/SC/directindustry_mskg-company-inst	DirectIndustry
+http://example.org/ontology/SC/diversifiedbronze_mskg-company-inst	Diversified Bronze & Manufacturing, Inc.
+http://example.org/ontology/SC/diversitechinc_mskg-company-inst	Diversitech, Inc.
+http://example.org/ontology/SC/dixiesouthern_dhs-company-inst	Dixie Southern
+http://example.org/ontology/SC/djonesa_mskg-company-inst	Dick Jones & Associates, Inc.
+http://example.org/ontology/SC/doncasters_mskg-company-inst	Doncasters Group
+http://example.org/ontology/SC/donsonmachine_dhs-company-inst	Donson Machine
+http://example.org/ontology/SC/dotson_mskg-company-inst	Dotson Iron Castings
+http://example.org/ontology/SC/doublehh_dhs-company-inst	Double HH Manufacturing
+http://example.org/ontology/SC/dowa-tht_dhs-company-inst	Dowa THT America, Inc.
+http://example.org/ontology/SC/downholestabilization_dhs-company-inst	Downhole Stabilization, Inc.
+http://example.org/ontology/SC/dprmachine_mskg-company-inst	DPR Machine Shop Inc.
+http://example.org/ontology/SC/drives_mskg-company-inst	Nidec Drive Technology Corporation
+http://example.org/ontology/SC/drycoolers_dhs-company-inst	Dry Coolers, Inc.
+http://example.org/ontology/SC/dsmachine_dhs-company-inst	D&S Machine Service, Inc.
+http://example.org/ontology/SC/du-co_mskg-company-inst	Du-Co Ceramics Company
+http://example.org/ontology/SC/dudek-bock_dhs-company-inst	Dudek & Bock Spring Manufacturing Company
+http://example.org/ontology/SC/dudekmfg_dhs-company-inst	WM Dudek Manufacturing Co.
+http://example.org/ontology/SC/dugantool_mskg-company-inst	Dugan Tool & Die
+http://example.org/ontology/SC/duo-gard_dhs-company-inst	Duo-Gard Industries Inc.
+http://example.org/ontology/SC/duratrack_dhs-company-inst	Duratrack, Inc.
+http://example.org/ontology/SC/durcomfg_mskg-company-inst	Durco Manufacturing Company, Inc.
+http://example.org/ontology/SC/dynametal_dhs-company-inst	Dynametal Technologies Inc.
+http://example.org/ontology/SC/dynamicstampings_dhs-company-inst	Dynamic Stampings, Inc.
+http://example.org/ontology/SC/eaglemetals_dhs-company-inst	Eagle Metals
+http://example.org/ontology/SC/eagletube_mskg-company-inst	Eagle Stainless Tube & Fabrication, Inc.
+http://example.org/ontology/SC/eastendwelding_mskg-company-inst	East End Welding
+http://example.org/ontology/SC/easthamforge_dhs-company-inst	Eastham Forge, Inc.
+http://example.org/ontology/SC/eastlind_dhs-company-inst	East-Lind Heat Treat, Inc.
+http://example.org/ontology/SC/easttechcompany_dhs-company-inst	East Tech Company
+http://example.org/ontology/SC/ebco_mskg-company-inst	Ebco Industries Ltd.
+http://example.org/ontology/SC/ebner_mskg-company-inst	Ebner Industrieofenbau GmbH
+http://example.org/ontology/SC/ebscospring_dhs-company-inst	EBSCO Spring Company
+http://example.org/ontology/SC/edgenmurray_mskg-company-inst	Edgen Murray
+http://example.org/ontology/SC/edsprecision_mskg-company-inst	Ed's Precision Manufacturing LLC
+http://example.org/ontology/SC/eimcoinc_dhs-company-inst	East Iowa Machine Company (EIMCO)
+http://example.org/ontology/SC/eisenhauermfg_mskg-company-inst	Eisenhauer Manufacturing Co.
+http://example.org/ontology/SC/ejreynolds_mskg-company-inst	E.J. Reynolds Company
+http://example.org/ontology/SC/eklmachine_mskg-company-inst	EKL Machine Company
+http://example.org/ontology/SC/ekmachine_dhs-company-inst	EK Machine Co., Inc.
+http://example.org/ontology/SC/elantechnology_mskg-company-inst	Elan Technology
+http://example.org/ontology/SC/elecmat_mskg-company-inst	Electric Materials Company
+http://example.org/ontology/SC/electro-methods_mskg-company-inst	Electro-Methods, Inc.
+http://example.org/ontology/SC/electro-spec_dhs-company-inst	Electro-Spec, Inc.
+http://example.org/ontology/SC/elginind_mskg-company-inst	Elgin Industries
+http://example.org/ontology/SC/elkcountymachining_mskg-company-inst	elk county machining inc.
+http://example.org/ontology/SC/ellwoodcityforge_mskg-company-inst	Ellwood City Forge Group
+http://example.org/ontology/SC/elmplating_dhs-company-inst	Elm Plating Company
+http://example.org/ontology/SC/elo1_dhs-company-inst	ELO Engineering, Inc.
+http://example.org/ontology/SC/elyriametalspinning_mskg-company-inst	Elyria Metal Spinning
+http://example.org/ontology/SC/embee_dhs-company-inst	Embee Processing
+http://example.org/ontology/SC/emjmetals_dhs-company-inst	Earle M. Jorgensen Company (EMJ)
+http://example.org/ontology/SC/eng_mskg-company-inst	Auburn University Samuel Ginn College of Engineering
+http://example.org/ontology/SC/engeldiversified_dhs-company-inst	Engel Diversified Industries, Inc.
+http://example.org/ontology/SC/engmet_mskg-company-inst	Engineered Metal Products (EMP)
+http://example.org/ontology/SC/enochmachining_mskg-company-inst	Enoch Precision Machining
+http://example.org/ontology/SC/ensinger-pc_mskg-company-inst	Ensinger Precision Components
+http://example.org/ontology/SC/enstechnology_dhs-company-inst	ENS Technology
+http://example.org/ontology/SC/epcast_mskg-company-inst	Engineered Precision Casting Co., Inc.
+http://example.org/ontology/SC/epicmachine_mskg-company-inst	Epic Machine Inc.
+http://example.org/ontology/SC/ercco_dhs-company-inst	erc company
+http://example.org/ontology/SC/ericksonautomatics_dhs-company-inst	Erickson Automatics, Inc.
+http://example.org/ontology/SC/erie_dhs-company-inst	Erie Steel, Ltd.
+http://example.org/ontology/SC/eriebronze_mskg-company-inst	Erie Bronze & Aluminum Co.
+http://example.org/ontology/SC/ermc_dhs-company-inst	ERM Concrete Products
+http://example.org/ontology/SC/esmark_dhs-company-inst	Esmark Inc.
+http://example.org/ontology/SC/estwing_dhs-company-inst	Estwing Manufacturing Co.
+http://example.org/ontology/SC/etmgraphite_mskg-company-inst	Electro Tech Machining
+http://example.org/ontology/SC/etmworks_dhs-company-inst	East Texas Machine Works
+http://example.org/ontology/SC/eugeniossheetmetal_dhs-company-inst	Eugenio's Sheet Metal
+http://example.org/ontology/SC/evanspremiumparts_dhs-company-inst	Evans Premium Manufacturing
+http://example.org/ontology/SC/excal-inc_mskg-company-inst	Excal Inc.
+http://example.org/ontology/SC/excelco_mskg-company-inst	Excelco/Newbrook, Inc. (eni)
+http://example.org/ontology/SC/excelmanufacturing_dhs-company-inst	Excel Manufacturing Inc.
+http://example.org/ontology/SC/extramet_mskg-company-inst	Extramet Products, LLC
+http://example.org/ontology/SC/extrudedaluminum_mskg-company-inst	Extruded Aluminum Corporation
+http://example.org/ontology/SC/fabmet_dhs-company-inst	Fabricated Metal Products
+http://example.org/ontology/SC/fabricatedpipe_dhs-company-inst	Fabricated Pipe, Inc.
+http://example.org/ontology/SC/fabriconintl_dhs-company-inst	Fabricon International
+http://example.org/ontology/SC/fabscocorp_dhs-company-inst	Fabsco Corp
+http://example.org/ontology/SC/fabtechservices_mskg-company-inst	Fabtech Services, LP
+http://example.org/ontology/SC/fallsmanufacturing_dhs-company-inst	Falls Manufacturing, Inc.
+http://example.org/ontology/SC/fancort_mskg-company-inst	Fancort Industries
+http://example.org/ontology/SC/farrarusa_mskg-company-inst	Farrar Corporation
+http://example.org/ontology/SC/fastempglass_mskg-company-inst	Fastemp Glass
+http://example.org/ontology/SC/fastenermanufacturers_mskg-company-inst	B&G Manufacturing
+http://example.org/ontology/SC/fbtinc_mskg-company-inst	FBT Inc.
+http://example.org/ontology/SC/feintool_mskg-company-inst	Feintool International Holding AG
+http://example.org/ontology/SC/ferrotech_mskg-company-inst	Ferrotech MÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©nard
+http://example.org/ontology/SC/ferrousmetalprocessing_dhs-company-inst	Ferrous Metal Processing
+http://example.org/ontology/SC/ferrymachine_mskg-company-inst	Ferry Machine Corporation
+http://example.org/ontology/SC/filtrosltd_mskg-company-inst	Filtros Limited
+http://example.org/ontology/SC/finkl_dhs-company-inst	Finkl Steel
+http://example.org/ontology/SC/firstarcnc_dhs-company-inst	Firstar Precision Corporation
+http://example.org/ontology/SC/fitzpatrickmfgco_dhs-company-inst	Fitzpatrick Manufacturing Co.
+http://example.org/ontology/SC/flo-mac_dhs-company-inst	Flo-Mac, Inc.
+http://example.org/ontology/SC/florida-knife_dhs-company-inst	Florida Knife Company
+http://example.org/ontology/SC/fluoropolymerproducts_mskg-company-inst	Fluoro-Plastics, Inc.
+http://example.org/ontology/SC/fmscorporation_dhs-company-inst	FMS Corporation
+http://example.org/ontology/SC/foamdesign_mskg-company-inst	Foam Design, Inc.
+http://example.org/ontology/SC/fomasgroup_mskg-company-inst	Fomas S.p.A.
+http://example.org/ontology/SC/fordsell_dhs-company-inst	Fordsell Machine Products
+http://example.org/ontology/SC/foremastertool_mskg-company-inst	Foremaster Tool Co., Inc.
+http://example.org/ontology/SC/forgeresourcesgroup_mskg-company-inst	Forge Resources Group
+http://example.org/ontology/SC/forgingsandstampings_dhs-company-inst	Forgings & Stampings, Inc.
+http://example.org/ontology/SC/formcometal_dhs-company-inst	Formco Metal Products, Inc.
+http://example.org/ontology/SC/formrelief_dhs-company-inst	Form Relief Tool Co., Inc.
+http://example.org/ontology/SC/forstertool_dhs-company-inst	Forster Tool & Manufacturing
+http://example.org/ontology/SC/foxvalleystamping_dhs-company-inst	Fox Valley Stamping Company
+http://example.org/ontology/SC/fpitx_dhs-company-inst	Forged Products, Inc.
+http://example.org/ontology/SC/fpmht_dhs-company-inst	FPM Heat Treating
+http://example.org/ontology/SC/fraen_dhs-company-inst	Fraen Corporation
+http://example.org/ontology/SC/frantz-mfg_dhs-company-inst	Frantz Manufacturing Co.
+http://example.org/ontology/SC/freewaycorp_dhs-company-inst	Freeway Corporation
+http://example.org/ontology/SC/frisa_mskg-company-inst	Frisa Indistrias, S.A. de C.V.
+http://example.org/ontology/SC/frrippy_mskg-company-inst	Fred R. Rippy Inc.
+http://example.org/ontology/SC/fultonindoh_dhs-company-inst	Fulton Industries Inc.
+http://example.org/ontology/SC/futuramic_mskg-company-inst	Futuramic
+http://example.org/ontology/SC/fvht_dhs-company-inst	Fox Valley Heat Treat Inc.
+http://example.org/ontology/SC/fwaf_mskg-company-inst	Fort Worth Aluminum Foundry, Inc.
+http://example.org/ontology/SC/fwfdhead_dhs-company-inst	Fort Worth F&D Head Company
+http://example.org/ontology/SC/g-fast_mskg-company-inst	G-Fast Distribution Inc.
+http://example.org/ontology/SC/gadsdentool_mskg-company-inst	Gadsden Tool, Inc.
+http://example.org/ontology/SC/gain-ind_dhs-company-inst	Gain Industries LLC
+http://example.org/ontology/SC/galaxybrazing_dhs-company-inst	Galaxy Brazing Company, Inc.
+http://example.org/ontology/SC/galtwayindustries_mskg-company-inst	Galtway Industries
+http://example.org/ontology/SC/gandwproductsinc_mskg-company-inst	G&W Products
+http://example.org/ontology/SC/gartlandfoundry_mskg-company-inst	Gartland Foundry
+http://example.org/ontology/SC/gateswasher_dhs-company-inst	Gates Washer and Manufacturing Company
+http://example.org/ontology/SC/gauermetal_mskg-company-inst	Gauer Metal Products, Inc.
+http://example.org/ontology/SC/gearsolutions_mskg-company-inst	Gear Solutions
+http://example.org/ontology/SC/geartechnology_mskg-company-inst	Gear Technology
+http://example.org/ontology/SC/gem-mfg_dhs-company-inst	Gem Manufacturing, Inc.
+http://example.org/ontology/SC/gemtrim_dhs-company-inst	Gem-Trim
+http://example.org/ontology/SC/generalgrind_dhs-company-inst	General Grind & Machine, Inc.
+http://example.org/ontology/SC/generalgrinding_dhs-company-inst	General Grinding & Manufacturing Co. LLC
+http://example.org/ontology/SC/generalmfg_mskg-company-inst	General Manufacturing Company
+http://example.org/ontology/SC/generalplug_dhs-company-inst	General Plug & Manufacturing
+http://example.org/ontology/SC/genesistoolandmachine_dhs-company-inst	Genesis Tool & Machine, Inc.
+http://example.org/ontology/SC/gfmco_dhs-company-inst	Goldens' Foundry and Machine Company
+http://example.org/ontology/SC/ggmetalspinners_dhs-company-inst	G & G Metal Spinners, Inc.
+http://example.org/ontology/SC/ggsteel_mskg-company-inst	G&G Steel
+http://example.org/ontology/SC/giffordspring_dhs-company-inst	Gifford Spring Company
+http://example.org/ontology/SC/girottimachine_mskg-company-inst	Girotti Machine Ltd.
+http://example.org/ontology/SC/glakesmetalstamping_dhs-company-inst	Great Lakes Metal Stamping, Inc.
+http://example.org/ontology/SC/glassfab_mskg-company-inst	Glass Fab Inc.
+http://example.org/ontology/SC/glforge_dhs-company-inst	Great Lakes Forge
+http://example.org/ontology/SC/globeiron_dhs-company-inst	Globe Iron Foundry Inc.
+http://example.org/ontology/SC/glpscorp_mskg-company-inst	Great Lakes Pressed Steel Corporation
+http://example.org/ontology/SC/gm-w_dhs-company-inst	General Machine Works Company
+http://example.org/ontology/SC/gmdiecasting_mskg-company-inst	G & M Die Casting
+http://example.org/ontology/SC/gmt-inc_dhs-company-inst	Global Material Technologies, Inc.
+http://example.org/ontology/SC/gmwinc-memphis_dhs-company-inst	GMW, Inc.
+http://example.org/ontology/SC/golnerprecision_mskg-company-inst	Golner Precision
+http://example.org/ontology/SC/gotownsend_mskg-company-inst	Townsend Machine, Inc.
+http://example.org/ontology/SC/gpmachining_dhs-company-inst	GP Machining
+http://example.org/ontology/SC/gpmmfg_dhs-company-inst	GPM Manufacturing Inc.
+http://example.org/ontology/SC/gracemfg_dhs-company-inst	Grace Manufacturing
+http://example.org/ontology/SC/grandeurfasteners_dhs-company-inst	Grandeur Fasteners, Inc.
+http://example.org/ontology/SC/grandvalleymfg_mskg-company-inst	Grand Valley Manufacturing Co.
+http://example.org/ontology/SC/graywelding_dhs-company-inst	Gray Welding & Fabrication
+http://example.org/ontology/SC/grecobros_mskg-company-inst	Greco Bros. Manufacturing
+http://example.org/ontology/SC/greenbaydropforge_dhs-company-inst	Green Bay Drop Forge
+http://example.org/ontology/SC/griffingear_mskg-company-inst	Griffin Gear
+http://example.org/ontology/SC/griner_dhs-company-inst	Griner Engineering, Inc.
+http://example.org/ontology/SC/gtmachinellc_mskg-company-inst	gt machine llc
+http://example.org/ontology/SC/guardianglass_mskg-company-inst	Guardian Glass
+http://example.org/ontology/SC/guptapermold_mskg-company-inst	Gupta Permold Corporation
+http://example.org/ontology/SC/gvmachine_dhs-company-inst	G&V Machine Company
+http://example.org/ontology/SC/hallmarkmetals_dhs-company-inst	Hallmark Metals
+http://example.org/ontology/SC/hamblenmachine_mskg-company-inst	Hamblen Machine Inc
+http://example.org/ontology/SC/hammond-irving_mskg-company-inst	Hammond & Irving, Inc.
+http://example.org/ontology/SC/handforge_mskg-company-inst	American Handforge
+http://example.org/ontology/SC/harborsteel_mskg-company-inst	Harbor Steel & Supply Corporation
+http://example.org/ontology/SC/harleyandson_mskg-company-inst	Harley & Son
+http://example.org/ontology/SC/hartec_mskg-company-inst	Hartec Manufacturing Inc.
+http://example.org/ontology/SC/hartmannsinc_mskg-company-inst	Hartmann's Inc.
+http://example.org/ontology/SC/hartzellmachineworks_mskg-company-inst	Hartzell Machine Works
+http://example.org/ontology/SC/hawsco_dhs-company-inst	Haws Corporation
+http://example.org/ontology/SC/hbdindustries_dhs-company-inst	HBD Industries
+http://example.org/ontology/SC/hdsteel_dhs-company-inst	H&D Steel Service Center, Inc.
+http://example.org/ontology/SC/headlymfg_dhs-company-inst	Headly Manufacturing
+http://example.org/ontology/SC/heartlandmachining_mskg-company-inst	Heartland Enterprises
+http://example.org/ontology/SC/heat-treatment-services_mskg-company-inst	Heat Treatment Services
+http://example.org/ontology/SC/heavyequiprepair_dhs-company-inst	Heavy Equipment Repair, Inc.
+http://example.org/ontology/SC/henryusa_mskg-company-inst	Henry Repeating Arms
+http://example.org/ontology/SC/herdmfg_dhs-company-inst	Herd Manufacturing, Inc.
+http://example.org/ontology/SC/hergattmachine_mskg-company-inst	Hergatt Machine Inc.
+http://example.org/ontology/SC/hexagonmachine_mskg-company-inst	Hexagon Machine & Mfg
+http://example.org/ontology/SC/hfrprecision_mskg-company-inst	HFR Precision Machining Inc.
+http://example.org/ontology/SC/hibshman_dhs-company-inst	Hibshman Screw Machine Products, Inc.
+http://example.org/ontology/SC/highlandthreads_dhs-company-inst	Highland Threads Inc.
+http://example.org/ontology/SC/hillfastener_dhs-company-inst	Hill Fastener Products
+http://example.org/ontology/SC/hitechsteel_dhs-company-inst	Hi-Tech Steel Treating, Inc.
+http://example.org/ontology/SC/hitecmachining_dhs-company-inst	Hi Tec Machining Center, Inc.
+http://example.org/ontology/SC/hitekmfg_mskg-company-inst	Hi-Tek Manufacturing
+http://example.org/ontology/SC/hmdunn_dhs-company-inst	HM Dunn Aerosystems
+http://example.org/ontology/SC/hoosierspring_dhs-company-inst	Hoosier Spring Company, Inc.
+http://example.org/ontology/SC/horsburgh-scott_mskg-company-inst	Horsburgh & Scott
+http://example.org/ontology/SC/houstonplating_dhs-company-inst	Houston Plating & Coatings
+http://example.org/ontology/SC/hpcnorthamerican_mskg-company-inst	HPC North American Corp.
+http://example.org/ontology/SC/hrbindustries_mskg-company-inst	HRB Industries Corporation
+http://example.org/ontology/SC/hrscrew_dhs-company-inst	H & R Screw Machine Products, Inc.
+http://example.org/ontology/SC/hscast_mskg-company-inst	Harrison Steel Castings Company
+http://example.org/ontology/SC/htdinc_mskg-company-inst	Hellebusch Tool & Die Inc.
+http://example.org/ontology/SC/htgmetals_mskg-company-inst	Hi Tec Metal Group
+http://example.org/ontology/SC/htlaser_dhs-company-inst	High Tech Laser & Polishing
+http://example.org/ontology/SC/httlima_dhs-company-inst	Heat Treating Technologies Inc.
+http://example.org/ontology/SC/htwmi_dhs-company-inst	High Tech Quality Manufacturing
+http://example.org/ontology/SC/hubbardspring_dhs-company-inst	M.D. Hubbard Spring Co., Inc.
+http://example.org/ontology/SC/hudapack_dhs-company-inst	Hudapack Metal Treating, Inc.
+http://example.org/ontology/SC/hudsonprecision_dhs-company-inst	Hudson Precision Products
+http://example.org/ontology/SC/huffmanwelding_dhs-company-inst	Huffman Welding & Machine, Inc.
+http://example.org/ontology/SC/hughesanderson_dhs-company-inst	Hughes-Anderson Heat Exchangers
+http://example.org/ontology/SC/hugincomponents_dhs-company-inst	Hugin Components, Inc.
+http://example.org/ontology/SC/hurlen-kenig_mskg-company-inst	Hurlen/Kenig Aerospace
+http://example.org/ontology/SC/huron-tool_dhs-company-inst	Huron Tool & Engineering
+http://example.org/ontology/SC/huronauto_dhs-company-inst	Huron Automatic Screw Company
+http://example.org/ontology/SC/hutchmfg_dhs-company-inst	Hutchinson Manufacturing, LLC
+http://example.org/ontology/SC/hwmfg_dhs-company-inst	H&W Manufacturing
+http://example.org/ontology/SC/hydroformusa_mskg-company-inst	Hydroform USA
+http://example.org/ontology/SC/hyperalloys_dhs-company-inst	Hyper Alloys
+http://example.org/ontology/SC/hypro_dhs-company-inst	Hypro Incorporated
+http://example.org/ontology/SC/iafi_dhs-company-inst	Indiana Automotive Fasteners, Inc.
+http://example.org/ontology/SC/iconmetalcraft_dhs-company-inst	Icon Metalcraft, Inc.
+http://example.org/ontology/SC/ietglobal_mskg-company-inst	IET Global
+http://example.org/ontology/SC/iftworldwide_dhs-company-inst	Imagineering Finishing Technologies
+http://example.org/ontology/SC/ihtcorp_dhs-company-inst	Induction Heat Treating Corporation
+http://example.org/ontology/SC/imagineeringmachine_mskg-company-inst	Imagineering Machine Inc.
+http://example.org/ontology/SC/imh_dhs-company-inst	IMH Products
+http://example.org/ontology/SC/imperialmetalproducts_dhs-company-inst	Imperial Metal Products
+http://example.org/ontology/SC/imtduncan_dhs-company-inst	IMT Duncan
+http://example.org/ontology/SC/imtforgegroup_mskg-company-inst	IMT Forge
+http://example.org/ontology/SC/imwnet_dhs-company-inst	Industrial Maintenance Welding & Machining Co., Inc.
+http://example.org/ontology/SC/incertec_mskg-company-inst	Incertec
+http://example.org/ontology/SC/indgeg_mskg-company-inst	Industrie GE Gilbert Inc.
+http://example.org/ontology/SC/indianmill_dhs-company-inst	Indian Mill Plank, LLC
+http://example.org/ontology/SC/indspring_dhs-company-inst	Industrial Spring of Saint Louis Inc.
+http://example.org/ontology/SC/indstl_dhs-company-inst	Industrial Steel Treating Co.
+http://example.org/ontology/SC/industrialmotions_mskg-company-inst	Industrial Motions Engineering
+http://example.org/ontology/SC/industrialoverlay_dhs-company-inst	Industrial Overlay
+http://example.org/ontology/SC/industrialstamping_mskg-company-inst	Industrial Stamping
+http://example.org/ontology/SC/ingersollmachining_mskg-company-inst	Ingersoll Machining
+http://example.org/ontology/SC/innovacera_mskg-company-inst	Xiamen Innovacera Advanced Materials Co., Ltd
+http://example.org/ontology/SC/innovativemachining_dhs-company-inst	Innovative Machining, LLC
+http://example.org/ontology/SC/inntech_dhs-company-inst	Innovative Technologies Corporation
+http://example.org/ontology/SC/insaco_mskg-company-inst	Insaco, Inc.
+http://example.org/ontology/SC/inter-motion_dhs-company-inst	Inter-Motion
+http://example.org/ontology/SC/intercontal_mskg-company-inst	Inter Contal, Inc.
+http://example.org/ontology/SC/interlakestamping_dhs-company-inst	Interlake Stamping
+http://example.org/ontology/SC/international-inc_mskg-company-inst	International Tool and Manufacturing
+http://example.org/ontology/SC/intlwindow_dhs-company-inst	International Window Corporation
+http://example.org/ontology/SC/intmetalparts_mskg-company-inst	International Metal Parts
+http://example.org/ontology/SC/iowametalproducts_dhs-company-inst	Iowa Metal Products, Inc.
+http://example.org/ontology/SC/irvingtool_dhs-company-inst	Irving Tool & Manufacturing Company, Inc.
+http://example.org/ontology/SC/isckc_dhs-company-inst	Industrial Spring Corporation
+http://example.org/ontology/SC/iseli_dhs-company-inst	Iseli Precision
+http://example.org/ontology/SC/itdprecision_mskg-company-inst	ITD Precision
+http://example.org/ontology/SC/jacobsmachining_mskg-company-inst	Jacobs Tool & Mfg.
+http://example.org/ontology/SC/jacoengineering_dhs-company-inst	Jaco Engineering, Inc
+http://example.org/ontology/SC/jademanufacturing_mskg-company-inst	Jade Manufacturing Co., Inc.
+http://example.org/ontology/SC/jamesspring_mskg-company-inst	James Spring & Wire Company
+http://example.org/ontology/SC/jamisonind_mskg-company-inst	Jamison Industries Inc.
+http://example.org/ontology/SC/jandjmachine_dhs-company-inst	J & J Machine, Inc.
+http://example.org/ontology/SC/janicki_dhs-company-inst	Janicki Industries, Inc.
+http://example.org/ontology/SC/jbcmachine_mskg-company-inst	JBC Machine, Inc.
+http://example.org/ontology/SC/jcgibbons_dhs-company-inst	J.C. Gibbons Manufacturing, Inc.
+http://example.org/ontology/SC/jemelco_mskg-company-inst	Jemelco, Inc.
+http://example.org/ontology/SC/jerames_mskg-company-inst	Jerames Industries Incorporated
+http://example.org/ontology/SC/jerl_mskg-company-inst	Jerl Machine Inc.
+http://example.org/ontology/SC/jessenmfg_dhs-company-inst	Jessen Manufacturing
+http://example.org/ontology/SC/jetmachprod_mskg-company-inst	Jet Machined Products
+http://example.org/ontology/SC/jfheattreatinginc_mskg-company-inst	J.F. Heat Treating Inc.
+http://example.org/ontology/SC/jhnunn_mskg-company-inst	J.H. Nunn Associates
+http://example.org/ontology/SC/jitmachinecorp_mskg-company-inst	Just In Time Machine Corp
+http://example.org/ontology/SC/jjjenkinsinc_mskg-company-inst	J J Jenkins Inc.
+http://example.org/ontology/SC/jmlfabrication_mskg-company-inst	JML Fabrication
+http://example.org/ontology/SC/jmpforming_dhs-company-inst	Jones Metal Products
+http://example.org/ontology/SC/jmplating_dhs-company-inst	J&M Plating, Inc.
+http://example.org/ontology/SC/jmtekltd_mskg-company-inst	JM Tek Ltd
+http://example.org/ontology/SC/jnsglass_mskg-company-inst	JNS Glass & Coatings
+http://example.org/ontology/SC/johnday_dhs-company-inst	John Day Company
+http://example.org/ontology/SC/johnsonbrotherslapidary_mskg-company-inst	Johnson Brothers Lapidary
+http://example.org/ontology/SC/johnsonmachine_mskg-company-inst	Johnson Machine Works Inc.
+http://example.org/ontology/SC/jonaco_dhs-company-inst	Jonaco Machine
+http://example.org/ontology/SC/jonesvilletool_dhs-company-inst	Jonesville Tool & Manufacturing
+http://example.org/ontology/SC/jordanmachine_dhs-company-inst	Jordan Machine Company
+http://example.org/ontology/SC/jorgensenconveyors_dhs-company-inst	Jorgensen Conveyor and Filtration Solutions
+http://example.org/ontology/SC/jrmachine_dhs-company-inst	JR Machine
+http://example.org/ontology/SC/jtlmachine_mskg-company-inst	JTL Integrated Machine Ltd.
+http://example.org/ontology/SC/jtprecision_mskg-company-inst	JT Precision
+http://example.org/ontology/SC/jupiteraluminum_dhs-company-inst	Jupiter Aluminum Corporation
+http://example.org/ontology/SC/jurmanmetrics_mskg-company-inst	Jurman Metrics Inc.
+http://example.org/ontology/SC/jwmachinecorp_mskg-company-inst	JW Machine
+http://example.org/ontology/SC/kagerind_mskg-company-inst	Kager Industries
+http://example.org/ontology/SC/karaymetals_mskg-company-inst	Karay Metals, Inc.
+http://example.org/ontology/SC/kasemanmachine_mskg-company-inst	Kaseman Machine Inc.
+http://example.org/ontology/SC/kautex_dhs-company-inst	Kautex Textron GmbH & Co. KG
+http://example.org/ontology/SC/kaymfg_dhs-company-inst	Kay Manufacturing Co.
+http://example.org/ontology/SC/kb-industries_mskg-company-inst	K&B Industries
+http://example.org/ontology/SC/kdkforging_dhs-company-inst	KDK Forging Company
+http://example.org/ontology/SC/keatingofchicago_dhs-company-inst	Keating of Chicago, Inc.
+http://example.org/ontology/SC/kelschmachine_dhs-company-inst	Kelsch Machine Corporation
+http://example.org/ontology/SC/ken-tron_dhs-company-inst	Ken-Tron Mfg., Inc.
+http://example.org/ontology/SC/kenmode_mskg-company-inst	Kenmode Tool and Engineering, Inc.
+http://example.org/ontology/SC/kgmfg_dhs-company-inst	K&G Manufacturing
+http://example.org/ontology/SC/khkgears_mskg-company-inst	KHK USA Inc.
+http://example.org/ontology/SC/kilgoremachinecompany_dhs-company-inst	Kilgore Machine Company, Inc.
+http://example.org/ontology/SC/kilgoremfg_dhs-company-inst	Kilgore Manufacturing Company, Inc.
+http://example.org/ontology/SC/kingsa_mskg-company-inst	Kingsa Industries
+http://example.org/ontology/SC/kingsbury_dhs-company-inst	Kingsbury, Inc.
+http://example.org/ontology/SC/kirsan_dhs-company-inst	Kirsan Engineering, Inc.
+http://example.org/ontology/SC/km-tool_mskg-company-inst	K & M Tool & Die
+http://example.org/ontology/SC/kml-machining_mskg-company-inst	KML Machining
+http://example.org/ontology/SC/knifemaker_dhs-company-inst	Kinetic Co., Inc.
+http://example.org/ontology/SC/knu-vise_dhs-company-inst	Lapeer Manufacturing Company
+http://example.org/ontology/SC/kochmetalspinning_mskg-company-inst	Koch Metal Spinning
+http://example.org/ontology/SC/komarek_dhs-company-inst	K.R. Komarek Inc.
+http://example.org/ontology/SC/koroind_mskg-company-inst	Koro Industries, Inc.
+http://example.org/ontology/SC/kovacsmachine_mskg-company-inst	Kovacs Machine & Tool Co.
+http://example.org/ontology/SC/krando_mskg-company-inst	Krando Metal Products, Inc.
+http://example.org/ontology/SC/krennsmachine_dhs-company-inst	Krenn's Machine, Inc.
+http://example.org/ontology/SC/kriegerbarrels_dhs-company-inst	Krieger Barrels
+http://example.org/ontology/SC/ks-tool_mskg-company-inst	K&S Tool and Manufacturing
+http://example.org/ontology/SC/kso_dhs-company-inst	KSO Metalfab Inc.
+http://example.org/ontology/SC/kurt_dhs-company-inst	Kurt Manufacturing
+http://example.org/ontology/SC/kymerainternational_mskg-company-inst	Kymera International
+http://example.org/ontology/SC/laaluminum_mskg-company-inst	LA Aluminum Casting Company
+http://example.org/ontology/SC/lagauge_dhs-company-inst	L.A. Gauge Company
+http://example.org/ontology/SC/laico_mskg-company-inst	LAI International
+http://example.org/ontology/SC/lakecityheattreating_dhs-company-inst	Lake City Heat Treating
+http://example.org/ontology/SC/lakelandmfg_dhs-company-inst	Lakeland Manufacturing
+http://example.org/ontology/SC/lakesidesteel_dhs-company-inst	Lakeside Steel & Mfg. Co.
+http://example.org/ontology/SC/lamachineshop_dhs-company-inst	La Machine Shop, Inc.
+http://example.org/ontology/SC/lambkmc_mskg-company-inst	Lamb Knitting Machine Corporation
+http://example.org/ontology/SC/lansemfg_mskg-company-inst	L'Anse Manufacturing
+http://example.org/ontology/SC/lansingforge_mskg-company-inst	Lansing Forge Inc.
+http://example.org/ontology/SC/lapham-hickey_mskg-company-inst	Lapham-Hickey Steel
+http://example.org/ontology/SC/lasertechnologiesinc_dhs-company-inst	Laser Technologies Inc.
+http://example.org/ontology/SC/latva_mskg-company-inst	Latva Machine, LLC
+http://example.org/ontology/SC/laurenstool_dhs-company-inst	Laurens Tool Inc.
+http://example.org/ontology/SC/laystrom_dhs-company-inst	Laystrom Manufacturing Co.
+http://example.org/ontology/SC/leadingedgefab_mskg-company-inst	Leading Edge Fabrication
+http://example.org/ontology/SC/leecosteel_mskg-company-inst	Leeco Steel
+http://example.org/ontology/SC/lesueurinc_mskg-company-inst	Le Sueur Incorporated
+http://example.org/ontology/SC/lhthomson_dhs-company-inst	L.H. Thomson
+http://example.org/ontology/SC/libertymachinery_mskg-company-inst	Liberty Machinery Company
+http://example.org/ontology/SC/limecitymfg_dhs-company-inst	Lime City Manufacturing
+http://example.org/ontology/SC/lincolnforge_dhs-company-inst	Lincoln Forge
+http://example.org/ontology/SC/lincolnmanufacturing_mskg-company-inst	Lincoln Manufacturing, Inc.
+http://example.org/ontology/SC/lnh_dhs-company-inst	L&H Industrial
+http://example.org/ontology/SC/locperformance_mskg-company-inst	LOC Performance Products, Inc.
+http://example.org/ontology/SC/lowellinc_dhs-company-inst	Lowell, Inc.
+http://example.org/ontology/SC/loyalmfg_dhs-company-inst	Loyal Manufacturing Corporation
+http://example.org/ontology/SC/lpt-inc_mskg-company-inst	Laser Processing Technology, Inc.
+http://example.org/ontology/SC/lsht_dhs-company-inst	Lone Star Heat Treating
+http://example.org/ontology/SC/lspceramics_mskg-company-inst	LSP Industrial Ceramics, Inc.
+http://example.org/ontology/SC/lstheattreating_mskg-company-inst	LST Heating
+http://example.org/ontology/SC/lta-machining_mskg-company-inst	LTA Machining
+http://example.org/ontology/SC/luvata_mskg-company-inst	Luvata
+http://example.org/ontology/SC/macchain_dhs-company-inst	mac chain co. ltd.
+http://example.org/ontology/SC/macfab_mskg-company-inst	Mac Fab
+http://example.org/ontology/SC/machinecenter_dhs-company-inst	Machine Center, Inc.
+http://example.org/ontology/SC/machineinc_mskg-company-inst	Machine Incorporated
+http://example.org/ontology/SC/machiningcompany_dhs-company-inst	Small Parts Manufacturing Co.
+http://example.org/ontology/SC/machininginnovations_mskg-company-inst	Machining Innovations, Inc.
+http://example.org/ontology/SC/mackhilsmetalfabrication_mskg-company-inst	Mack Hils Metal Fabrication
+http://example.org/ontology/SC/macktool_mskg-company-inst	Mack Tool & Engineering
+http://example.org/ontology/SC/macsfs_dhs-company-inst	Maruichi American Corporation (MAC)
+http://example.org/ontology/SC/magellanmetals_mskg-company-inst	Magellan Metals, Inc.
+http://example.org/ontology/SC/magnetic-shield_mskg-company-inst	Magnetic Shield Corporation
+http://example.org/ontology/SC/magneticmetals_mskg-company-inst	Magnetic Metals Corporation
+http://example.org/ontology/SC/magnuminduction_mskg-company-inst	Magnum Induction
+http://example.org/ontology/SC/magnummetaltreating_mskg-company-inst	Magnum Metal Treating
+http://example.org/ontology/SC/magotteaux_dhs-company-inst	Magotteaux
+http://example.org/ontology/SC/mandsmachine_mskg-company-inst	M & S Machine & Tool Corp.
+http://example.org/ontology/SC/manortool_dhs-company-inst	Manor Tool & Manufacturing Company
+http://example.org/ontology/SC/mantelmachine_dhs-company-inst	Mantel Machine Products Inc.
+http://example.org/ontology/SC/manufacturingengineeringsourceguide_mskg-company-inst	Manufacturing Engineering Source Guide
+http://example.org/ontology/SC/manzimetals_mskg-company-inst	Manzi Metals, Inc.
+http://example.org/ontology/SC/marionmfg_mskg-company-inst	Marion Manufacturing
+http://example.org/ontology/SC/marseng_dhs-company-inst	M.A.R.'s Engineering Company Inc.
+http://example.org/ontology/SC/marshallmfg_dhs-company-inst	Marshall Manufacturing
+http://example.org/ontology/SC/martinsprocket_dhs-company-inst	Martin Sprocket & Gear, Inc.
+http://example.org/ontology/SC/masterbolt_dhs-company-inst	Master Bolt
+http://example.org/ontology/SC/mastercastfoundry_mskg-company-inst	Master Cast, Inc.
+http://example.org/ontology/SC/mastercoil_dhs-company-inst	Mastercoil Spring
+http://example.org/ontology/SC/mastermachinerepair_mskg-company-inst	Master Machine & Repair
+http://example.org/ontology/SC/mastermfg_dhs-company-inst	Master Manufacturing Co., Inc.
+http://example.org/ontology/SC/mauser_dhs-company-inst	Mauser
+http://example.org/ontology/SC/maxprecisionmfg_mskg-company-inst	max precision machine inc
+http://example.org/ontology/SC/maydaymfg_dhs-company-inst	Mayday Manufacturing
+http://example.org/ontology/SC/mccorklemachine_mskg-company-inst	Mccorkle Machine & Engineering
+http://example.org/ontology/SC/mcdanelceramics_mskg-company-inst	Mcdanel Advanced Ceramic Technologies
+http://example.org/ontology/SC/mcinnesrolledrings_mskg-company-inst	McInnes Rolled Rings
+http://example.org/ontology/SC/mckeesrocksforgings_mskg-company-inst	McKees Rocks Forgings
+http://example.org/ontology/SC/mckenneymachine_mskg-company-inst	McKenney Machine & Tool Co.
+http://example.org/ontology/SC/mcstarlite_dhs-company-inst	McStarlite Company
+http://example.org/ontology/SC/meadmetals_dhs-company-inst	Mead Metals, Inc.
+http://example.org/ontology/SC/mech-tronics_dhs-company-inst	Mech-Tronics
+http://example.org/ontology/SC/med-tekinc_dhs-company-inst	Med-Tek, Inc.
+http://example.org/ontology/SC/megamachineshop_mskg-company-inst	Mega Machine Shop
+http://example.org/ontology/SC/megamex_mskg-company-inst	Mega Mex
+http://example.org/ontology/SC/melling_mskg-company-inst	Melling
+http://example.org/ontology/SC/melrosemetalworks_mskg-company-inst	Melrose Metalworks
+http://example.org/ontology/SC/merittool_mskg-company-inst	Merit Tool & Mfg., Inc.
+http://example.org/ontology/SC/mesacastings_mskg-company-inst	Mesa Castings
+http://example.org/ontology/SC/met-tek_dhs-company-inst	Met-Tek Inc.
+http://example.org/ontology/SC/metal-fabricators_mskg-company-inst	Metal Fabricators
+http://example.org/ontology/SC/metalceramics_dhs-company-inst	Metal Ceramics
+http://example.org/ontology/SC/metalfinishingco_dhs-company-inst	Metal Finishing Company
+http://example.org/ontology/SC/metalformingindustries_dhs-company-inst	Metal Forming Industries
+http://example.org/ontology/SC/metalkraftpm_mskg-company-inst	Metalkraft Industries Inc.
+http://example.org/ontology/SC/metalloyinc_dhs-company-inst	Metalloy, Inc.
+http://example.org/ontology/SC/metallurgicalprocessing_dhs-company-inst	Metallurgical Processing Company
+http://example.org/ontology/SC/metalmensales_mskg-company-inst	Metalmen
+http://example.org/ontology/SC/metalproducts_dhs-company-inst	Metal Products Company
+http://example.org/ontology/SC/metalquest_dhs-company-inst	Metalquest Unlimited
+http://example.org/ontology/SC/metalspun_dhs-company-inst	Metalspun Products Co., Inc.
+http://example.org/ontology/SC/metalstechnology_dhs-company-inst	Metals Technology Corporation
+http://example.org/ontology/SC/metalsusa_dhs-company-inst	Metals USA
+http://example.org/ontology/SC/metaltechcompany_dhs-company-inst	Metal Tech Company, Inc.
+http://example.org/ontology/SC/metaltreaters_dhs-company-inst	Metal Treaters Inc.
+http://example.org/ontology/SC/metalution_mskg-company-inst	Metalution
+http://example.org/ontology/SC/metalworldinc_dhs-company-inst	Metalworld, Inc.
+http://example.org/ontology/SC/metec_mskg-company-inst	Metec Metal Technology Inc.
+http://example.org/ontology/SC/meteorfoundry_mskg-company-inst	Meteor Foundry Co.
+http://example.org/ontology/SC/meycomachine_dhs-company-inst	Meyco Machine and Tool, Inc.
+http://example.org/ontology/SC/mgmindustries_dhs-company-inst	MGM Industries
+http://example.org/ontology/SC/mhbfl_mskg-company-inst	MHBFL
+http://example.org/ontology/SC/micro-matics_dhs-company-inst	Micro-Matics
+http://example.org/ontology/SC/microcure_mskg-company-inst	Lambda Technologies
+http://example.org/ontology/SC/microedm_dhs-company-inst	Micro EDM Co. LLC
+http://example.org/ontology/SC/microfacture_mskg-company-inst	Micro Facture LLC
+http://example.org/ontology/SC/micronmetals_mskg-company-inst	Atlantic Equipment Engineers
+http://example.org/ontology/SC/midsouthmetallurgical_dhs-company-inst	Mid-South Metallurgical
+http://example.org/ontology/SC/midstateusa_mskg-company-inst	Midstate Machine
+http://example.org/ontology/SC/midwaymachininginc_dhs-company-inst	Midway Machining LLC
+http://example.org/ontology/SC/miertec_mskg-company-inst	Miertec, Inc.
+http://example.org/ontology/SC/millenniumprecision_mskg-company-inst	Millennium Precision
+http://example.org/ontology/SC/millerprecision_dhs-company-inst	Miller Precision Manufacturing Industries, Inc.
+http://example.org/ontology/SC/millerproductsco_dhs-company-inst	Miller Products Company
+http://example.org/ontology/SC/milwaukeeforge_dhs-company-inst	Milwaukee Forge
+http://example.org/ontology/SC/milwtool_dhs-company-inst	Milwaukee Tool & Equipment Company
+http://example.org/ontology/SC/mittlerbros_dhs-company-inst	Mittler Brothers Machine & Tool
+http://example.org/ontology/SC/mkmanufacturing_mskg-company-inst	MK Manufacturing
+http://example.org/ontology/SC/mlizen_dhs-company-inst	M. Lizen Manufacturing Company
+http://example.org/ontology/SC/mnp_dhs-company-inst	MNP Corporation
+http://example.org/ontology/SC/modernplastics_mskg-company-inst	Modern Plastics
+http://example.org/ontology/SC/monarchcorp_dhs-company-inst	Monarch Machining & Fabrication
+http://example.org/ontology/SC/morganadvancedmaterials_mskg-company-inst	Morgan Advanced Materials
+http://example.org/ontology/SC/morganbronze_dhs-company-inst	Morgan Bronze Products, Inc.
+http://example.org/ontology/SC/morganmfg_mskg-company-inst	Morgan Manufacturing, Inc.
+http://example.org/ontology/SC/morganohare_dhs-company-inst	Morgan O'Hare, Inc.
+http://example.org/ontology/SC/morrismagnets_dhs-company-inst	Morris Magnets
+http://example.org/ontology/SC/moseys_dhs-company-inst	Moseys Production Machinists, Inc.
+http://example.org/ontology/SC/mosserglass_mskg-company-inst	Mosser Glass
+http://example.org/ontology/SC/mpi-dms_mskg-company-inst	Micro Parts Inc. (MPI)
+http://example.org/ontology/SC/mppinnovation_mskg-company-inst	MPP (Metal Powder Products)
+http://example.org/ontology/SC/mspace_dhs-company-inst	Microspace Instruments, Inc.
+http://example.org/ontology/SC/mstank_dhs-company-inst	Mississippi Tank Company
+http://example.org/ontology/SC/mtialbany_dhs-company-inst	Metal Technology (MTI)
+http://example.org/ontology/SC/mtvac_dhs-company-inst	Midwest Thermal-Vac
+http://example.org/ontology/SC/multitechind_dhs-company-inst	Multitech Industries Inc
+http://example.org/ontology/SC/mushield_mskg-company-inst	Mushield
+http://example.org/ontology/SC/mwspring_dhs-company-inst	Mid-West Spring and Stamping
+http://example.org/ontology/SC/naeco_mskg-company-inst	Naeco
+http://example.org/ontology/SC/namf_mskg-company-inst	New Age Metal Fabricating Co., Inc.
+http://example.org/ontology/SC/napoleonmachine_mskg-company-inst	Napoleon Machine
+http://example.org/ontology/SC/nationaltechnologies_dhs-company-inst	National Technologies, Inc.
+http://example.org/ontology/SC/navarreindustries_mskg-company-inst	Navarre Industries
+http://example.org/ontology/SC/ncsmi_dhs-company-inst	North Central Stampings & Manufacturing, Inc.
+http://example.org/ontology/SC/nehringwire_dhs-company-inst	Nehring Electrical Works Company
+http://example.org/ontology/SC/neudynamics_mskg-company-inst	Neu Dynamics Corporation
+http://example.org/ontology/SC/newcombspring_dhs-company-inst	Newcomb Spring Corp.
+http://example.org/ontology/SC/newenglandtubing_mskg-company-inst	New England Tubing
+http://example.org/ontology/SC/newjac_dhs-company-inst	Newjac
+http://example.org/ontology/SC/newkogroup_dhs-company-inst	Newko Group
+http://example.org/ontology/SC/newmanflange_dhs-company-inst	Newman Flange & Fitting Co.
+http://example.org/ontology/SC/niblockmachinery_dhs-company-inst	ÃÂÃÂÃÂÃÂ¤ÃÂÃÂÃÂÃÂ½ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¥ÃÂÃÂÃÂÃÂ±ÃÂÃÂÃÂÃÂ±ÃÂÃÂÃÂÃÂ¥ÃÂÃÂÃÂÃÂ¸ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ§ÃÂÃÂÃÂÃÂ²ÃÂÃÂÃÂÃÂ¾ÃÂÃÂÃÂÃÂ¤ÃÂÃÂÃÂÃÂ¸ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¦ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂºÃÂÃÂÃÂÃÂ¦ÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂ°ÃÂÃÂÃÂÃÂ¥ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¶ÃÂÃÂÃÂÃÂ©ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ ÃÂÃÂÃÂÃÂ¦ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¥ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¬ÃÂÃÂÃÂÃÂ¥ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¸
+http://example.org/ontology/SC/njpt_mskg-company-inst	New Jersey Precision Technologies, Inc.
+http://example.org/ontology/SC/nmlp_dhs-company-inst	National Material L.P.
+http://example.org/ontology/SC/nolimitmfg_mskg-company-inst	No Limit Manufacturing
+http://example.org/ontology/SC/nor-coteinc_dhs-company-inst	Nor-Cote Inc.
+http://example.org/ontology/SC/noronprecision_mskg-company-inst	Noron Precision Machining, Inc.
+http://example.org/ontology/SC/northamericantool_mskg-company-inst	North American Tool & Machine Corporation
+http://example.org/ontology/SC/northernindmfg_dhs-company-inst	Northern Industrial Manufacturing
+http://example.org/ontology/SC/northstarcasteel_dhs-company-inst	North Star Casteel
+http://example.org/ontology/SC/novariagroup_mskg-company-inst	Novaria Group
+http://example.org/ontology/SC/npnmachinetools_mskg-company-inst	NPN Machine Tools
+http://example.org/ontology/SC/nutoolind_dhs-company-inst	Nu Tool Industries
+http://example.org/ontology/SC/nw4s_dhs-company-inst	Northwest Fourslide
+http://example.org/ontology/SC/oberg_dhs-company-inst	Oberg Industries
+http://example.org/ontology/SC/oc-gear_mskg-company-inst	Overton Chicago Gear
+http://example.org/ontology/SC/oepmachining_dhs-company-inst	OEP Machining
+http://example.org/ontology/SC/oerlikon_mskg-company-inst	Oerlikon
+http://example.org/ontology/SC/ofmachine_dhs-company-inst	O & F Machine Products
+http://example.org/ontology/SC/ohiomet_dhs-company-inst	ohio metallurgical service, inc.
+http://example.org/ontology/SC/ohiometal_mskg-company-inst	Ohio Metal Technologies, Inc.
+http://example.org/ontology/SC/omahasteel_mskg-company-inst	Omaha Steel
+http://example.org/ontology/SC/omegathermoproducts_dhs-company-inst	Omega Thermo Products
+http://example.org/ontology/SC/omnimachineworks_dhs-company-inst	Omni Machine Works
+http://example.org/ontology/SC/oneda_dhs-company-inst	Oneda Corporation
+http://example.org/ontology/SC/onoditool_dhs-company-inst	Onodi Tool & Engineering
+http://example.org/ontology/SC/optimatech_mskg-company-inst	Optima Technology Associates, Inc.
+http://example.org/ontology/SC/oregonswiss_dhs-company-inst	Oregon Swiss Precision
+http://example.org/ontology/SC/orioncoat_dhs-company-inst	Orion Industries, Ltd.
+http://example.org/ontology/SC/orionprecision_mskg-company-inst	Orion Precision Industries
+http://example.org/ontology/SC/osmtech_mskg-company-inst	One Source Manufacturing Technology (OSM)
+http://example.org/ontology/SC/owlandergren_mskg-company-inst	O.W. Landergren, Inc.
+http://example.org/ontology/SC/oxwell_dhs-company-inst	Oxwell
+http://example.org/ontology/SC/pacificalloy_mskg-company-inst	Pacific Alloy Casting Company
+http://example.org/ontology/SC/pacificprecisioninc_dhs-company-inst	Pacific Precision, Inc.
+http://example.org/ontology/SC/pacmet_dhs-company-inst	Pacific Metallurgical, Inc.
+http://example.org/ontology/SC/pacmetaerospace_mskg-company-inst	Pacmet Aerospace
+http://example.org/ontology/SC/palmermanufacturing_dhs-company-inst	Palmer Manufacturing, Inc.
+http://example.org/ontology/SC/paragonindinc_dhs-company-inst	Paragon Industries, Inc.
+http://example.org/ontology/SC/paramountmachine_dhs-company-inst	Paramount Machine Company
+http://example.org/ontology/SC/patriotforge_mskg-company-inst	Patriot Forge Co.
+http://example.org/ontology/SC/pazmac_mskg-company-inst	Pazmac Enterprises Ltd.
+http://example.org/ontology/SC/pbttcorp_mskg-company-inst	PBTT
+http://example.org/ontology/SC/pccaero_mskg-company-inst	PCC Aerostructures
+http://example.org/ontology/SC/pcmfg_dhs-company-inst	Port Clinton Manufacturing Co.
+http://example.org/ontology/SC/pdpeterka_dhs-company-inst	P.D. Peterka & Associates, Inc.
+http://example.org/ontology/SC/peakmfgpro_mskg-company-inst	Peak Manufacturing
+http://example.org/ontology/SC/peerbearing_dhs-company-inst	Peer Bearing Company
+http://example.org/ontology/SC/peerlesschain_dhs-company-inst	Peerless Industrial Group
+http://example.org/ontology/SC/pennaflame_mskg-company-inst	Penna Flame Industries
+http://example.org/ontology/SC/pentzcastsolutions_mskg-company-inst	Pentz Cast Solutions
+http://example.org/ontology/SC/perforated-metals_mskg-company-inst	Perforated Metals
+http://example.org/ontology/SC/performancepattern_dhs-company-inst	Performance Pattern & Machine, Inc.
+http://example.org/ontology/SC/performexmachining_dhs-company-inst	Performex Machining Inc.
+http://example.org/ontology/SC/peridotcorp_dhs-company-inst	Peridot Corporation
+http://example.org/ontology/SC/permabrass_dhs-company-inst	Perma-Brass, Inc.
+http://example.org/ontology/SC/permacindustries_dhs-company-inst	Permac Industries
+http://example.org/ontology/SC/permawick_dhs-company-inst	Permawick Corporation
+http://example.org/ontology/SC/peterseninc_dhs-company-inst	Petersen Inc.
+http://example.org/ontology/SC/petersenprecision_dhs-company-inst	Petersen Precision Engineering
+http://example.org/ontology/SC/pfiprecision_mskg-company-inst	PFI Precision Machining
+http://example.org/ontology/SC/pgsteel_mskg-company-inst	P&G Steel Products
+http://example.org/ontology/SC/phasictechnologies_mskg-company-inst	Phasic Technologies, Inc.
+http://example.org/ontology/SC/phcasters_dhs-company-inst	P&H Casters
+http://example.org/ontology/SC/phoenix-heat-treating_dhs-company-inst	Phoenix Heat Treating
+http://example.org/ontology/SC/phoenix-mfg-inc_mskg-company-inst	Phoenix Manufacturing, Inc.
+http://example.org/ontology/SC/phoenixmetal_dhs-company-inst	Phoenix Metal Fabricating Inc.
+http://example.org/ontology/SC/phygen_dhs-company-inst	Phygen
+http://example.org/ontology/SC/pillar_mskg-company-inst	Pillar Induction
+http://example.org/ontology/SC/pioneercitycasting_mskg-company-inst	Pioneer City Casting
+http://example.org/ontology/SC/pioneermetal_dhs-company-inst	Pioneer Metal Finishing
+http://example.org/ontology/SC/pioneerproducts_dhs-company-inst	Pioneer Products, Inc.
+http://example.org/ontology/SC/pioneerserviceinc_mskg-company-inst	Pioneer Service Inc.
+http://example.org/ontology/SC/pioneersteel_mskg-company-inst	Pioneer Steel
+http://example.org/ontology/SC/pipefab_dhs-company-inst	Pipe Fabricating & Supply Company
+http://example.org/ontology/SC/pivotmfg_dhs-company-inst	Pivot Manufacturing
+http://example.org/ontology/SC/plastechtooling_mskg-company-inst	Plas-Tech Tooling
+http://example.org/ontology/SC/plymouth_dhs-company-inst	Plymouth Tube Company
+http://example.org/ontology/SC/pmgsinter_dhs-company-inst	PMG Group
+http://example.org/ontology/SC/pmpc1_dhs-company-inst	Precision Metal Products Company
+http://example.org/ontology/SC/pmpstamping_mskg-company-inst	Precision Metal Products, Inc.
+http://example.org/ontology/SC/pmscmphs_dhs-company-inst	Plant Maintenance Service Corporation
+http://example.org/ontology/SC/pnmcnc_dhs-company-inst	PNM Company
+http://example.org/ontology/SC/pointeprecision_dhs-company-inst	Pointe Precision
+http://example.org/ontology/SC/porite-jc_mskg-company-inst	Porite Jefferson Corporation
+http://example.org/ontology/SC/portermachineinc_mskg-company-inst	Porter Machine, Inc.
+http://example.org/ontology/SC/powdered-metal_mskg-company-inst	Continuous Metal Technology Inc.
+http://example.org/ontology/SC/powdermetalparts_dhs-company-inst	Micro Metals, Inc.
+http://example.org/ontology/SC/ppiparts_dhs-company-inst	Precision Products
+http://example.org/ontology/SC/ppmfg_dhs-company-inst	Portland Precision Manufacturing
+http://example.org/ontology/SC/ppmmach_mskg-company-inst	Piedmont Precision Machine Co., Inc.
+http://example.org/ontology/SC/precind_dhs-company-inst	Precision Industries, Inc.
+http://example.org/ontology/SC/precinmac_mskg-company-inst	Precinmac
+http://example.org/ontology/SC/precipart_mskg-company-inst	Precipart
+http://example.org/ontology/SC/precisecomponents_mskg-company-inst	Precise Components & Tool Design, Inc.
+http://example.org/ontology/SC/precision-ceramics_mskg-company-inst	Precision Ceramics USA
+http://example.org/ontology/SC/precisiondie_dhs-company-inst	Precision Die and Stamping, Inc.
+http://example.org/ontology/SC/precisionglassblowing_mskg-company-inst	Precision Glassblowing
+http://example.org/ontology/SC/precisionmachinedcomponents_dhs-company-inst	PMC - Precision Machined Components
+http://example.org/ontology/SC/precisionmetalind_dhs-company-inst	Precision Metal Industries, Inc.
+http://example.org/ontology/SC/precisionpm_dhs-company-inst	Precision Powdered Metal Parts, Inc.
+http://example.org/ontology/SC/precisionresource_dhs-company-inst	Precision Resource
+http://example.org/ontology/SC/precisionrolls_mskg-company-inst	Precision Rolls Inc.
+http://example.org/ontology/SC/precisionscrewthread_dhs-company-inst	Precision Screw Thread
+http://example.org/ontology/SC/precisionstamping_dhs-company-inst	Precision Stamping Company
+http://example.org/ontology/SC/precisionstampingsinc_dhs-company-inst	Precision Stampings, Inc.
+http://example.org/ontology/SC/precisiontube_mskg-company-inst	Precision Tube Company
+http://example.org/ontology/SC/preferredtool_mskg-company-inst	Preferred Tool & Die
+http://example.org/ontology/SC/premier-gears_mskg-company-inst	Premier Machine & Gear Ltd.
+http://example.org/ontology/SC/preplus_dhs-company-inst	Precision Plus
+http://example.org/ontology/SC/pressurelinks_dhs-company-inst	PressureLinks
+http://example.org/ontology/SC/pressuretek_dhs-company-inst	Pressure Tek
+http://example.org/ontology/SC/prestigestamping_dhs-company-inst	Prestige Stamping
+http://example.org/ontology/SC/princetonind_dhs-company-inst	Princeton Industrial Products, Inc.
+http://example.org/ontology/SC/progressivesteeltreating_dhs-company-inst	Progressive Steel Treating
+http://example.org/ontology/SC/promacgroup_mskg-company-inst	Promac Group
+http://example.org/ontology/SC/prospectproducts_dhs-company-inst	Prospect Products
+http://example.org/ontology/SC/protcast_mskg-company-inst	Protocast Inc.
+http://example.org/ontology/SC/proteccoating_dhs-company-inst	Pro-Tec Coating Company
+http://example.org/ontology/SC/proto-quick_mskg-company-inst	ProtoQuick, Inc.
+http://example.org/ontology/SC/protool_dhs-company-inst	Production Tool & Manufacturing Co.
+http://example.org/ontology/SC/prototec2000_mskg-company-inst	Prototec
+http://example.org/ontology/SC/prototype-shortrun_dhs-company-inst	Prototype & Short-Run Services, Inc.
+http://example.org/ontology/SC/prowm_dhs-company-inst	Pro Engineering/Manufacturing, Inc.
+http://example.org/ontology/SC/psksteel_mskg-company-inst	PSK Steel & CNC Technology
+http://example.org/ontology/SC/psmindustries_mskg-company-inst	PSM Industries
+http://example.org/ontology/SC/ptdmachining_mskg-company-inst	Production Tool & Die
+http://example.org/ontology/SC/purelogicind_dhs-company-inst	Pure-Logic Industries, Inc.
+http://example.org/ontology/SC/putnammachine_dhs-company-inst	Putnam Machine Products
+http://example.org/ontology/SC/pvht_dhs-company-inst	Pinson Valley Heat Treating Co., Inc.
+http://example.org/ontology/SC/pyrometry_mskg-company-inst	Far Associates
+http://example.org/ontology/SC/qccorp_dhs-company-inst	QCC LLC
+http://example.org/ontology/SC/qcforge_mskg-company-inst	Queen City Forging
+http://example.org/ontology/SC/qe-man_mskg-company-inst	qe manufacturing
+http://example.org/ontology/SC/qmstamping_dhs-company-inst	Quality Metal Stamping
+http://example.org/ontology/SC/qpmfg_mskg-company-inst	QP Manufacturing Company Inc.
+http://example.org/ontology/SC/qtechht_dhs-company-inst	Q-Tech Heat Treat, LLC.
+http://example.org/ontology/SC/quadjay_mskg-company-inst	Quadjay Corporation
+http://example.org/ontology/SC/quakerwindows_dhs-company-inst	Quaker Windows & Doors
+http://example.org/ontology/SC/qualitycontour_dhs-company-inst	Quality Contour
+http://example.org/ontology/SC/quantumprecision_dhs-company-inst	Quantum Precision
+http://example.org/ontology/SC/questlaser_dhs-company-inst	Questech Services Corporation
+http://example.org/ontology/SC/quickdraw_dhs-company-inst	Quick Draw & Machining, Inc.
+http://example.org/ontology/SC/rablemachineinc_dhs-company-inst	Rable Machine Inc.
+http://example.org/ontology/SC/radialbearing_mskg-company-inst	Radial Bearing Corporation
+http://example.org/ontology/SC/rainbowtoolandmachine_mskg-company-inst	Rainbow Tool & Machine
+http://example.org/ontology/SC/rapidstumblefinish_dhs-company-inst	Rapids Tumble Finish
+http://example.org/ontology/SC/rathburntool_dhs-company-inst	Rathburn Tool & Manufacturing
+http://example.org/ontology/SC/rayotek_mskg-company-inst	Rayotek Scientific
+http://example.org/ontology/SC/redflameindustries_mskg-company-inst	Red Flame Industries
+http://example.org/ontology/SC/redmaneq_dhs-company-inst	Redman Equipment & Manufacturing Co.
+http://example.org/ontology/SC/reedmfgservices_dhs-company-inst	Reed Manufacturing
+http://example.org/ontology/SC/regalmachineinc_dhs-company-inst	Regal Machine Inc.
+http://example.org/ontology/SC/reich-llc_mskg-company-inst	Reich LLC
+http://example.org/ontology/SC/rentoncoilspring_dhs-company-inst	Renton Coil Spring Company
+http://example.org/ontology/SC/republicdiesel_dhs-company-inst	Republic Diesel
+http://example.org/ontology/SC/resmfg_dhs-company-inst	RES Manufacturing
+http://example.org/ontology/SC/resolutionmachining_mskg-company-inst	Resolution Machining
+http://example.org/ontology/SC/rfiusa_dhs-company-inst	Rightway Fasteners, Inc.
+http://example.org/ontology/SC/rh-machine_mskg-company-inst	R&H Machine Products
+http://example.org/ontology/SC/rhinemachining_mskg-company-inst	Rhine Machining
+http://example.org/ontology/SC/rhsheppard_mskg-company-inst	R.H. Sheppard Co., Inc.
+http://example.org/ontology/SC/richterprecision_dhs-company-inst	Richter Precision Inc.
+http://example.org/ontology/SC/rimecoproducts_mskg-company-inst	Rimeco Products, Inc.
+http://example.org/ontology/SC/rimerinc_mskg-company-inst	Rimer Enterprises, Inc.
+http://example.org/ontology/SC/rinconengineering_dhs-company-inst	Rincon Engineering
+http://example.org/ontology/SC/ringstamps_mskg-company-inst	C&W Steel Stamp Co.
+http://example.org/ontology/SC/rkltech_mskg-company-inst	RKL Technologies, Inc.
+http://example.org/ontology/SC/rmtoolinc_mskg-company-inst	R.M. Tool, Inc.
+http://example.org/ontology/SC/roarkfab_dhs-company-inst	C.F. Roark Welding & Engineering Co., Inc.
+http://example.org/ontology/SC/roccera_mskg-company-inst	Rocera, LLC
+http://example.org/ontology/SC/rockfordballscrew_dhs-company-inst	Rockford Ball Screw
+http://example.org/ontology/SC/rockfordheattreaters_dhs-company-inst	Rockford Heat Treaters, Inc.
+http://example.org/ontology/SC/rockfordspring_dhs-company-inst	Rockford Spring Company
+http://example.org/ontology/SC/rockmachining_dhs-company-inst	Rock Industries, Inc.
+http://example.org/ontology/SC/rodewelding_mskg-company-inst	Rode Welding Inc.
+http://example.org/ontology/SC/romanmfg_dhs-company-inst	Roman Manufacturing
+http://example.org/ontology/SC/ronlen_dhs-company-inst	Ronlen Industries
+http://example.org/ontology/SC/rossmachineshop_mskg-company-inst	Ross Machine Shop
+http://example.org/ontology/SC/rotationengineering_dhs-company-inst	Rotation Engineering
+http://example.org/ontology/SC/rowedynamics_mskg-company-inst	Rowe Dynamics Inc.
+http://example.org/ontology/SC/royalcoilinc_dhs-company-inst	Royal Coil Inc.
+http://example.org/ontology/SC/royalmachiningcorp_mskg-company-inst	Royal Machining Corporation
+http://example.org/ontology/SC/rprhouston_dhs-company-inst	RPR Products, Inc.
+http://example.org/ontology/SC/rsjmachining_dhs-company-inst	RSJ Machining
+http://example.org/ontology/SC/rsmilessteel_dhs-company-inst	R.S. Miles & Son Corp.
+http://example.org/ontology/SC/rsredco_mskg-company-inst	R&S Redco, Inc.
+http://example.org/ontology/SC/rtd-tech_mskg-company-inst	RTD Technologies
+http://example.org/ontology/SC/rubicon-gear_mskg-company-inst	Rubicon Gear, Inc.
+http://example.org/ontology/SC/ruscomfginc_mskg-company-inst	Rusco Manufacturing, Inc.
+http://example.org/ontology/SC/sadlermachine_dhs-company-inst	Sadler Machine Co.
+http://example.org/ontology/SC/sandbergmachine_mskg-company-inst	Sandberg Machine
+http://example.org/ontology/SC/sandsmachine_dhs-company-inst	s and s machine
+http://example.org/ontology/SC/sauermachine_dhs-company-inst	l.e. sauer machine company
+http://example.org/ontology/SC/savage-precision_dhs-company-inst	Savage Precision Fabrication
+http://example.org/ontology/SC/savex_mskg-company-inst	Savex Manufacturing Co.
+http://example.org/ontology/SC/schmiedecorp_dhs-company-inst	Schmiede Corporation
+http://example.org/ontology/SC/scientificfabrication_dhs-company-inst	Scientific Fabrication Service
+http://example.org/ontology/SC/scott-itoh_dhs-company-inst	Scott & Itoh Machine Co.
+http://example.org/ontology/SC/screwsindustries_dhs-company-inst	Screws Industries, Inc.
+http://example.org/ontology/SC/sdproducts_dhs-company-inst	S & D Products, Inc.
+http://example.org/ontology/SC/seal-craft_dhs-company-inst	SealCraft
+http://example.org/ontology/SC/serrano-ind_mskg-company-inst	Serrano Industries
+http://example.org/ontology/SC/serviceht_dhs-company-inst	Service Heat Treating
+http://example.org/ontology/SC/sewardscrew_dhs-company-inst	Seward Screw, LLC
+http://example.org/ontology/SC/seymourmachine_dhs-company-inst	Seymour Machine, Inc.
+http://example.org/ontology/SC/sherrillcm_mskg-company-inst	Sherrill Contract Manufacturing
+http://example.org/ontology/SC/shilohrifle_dhs-company-inst	Shiloh Sharps
+http://example.org/ontology/SC/shimco_mskg-company-inst	Shimco
+http://example.org/ontology/SC/shmf_dhs-company-inst	South Holland Metal Finishing
+http://example.org/ontology/SC/sierraalloys_dhs-company-inst	Sierra Alloys
+http://example.org/ontology/SC/sifco_mskg-company-inst	Sifco Industries, Inc.
+http://example.org/ontology/SC/signalmetal_dhs-company-inst	Signal Metal Industries, Inc.
+http://example.org/ontology/SC/simcut_dhs-company-inst	Simmons Knife & Saw
+http://example.org/ontology/SC/sinclairglass_mskg-company-inst	Sinclair Glass
+http://example.org/ontology/SC/sinteredmetalproducts_dhs-company-inst	Coldwater Sintered Metal Products
+http://example.org/ontology/SC/sissoncorp_mskg-company-inst	Sisson Engineering Corp.
+http://example.org/ontology/SC/sksmachine_dhs-company-inst	SKS Machine Inc.
+http://example.org/ontology/SC/slimhaney_dhs-company-inst	Slim Haney Machining
+http://example.org/ontology/SC/smallpartsinc_dhs-company-inst	Small Parts, Inc.
+http://example.org/ontology/SC/smallprecisiontools_mskg-company-inst	Small Precision Tools
+http://example.org/ontology/SC/smgvalves_mskg-company-inst	SMG Valves
+http://example.org/ontology/SC/smithvillemfg_dhs-company-inst	Smithville Manufacturing Company
+http://example.org/ontology/SC/smythcountymachine_mskg-company-inst	Smyth County Machine
+http://example.org/ontology/SC/snowlineengineering_dhs-company-inst	Snowline Engineering
+http://example.org/ontology/SC/soflomachining_mskg-company-inst	Soflo Machining
+http://example.org/ontology/SC/sohackiindustries_mskg-company-inst	Sohacki Industries, Inc.
+http://example.org/ontology/SC/solutionsmfg_dhs-company-inst	Solutions Manufacturing, Inc.
+http://example.org/ontology/SC/somersforge_mskg-company-inst	Somers Forge
+http://example.org/ontology/SC/sonstool_dhs-company-inst	Sons Metal Stamping
+http://example.org/ontology/SC/soonermfg_dhs-company-inst	Sooner Manufacturing
+http://example.org/ontology/SC/sosprescott_dhs-company-inst	SOS Prescott
+http://example.org/ontology/SC/southbayshowers_dhs-company-inst	South Bay Showers Inc.
+http://example.org/ontology/SC/southernmach_mskg-company-inst	Southern Machine Works
+http://example.org/ontology/SC/southernspring_dhs-company-inst	Southern Spring & Stamping, Inc.
+http://example.org/ontology/SC/southsidemachine_dhs-company-inst	South Side Machine Works, Inc.
+http://example.org/ontology/SC/spaceplus_mskg-company-inst	SpacePlus
+http://example.org/ontology/SC/specialtyring_mskg-company-inst	Specialty Ring Products, Inc.
+http://example.org/ontology/SC/specline_dhs-company-inst	Specline, Inc.
+http://example.org/ontology/SC/spectrumautomation_dhs-company-inst	Spectrum Automation Company
+http://example.org/ontology/SC/spfoundry_mskg-company-inst	SP Foundry
+http://example.org/ontology/SC/spirolshims_mskg-company-inst	Spirol
+http://example.org/ontology/SC/springcompany_mskg-company-inst	John Evans' Sons Incorporated
+http://example.org/ontology/SC/spyderco_dhs-company-inst	Spyderco, Inc.
+http://example.org/ontology/SC/srcfab_dhs-company-inst	Scientific Research Company
+http://example.org/ontology/SC/ssimanufacturing_mskg-company-inst	SSI Manufacturing Technologies
+http://example.org/ontology/SC/sst_mskg-company-inst	Specialty Steel Treating, Inc.
+http://example.org/ontology/SC/stackmet_dhs-company-inst	Stack Metallurgical Group
+http://example.org/ontology/SC/stalcop_mskg-company-inst	Stalcop Metal Forming LLC
+http://example.org/ontology/SC/standardbent_mskg-company-inst	Standard Bent Glass
+http://example.org/ontology/SC/standardmanufacturers_mskg-company-inst	Standard Manufacturers Services Limited
+http://example.org/ontology/SC/starlinebrass_dhs-company-inst	Starline Brass
+http://example.org/ontology/SC/steckermachine_dhs-company-inst	Stecker Machine Company
+http://example.org/ontology/SC/steel-depot_dhs-company-inst	Steel Depot
+http://example.org/ontology/SC/steelforge_mskg-company-inst	All Metals & Forge Group
+http://example.org/ontology/SC/steelforgings_dhs-company-inst	Steel Forgings, Inc.
+http://example.org/ontology/SC/steelsupply_dhs-company-inst	The Steel Supply Company
+http://example.org/ontology/SC/steeltechltd_dhs-company-inst	Steeltech, LLC.
+http://example.org/ontology/SC/steeltecproducts_mskg-company-inst	Steeltec Products
+http://example.org/ontology/SC/steelvillemfg_dhs-company-inst	Steelville Manufacturing Co.
+http://example.org/ontology/SC/steelwindindustries_dhs-company-inst	Steelwind Industries
+http://example.org/ontology/SC/stemmerich_mskg-company-inst	Stemmerich Inc.
+http://example.org/ontology/SC/stewardmachine_dhs-company-inst	Steward Machine Co., Inc.
+http://example.org/ontology/SC/stlawrencesteel_mskg-company-inst	St. Lawrence Steel
+http://example.org/ontology/SC/strandproducts_mskg-company-inst	Strand Products, Inc.
+http://example.org/ontology/SC/stretchformingcorp_dhs-company-inst	Stretch Forming Corporation
+http://example.org/ontology/SC/stueken_dhs-company-inst	hubert stÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¼ken gmbh & co. kg
+http://example.org/ontology/SC/suburbanbolt_dhs-company-inst	Suburban Bolt
+http://example.org/ontology/SC/summitcustom_mskg-company-inst	Summit Custom Machining Ltd
+http://example.org/ontology/SC/sun-enterprise_mskg-company-inst	Sun Enterprise Inc.
+http://example.org/ontology/SC/sunshinerooms_dhs-company-inst	Sunshine Rooms, Inc.
+http://example.org/ontology/SC/sunsteeltreating_dhs-company-inst	Sun Steel Treating Inc.
+http://example.org/ontology/SC/superiorairparts_dhs-company-inst	Superior Air Parts
+http://example.org/ontology/SC/superiormachinedproducts_mskg-company-inst	Superior Machined Products
+http://example.org/ontology/SC/supersteeltreating_dhs-company-inst	Super Steel Treating Company
+http://example.org/ontology/SC/sussek_dhs-company-inst	Sussek Machine Company
+http://example.org/ontology/SC/swanstromtools_dhs-company-inst	Swanstrom Tools
+http://example.org/ontology/SC/swepcotube_mskg-company-inst	Swepco Tube, LLC.
+http://example.org/ontology/SC/swissomation_mskg-company-inst	Swissomation
+http://example.org/ontology/SC/swissp_mskg-company-inst	swiss precision turning, inc.
+http://example.org/ontology/SC/swpc_mskg-company-inst	Smith & Wesson Precision Components
+http://example.org/ontology/SC/symmco_mskg-company-inst	Symmco Incorporated
+http://example.org/ontology/SC/synertechpm_dhs-company-inst	Synertech PM Inc
+http://example.org/ontology/SC/sypris_dhs-company-inst	Sypris Solutions, Inc.
+http://example.org/ontology/SC/sypristechnologies_dhs-company-inst	Sypris Technologies
+http://example.org/ontology/SC/talanproducts_mskg-company-inst	Talan Products
+http://example.org/ontology/SC/talladegapattern_mskg-company-inst	Talladega Pattern and Aluminum
+http://example.org/ontology/SC/tampabrass_mskg-company-inst	Tampa Brass & Aluminum Corporation
+http://example.org/ontology/SC/tandt-materials_mskg-company-inst	T&T Materials, Inc.
+http://example.org/ontology/SC/tapcoenpro_dhs-company-inst	Tapco Enpro International LLC
+http://example.org/ontology/SC/taurustool_mskg-company-inst	Taurus Tool & Engineering
+http://example.org/ontology/SC/tbmc_dhs-company-inst	Twin Brothers Marine, LLC
+http://example.org/ontology/SC/tbmc_dhs-company-inst	the bellevue manufacturing company
+http://example.org/ontology/SC/tcindustries_dhs-company-inst	TC Industries
+http://example.org/ontology/SC/tcsiowa_dhs-company-inst	Total Component Solutions (TCS)
+http://example.org/ontology/SC/team-ind_dhs-company-inst	Team Industries
+http://example.org/ontology/SC/teamind_dhs-company-inst	Team Industries, Inc.
+http://example.org/ontology/SC/teamlmt_dhs-company-inst	Lewis Machine & Tool Co., Inc.
+http://example.org/ontology/SC/tech-max_dhs-company-inst	Tech-Max Machine, Inc.
+http://example.org/ontology/SC/technoxmachine_dhs-company-inst	Technox Machine & Manufacturing Inc.
+http://example.org/ontology/SC/techsteel_mskg-company-inst	Tech Steel & Materials
+http://example.org/ontology/SC/techtrix_dhs-company-inst	Techtrix
+http://example.org/ontology/SC/teintl_mskg-company-inst	Tooling & Equipment International (TEI)
+http://example.org/ontology/SC/tejastubular_dhs-company-inst	Tejas Tubular
+http://example.org/ontology/SC/tempcomfg_dhs-company-inst	Tempco Manufacturing
+http://example.org/ontology/SC/tempel_dhs-company-inst	Tempel
+http://example.org/ontology/SC/temperform_mskg-company-inst	Temperform, LLC
+http://example.org/ontology/SC/tengam_dhs-company-inst	Tengam Engineering, Inc.
+http://example.org/ontology/SC/teshimaintl_mskg-company-inst	Teshima International Corporation
+http://example.org/ontology/SC/tex-fin_mskg-company-inst	Tex-Fin
+http://example.org/ontology/SC/texasheattreating_dhs-company-inst	Texas Heat Treating
+http://example.org/ontology/SC/texassteelconversion_dhs-company-inst	Texas Steel Conversion, Inc.
+http://example.org/ontology/SC/texasstress_dhs-company-inst	Texas Stress, Inc.
+http://example.org/ontology/SC/tfgusa_mskg-company-inst	The Federal Group USA
+http://example.org/ontology/SC/tfpcorp_mskg-company-inst	Tru-Fit Products Corporation
+http://example.org/ontology/SC/tglass_mskg-company-inst	Torstenson Glass
+http://example.org/ontology/SC/thatsaccurate_mskg-company-inst	Accurate Tooling Solutions
+http://example.org/ontology/SC/thayermfg_mskg-company-inst	Thayer Manufacturing
+http://example.org/ontology/SC/themachiningcenter_mskg-company-inst	The Machining Center
+http://example.org/ontology/SC/therm_mskg-company-inst	Therm Incorporated
+http://example.org/ontology/SC/thermalmetal_mskg-company-inst	Thermal Metal Treating
+http://example.org/ontology/SC/thermaltreating_dhs-company-inst	mms thermal processing, llc
+http://example.org/ontology/SC/thermalvac_mskg-company-inst	Thermal-Vac Technology, Inc.
+http://example.org/ontology/SC/thermo-fusion_dhs-company-inst	ThermoFusion Inc.
+http://example.org/ontology/SC/thermoseal_mskg-company-inst	Thermoseal Industries, LLC
+http://example.org/ontology/SC/thermtech_dhs-company-inst	Thermtech, Inc.
+http://example.org/ontology/SC/thieltool_dhs-company-inst	Thiel Tool and Engineering Company
+http://example.org/ontology/SC/thomasinstrument_mskg-company-inst	Thomas Instrument
+http://example.org/ontology/SC/thyssenkrupp_dhs-company-inst	Thyssenkrupp AG
+http://example.org/ontology/SC/tibormachine_dhs-company-inst	Tibor Machine Products
+http://example.org/ontology/SC/tigmaster_dhs-company-inst	Tigmaster
+http://example.org/ontology/SC/tinneytool_mskg-company-inst	Tinney Tool & Machine Co., Inc.
+http://example.org/ontology/SC/tip-topscrew_dhs-company-inst	Tip-Top Screw Manufacturing, Inc.
+http://example.org/ontology/SC/tipcopunch_mskg-company-inst	Tipco Punch
+http://example.org/ontology/SC/titanspring_dhs-company-inst	Titan Spring
+http://example.org/ontology/SC/tjmachine_dhs-company-inst	TJ Machine & Tool, Ltd.
+http://example.org/ontology/SC/tmdmach_dhs-company-inst	TMD Machining, Inc.
+http://example.org/ontology/SC/tmicnc_dhs-company-inst	Taylor Machine, Inc.
+http://example.org/ontology/SC/tmstitanium_mskg-company-inst	TMS Titanium
+http://example.org/ontology/SC/tompkinsproducts_dhs-company-inst	Tompkins Products, Inc.
+http://example.org/ontology/SC/toolspecialties_mskg-company-inst	Tool Specialties Company
+http://example.org/ontology/SC/topyprecision_dhs-company-inst	Topy Precision Manufacturing Inc.
+http://example.org/ontology/SC/touchdownmachine_mskg-company-inst	Touchdown Machining Inc.
+http://example.org/ontology/SC/toyotanso_mskg-company-inst	Toyo Tanso Co., Ltd.
+http://example.org/ontology/SC/tpicast_mskg-company-inst	TPI Arcade, LLC
+http://example.org/ontology/SC/tpipm_dhs-company-inst	TPI Powder Metallurgy
+http://example.org/ontology/SC/traceamatic_dhs-company-inst	Trace-A-Matic
+http://example.org/ontology/SC/transmatic_dhs-company-inst	Trans-Matic
+http://example.org/ontology/SC/treeisland_dhs-company-inst	Tree Island Steel
+http://example.org/ontology/SC/triadtool_mskg-company-inst	Triad Tool Company Inc.
+http://example.org/ontology/SC/tricor-systems_dhs-company-inst	Tricor Systems, Inc.
+http://example.org/ontology/SC/trijonline_dhs-company-inst	Tri-J Metal Heat Treating Inc.
+http://example.org/ontology/SC/trinityheads_dhs-company-inst	Trinity Heads, Inc.
+http://example.org/ontology/SC/trirtooling_mskg-company-inst	tri-r tooling, inc.
+http://example.org/ontology/SC/tristarmetals_mskg-company-inst	Tri Star Metals
+http://example.org/ontology/SC/trmachine_dhs-company-inst	TR Machine, Inc.
+http://example.org/ontology/SC/troy-mfg_mskg-company-inst	Troy Manufacturing
+http://example.org/ontology/SC/tru-form_mskg-company-inst	Tru-Form Tool & Manufacturing
+http://example.org/ontology/SC/truenorthmachine_mskg-company-inst	True North Machine Limited
+http://example.org/ontology/SC/truepositioninc_mskg-company-inst	True Position, Inc.
+http://example.org/ontology/SC/truformequipment_mskg-company-inst	TruForm Equipment
+http://example.org/ontology/SC/tubefabricatingservices_mskg-company-inst	Tube Fabricating Services
+http://example.org/ontology/SC/tubespecialtiesinc_dhs-company-inst	Tube Specialties, Inc.
+http://example.org/ontology/SC/turner-industries_dhs-company-inst	Turner Industries
+http://example.org/ontology/SC/tuskmfg_mskg-company-inst	Tusk Manufacturing
+http://example.org/ontology/SC/tuson_mskg-company-inst	Tuson Corporation
+http://example.org/ontology/SC/tylaska_mskg-company-inst	Tylaska Marine & Aerospace
+http://example.org/ontology/SC/ultimateme_dhs-company-inst	Ultimate Machining & Engineering, Inc.
+http://example.org/ontology/SC/ultra-mfg_mskg-company-inst	Ultra Tool and Manufacturing Inc
+http://example.org/ontology/SC/ultramc_dhs-company-inst	Ultra Machining Company
+http://example.org/ontology/SC/ulvencompanies_mskg-company-inst	The Ulven Companies
+http://example.org/ontology/SC/unicastco_mskg-company-inst	Unicast
+http://example.org/ontology/SC/unimacts_mskg-company-inst	Unimacts
+http://example.org/ontology/SC/unionspecial_mskg-company-inst	Union Special
+http://example.org/ontology/SC/uniontoolcorp_dhs-company-inst	Union Tool Corporation
+http://example.org/ontology/SC/uniqueextrusions_mskg-company-inst	Unique Extrusions, Inc.
+http://example.org/ontology/SC/unitedmsg_mskg-company-inst	United Metal Solutions Group
+http://example.org/ontology/SC/unitedstandard_dhs-company-inst	United Standard Industries, Inc.
+http://example.org/ontology/SC/unitedsteelandfasteners_dhs-company-inst	United Steel and Fasteners
+http://example.org/ontology/SC/univbrg_dhs-company-inst	Universal Bearings
+http://example.org/ontology/SC/universalgrinding_dhs-company-inst	Universal Grinding Corporation
+http://example.org/ontology/SC/universaltube_mskg-company-inst	Universal Tube, Inc.
+http://example.org/ontology/SC/uppco_dhs-company-inst	Universal Precision Products Company
+http://example.org/ontology/SC/uptonindustries_dhs-company-inst	Upton Industries
+http://example.org/ontology/SC/usbolt_dhs-company-inst	U.S. Bolt Manufacturing, Inc.
+http://example.org/ontology/SC/uscastingco_mskg-company-inst	U.S. Casting Company
+http://example.org/ontology/SC/usinatech_mskg-company-inst	Usinatech
+http://example.org/ontology/SC/uweinc_mskg-company-inst	United Western Enterprises, Inc.
+http://example.org/ontology/SC/vacco-etch_mskg-company-inst	Vacco Industries
+http://example.org/ontology/SC/vaga_mskg-company-inst	Vaga Industries
+http://example.org/ontology/SC/valksmachinery_mskg-company-inst	Valk's Machinery
+http://example.org/ontology/SC/valley-tech_dhs-company-inst	Valley Technologies
+http://example.org/ontology/SC/vanamatic_dhs-company-inst	Vanamatic Company
+http://example.org/ontology/SC/vandeventermachine_dhs-company-inst	Vandeventer Machine Works
+http://example.org/ontology/SC/vem-tooling_mskg-company-inst	VEM Tooling Co. Ltd
+http://example.org/ontology/SC/vertechsusa_mskg-company-inst	Vertechs Enterprises, Inc.
+http://example.org/ontology/SC/vgdynamic_dhs-company-inst	V&G Dynamic Machine
+http://example.org/ontology/SC/vidimos_dhs-company-inst	Vidimos, Inc.
+http://example.org/ontology/SC/visger_dhs-company-inst	Visger Precision Inc.
+http://example.org/ontology/SC/vismet_mskg-company-inst	Vista Metals
+http://example.org/ontology/SC/vmshop_mskg-company-inst	Valley Machine Shop
+http://example.org/ontology/SC/vmtooling_mskg-company-inst	Venture Machine & Tool, Inc.
+http://example.org/ontology/SC/vollrathmanufacturing_mskg-company-inst	Vollrath Manufacturing Services
+http://example.org/ontology/SC/volunteersintered_dhs-company-inst	Volunteer Sintered Products, Inc.
+http://example.org/ontology/SC/vortexengineering_dhs-company-inst	Vortex Engineering
+http://example.org/ontology/SC/vortool_mskg-company-inst	Vortool Manufacturing
+http://example.org/ontology/SC/voxelinnovations_mskg-company-inst	Voxel Innovations
+http://example.org/ontology/SC/vpei_dhs-company-inst	Vacuum Process Engineering, Inc. (VPE)
+http://example.org/ontology/SC/vulcanfinnedtubes_dhs-company-inst	Vulcan Finned Tubes, L.P.
+http://example.org/ontology/SC/vulcangms_mskg-company-inst	Vulcan Global Manufacturing Solutions, Inc.
+http://example.org/ontology/SC/wakefordautomatics_mskg-company-inst	Wakeford Automatics
+http://example.org/ontology/SC/walkerforge_dhs-company-inst	Walker Forge
+http://example.org/ontology/SC/walkerproducts_dhs-company-inst	Walker Products
+http://example.org/ontology/SC/wallcolmonoy_dhs-company-inst	Wall Colmonoy
+http://example.org/ontology/SC/washerwerks_dhs-company-inst	All American Washer Werks
+http://example.org/ontology/SC/washingtonmachineworks_mskg-company-inst	Washington Machine Works
+http://example.org/ontology/SC/waukeshametal_mskg-company-inst	Waukesha Metal Products
+http://example.org/ontology/SC/wauseonmachine_dhs-company-inst	Wauseon Machine
+http://example.org/ontology/SC/wcmachine_dhs-company-inst	W.C. Machine & Tool, Inc.
+http://example.org/ontology/SC/weatherbarr_dhs-company-inst	Weatherbarr Windows & Doors
+http://example.org/ontology/SC/weatherfordaerospace_dhs-company-inst	Weatherford Aerospace
+http://example.org/ontology/SC/webbmachinery_mskg-company-inst	Webb Machinery
+http://example.org/ontology/SC/webster-hoff_dhs-company-inst	Webster-Hoff Corp.
+http://example.org/ontology/SC/wecointernational_mskg-company-inst	Weco International
+http://example.org/ontology/SC/weissind_dhs-company-inst	Weiss Industries, Inc.
+http://example.org/ontology/SC/weldaloy_dhs-company-inst	Weldaloy Specialty Forgings
+http://example.org/ontology/SC/weldmold_dhs-company-inst	Weld Mold Company
+http://example.org/ontology/SC/westcoastmachining_mskg-company-inst	West Coast Machining, Inc.
+http://example.org/ontology/SC/western-forge_dhs-company-inst	Western Forge & Flange
+http://example.org/ontology/SC/westmorelandsteel_mskg-company-inst	Westmoreland Steel & Fabrication Inc.
+http://example.org/ontology/SC/westsalemtool_mskg-company-inst	West Salem Tool & Die, Inc.
+http://example.org/ontology/SC/westsideflame_dhs-company-inst	Westside Flame Hardening, Inc.
+http://example.org/ontology/SC/westwoodprecisionllc_mskg-company-inst	Westwood Precision LLC
+http://example.org/ontology/SC/whemco_mskg-company-inst	WHEMCO
+http://example.org/ontology/SC/wildetool_dhs-company-inst	Wilde Tool
+http://example.org/ontology/SC/williewasher_dhs-company-inst	Willie Washer Manufacturing Corporation
+http://example.org/ontology/SC/wilsonmfgco_dhs-company-inst	Wilson Manufacturing Co.
+http://example.org/ontology/SC/winbergcrankshafts_dhs-company-inst	Winberg Crankshafts
+http://example.org/ontology/SC/windowsbyunlimited_dhs-company-inst	Unlimited, Inc.
+http://example.org/ontology/SC/wingatealloys_mskg-company-inst	Wingate Alloys Inc.
+http://example.org/ontology/SC/wire-products_dhs-company-inst	Wire Products Company
+http://example.org/ontology/SC/wire-techllc_mskg-company-inst	Wire Tech LLC
+http://example.org/ontology/SC/wisconsinstamping_dhs-company-inst	Wisconsin Stamping & Manufacturing
+http://example.org/ontology/SC/wlsstamping_mskg-company-inst	WLS Stamping
+http://example.org/ontology/SC/woodlandtrade_mskg-company-inst	Woodland Trade Company
+http://example.org/ontology/SC/woodworthheattreating_dhs-company-inst	Woodworth Inc.
+http://example.org/ontology/SC/wozniakindustries_dhs-company-inst	Wozniak Industries
+http://example.org/ontology/SC/wpmachining_mskg-company-inst	Woodstock Precision Machining Inc.
+http://example.org/ontology/SC/wrightwoodprecision_dhs-company-inst	Wrightwood Precision Products Company
+http://example.org/ontology/SC/wroughtwasher_dhs-company-inst	Wrought Washer Manufacturing, Inc.
+http://example.org/ontology/SC/wtool_dhs-company-inst	walter tool & mfg., inc.
+http://example.org/ontology/SC/wyattservices_dhs-company-inst	Wyatt Services, Inc.
+http://example.org/ontology/SC/wyman-gordon_dhs-company-inst	Wyman-Gordon
+http://example.org/ontology/SC/xytoolrtc_mskg-company-inst	x-y tool & die, inc.
+http://example.org/ontology/SC/youngmanufacturing_mskg-company-inst	Young Manufacturing Inc.
+http://example.org/ontology/SC/zerotolmfg_mskg-company-inst	Zero Tolerance Manufacturing
+http://example.org/ontology/SC/zioninduction_dhs-company-inst	Zion Industries, Inc.
+http://example.org/ontology/SC/ztechprecision_mskg-company-inst	Ztech Precision
+http://example.org/ontology/SC/gracemfgenterprises_az-company-inst	G.R.A.C.E. Manufacturing Enterprises
+http://example.org/ontology/SC/cwst_az-company-inst	Curtiss-Wright Surface Technologies
+http://example.org/ontology/SC/pctinternational_az-company-inst	PCT International, Inc.
+http://example.org/ontology/SC/paragonmachining_az-company-inst	Paragon Machining and Design, Inc.
+http://example.org/ontology/SC/evansprecision_az-company-inst	Evans Precision Machining, Inc.
+http://example.org/ontology/SC/amf-az_az-company-inst	Advanced Manufacturing and Fabrication
+http://example.org/ontology/SC/conaxtechnologies_az-company-inst	Conax Technologies
+http://example.org/ontology/SC/everspin_az-company-inst	Everspin Technologies, Inc.
+http://example.org/ontology/SC/fbmfg_az-company-inst	F&B MFG LLC
+http://example.org/ontology/SC/amt-america_az-company-inst	Advanced Materials Technologies
+http://example.org/ontology/SC/aerospacecontacts_az-company-inst	Aerospace Contacts, LLC
+http://example.org/ontology/SC/dolphincasting_az-company-inst	Dolphin, Inc.
+http://example.org/ontology/SC/armorlube_az-company-inst	Armorlube LLC
+http://example.org/ontology/SC/trsaero_az-company-inst	Trimas Aerospace
+http://example.org/ontology/SC/solestial_az-company-inst	Solestial
+http://example.org/ontology/SC/cemaz_az-company-inst	Cutting Edge Manufacturing
+http://example.org/ontology/SC/numericraft_az-company-inst	Numericraft, Inc.
+http://example.org/ontology/SC/gsiinternational_az-company-inst	GSI International Inc.
+http://example.org/ontology/SC/plasticproductsco_az-company-inst	Plastic Products Co.
+http://example.org/ontology/SC/genesisprecisionaz_az-company-inst	Genesis Precision
+http://example.org/ontology/SC/rfor_az-company-inst	Restoration Forest Products
+http://example.org/ontology/SC/lynchbros_az-company-inst	Lynch Bros. Mfg. Co.
+http://example.org/ontology/SC/precisionsouthwest_az-company-inst	Precision Southwest Manufacturing
+http://example.org/ontology/SC/idcspring_az-company-inst	IDC Spring
+http://example.org/ontology/SC/kloecknermetals_az-company-inst	Kloeckner Metals Corporation
+http://example.org/ontology/SC/nsaero_az-company-inst	Northstar Aerospace
+http://example.org/ontology/SC/magellan_az-company-inst	Magellan Aerospace
+http://example.org/ontology/SC/paeroco_az-company-inst	Precision Aero, Inc.
+http://example.org/ontology/SC/photocentricgroup_az-company-inst	Photocentric Ltd
+http://example.org/ontology/SC/mcfarlandmachine_az-company-inst	McFarland Machine & Engineering LLC
+http://example.org/ontology/SC/fmindustries_az-company-inst	FM Industries
+http://example.org/ontology/SC/joinedalloys_az-company-inst	Joined Alloys
+http://example.org/ontology/SC/thefalconcorp_az-company-inst	Falcon Engineering Corporation
+http://example.org/ontology/SC/vfbolts_az-company-inst	Valley Forge & Bolt Mfg. Co.
+http://example.org/ontology/SC/uda_az-company-inst	United Dairymen of Arizona
+http://example.org/ontology/SC/upgllc_az-company-inst	UPG Enterprises LLC
+http://example.org/ontology/SC/embeddedts_az-company-inst	Technologic Systems, Inc. dba EmbeddedTS
+http://example.org/ontology/SC/airtronicsinc_az-company-inst	Airtronics, Inc.
+http://example.org/ontology/SC/pmaindustriesinc_az-company-inst	PMA Industries
+http://example.org/ontology/SC/arizonacastings_az-company-inst	Arizona Castings II LLC
+http://example.org/ontology/SC/prescottprecision_az-company-inst	Prescott Precision Die, Inc.
+http://example.org/ontology/SC/medfordknife_az-company-inst	Medford Knife & Tool
+http://example.org/ontology/SC/purewafer_d&b-company-inst	Pure Wafer
+http://example.org/ontology/SC/spotlightsigns_d&b-company-inst	Spotlight Signs and Imaging Solutions
+http://example.org/ontology/SC/smithenterprise_d&b-company-inst	Smith Enterprise, Inc.
+http://example.org/ontology/SC/ssi-rtp_d&b-company-inst	Surface Science Integration
+http://example.org/ontology/SC/statewideproductsco_d&b-company-inst	Statewide Products Company
+http://example.org/ontology/SC/skylinecomponents_d&b-company-inst	Skyline Components LLC
+http://example.org/ontology/SC/standardaerocomponents_d&b-company-inst	Standardaero Component Services
+http://example.org/ontology/SC/totalseal_d&b-company-inst	Total Seal
+http://example.org/ontology/SC/valleybevelling_d&b-company-inst	Valley Bevelling Corporation
+http://example.org/ontology/SC/torchtechnical_d&b-company-inst	Torch Technical Sales
+http://example.org/ontology/SC/waiteresearch_d&b-company-inst	Waite Research
+http://example.org/ontology/SC/wrightprototype_d&b-company-inst	Wright Prototype
+http://example.org/ontology/SC/hspseats_d&b-company-inst	HSP Off-Road
+http://example.org/ontology/SC/ipeweb_d&b-company-inst	International Polymer Engineering (IPE)
+http://example.org/ontology/SC/ksec_d&b-company-inst	Kokusai Semiconductor Equipment Corporation
+http://example.org/ontology/SC/msaofwny_d&b-company-inst	MSA of WNY
+http://example.org/ontology/SC/moranpallets_d&b-company-inst	Moran Pallets & Wood Products
+http://example.org/ontology/SC/messeramericas_d&b-company-inst	Messer Americas
+http://example.org/ontology/SC/metalworksprecision_d&b-company-inst	Metal Works Precision Machine & Tool, Inc
+http://example.org/ontology/SC/martinic-engineering_d&b-company-inst	Martinic Engineering
+http://example.org/ontology/SC/msr-fsr_d&b-company-inst	msr-fsr
+http://example.org/ontology/SC/nwiglass_d&b-company-inst	Northwestern Industries - Arizona, Inc.
+http://example.org/ontology/SC/nmgaerospace_d&b-company-inst	NMG Aerospace
+http://example.org/ontology/SC/precise-metals_d&b-company-inst	Precise Metal Products LLC
+http://example.org/ontology/SC/oscarpallets_d&b-company-inst	Oscar Pallets, Inc.
+http://example.org/ontology/SC/performanceedge_d&b-company-inst	Performance Edge
+http://example.org/ontology/SC/novuslabs_d&b-company-inst	Novus Labs
+http://example.org/ontology/SC/photometals_d&b-company-inst	PMA Photometals
+http://example.org/ontology/SC/pursuitaero_d&b-company-inst	Pursuit Aerospace
+http://example.org/ontology/SC/rmcdefense_d&b-company-inst	RMC Defense Co.
+http://example.org/ontology/SC/cadenterprises_d&b-company-inst	CAD Enterprises, Inc.
+http://example.org/ontology/SC/cathetertipping_d&b-company-inst	Vante / Plasticweld Systems
+http://example.org/ontology/SC/ciwood_d&b-company-inst	Craftsmen in Wood
+http://example.org/ontology/SC/coachglass_d&b-company-inst	Coach Glass
+http://example.org/ontology/SC/corpsign_d&b-company-inst	Corporate Sign Inc
+http://example.org/ontology/SC/dillonoptics_d&b-company-inst	Dillon Optics
+http://example.org/ontology/SC/diasol_d&b-company-inst	Diasol, Inc.
+http://example.org/ontology/SC/cttaz_d&b-company-inst	Controlled Thermal Technology
+http://example.org/ontology/SC/cryogenicsinternational_d&b-company-inst	Cryogenics International
+http://example.org/ontology/SC/dupagetrading_d&b-company-inst	Dupage Trading Company
+http://example.org/ontology/SC/forbesindustries_d&b-company-inst	Forbes Industries
+http://example.org/ontology/SC/graphitesales_d&b-company-inst	Graphite Sales, Inc.
+http://example.org/ontology/SC/fivestarpallet_d&b-company-inst	Five Star Pallet Co. LLC
+http://example.org/ontology/SC/finetechusa_d&b-company-inst	Finetech GmbH & Co. KG
+http://example.org/ontology/SC/ezzusa_d&b-company-inst	Ezaizai LLC
+http://example.org/ontology/SC/gokinematics_d&b-company-inst	Kinematics
+http://example.org/ontology/SC/amcwoodproducts_d&b-company-inst	AMC Wood Products
+http://example.org/ontology/SC/alphatechcoatings_d&b-company-inst	Desert Coating Solutions
+http://example.org/ontology/SC/anchordogtool_d&b-company-inst	VTC Building Systems, LLC
+http://example.org/ontology/SC/aaapalletco_d&b-company-inst	AAA Pallet & Lumber Co.
+http://example.org/ontology/SC/aatcinc_d&b-company-inst	American Aerospace Technical Castings, Inc.
+http://example.org/ontology/SC/abl-services_d&b-company-inst	ABL Services, Inc.
+http://example.org/ontology/SC/apcpallets_d&b-company-inst	APC Pallets Inc.
+http://example.org/ontology/SC/blacknitride_d&b-company-inst	H&M Metal Processing
+http://example.org/ontology/SC/battlecomp_d&b-company-inst	Battle Comp Enterprises
+http://example.org/ontology/SC/colmenerospallets_d&b-company-inst	Colmenero's Pallets, Inc.
+http://example.org/ontology/SC/trulite_d&b-company-inst	Trulite Glass & Aluminum Solutions
+http://example.org/ontology/SC/axiantech_d&b-company-inst	Axian Technology
+Total rows output: 1369

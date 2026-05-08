@@ -1,0 +1,68 @@
+{
+  "clauses": [
+    {
+      "object_hint": "Multipoint Cutting",
+      "connective": "IMPLIED",
+      "type": "spo",
+      "filter": {
+        "op": "eq",
+        "value": "Multipoint Cutting",
+        "unit": "class subtree",
+        "min": null,
+        "max": null
+      },
+      "modifier": {
+        "kind": "group",
+        "k": null,
+        "by": "manufacturers"
+      },
+      "subject_hint": "manufacturers",
+      "relation_hint": "has process capability under class subtree"
+    }
+  ],
+  "mapping": [
+    "Counting is represented as a group-by manufacturers; adjust aggregation in planner."
+  ],
+  "relevant_iris": [
+    {
+      "label": "Multipoint Cutting",
+      "iri": "http://example.org/ontology/SC/MultipointCuttingCapability"
+    },
+    {
+      "label": "Single-Point Cutting",
+      "iri": "http://example.org/ontology/SC/SinglePointCuttingCapability"
+    },
+    {
+      "label": "Standard Machining",
+      "iri": "http://example.org/ontology/SC/MachiningCapability"
+    },
+    {
+      "label": "Machining",
+      "iri": "http://example.org/ontology/SC/MachiningCapability"
+    },
+    {
+      "label": "Five Axis Machining",
+      "iri": "http://example.org/ontology/SC/FiveAxisMachiningCapability"
+    },
+    {
+      "label": "Seven Axis Machining",
+      "iri": "http://example.org/ontology/SC/SevenAxisMachiningCapability"
+    },
+    {
+      "label": "CNC Machining",
+      "iri": "http://example.org/ontology/SC/CNCMachiningCapability"
+    },
+    {
+      "label": "Specialized Machining",
+      "iri": "http://example.org/ontology/SC/SpecializedMachiningCapability"
+    },
+    {
+      "label": "CNC Laser Cutting",
+      "iri": "http://example.org/ontology/SC/CNCLaserCuttingCapability"
+    },
+    {
+      "label": "Milling",
+      "iri": "http://example.org/ontology/SC/MillingCapability"
+    }
+  ]
+}

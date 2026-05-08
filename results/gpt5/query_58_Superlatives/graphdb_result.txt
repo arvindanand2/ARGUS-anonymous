@@ -1,0 +1,3 @@
+naics	naicsCode	naicsText	manufacturerCount
+http://example.org/ontology/SC/naics-332710.0-inst	332710.0	MACHINE SHOPS	1624
+Total rows output: 1

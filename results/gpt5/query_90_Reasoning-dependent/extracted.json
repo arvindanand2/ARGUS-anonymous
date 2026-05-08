@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "object_hint": "Machining",
+      "connective": "AND",
+      "type": "spo",
+      "filter": {
+        "op": "eq",
+        "value": "Machining",
+        "unit": "label",
+        "min": null,
+        "max": null
+      },
+      "subject_hint": "manufacturers",
+      "relation_hint": "has process capability subclass of"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "Machining",
+      "iri": "http://example.org/ontology/SC/MachiningCapability"
+    },
+    {
+      "label": "Specialized Machining",
+      "iri": "http://example.org/ontology/SC/SpecializedMachiningCapability"
+    },
+    {
+      "label": "Standard Machining",
+      "iri": "http://example.org/ontology/SC/MachiningCapability"
+    },
+    {
+      "label": "CNC Machining",
+      "iri": "http://example.org/ontology/SC/CNCMachiningCapability"
+    },
+    {
+      "label": "Milling",
+      "iri": "http://example.org/ontology/SC/MillingCapability"
+    },
+    {
+      "label": "Five Axis Machining",
+      "iri": "http://example.org/ontology/SC/FiveAxisMachiningCapability"
+    },
+    {
+      "label": "Machining Of Casting",
+      "iri": "http://example.org/ontology/SC/MachiningOfCastingCapability"
+    },
+    {
+      "label": "Seven Axis Machining",
+      "iri": "http://example.org/ontology/SC/SevenAxisMachiningCapability"
+    },
+    {
+      "label": "Swiss Machining",
+      "iri": "http://example.org/ontology/SC/SwissMachiningCapability"
+    },
+    {
+      "label": "Laser Machining",
+      "iri": "http://example.org/ontology/SC/MachiningCapability"
+    }
+  ]
+}

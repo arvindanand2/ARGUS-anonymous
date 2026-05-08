@@ -1,0 +1,3 @@
+industryType	supplierCount
+https://spec.industrialontologies.org/ontology/supplychain/SupplyChain/Industry	11036
+Total rows output: 1

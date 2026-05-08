@@ -1,0 +1,69 @@
+city	cityLabel	avgEmployeeCount
+http://example.org/ontology/SC/hspseats_d&b-site-Buckeye-85326-5283-city	Buckeye	5
+http://example.org/ontology/SC/corpsign_d&b-site-CaveCreek-85331-9168-city	Cave Creek	8
+http://example.org/ontology/SC/oberg_dhs-site-Chandler-85226.0-city	Chandler	10
+http://example.org/ontology/SC/wcmachine_dhs-site-Chandler-85225.0-city	Chandler	35
+http://example.org/ontology/SC/waiteresearch_d&b-site-Chandler-85225-8728-city	Chandler	16
+http://example.org/ontology/SC/ksec_d&b-site-Chandler-85226-3768-city	Chandler	8
+http://example.org/ontology/SC/msr-fsr_d&b-site-Chandler-85226-2668-city	Chandler	50
+http://example.org/ontology/SC/dupagetrading_d&b-site-Chandler-85225-0928-city	Chandler	6
+http://example.org/ontology/SC/preplus_dhs-site-Elkhorn-53121.0-city	Elkhorn	2
+http://example.org/ontology/SC/purelogicind_dhs-site-Gilbert-85233.0-city	Gilbert	10
+http://example.org/ontology/SC/aerospacecontacts_az-site-Gilbert-85233-city	Gilbert	48
+http://example.org/ontology/SC/spotlightsigns_d&b-site-Gilbert-85295-5967-city	Gilbert	3
+http://example.org/ontology/SC/ssi-rtp_d&b-site-Goodyear-85338-2525-city	Goodyear	7
+http://example.org/ontology/SC/ashindustries_mskg-site-Lafayette-70506.0-city	Lafayette	2
+http://example.org/ontology/SC/rmcdefense_d&b-site-LakeHavasuCity-86406-9106-city	Lake Havasu City	1
+http://example.org/ontology/SC/graphitesales_d&b-site-LakeHavasuCity-86403-5684-city	Lake Havasu City	7
+http://example.org/ontology/SC/arizonacastings_az-site-Maricopa-85138-city	Maricopa	49
+http://example.org/ontology/SC/finetechusa_d&b-site-Mesa-85210-6032-city	Mesa	110
+http://example.org/ontology/SC/torchtechnical_d&b-site-ParadiseValley-85253-5330-city	Paradise Valley	7
+http://example.org/ontology/SC/alphatechcoatings_d&b-site-Payson-85541-5538-city	Payson	10
+http://example.org/ontology/SC/performanceedge_d&b-site-Peoria-85383-3961-city	Peoria	1
+http://example.org/ontology/SC/copperstate_dhs-site-Phoenix-85017.0-city	Phoenix	3
+http://example.org/ontology/SC/phoenix-heat-treating_dhs-site-Phoenix-85009.0-city	Phoenix	42
+http://example.org/ontology/SC/pivotmfg_dhs-site-Phoenix-85034.0-city	Phoenix	23
+http://example.org/ontology/SC/youngmanufacturing_mskg-site-Phoenix-85034-city	Phoenix	14
+http://example.org/ontology/SC/evansprecision_az-site-Phoenix-85027-city	Phoenix	13
+http://example.org/ontology/SC/vfbolts_az-site-Phoenix-85043-city	Phoenix	74
+http://example.org/ontology/SC/totalseal_d&b-site-Phoenix-85027-1320-city	Phoenix	25
+http://example.org/ontology/SC/valleybevelling_d&b-site-Phoenix-85040-2843-city	Phoenix	6
+http://example.org/ontology/SC/msaofwny_d&b-site-Phoenix-85087-7537-city	Phoenix	1
+http://example.org/ontology/SC/moranpallets_d&b-site-Phoenix-85043-7907-city	Phoenix	30
+http://example.org/ontology/SC/precise-metals_d&b-site-Phoenix-85031-1599-city	Phoenix	150
+http://example.org/ontology/SC/oscarpallets_d&b-site-Phoenix-85009-6518-city	Phoenix	3
+http://example.org/ontology/SC/photometals_d&b-site-Phoenix-85053-1715-city	Phoenix	86
+http://example.org/ontology/SC/cadenterprises_d&b-site-Phoenix-85043-2723-city	Phoenix	90
+http://example.org/ontology/SC/ciwood_d&b-site-Phoenix-85043-4738-city	Phoenix	75
+http://example.org/ontology/SC/diasol_d&b-site-Phoenix-85009-4606-city	Phoenix	61
+http://example.org/ontology/SC/cttaz_d&b-site-Phoenix-85009-2622-city	Phoenix	20
+http://example.org/ontology/SC/gokinematics_d&b-site-Phoenix-85027-2740-city	Phoenix	12
+http://example.org/ontology/SC/amcwoodproducts_d&b-site-Phoenix-85009-6105-city	Phoenix	26
+http://example.org/ontology/SC/aaapalletco_d&b-site-Phoenix-85009-5732-city	Phoenix	1
+http://example.org/ontology/SC/aatcinc_d&b-site-Phoenix-85017-5505-city	Phoenix	83
+http://example.org/ontology/SC/apcpallets_d&b-site-Phoenix-85017-4907-city	Phoenix	25
+http://example.org/ontology/SC/colmenerospallets_d&b-site-Phoenix-85040-8622-city	Phoenix	25
+http://example.org/ontology/SC/axiantech_d&b-site-Phoenix-85053-1715-city	Phoenix	60
+http://example.org/ontology/SC/prescottprecision_az-site-Prescott-86305-city	Prescott	30
+http://example.org/ontology/SC/purewafer_d&b-site-Prescott-86301-6126-city	Prescott	237
+http://example.org/ontology/SC/battlecomp_d&b-site-Prescott-86305-5315-city	Prescott	2
+http://example.org/ontology/SC/anchordogtool_d&b-site-QueenCreek-85142-8273-city	Queen Creek	1
+http://example.org/ontology/SC/dillonoptics_d&b-site-Scottsdale-85260-1809-city	Scottsdale	3
+http://example.org/ontology/SC/cryogenicsinternational_d&b-site-Scottsdale-85260-2973-city	Scottsdale	1
+http://example.org/ontology/SC/forbesindustries_d&b-site-Scottsdale-85255-2776-city	Scottsdale	6
+http://example.org/ontology/SC/ezzusa_d&b-site-Scottsdale-85262-5944-city	Scottsdale	3
+http://example.org/ontology/SC/tubespecialtiesinc_dhs-site-Tempe-85281.0-city	Tempe	94
+http://example.org/ontology/SC/pctinternational_az-site-Tempe-85284-city	Tempe	1000
+http://example.org/ontology/SC/mcfarlandmachine_az-site-Tempe-85283-city	Tempe	16
+http://example.org/ontology/SC/uda_az-site-Tempe-85282-1211-city	Tempe	502
+http://example.org/ontology/SC/smithenterprise_d&b-site-Tempe-85281-5251-city	Tempe	8
+http://example.org/ontology/SC/ipeweb_d&b-site-Tempe-85281-5135-city	Tempe	18
+http://example.org/ontology/SC/pursuitaero_d&b-site-Tempe-85283-3598-city	Tempe	577
+http://example.org/ontology/SC/martinic-engineering_d&b-site-Tolleson-85353-9006-city	Tolleson	93
+http://example.org/ontology/SC/numericraft_az-site-Tucson-85705-city	Tucson	22
+http://example.org/ontology/SC/precisionsouthwest_az-site-Tucson-85705-city	Tucson	27
+http://example.org/ontology/SC/statewideproductsco_d&b-site-Tucson-85714-2131-city	Tucson	6
+http://example.org/ontology/SC/skylinecomponents_d&b-site-Tucson-85713-5004-city	Tucson	2
+http://example.org/ontology/SC/metalworksprecision_d&b-site-Tucson-85710-6754-city	Tucson	14
+http://example.org/ontology/SC/cathetertipping_d&b-site-Tucson-85706-5007-city	Tucson	50
+Total rows output: 67

@@ -1,0 +1,87 @@
+industry	industryLabel	supplierCount
+http://example.org/ontology/SC/aerospace-inst	Aerospace	4407
+http://example.org/ontology/SC/aerospace-inst	aerospace	4407
+http://example.org/ontology/SC/automotive-inst	Automotive	4321
+http://example.org/ontology/SC/healthcare-inst	Healthcare	3973
+http://example.org/ontology/SC/construction-inst	Construction	3392
+http://example.org/ontology/SC/construction-inst	construction	3392
+http://example.org/ontology/SC/defense-inst	Defense	2499
+http://example.org/ontology/SC/defense-inst	defense	2499
+http://example.org/ontology/SC/energy-inst	Energy	2294
+http://example.org/ontology/SC/agriculture-inst	Agriculture	2083
+http://example.org/ontology/SC/oilandgas-inst	Oil And Gas	1837
+http://example.org/ontology/SC/oilandgas-inst	oil and gas	1837
+http://example.org/ontology/SC/food-inst	Food	1792
+http://example.org/ontology/SC/food-inst	food	1792
+http://example.org/ontology/SC/transportation-inst	Transportation	1699
+http://example.org/ontology/SC/transportation-inst	transportation	1699
+http://example.org/ontology/SC/military-inst	Military	1651
+http://example.org/ontology/SC/machineryandequipment-inst	Machinery And Equipment	1559
+http://example.org/ontology/SC/marineandshipbuilding-inst	Marine And Shipbuilding	1155
+http://example.org/ontology/SC/chemicalandpetrochemical-inst	Chemical And Petrochemical	1061
+http://example.org/ontology/SC/mining-inst	Mining	1047
+http://example.org/ontology/SC/mining-inst	mining	1047
+http://example.org/ontology/SC/electronicproduct-inst	Electronic Product	937
+http://example.org/ontology/SC/electronicproduct-inst	electronic product	937
+http://example.org/ontology/SC/metalproduction-inst	Metal Production	887
+http://example.org/ontology/SC/pharmaceutical-inst	Pharmaceutical	815
+http://example.org/ontology/SC/pharmaceutical-inst	pharmaceutical	815
+http://example.org/ontology/SC/sportsandleisure-inst	Sports And Leisure	778
+http://example.org/ontology/SC/telecommunications-inst	Telecommunications	755
+http://example.org/ontology/SC/telecommunications-inst	telecommunications	755
+http://example.org/ontology/SC/consumergoods-inst	Consumer Goods	731
+http://example.org/ontology/SC/medicaldevices-inst	Medical Devices	684
+http://example.org/ontology/SC/renewableenergy-inst	Renewable Energy	667
+http://example.org/ontology/SC/renewableenergy-inst	renewable energy	667
+http://example.org/ontology/SC/government-inst	Government	665
+http://example.org/ontology/SC/semiconductor-inst	Semiconductor	656
+http://example.org/ontology/SC/education-inst	Education	647
+http://example.org/ontology/SC/retail-inst	Retail	642
+http://example.org/ontology/SC/retail-inst	retail	642
+http://example.org/ontology/SC/utilities-inst	Utilities	522
+http://example.org/ontology/SC/informationtechnology-inst	Information Technology	447
+http://example.org/ontology/SC/plasticandrubber-inst	Plastic And Rubber	438
+http://example.org/ontology/SC/paper-inst	Paper	424
+http://example.org/ontology/SC/furniture-inst	Furniture	411
+http://example.org/ontology/SC/hardwareanddevices-inst	Hardware And Devices	326
+http://example.org/ontology/SC/entertainmentandmedia-inst	Entertainment And Media	322
+http://example.org/ontology/SC/entertainmentandmedia-inst	entertainment and media	322
+http://example.org/ontology/SC/printingandinformation-inst	Printing And Information	315
+http://example.org/ontology/SC/beverage-inst	Beverage	290
+http://example.org/ontology/SC/beverage-inst	beverage	290
+http://example.org/ontology/SC/nuclearenergy-inst	Nuclear Energy	288
+http://example.org/ontology/SC/warehousingandstorage-inst	Warehousing And Storage	263
+http://example.org/ontology/SC/waterandsewerutilities-inst	Water And Sewer Utilities	235
+http://example.org/ontology/SC/waterandsewerutilities-inst	water and sewer utilities	235
+http://example.org/ontology/SC/solarpower-inst	Solar Power	230
+http://example.org/ontology/SC/hightech-inst	High Tech	229
+http://example.org/ontology/SC/toolanddie-inst	Tool And Die	229
+http://example.org/ontology/SC/communications-inst	Communications	228
+http://example.org/ontology/SC/restaurant-inst	Restaurant	219
+http://example.org/ontology/SC/roboticinautomotive-inst	Robotic In Automotive	205
+http://example.org/ontology/SC/woodproductmanufacturing-inst	Wood Product Manufacturing	197
+http://example.org/ontology/SC/recycling-inst	Recycling	190
+http://example.org/ontology/SC/textiles-inst	Textiles	176
+http://example.org/ontology/SC/apparel-inst	Apparel	155
+http://example.org/ontology/SC/apparel-inst	apparel	155
+http://example.org/ontology/SC/windenergy-inst	Wind Energy	154
+http://example.org/ontology/SC/businessequipment-inst	Business Equipment	120
+http://example.org/ontology/SC/businessequipment-inst	business equipment	120
+http://example.org/ontology/SC/computer-inst	Computer	118
+http://example.org/ontology/SC/audioandvisual-inst	Audio And Visual	99
+http://example.org/ontology/SC/coal-inst	Coal	43
+http://example.org/ontology/SC/offshorewindenergy-inst	Offshore Wind Energy	18
+http://example.org/ontology/SC/paperboardproducts-inst	Paperboard Products	15
+http://example.org/ontology/SC/electricautomotive-inst	Electric Automotive	10
+http://example.org/ontology/SC/communicationandelectronicpowerutilities-inst	Communication And Electronic Power Utilities	10
+http://example.org/ontology/SC/watertreatmentandmanagement-inst	water treatment and management	2
+http://example.org/ontology/SC/energyproduction-inst	energy production	2
+http://example.org/ontology/SC/medical-inst	medical	1
+http://example.org/ontology/SC/healthcareservices-inst	healthcare services	1
+http://example.org/ontology/SC/chemical-inst	chemical	1
+http://example.org/ontology/SC/foodandbeverage-inst	food and beverage	1
+http://example.org/ontology/SC/petrochemical-inst	petrochemical	1
+http://example.org/ontology/SC/professionalservices-inst	professional services	1
+http://example.org/ontology/SC/communication-inst	communication	1
+http://example.org/ontology/SC//AerospaceIndustry_1		1
+Total rows output: 85

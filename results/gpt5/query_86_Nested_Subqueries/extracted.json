@@ -1,0 +1,71 @@
+{
+  "clauses": [
+    {
+      "object_hint": "product name contains Pipe",
+      "connective": "AND",
+      "type": "spo",
+      "filter": {
+        "op": "eq",
+        "value": "Pipe",
+        "unit": "name contains",
+        "min": null,
+        "max": null
+      },
+      "subject_hint": "manufacturers",
+      "relation_hint": "manufactures"
+    },
+    {
+      "connective": "AND",
+      "type": "spo",
+      "subject_hint": "manufacturers",
+      "relation_hint": "has employee count"
+    },
+    {
+      "object_hint": "state",
+      "connective": "IMPLIED",
+      "type": "modifier",
+      "modifier": {
+        "kind": "group",
+        "k": null,
+        "by": "state"
+      },
+      "subject_hint": "manufacturers",
+      "relation_hint": "located in"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "Pipe Bending",
+      "iri": "http://example.org/ontology/SC/BendingCapability"
+    },
+    {
+      "label": "Professional",
+      "iri": "http://example.org/ontology/SC/Professional"
+    },
+    {
+      "label": "ASME",
+      "iri": "http://example.org/ontology/SC/ASME"
+    },
+    {
+      "label": "AWS Welder",
+      "iri": "http://example.org/ontology/SC/AWSWelder"
+    },
+    {
+      "label": "PVC",
+      "iri": "http://example.org/ontology/SC/PVCProcessingCapability"
+    },
+    {
+      "label": "Brass",
+      "iri": "http://example.org/ontology/SC/BrassProcessingCapability"
+    },
+    {
+      "label": "HDPE",
+      "iri": "http://example.org/ontology/SC/HDPEProcessingCapability"
+    },
+    {
+      "label": "Tubing",
+      "iri": "http://example.org/ontology/SC/TubingCapability"
+    }
+  ]
+}

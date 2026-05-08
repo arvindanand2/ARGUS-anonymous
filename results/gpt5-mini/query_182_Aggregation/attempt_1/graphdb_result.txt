@@ -1,0 +1,93 @@
+stateLabel	procCount	matCount
+Arizona	5366	9127
+California	5104	5948
+Illinois	4482	4679
+Michigan	3593	3465
+Wisconsin	3288	3075
+Ohio	3032	2980
+Texas	2741	3023
+Minnesota	2015	2200
+Indiana	1938	1984
+Pennsylvania	1290	1388
+Florida	1016	1018
+Missouri	1000	1172
+Georgia	817	942
+New York	788	756
+Oregon	765	877
+Tennessee	752	800
+Washington	707	792
+New Jersey	652	612
+Iowa	638	609
+Alabama	634	660
+Colorado	548	610
+Massachusetts	509	571
+Connecticut	502	539
+North Carolina	455	480
+Oklahoma	425	576
+Louisiana	408	543
+Utah	381	447
+South Carolina	369	364
+Kansas	368	359
+Kentucky	349	384
+Nebraska	333	318
+Virginia	253	279
+Arkansas	252	307
+New Hampshire	242	233
+Nevada	184	272
+New Mexico	171	172
+South Dakota	143	155
+Mississippi	136	182
+Idaho	133	213
+Maryland	131	105
+Maine	101	115
+North Dakota	100	103
+Montana	78	77
+Delaware	72	63
+Rhode Island	68	81
+Hawaii	51	57
+Vermont	40	31
+Wyoming	38	56
+India	30	36
+Alaska	27	37
+Singapore	23	38
+Fujian	21	9
+Guja	19	23
+Prc	19	19
+N.C.	17	6
+Shanghai	16	18
+Tun	14	17
+Tamil Nadu	12	20
+Guangdong	12	7
+China	10	5
+Rn	10	3
+Dc	9	14
+West Virginia	8	6
+Ut.	8	3
+Surrey	8	2
+74523	7	15
+90763	7	14
+Qro	7	2
+Delhi	6	16
+Pr	6	7
+France	5	21
+Sp	5	12
+Wc1E 7Bt, Uk	5	5
+P.R.China	4	15
+Bo	4	13
+Hebei	4	10
+28054	4	2
+Humb	4	2
+Malaysia	3	7
+P.R. China	2	7
+Jiangsu P.R.China	2	3
+QuerÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ£ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©Taro	2	1
+Karnataka	1	14
+Ala.	1	1
+Ind	0	4
+Uttar Pradesh	0	0
+Mb	0	0
+Estado De MÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ£ÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ°Xico	0	0
+Ukraine	0	0
+Baden-WÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ£ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂrttemberg	0	0
+Pennsylvanie	0	0
+Total rows output: 91

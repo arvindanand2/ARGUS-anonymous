@@ -1,0 +1,5 @@
+org	orgLabel
+http://example.org/ontology/SC/flathersprecision_dhs-company-inst	Flathers Precision Inc.
+http://example.org/ontology/SC/responsiblemetal_dhs-company-inst	Responsible Metal Fab, Inc.
+http://example.org/ontology/SC/sav-onplating_dhs-company-inst	Sav-On Plating
+Total rows output: 3

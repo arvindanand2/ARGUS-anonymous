@@ -1,0 +1,79 @@
+{
+  "clauses": [
+    {
+      "enum_values": [
+        "Heat Treating"
+      ],
+      "type": "spo",
+      "subject_hint": "manufacturers",
+      "connective": "AND",
+      "relation_hint": "has process capability"
+    },
+    {
+      "modifier": {
+        "kind": "group",
+        "k": null,
+        "by": "city"
+      },
+      "type": "scope",
+      "subject_hint": "manufacturers",
+      "connective": "IMPLIED",
+      "relation_hint": "located in",
+      "object_hint": "city"
+    },
+    {
+      "modifier": {
+        "kind": "group",
+        "k": null,
+        "by": "city; aggregate:avg(employee count)"
+      },
+      "type": "modifier",
+      "subject_hint": "manufacturers",
+      "connective": "IMPLIED",
+      "relation_hint": "has employee count"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "Heat Treating",
+      "iri": "http://example.org/ontology/SC/HeatTreatingCapability"
+    },
+    {
+      "label": "Stress Relieving",
+      "iri": "http://example.org/ontology/SC/StressRelievingCapability"
+    },
+    {
+      "label": "Through Hardening",
+      "iri": "http://example.org/ontology/SC/ThroughHardeningCapability"
+    },
+    {
+      "label": "Austempering",
+      "iri": "http://example.org/ontology/SC/AustemperingCapability"
+    },
+    {
+      "label": "Tempering",
+      "iri": "http://example.org/ontology/SC/TemperingCapability"
+    },
+    {
+      "label": "Full Annealing",
+      "iri": "http://example.org/ontology/SC/FullAnnealingCapability"
+    },
+    {
+      "label": "Surface Hardening",
+      "iri": "http://example.org/ontology/SC/SurfaceHardeningCapability"
+    },
+    {
+      "label": "Annealing",
+      "iri": "http://example.org/ontology/SC/AnnealingCapability"
+    },
+    {
+      "label": "Hardening",
+      "iri": "http://example.org/ontology/SC/HardeningCapability"
+    },
+    {
+      "label": "Cold Treatment",
+      "iri": "http://example.org/ontology/SC/ColdTreatmentCapability"
+    }
+  ]
+}

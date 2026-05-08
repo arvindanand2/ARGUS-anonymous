@@ -1,0 +1,3 @@
+manufacturer	manufacturerLabel	latitude
+http://example.org/ontology/SC/flowlinealaska_dhs-company-inst	Flowline Alaska Inc.	64.847164
+Total rows output: 1

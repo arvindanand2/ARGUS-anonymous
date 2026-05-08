@@ -1,0 +1,3 @@
+certificate	label	manufacturerCount
+http://example.org/ontology/SC/149401-us_mskg-ISO9001	ISO 9001	1
+Total rows output: 1

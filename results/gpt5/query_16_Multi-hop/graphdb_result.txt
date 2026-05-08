@@ -1,0 +1,3 @@
+city	cityLabel
+http://example.org/ontology/SC/ferrobotics_d&b-site-Tempe-85283-1290-city	Tempe
+Total rows output: 1

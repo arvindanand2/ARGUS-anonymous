@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "type": "spo",
+      "subject_hint": "companies",
+      "connective": "AND",
+      "relation_hint": "manufactures",
+      "object_hint": "products"
+    },
+    {
+      "modifier": {
+        "kind": "most",
+        "k": null,
+        "by": "number of distinct products"
+      },
+      "type": "modifier",
+      "subject_hint": "companies",
+      "connective": "IMPLIED",
+      "relation_hint": "number of distinct products"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "Man Made Fiber",
+      "iri": "http://example.org/ontology/SC/ManMadeFiberProcessingCapability"
+    },
+    {
+      "label": "Nylon",
+      "iri": "http://example.org/ontology/SC/NylonProcessingCapability"
+    },
+    {
+      "label": "Textile Process",
+      "iri": "http://example.org/ontology/SC/TextileProcessCapability"
+    },
+    {
+      "label": "Professional",
+      "iri": "http://example.org/ontology/SC/Professional"
+    },
+    {
+      "label": "production",
+      "iri": "https://spec.industrialontologies.org/ontology/supplychain/SupplyChain/ProductionCapability"
+    },
+    {
+      "label": "BABA",
+      "iri": "http://example.org/ontology/SC/BABA"
+    },
+    {
+      "label": "ISO Quality",
+      "iri": "http://example.org/ontology/SC/ISOQualityCertificate"
+    },
+    {
+      "label": "ITAR",
+      "iri": "http://example.org/ontology/SC/ITAR"
+    },
+    {
+      "label": "Quality",
+      "iri": "http://example.org/ontology/SC/QualityCertificate"
+    }
+  ]
+}

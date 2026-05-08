@@ -1,0 +1,57 @@
+supplier	label
+http://example.org/ontology/SC/aj-racks_dhs-company-inst	A&J Manufacturing
+http://example.org/ontology/SC/bauerweld_mskg-company-inst	Bauer Welding & Metal Fabricators
+http://example.org/ontology/SC/behlenmfg_dhs-company-inst	Behlen Manufacturing Company
+http://example.org/ontology/SC/bepeterson_mskg-company-inst	B.E. Peterson, Inc.
+http://example.org/ontology/SC/boedeker_mskg-company-inst	Boedeker Plastics, Inc.
+http://example.org/ontology/SC/bryantool_mskg-company-inst	Bryan Tool & Machining
+http://example.org/ontology/SC/calawton_mskg-company-inst	C.A. Lawton Co.
+http://example.org/ontology/SC/ecolab_dhs-company-inst	Ecolab Inc.
+http://example.org/ontology/SC/elecmat_mskg-company-inst	Electric Materials Company
+http://example.org/ontology/SC/frasersdirectory_mskg-company-inst	Frasers
+http://example.org/ontology/SC/fusionbabbitting_dhs-company-inst	Fusion Babbitting Co., Inc.
+http://example.org/ontology/SC/gmfco_mskg-company-inst	Gilchrist Metal Fabricating Company (GMFCO)
+http://example.org/ontology/SC/gsmwinc_dhs-company-inst	General Stamping & Metalworks
+http://example.org/ontology/SC/imh_dhs-company-inst	IMH Products
+http://example.org/ontology/SC/jerl_mskg-company-inst	Jerl Machine Inc.
+http://example.org/ontology/SC/joaquinmc_dhs-company-inst	Joaquin Manufacturing Corp.
+http://example.org/ontology/SC/lasertechnologiesinc_dhs-company-inst	Laser Technologies Inc.
+http://example.org/ontology/SC/madsenwire_dhs-company-inst	Madsen Steel Wire Products
+http://example.org/ontology/SC/magellanmetals_mskg-company-inst	Magellan Metals, Inc.
+http://example.org/ontology/SC/mar-bal_mskg-company-inst	Mar-Bal, Inc.
+http://example.org/ontology/SC/mfg_mskg-company-inst	Roadrunner Fastening Systems
+http://example.org/ontology/SC/monarchcorp_dhs-company-inst	Monarch Machining & Fabrication
+http://example.org/ontology/SC/monroeengineering_dhs-company-inst	OneMonroe
+http://example.org/ontology/SC/mumindustries_mskg-company-inst	Mum Industries, Inc.
+http://example.org/ontology/SC/pemltd_mskg-company-inst	Power Engineering & Manufacturing, Ltd.
+http://example.org/ontology/SC/srpco_mskg-company-inst	Standard Rubber Products Co.
+http://example.org/ontology/SC/starprecision_dhs-company-inst	Star Precision Manufacturing Inc.
+http://example.org/ontology/SC/sumco_dhs-company-inst	Sumco
+http://example.org/ontology/SC/supersteel_dhs-company-inst	Super Steel
+http://example.org/ontology/SC/symmco_mskg-company-inst	Symmco Incorporated
+http://example.org/ontology/SC/tmicoatings_dhs-company-inst	TMI Coatings, Inc.
+http://example.org/ontology/SC/trachteusa_dhs-company-inst	Trachte, LLC
+http://example.org/ontology/SC/webbermetals_dhs-company-inst	Webber Metal Products, Inc.
+http://example.org/ontology/SC/wesgar_mskg-company-inst	Wesgar Inc.
+http://example.org/ontology/SC/woodsage_mskg-company-inst	Woodsage
+http://example.org/ontology/SC/barcostamping_az-company-inst	Barco Stamping Co. Inc.
+http://example.org/ontology/SC/amphenol-industrial_az-company-inst	Amphenol Industrial Operations
+http://example.org/ontology/SC/flowmd_az-company-inst	Flow Management Devices (FMD)
+http://example.org/ontology/SC/kloecknermetals_az-company-inst	Kloeckner Metals Corporation
+http://example.org/ontology/SC/wesco_az-company-inst	WESCO International, Inc.
+http://example.org/ontology/SC/suntech-power_d&b-company-inst	Wuxi Suntech Power Co., Ltd.
+http://example.org/ontology/SC/neffpower_d&b-company-inst	Neff Power
+http://example.org/ontology/SC/eastpennmanufacturing_d&b-company-inst	East Penn Manufacturing
+http://example.org/ontology/SC/dupont_d&b-company-inst	DuPont
+http://example.org/ontology/SC/gokinematics_d&b-company-inst	Kinematics
+http://example.org/ontology/SC/na_d&b-company-inst	Nice North America
+http://example.org/ontology/SC/na_d&b-company-inst	Prysmian Group
+http://example.org/ontology/SC/ajaxtocco_dhs-company-inst	Ajax Tocco Magnethermic
+http://example.org/ontology/SC/btlaser_mskg-company-inst	BT Laser and Manufacturing, Inc.
+http://example.org/ontology/SC/graco_dhs-company-inst	Graco Inc.
+http://example.org/ontology/SC/kerkau_dhs-company-inst	Kerkau Manufacturing
+http://example.org/ontology/SC/seelyeplastics_mskg-company-inst	Seelye-Eiler Plastics
+http://example.org/ontology/SC/technh_mskg-company-inst	Technh
+http://example.org/ontology/SC/valmatic_dhs-company-inst	Val-Matic Valve & Mfg. Corporation
+http://example.org/ontology/SC/conaxtechnologies_az-company-inst	Conax Technologies
+Total rows output: 55

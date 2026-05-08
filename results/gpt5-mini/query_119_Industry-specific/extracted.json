@@ -1,0 +1,38 @@
+{
+  "clauses": [
+    {
+      "type": "scope",
+      "subject_hint": "manufacturers",
+      "connective": "IMPLIED",
+      "relation_hint": "supplies to industry",
+      "object_hint": "matches regex \"Energy\""
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "ISO 50001",
+      "iri": "http://example.org/ontology/SC/ISO50001"
+    },
+    {
+      "label": "ISO 14000",
+      "iri": "http://example.org/ontology/SC/ISO14000"
+    },
+    {
+      "label": "ASME",
+      "iri": "http://example.org/ontology/SC/ASME"
+    },
+    {
+      "label": "ISO 14001",
+      "iri": "http://example.org/ontology/SC/ISO14001"
+    },
+    {
+      "label": "LEED",
+      "iri": "http://example.org/ontology/SC/LEED"
+    },
+    {
+      "label": "Professional",
+      "iri": "http://example.org/ontology/SC/Professional"
+    }
+  ]
+}

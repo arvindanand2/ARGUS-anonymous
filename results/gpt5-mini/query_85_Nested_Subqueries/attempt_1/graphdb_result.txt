@@ -1,0 +1,5 @@
+requestedName	manufacturerCount
+Coating	2579
+Heat Treating	1368
+Machining	7098
+Total rows output: 3

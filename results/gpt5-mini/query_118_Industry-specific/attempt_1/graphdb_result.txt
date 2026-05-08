@@ -1,0 +1,11 @@
+industry	industryLabel	numManufacturers
+http://example.org/ontology/SC/medical-inst	medical	1
+http://example.org/ontology/SC/healthcareservices-inst	healthcare services	1
+http://example.org/ontology/SC/chemical-inst	chemical	1
+http://example.org/ontology/SC/foodandbeverage-inst	food and beverage	1
+http://example.org/ontology/SC/petrochemical-inst	petrochemical	1
+http://example.org/ontology/SC/professionalservices-inst	professional services	1
+http://example.org/ontology/SC/communication-inst	communication	1
+http://example.org/ontology/SC/watertreatmentandmanagement-inst	water treatment and management	2
+http://example.org/ontology/SC/energyproduction-inst	energy production	2
+Total rows output: 9

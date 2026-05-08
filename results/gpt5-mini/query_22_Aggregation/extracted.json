@@ -1,0 +1,60 @@
+{
+  "clauses": [
+    {
+      "type": "spo",
+      "subject_hint": "manufacturers",
+      "connective": "AND",
+      "relation_hint": "supplies to industry"
+    },
+    {
+      "modifier": {
+        "kind": "group",
+        "k": null,
+        "by": "industry"
+      },
+      "type": "modifier",
+      "subject_hint": "industries",
+      "connective": "IMPLIED",
+      "relation_hint": "number of distinct manufacturers"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "ISO Quality",
+      "iri": "http://example.org/ontology/SC/ISOQualityCertificate"
+    },
+    {
+      "label": "AS 9120",
+      "iri": "http://example.org/ontology/SC/AS9120"
+    },
+    {
+      "label": "NIST",
+      "iri": "http://example.org/ontology/SC/nist"
+    },
+    {
+      "label": "ISO 9001",
+      "iri": "http://example.org/ontology/SC/ISO9001"
+    },
+    {
+      "label": "Quality",
+      "iri": "http://example.org/ontology/SC/QualityCertificate"
+    },
+    {
+      "label": "IATF",
+      "iri": "http://example.org/ontology/SC/IATF"
+    },
+    {
+      "label": "QS Quality",
+      "iri": "http://example.org/ontology/SC/QSQuality"
+    },
+    {
+      "label": "ITAR",
+      "iri": "http://example.org/ontology/SC/ITAR"
+    },
+    {
+      "label": "VDA",
+      "iri": "http://example.org/ontology/SC/VDA"
+    }
+  ]
+}

@@ -1,0 +1,240 @@
+manufacturer	manufacturerLabel	naics	code	text
+http://example.org/ontology/SC/101pipe_dhs-company-inst	101 Pipe & Casing, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/101pipe_dhs-company-inst	101 Pipe & Casing, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/apfabrications_dhs-company-inst	AP Fabrications, LLC	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/apfabrications_dhs-company-inst	AP Fabrications, LLC	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/advancepipebending_dhs-company-inst	Advance Pipe Bending & Engineering	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/advancepipebending_dhs-company-inst	Advance Pipe Bending & Engineering	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/alaskancopper_dhs-company-inst	Alaskan Copper & Brass Company	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/alaskancopper_dhs-company-inst	Alaskan Copper & Brass Company	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/alloypipingproducts_dhs-company-inst	Alloy Piping Products	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/alloypipingproducts_dhs-company-inst	Alloy Piping Products	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/alloyproducts_dhs-company-inst	Alloy Products Distribution, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/alloyproducts_dhs-company-inst	Alloy Products Distribution, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/allwire_dhs-company-inst	Allwire, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/allwire_dhs-company-inst	Allwire, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/apb-bend_dhs-company-inst	American Pipe Bending Company	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/apb-bend_dhs-company-inst	American Pipe Bending Company	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/ameron_dhs-company-inst	Ameron Pole Products	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/ameron_dhs-company-inst	Ameron Pole Products	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/amsted_dhs-company-inst	Amsted Industries	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/amsted_dhs-company-inst	Amsted Industries	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/aztubes_d&b-company-inst	Arizona Tube Art	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/aztubes_d&b-company-inst	Arizona Tube Art	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/arntzenrolling_dhs-company-inst	Arntzen Corporation	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/arntzenrolling_dhs-company-inst	Arntzen Corporation	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/bbpipe_dhs-company-inst	B&B Pipe and Tool Company	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/bbpipe_dhs-company-inst	B&B Pipe and Tool Company	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/boccard_dhs-company-inst	BOCCARD U. S. A.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/boccard_dhs-company-inst	BOCCARD U. S. A.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/bullmoosetube_dhs-company-inst	BULL MOOSE TUBE OF CASA GRANDE	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/bullmoosetube_dhs-company-inst	BULL MOOSE TUBE OF CASA GRANDE	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/bayoucompanies_dhs-company-inst	Bayou Companies	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/bayoucompanies_dhs-company-inst	Bayou Companies	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/bendco_dhs-company-inst	Bendco HPB	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/bendco_dhs-company-inst	Bendco HPB	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/bendtec_dhs-company-inst	Bendtec	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/bendtec_dhs-company-inst	Bendtec	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/benoit-inc_dhs-company-inst	Benoit	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/benoit-inc_dhs-company-inst	Benoit	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/cbpiping_dhs-company-inst	C&B Piping, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/cbpiping_dhs-company-inst	C&B Piping, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/cgpfittings_dhs-company-inst	CGP Manufacturing, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/cgpfittings_dhs-company-inst	CGP Manufacturing, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/csssteelfab_d&b-company-inst	CSS Steel Fabrication	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/csssteelfab_d&b-company-inst	CSS Steel Fabrication	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/charlottepipe_dhs-company-inst	Charlotte Pipe and Foundry	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/charlottepipe_dhs-company-inst	Charlotte Pipe and Foundry	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/cleatsmfg_dhs-company-inst	Cleats Manufacturing Company	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/cleatsmfg_dhs-company-inst	Cleats Manufacturing Company	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/colombopts_dhs-company-inst	Colombo Sales and Engineering, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/colombopts_dhs-company-inst	Colombo Sales and Engineering, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/glassbore_dhs-company-inst	Composite Lining Systems	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/glassbore_dhs-company-inst	Composite Lining Systems	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/custompipe_dhs-company-inst	Custom Pipe & Fabrication Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/custompipe_dhs-company-inst	Custom Pipe & Fabrication Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/deltafire_dhs-company-inst	Delta Fire, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/deltafire_dhs-company-inst	Delta Fire, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/dubross_dhs-company-inst	Dub Ross Company	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/dubross_dhs-company-inst	Dub Ross Company	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/eganco_dhs-company-inst	Egan Company	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/eganco_dhs-company-inst	Egan Company	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/ferguson_dhs-company-inst	FERGUSON ENTERPRISES, INC.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/ferguson_dhs-company-inst	FERGUSON ENTERPRISES, INC.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/fabricatedpipe_dhs-company-inst	Fabricated Pipe, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/fabricatedpipe_dhs-company-inst	Fabricated Pipe, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/factorypipe_dhs-company-inst	Factory Pipe, LLC	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/factorypipe_dhs-company-inst	Factory Pipe, LLC	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/federalflange_dhs-company-inst	Federal Flange	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/federalflange_dhs-company-inst	Federal Flange	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/federalpipe_dhs-company-inst	Federal Pipe & Supply Company	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/federalpipe_dhs-company-inst	Federal Pipe & Supply Company	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/fireengineeringco_dhs-company-inst	Fire Engineering Company Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/fireengineeringco_dhs-company-inst	Fire Engineering Company Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/flowlinealaska_dhs-company-inst	Flowline Alaska Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/flowlinealaska_dhs-company-inst	Flowline Alaska Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/friedmanindustries_dhs-company-inst	Friedman Industries, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/friedmanindustries_dhs-company-inst	Friedman Industries, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/fusibond_dhs-company-inst	Fusibond Piping Systems, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/fusibond_dhs-company-inst	Fusibond Piping Systems, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/griffinpipe_dhs-company-inst	GRIFFIN PIPE PRODUCTS CO.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/griffinpipe_dhs-company-inst	GRIFFIN PIPE PRODUCTS CO.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/gbpipemill_dhs-company-inst	Greens Bayou Pipe Mill	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/gbpipemill_dhs-company-inst	Greens Bayou Pipe Mill	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/grunau_dhs-company-inst	Grunau Company	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/grunau_dhs-company-inst	Grunau Company	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/hjpertzborn_dhs-company-inst	H.J. Pertzborn Plumbing & Fire Protection	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/hjpertzborn_dhs-company-inst	H.J. Pertzborn Plumbing & Fire Protection	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/hdsupply_dhs-company-inst	HD Supply	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/hdsupply_dhs-company-inst	HD Supply	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/heatpipe_dhs-company-inst	Heat Pipe Technology, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/heatpipe_dhs-company-inst	Heat Pipe Technology, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/hobaspipe_dhs-company-inst	Hobas Pipe USA, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/hobaspipe_dhs-company-inst	Hobas Pipe USA, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/hollypipe_dhs-company-inst	Holly Pipe Corporation	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/hollypipe_dhs-company-inst	Holly Pipe Corporation	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/hblpipe_dhs-company-inst	Hoyt, Brumm & Link	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/hblpipe_dhs-company-inst	Hoyt, Brumm & Link	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/imt-intl_dhs-company-inst	IMT - International	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/imt-intl_dhs-company-inst	IMT - International	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/ips-frp_dhs-company-inst	Industrial Plastic Systems (IPS)	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/ips-frp_dhs-company-inst	Industrial Plastic Systems (IPS)	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/inter-mountain_dhs-company-inst	Inter-Mountain Pipe & Threading	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/inter-mountain_dhs-company-inst	Inter-Mountain Pipe & Threading	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/islandfitting_dhs-company-inst	Island Industries	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/islandfitting_dhs-company-inst	Island Industries	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/jfahern_dhs-company-inst	J. F. Ahern Co.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/jfahern_dhs-company-inst	J. F. Ahern Co.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/jdrush_dhs-company-inst	J.D. Rush Company	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/jdrush_dhs-company-inst	J.D. Rush Company	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/jifco_dhs-company-inst	Jifco Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/jifco_dhs-company-inst	Jifco Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/kjservices_dhs-company-inst	KJ's Services, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/kjservices_dhs-company-inst	KJ's Services, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/kroyind_dhs-company-inst	Kroy Industries	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/kroyind_dhs-company-inst	Kroy Industries	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/magnetech_dhs-company-inst	Magnetech Industrial Services, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/magnetech_dhs-company-inst	Magnetech Industrial Services, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/macsfs_dhs-company-inst	Maruichi American Corporation (MAC)	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/macsfs_dhs-company-inst	Maruichi American Corporation (MAC)	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/mckenneys_dhs-company-inst	McKenney's, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/mckenneys_dhs-company-inst	McKenney's, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/pipebends_dhs-company-inst	Metal Works Corporation	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/pipebends_dhs-company-inst	Metal Works Corporation	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/midwestfiresprinkler_dhs-company-inst	Midwest Automatic Fire Sprinkler Company	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/midwestfiresprinkler_dhs-company-inst	Midwest Automatic Fire Sprinkler Company	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/missionclay_dhs-company-inst	Mission Clay Products, LLC	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/missionclay_dhs-company-inst	Mission Clay Products, LLC	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/mossindustrial_dhs-company-inst	Moss Industrial, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/mossindustrial_dhs-company-inst	Moss Industrial, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/muellerwaterproducts_dhs-company-inst	Mueller Water Products	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/muellerwaterproducts_dhs-company-inst	Mueller Water Products	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/newtechsystems_dhs-company-inst	New Tech Systems, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/newtechsystems_dhs-company-inst	New Tech Systems, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/nwpipe_dhs-company-inst	Northwest Pipe Company	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/nwpipe_dhs-company-inst	Northwest Pipe Company	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/pittsburghpipe_dhs-company-inst	PITTSBURGH PIPE & SUPPLY CORP.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/pittsburghpipe_dhs-company-inst	PITTSBURGH PIPE & SUPPLY CORP.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/paragonindinc_dhs-company-inst	Paragon Industries, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/paragonindinc_dhs-company-inst	Paragon Industries, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/permapipe_dhs-company-inst	Perma-Pipe International Holdings, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/permapipe_dhs-company-inst	Perma-Pipe International Holdings, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/pipefab_dhs-company-inst	Pipe Fabricating & Supply Company	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/pipefab_dhs-company-inst	Pipe Fabricating & Supply Company	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/pipefabricatorsps_dhs-company-inst	Pipe Fabricators	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/pipefabricatorsps_dhs-company-inst	Pipe Fabricators	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/pipingsystems_dhs-company-inst	Piping Systems, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/pipingsystems_dhs-company-inst	Piping Systems, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/plidco_dhs-company-inst	Plidco	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/plidco_dhs-company-inst	Plidco	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/ppphq_dhs-company-inst	Power Process Piping, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/ppphq_dhs-company-inst	Power Process Piping, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/prem-ind_dhs-company-inst	Premier Industries, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/prem-ind_dhs-company-inst	Premier Industries, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/pricegregory_dhs-company-inst	Price Gregory International, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/pricegregory_dhs-company-inst	Price Gregory International, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/p-fab_dhs-company-inst	Pro-Fab, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/p-fab_dhs-company-inst	Pro-Fab, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/rovanco_dhs-company-inst	Rovanco Piping Systems	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/rovanco_dhs-company-inst	Rovanco Piping Systems	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/royalmetalproducts_dhs-company-inst	Royal Metal Products	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/royalmetalproducts_dhs-company-inst	Royal Metal Products	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/saharindustries_dhs-company-inst	Sahar Industries	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/saharindustries_dhs-company-inst	Sahar Industries	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/sandersonpipe_dhs-company-inst	Sanderson Pipe Corporation	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/sandersonpipe_dhs-company-inst	Sanderson Pipe Corporation	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/satterlund_dhs-company-inst	Satterlund Supply Company	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/satterlund_dhs-company-inst	Satterlund Supply Company	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/servicemaster_dhs-company-inst	ServiceMaster	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/servicemaster_dhs-company-inst	ServiceMaster	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/servimetal_dhs-company-inst	Servimetal	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/servimetal_dhs-company-inst	Servimetal	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/southeastculvert_dhs-company-inst	Southeast Culvert, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/southeastculvert_dhs-company-inst	Southeast Culvert, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/southlandind_dhs-company-inst	Southland Industries	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/southlandind_dhs-company-inst	Southland Industries	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/southlandpipe_dhs-company-inst	Southland Pipe & Supply Company	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/southlandpipe_dhs-company-inst	Southland Pipe & Supply Company	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/statepipe_dhs-company-inst	State Pipe & Supply	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/statepipe_dhs-company-inst	State Pipe & Supply	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/tiautomotive_dhs-company-inst	TI Automotive	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/tiautomotive_dhs-company-inst	TI Automotive	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/teamind_dhs-company-inst	Team Industries, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/teamind_dhs-company-inst	Team Industries, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/tejastubular_dhs-company-inst	Tejas Tubular	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/tejastubular_dhs-company-inst	Tejas Tubular	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/tex-tube_dhs-company-inst	Tex-Tube	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/tex-tube_dhs-company-inst	Tex-Tube	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/thermacor_dhs-company-inst	Thermacor Process Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/thermacor_dhs-company-inst	Thermacor Process Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/titanpipe_dhs-company-inst	Titan Industries Inc	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/titanpipe_dhs-company-inst	Titan Industries Inc	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/toolsforbending_dhs-company-inst	Tools for Bending	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/toolsforbending_dhs-company-inst	Tools for Bending	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/tubespecialtiesinc_dhs-company-inst	Tube Specialties, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/tubespecialtiesinc_dhs-company-inst	Tube Specialties, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/tubesol_dhs-company-inst	Tubular Solutions Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/tubesol_dhs-company-inst	Tubular Solutions Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/ttb_dhs-company-inst	Tulsa Tube Bending	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/ttb_dhs-company-inst	Tulsa Tube Bending	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/turner-industries_dhs-company-inst	Turner Industries	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/turner-industries_dhs-company-inst	Turner Industries	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/uspipe_dhs-company-inst	U.S. Pipe	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/uspipe_dhs-company-inst	U.S. Pipe	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/usaindustries_dhs-company-inst	U.S.A. INDUSTRIES, INC.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/usaindustries_dhs-company-inst	U.S.A. INDUSTRIES, INC.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/unitedpiping_dhs-company-inst	United Piping Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/unitedpiping_dhs-company-inst	United Piping Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/universalpipe_dhs-company-inst	Universal Pipe & Steel Supply	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/universalpipe_dhs-company-inst	Universal Pipe & Steel Supply	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/vam-usa_dhs-company-inst	VAM USA	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/vam-usa_dhs-company-inst	VAM USA	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/vanguard-fire_dhs-company-inst	Vanguard Fire & Security Systems	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/vanguard-fire_dhs-company-inst	Vanguard Fire & Security Systems	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/vulcanfinnedtubes_dhs-company-inst	Vulcan Finned Tubes, L.P.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/vulcanfinnedtubes_dhs-company-inst	Vulcan Finned Tubes, L.P.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/wagnercompanies_dhs-company-inst	WAGNER COS., THE	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/wagnercompanies_dhs-company-inst	WAGNER COS., THE	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/weatherford_dhs-company-inst	Weatherford	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/weatherford_dhs-company-inst	Weatherford	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/weldfit_dhs-company-inst	Weldfit	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/weldfit_dhs-company-inst	Weldfit	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/woihouston_dhs-company-inst	Welding Outlets, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/woihouston_dhs-company-inst	Welding Outlets, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/westernsteelinc_dhs-company-inst	Western Steel, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/westernsteelinc_dhs-company-inst	Western Steel, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/wheatland_dhs-company-inst	Wheatland Tube	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/wheatland_dhs-company-inst	Wheatland Tube	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/wrigleymechanical_dhs-company-inst	Wrigley Mechanical, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/wrigleymechanical_dhs-company-inst	Wrigley Mechanical, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/wyattresources_dhs-company-inst	Wyatt Resources, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/wyattresources_dhs-company-inst	Wyatt Resources, Inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/zurn_dhs-company-inst	Zurn Water Solutions	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/zurn_dhs-company-inst	Zurn Water Solutions	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/gulfcoastfabricators_dhs-company-inst	gulf coast fabricators, inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/gulfcoastfabricators_dhs-company-inst	gulf coast fabricators, inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/oceaniccompanies_dhs-company-inst	oceanic companies, inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/oceaniccompanies_dhs-company-inst	oceanic companies, inc.	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/aapipe_dhs-company-inst	ÃÂÃÂÃÂÃÂ¥ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ§ÃÂÃÂÃÂÃÂ¥ÃÂÃÂÃÂÃÂºÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¥ÃÂÃÂÃÂÃÂ¥ÃÂÃÂÃÂÃÂ³ÃÂÃÂÃÂÃÂ¨ÃÂÃÂÃÂÃÂ­ÃÂÃÂÃÂÃÂ¦ÃÂÃÂÃÂÃÂ¥ÃÂÃÂÃÂÃÂ¼ÃÂÃÂÃÂÃÂ ÃÂÃÂÃÂÃÂ¨ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¿ÃÂÃÂÃÂÃÂ¨ÃÂÃÂÃÂÃÂ¿ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¥ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¤ÃÂÃÂÃÂÃÂºÃÂÃÂÃÂÃÂ¤ÃÂÃÂÃÂÃÂ¦ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂ§ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ®ÃÂÃÂÃÂÃÂ¨ÃÂÃÂÃÂÃÂºÃÂÃÂÃÂÃÂ«	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/aapipe_dhs-company-inst	ÃÂÃÂÃÂÃÂ¥ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ§ÃÂÃÂÃÂÃÂ¥ÃÂÃÂÃÂÃÂºÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¥ÃÂÃÂÃÂÃÂ¥ÃÂÃÂÃÂÃÂ³ÃÂÃÂÃÂÃÂ¨ÃÂÃÂÃÂÃÂ­ÃÂÃÂÃÂÃÂ¦ÃÂÃÂÃÂÃÂ¥ÃÂÃÂÃÂÃÂ¼ÃÂÃÂÃÂÃÂ ÃÂÃÂÃÂÃÂ¨ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¿ÃÂÃÂÃÂÃÂ¨ÃÂÃÂÃÂÃÂ¿ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¥ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¤ÃÂÃÂÃÂÃÂºÃÂÃÂÃÂÃÂ¤ÃÂÃÂÃÂÃÂ¦ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂ§ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ®ÃÂÃÂÃÂÃÂ¨ÃÂÃÂÃÂÃÂºÃÂÃÂÃÂÃÂ«	http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing
+Total rows output: 238

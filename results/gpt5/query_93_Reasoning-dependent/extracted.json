@@ -1,0 +1,54 @@
+{
+  "clauses": [
+    {
+      "object_hint": "Heat Treating",
+      "connective": "AND",
+      "type": "spo",
+      "subject_hint": "manufacturers",
+      "relation_hint": "has process capability"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "Heat Treating",
+      "iri": "http://example.org/ontology/SC/HeatTreatingCapability"
+    },
+    {
+      "label": "Surface Hardening",
+      "iri": "http://example.org/ontology/SC/SurfaceHardeningCapability"
+    },
+    {
+      "label": "Hardening",
+      "iri": "http://example.org/ontology/SC/HardeningCapability"
+    },
+    {
+      "label": "Through Hardening",
+      "iri": "http://example.org/ontology/SC/ThroughHardeningCapability"
+    },
+    {
+      "label": "Stress Relieving",
+      "iri": "http://example.org/ontology/SC/StressRelievingCapability"
+    },
+    {
+      "label": "Austempering",
+      "iri": "http://example.org/ontology/SC/AustemperingCapability"
+    },
+    {
+      "label": "Tempering",
+      "iri": "http://example.org/ontology/SC/TemperingCapability"
+    },
+    {
+      "label": "ASME",
+      "iri": "http://example.org/ontology/SC/ASME"
+    },
+    {
+      "label": "Cold Treatment",
+      "iri": "http://example.org/ontology/SC/ColdTreatmentCapability"
+    },
+    {
+      "label": "Chemical Processing",
+      "iri": "http://example.org/ontology/SC/ChemicalProcessingCapability"
+    }
+  ]
+}

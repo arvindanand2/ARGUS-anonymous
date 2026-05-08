@@ -1,0 +1,19 @@
+manufacturer	manufacturerLabel
+http://example.org/ontology/SC/accurateplastics_mskg-company-inst	Accurate Plastics & Mold Co.
+http://example.org/ontology/SC/brookstactical_dhs-company-inst	Brooks Tactical Systems
+http://example.org/ontology/SC/c-axis_dhs-company-inst	C-Axis
+http://example.org/ontology/SC/masterlinedesign_dhs-company-inst	masterline design & manufacturing
+http://example.org/ontology/SC/polyzen_mskg-company-inst	Polyzen, Inc.
+http://example.org/ontology/SC/worldclassprototypes_mskg-company-inst	World Class Prototypes
+http://example.org/ontology/SC/bearcatpumps_az-company-inst	Bearcat Pumps
+http://example.org/ontology/SC/junoraltd_az-company-inst	Junora Ltd
+http://example.org/ontology/SC/pacificstandard_az-company-inst	Pacific Standard Specialties, Inc.
+http://example.org/ontology/SC/praxisresources_az-company-inst	Praxis Resources, Inc.
+http://example.org/ontology/SC/innovativeformulations_d&b-company-inst	Innovative Formulations Company
+http://example.org/ontology/SC/ink-spot_d&b-company-inst	The Ink Spot Graphics Co.
+http://example.org/ontology/SC/lrtools_d&b-company-inst	LR Tools Inc.
+http://example.org/ontology/SC/microdrop_d&b-company-inst	Microdrop Technologies GmbH
+http://example.org/ontology/SC/rxactuator_d&b-company-inst	RxActuator
+http://example.org/ontology/SC/fikesbraceandlimb_d&b-company-inst	Fikes Brace & Limb
+http://example.org/ontology/SC/coolcurtain_d&b-company-inst	CCI Industries
+Total rows output: 17

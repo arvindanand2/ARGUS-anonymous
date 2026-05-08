@@ -1,0 +1,62 @@
+{
+  "clauses": [
+    {
+      "connective": "IMPLIED",
+      "type": "scope",
+      "filter": {
+        "op": "eq",
+        "value": "NAICS",
+        "unit": "",
+        "min": null,
+        "max": null
+      },
+      "enum_values": [
+        "NAICS"
+      ],
+      "subject_hint": "classifiers",
+      "relation_hint": "is in classification system"
+    },
+    {
+      "object_hint": "PIPE AND PIPE FITTING",
+      "connective": "AND",
+      "type": "spo",
+      "subject_hint": "classifiers",
+      "relation_hint": "text contains"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "ASME",
+      "iri": "http://example.org/ontology/SC/ASME"
+    },
+    {
+      "label": "NADCAP",
+      "iri": "http://example.org/ontology/SC/NADCAP"
+    },
+    {
+      "label": "AWS Welder",
+      "iri": "http://example.org/ontology/SC/AWSWelder"
+    },
+    {
+      "label": "Tubing",
+      "iri": "http://example.org/ontology/SC/TubingCapability"
+    },
+    {
+      "label": "Pipe Bending",
+      "iri": "http://example.org/ontology/SC/BendingCapability"
+    },
+    {
+      "label": "AS 9102",
+      "iri": "http://example.org/ontology/SC/AS9102"
+    },
+    {
+      "label": "NIST 800171",
+      "iri": "http://example.org/ontology/SC/NIST800171"
+    },
+    {
+      "label": "ISO 13485",
+      "iri": "http://example.org/ontology/SC/ISO13485"
+    }
+  ]
+}

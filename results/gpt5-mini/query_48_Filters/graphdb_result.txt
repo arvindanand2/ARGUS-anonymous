@@ -1,0 +1,827 @@
+product	productLabel	manufacturer	manufacturerLabel
+http://example.org/ontology/SC/LinePipe-product	Line Pipe	http://example.org/ontology/SC/101pipe_dhs-company-inst	101 Pipe & Casing, Inc.
+http://example.org/ontology/SC/StructuralGradeSteelPipe-product	Structural Grade Steel Pipe	http://example.org/ontology/SC/101pipe_dhs-company-inst	101 Pipe & Casing, Inc.
+http://example.org/ontology/SC/CarbonSteelPipe-product	Carbon Steel Pipe	http://example.org/ontology/SC/101pipe_dhs-company-inst	101 Pipe & Casing, Inc.
+http://example.org/ontology/SC/StainlessSteelPipe-product	Stainless Steel Pipe	http://example.org/ontology/SC/101pipe_dhs-company-inst	101 Pipe & Casing, Inc.
+http://example.org/ontology/SC/EngineeredPipelines-product	Engineered Pipelines	http://example.org/ontology/SC/101pipe_dhs-company-inst	101 Pipe & Casing, Inc.
+http://example.org/ontology/SC/PipeFabrication-product	Pipe Fabrication	http://example.org/ontology/SC/a-1sheetmetal_dhs-company-inst	a-1 sheet metal and a/c, inc.
+http://example.org/ontology/SC/ThinWallPipe-product	Thin Wall Pipe	http://example.org/ontology/SC/a-1sheetmetal_dhs-company-inst	a-1 sheet metal and a/c, inc.
+http://example.org/ontology/SC/HeavyWallPipe-product	Heavy Wall Pipe	http://example.org/ontology/SC/a-1sheetmetal_dhs-company-inst	a-1 sheet metal and a/c, inc.
+http://example.org/ontology/SC/MiteredPipe-product	Mitered Pipe	http://example.org/ontology/SC/a-1sheetmetal_dhs-company-inst	a-1 sheet metal and a/c, inc.
+http://example.org/ontology/SC/SteelForPipeRacks-product	Steel For Pipe Racks	http://example.org/ontology/SC/a-1sheetmetal_dhs-company-inst	a-1 sheet metal and a/c, inc.
+http://example.org/ontology/SC/StandardBoltPipeClamp-product	Standard  Bolt Pipe Clamp	http://example.org/ontology/SC/aaatech_dhs-company-inst	AAA Technology and Specialties Co., Inc.
+http://example.org/ontology/SC/HeavyBoltPipeClamp-product	Heavy  Bolt Pipe Clamp	http://example.org/ontology/SC/aaatech_dhs-company-inst	AAA Technology and Specialties Co., Inc.
+http://example.org/ontology/SC/StandardBoltAlloyPipeClamp-product	Standard  Bolt Alloy Pipe Clamp	http://example.org/ontology/SC/aaatech_dhs-company-inst	AAA Technology and Specialties Co., Inc.
+http://example.org/ontology/SC/HeavyAlloyYokePipeClamp-product	Heavy Alloy Yoke Pipe Clamp	http://example.org/ontology/SC/aaatech_dhs-company-inst	AAA Technology and Specialties Co., Inc.
+http://example.org/ontology/SC/ExtensionPipeOrRiserClamp-product	Extension Pipe Or Riser Clamp	http://example.org/ontology/SC/aaatech_dhs-company-inst	AAA Technology and Specialties Co., Inc.
+http://example.org/ontology/SC/PipeRollerChair-product	Pipe Roller Chair	http://example.org/ontology/SC/aaatech_dhs-company-inst	AAA Technology and Specialties Co., Inc.
+http://example.org/ontology/SC/PipeRollerAndStand-product	Pipe Roller And Stand	http://example.org/ontology/SC/aaatech_dhs-company-inst	AAA Technology and Specialties Co., Inc.
+http://example.org/ontology/SC/AdjustablePipeRollerAndStand-product	Adjustable Pipe Roller And Stand	http://example.org/ontology/SC/aaatech_dhs-company-inst	AAA Technology and Specialties Co., Inc.
+http://example.org/ontology/SC/PipeCoveringProtectionSaddle-product	Pipe Covering Protection Saddle	http://example.org/ontology/SC/aaatech_dhs-company-inst	AAA Technology and Specialties Co., Inc.
+http://example.org/ontology/SC/PipeSaddleUBolt-product	Pipe Saddle U Bolt	http://example.org/ontology/SC/aaatech_dhs-company-inst	AAA Technology and Specialties Co., Inc.
+http://example.org/ontology/SC/AdjustablePipeSaddleSupport-product	Adjustable Pipe Saddle Support	http://example.org/ontology/SC/aaatech_dhs-company-inst	AAA Technology and Specialties Co., Inc.
+http://example.org/ontology/SC/ThreadedStandPipe-product	Threaded Stand Pipe	http://example.org/ontology/SC/aaatech_dhs-company-inst	AAA Technology and Specialties Co., Inc.
+http://example.org/ontology/SC/PipeShoes-product	Pipe Shoes	http://example.org/ontology/SC/aaatech_dhs-company-inst	AAA Technology and Specialties Co., Inc.
+http://example.org/ontology/SC/AdjustablePipeStands-product	Adjustable Pipe Stands	http://example.org/ontology/SC/aaatech_dhs-company-inst	AAA Technology and Specialties Co., Inc.
+http://example.org/ontology/SC/PipeSupportHardware-product	Pipe Support Hardware	http://example.org/ontology/SC/aaatech_dhs-company-inst	AAA Technology and Specialties Co., Inc.
+http://example.org/ontology/SC/PipeClamps-product	Pipe Clamps	http://example.org/ontology/SC/aaatech_dhs-company-inst	AAA Technology and Specialties Co., Inc.
+http://example.org/ontology/SC/PipeRollers-product	Pipe Rollers	http://example.org/ontology/SC/aaatech_dhs-company-inst	AAA Technology and Specialties Co., Inc.
+http://example.org/ontology/SC/ColdShoePipeSupports-product	Cold Shoe Pipe Supports	http://example.org/ontology/SC/aaatech_dhs-company-inst	AAA Technology and Specialties Co., Inc.
+http://example.org/ontology/SC/DuraPipeEpoxy-product	Dura Pipe Epoxy	http://example.org/ontology/SC/abifoundry_dhs-company-inst	AB&I Foundry
+http://example.org/ontology/SC/PipePlugs-product	Pipe Plugs	http://example.org/ontology/SC/abifoundry_dhs-company-inst	AB&I Foundry
+http://example.org/ontology/SC/DownspoutPipesRound-product	Downspout Pipes Round	http://example.org/ontology/SC/ablemetal_dhs-company-inst	Able Sheet Metal
+http://example.org/ontology/SC/DownspoutPipesRectangular-product	Downspout Pipes Rectangular	http://example.org/ontology/SC/ablemetal_dhs-company-inst	Able Sheet Metal
+http://example.org/ontology/SC/DownspoutPipesCorrugated-product	Downspout Pipes Corrugated	http://example.org/ontology/SC/ablemetal_dhs-company-inst	Able Sheet Metal
+http://example.org/ontology/SC/PipeSupport-product	Pipe Support	http://example.org/ontology/SC/accoes_dhs-company-inst	Acco Engineered Systems
+http://example.org/ontology/SC/SpiralPipe-product	Spiral Pipe	http://example.org/ontology/SC/accuduct_dhs-company-inst	Accuduct Manufacturing, Inc.
+http://example.org/ontology/SC/LongseamPipe-product	Longseam Pipe	http://example.org/ontology/SC/accuduct_dhs-company-inst	Accuduct Manufacturing, Inc.
+http://example.org/ontology/SC/CompositeDrillPipe-product	Composite Drill Pipe	http://example.org/ontology/SC/acpt_mskg-company-inst	Advanced Composite Products & Technology, Inc.
+http://example.org/ontology/SC/HollowPipes-product	Hollow Pipes	http://example.org/ontology/SC/additivemanufacturingllc_mskg-company-inst	Additive Manufacturing LLC
+http://example.org/ontology/SC/Pipe-product	Pipe	http://example.org/ontology/SC/advancedceramictech_mskg-company-inst	Advanced Ceramic Technology
+http://example.org/ontology/SC/HalfpipeJackets-product	Halfpipe Jackets	http://example.org/ontology/SC/advancedvessel_dhs-company-inst	Advanced Vessel & Alloy
+http://example.org/ontology/SC/Pipe-product	Pipe	http://example.org/ontology/SC/advancepipebending_dhs-company-inst	Advance Pipe Bending & Engineering
+http://example.org/ontology/SC/PipeHangers-product	Pipe Hangers	http://example.org/ontology/SC/afcind_mskg-company-inst	AFC Industries
+http://example.org/ontology/SC/BurnerPipes-product	Burner Pipes	http://example.org/ontology/SC/affcomfg_dhs-company-inst	Affco
+http://example.org/ontology/SC/Pipes-product	Pipes	http://example.org/ontology/SC/aggressivetube_mskg-company-inst	Aggressive Tube Bending
+http://example.org/ontology/SC/Pipes-product	Pipes	http://example.org/ontology/SC/aglmfg_mskg-company-inst	AGL Manufacturing Ltd.
+http://example.org/ontology/SC/Pipes-product	Pipes	http://example.org/ontology/SC/agstech_mskg-company-inst	AGS-Tech, Inc.
+http://example.org/ontology/SC/PipeCentralizers-product	Pipe Centralizers	http://example.org/ontology/SC/aipprecision_mskg-company-inst	AIP Precision Machining
+http://example.org/ontology/SC/Pipe-product	Pipe	http://example.org/ontology/SC/airflowproducts_dhs-company-inst	Air Flow Products, Inc.
+http://example.org/ontology/SC/PrefabricatedPipe-product	Prefabricated Pipe	http://example.org/ontology/SC/airflowproducts_dhs-company-inst	Air Flow Products, Inc.
+http://example.org/ontology/SC/Pipes-product	Pipes	http://example.org/ontology/SC/ajaxtocco_dhs-company-inst	Ajax Tocco Magnethermic
+http://example.org/ontology/SC/StainlessSteelPipe-product	Stainless Steel Pipe	http://example.org/ontology/SC/alaskancopper_dhs-company-inst	Alaskan Copper & Brass Company
+http://example.org/ontology/SC/CopperPipe-product	Copper Pipe	http://example.org/ontology/SC/alaskancopper_dhs-company-inst	Alaskan Copper & Brass Company
+http://example.org/ontology/SC/AluminumPipe-product	Aluminum Pipe	http://example.org/ontology/SC/alaskancopper_dhs-company-inst	Alaskan Copper & Brass Company
+http://example.org/ontology/SC/CoppernickelPipe-product	Coppernickel Pipe	http://example.org/ontology/SC/alaskancopper_dhs-company-inst	Alaskan Copper & Brass Company
+http://example.org/ontology/SC/StainlessSteelPipes-product	Stainless Steel Pipes	http://example.org/ontology/SC/allmetalsinc_mskg-company-inst	All Metals Inc.
+http://example.org/ontology/SC/PipeProcessingEquipment-product	Pipe Processing Equipment	http://example.org/ontology/SC/alltracorp_mskg-company-inst	Alltra Corporation
+http://example.org/ontology/SC/Pipe-product	Pipe	http://example.org/ontology/SC/almag_mskg-company-inst	Almag Aluminum
+http://example.org/ontology/SC/Pipes-product	Pipes	http://example.org/ontology/SC/alphaext_mskg-company-inst	Alpha Custom Extrusions, Inc.
+http://example.org/ontology/SC/CarbonSteelPipe-product	Carbon Steel Pipe	http://example.org/ontology/SC/alro_dhs-company-inst	Alro
+http://example.org/ontology/SC/SchedulePipe-product	Schedule  Pipe	http://example.org/ontology/SC/alum-ext_mskg-company-inst	Aluminum Extruded Shapes
+http://example.org/ontology/SC/SchedulePipe-product	Schedule Pipe	http://example.org/ontology/SC/alum-ext_mskg-company-inst	Aluminum Extruded Shapes
+http://example.org/ontology/SC/PipeSupports-product	Pipe Supports	http://example.org/ontology/SC/ambox_dhs-company-inst	Ambox Limited
+http://example.org/ontology/SC/PipesAndStacks-product	Pipes And Stacks	http://example.org/ontology/SC/ameco-usa_mskg-company-inst	American Manufacturing & Engineering Co.
+http://example.org/ontology/SC/SchedulePipe-product	Schedule  Pipe	http://example.org/ontology/SC/americanaluminum_mskg-company-inst	American Aluminum Extrusion Company
+http://example.org/ontology/SC/SchedulePipe-product	Schedule Pipe	http://example.org/ontology/SC/americanaluminum_mskg-company-inst	American Aluminum Extrusion Company
+http://example.org/ontology/SC/FingerboardLatchPipe-product	Fingerboard Latch Pipe	http://example.org/ontology/SC/americanblock_dhs-company-inst	American Block Manufacturing
+http://example.org/ontology/SC/CarbonSteelPipe-product	Carbon Steel Pipe	http://example.org/ontology/SC/americaninsertflange_mskg-company-inst	American Insert Flange Company, Inc.
+http://example.org/ontology/SC/StainlessSteelPipe-product	Stainless Steel Pipe	http://example.org/ontology/SC/americaninsertflange_mskg-company-inst	American Insert Flange Company, Inc.
+http://example.org/ontology/SC/Pipe-product	Pipe	http://example.org/ontology/SC/americaninsertflange_mskg-company-inst	American Insert Flange Company, Inc.
+http://example.org/ontology/SC/JacketedPipe-product	Jacketed Pipe	http://example.org/ontology/SC/americaninsertflange_mskg-company-inst	American Insert Flange Company, Inc.
+http://example.org/ontology/SC/SpecialtyPipeFabrications-product	Specialty Pipe Fabrications	http://example.org/ontology/SC/americaninsertflange_mskg-company-inst	American Insert Flange Company, Inc.
+http://example.org/ontology/SC/ChromemolyPipe-product	Chromemoly Pipe	http://example.org/ontology/SC/americaninsertflange_mskg-company-inst	American Insert Flange Company, Inc.
+http://example.org/ontology/SC/HighAlloyPipeSpools-product	High Alloy Pipe Spools	http://example.org/ontology/SC/americaninsertflange_mskg-company-inst	American Insert Flange Company, Inc.
+http://example.org/ontology/SC/PipeHoleFormers-product	Pipe Hole Formers	http://example.org/ontology/SC/americanstep_dhs-company-inst	American Step Company
+http://example.org/ontology/SC/PipeBrackets-product	Pipe Brackets	http://example.org/ontology/SC/ameristarmfg_dhs-company-inst	Ameristar Manufacturing, Inc.
+http://example.org/ontology/SC/ExhaustPipeTips-product	Exhaust Pipe Tips	http://example.org/ontology/SC/amgindustries_dhs-company-inst	AMG Industries
+http://example.org/ontology/SC/PipeCutter-product	Pipe Cutter	http://example.org/ontology/SC/ampcosafetytools_dhs-company-inst	Ampco Safety Tools
+http://example.org/ontology/SC/PipeBends-product	Pipe Bends	http://example.org/ontology/SC/ampcotubes_dhs-company-inst	Ampco Tubes
+http://example.org/ontology/SC/TrumpetMouthpipes-product	Trumpet Mouthpipes	http://example.org/ontology/SC/andersonsilverplating_dhs-company-inst	Anderson Silver Plating Co., Inc.
+http://example.org/ontology/SC/CornetMouthpipes-product	Cornet Mouthpipes	http://example.org/ontology/SC/andersonsilverplating_dhs-company-inst	Anderson Silver Plating Co., Inc.
+http://example.org/ontology/SC/BassoonMouthpipes-product	Bassoon Mouthpipes	http://example.org/ontology/SC/andersonsilverplating_dhs-company-inst	Anderson Silver Plating Co., Inc.
+http://example.org/ontology/SC/PipeBends-product	Pipe Bends	http://example.org/ontology/SC/apb-bend_dhs-company-inst	American Pipe Bending Company
+http://example.org/ontology/SC/PipeExtrusions-product	Pipe Extrusions	http://example.org/ontology/SC/apb-bend_dhs-company-inst	American Pipe Bending Company
+http://example.org/ontology/SC/PipeShapes-product	Pipe Shapes	http://example.org/ontology/SC/apb-bend_dhs-company-inst	American Pipe Bending Company
+http://example.org/ontology/SC/PipeReactors-product	Pipe Reactors	http://example.org/ontology/SC/appliedchemical_mskg-company-inst	Applied Chemical Technology, Inc.
+http://example.org/ontology/SC/InsulatedPipeSleeves-product	Insulated Pipe Sleeves	http://example.org/ontology/SC/atcoflex_dhs-company-inst	Atco Rubber Products, Inc.
+http://example.org/ontology/SC/MetallizedPolyesterPipeSleeve-product	Metallized Polyester Pipe Sleeve	http://example.org/ontology/SC/atcoflex_dhs-company-inst	Atco Rubber Products, Inc.
+http://example.org/ontology/SC/Pipe-product	Pipe	http://example.org/ontology/SC/atlanticstainless_mskg-company-inst	Atlantic Stainless Co., Inc.
+http://example.org/ontology/SC/PipeFabrication-product	Pipe Fabrication	http://example.org/ontology/SC/augustwinter_dhs-company-inst	August Winter & Sons
+http://example.org/ontology/SC/Pipes-product	Pipes	http://example.org/ontology/SC/avivametals_mskg-company-inst	Aviva Metals
+http://example.org/ontology/SC/Pipe-product	Pipe	http://example.org/ontology/SC/baileymetalfab_mskg-company-inst	Bailey Metal Fabricators
+http://example.org/ontology/SC/OnshoreCompositePipe-product	Onshore Composite Pipe	http://example.org/ontology/SC/bakerhughes_dhs-company-inst	BAKER OIL TOOLS, INC.
+http://example.org/ontology/SC/FlexiblePipeSystems-product	Flexible Pipe Systems	http://example.org/ontology/SC/bakerhughes_dhs-company-inst	BAKER OIL TOOLS, INC.
+http://example.org/ontology/SC/LinePipe-product	Line Pipe	http://example.org/ontology/SC/bardonsoliver_mskg-company-inst	Bardons & Oliver
+http://example.org/ontology/SC/PipeSupports-product	Pipe Supports	http://example.org/ontology/SC/bassetproducts_dhs-company-inst	C&S Manufacturing Corporation
+http://example.org/ontology/SC/VentPipes-product	Vent Pipes	http://example.org/ontology/SC/baycitiesmetalproducts_dhs-company-inst	Bay Cities Metal Products
+http://example.org/ontology/SC/PipeSmokers-product	Pipe Smokers	http://example.org/ontology/SC/bbqpits_dhs-company-inst	BBQ Pits by Klose
+http://example.org/ontology/SC/PipeImpactGuard-product	Pipe Impact Guard	http://example.org/ontology/SC/beacontechnology_dhs-company-inst	Beacon Industries, Inc.
+http://example.org/ontology/SC/PipeSupportSystems-product	Pipe Support Systems	http://example.org/ontology/SC/beetleplastics_mskg-company-inst	Beetle Plastics
+http://example.org/ontology/SC/PipeBends-product	Pipe Bends	http://example.org/ontology/SC/bendco_dhs-company-inst	Bendco HPB
+http://example.org/ontology/SC/Pipelines-product	Pipelines	http://example.org/ontology/SC/bendco_dhs-company-inst	Bendco HPB
+http://example.org/ontology/SC/SpecialCoatedPipeAndLanceTips-product	Special Coated Pipe And Lance Tips	http://example.org/ontology/SC/berrymetal_mskg-company-inst	Berry Metal Company
+http://example.org/ontology/SC/PipeBridges-product	Pipe Bridges	http://example.org/ontology/SC/bgrsinc_dhs-company-inst	BGRS, Inc.
+http://example.org/ontology/SC/SteelRoundPipeCaps-product	Steel Round Pipe Caps	http://example.org/ontology/SC/billcocorp_dhs-company-inst	Billco Corporation
+http://example.org/ontology/SC/SteelHexPipeCaps-product	Steel Hex Pipe Caps	http://example.org/ontology/SC/billcocorp_dhs-company-inst	Billco Corporation
+http://example.org/ontology/SC/AutomotiveAndTruckTailpipes-product	Automotive And Truck Tailpipes	http://example.org/ontology/SC/blocksteel_dhs-company-inst	Block Steel
+http://example.org/ontology/SC/PipeGuards-product	Pipe Guards	http://example.org/ontology/SC/bluffmanufacturing_dhs-company-inst	BLUFF MANUFACTURING, INC.
+http://example.org/ontology/SC/Pipe-product	Pipe	http://example.org/ontology/SC/blumenthalsheetmetal_dhs-company-inst	Blumenthal
+http://example.org/ontology/SC/Pipe-product	Pipe	http://example.org/ontology/SC/bobdeansupply_dhs-company-inst	Bob Dean Supply, Inc.
+http://example.org/ontology/SC/Pipes-product	Pipes	http://example.org/ontology/SC/boydcorp_mskg-company-inst	Boyd Corporation
+http://example.org/ontology/SC/Pipettes-product	Pipettes	http://example.org/ontology/SC/brandtech_mskg-company-inst	Brandtech Scientific, Inc.
+http://example.org/ontology/SC/PlasticPipeStraps-product	Plastic Pipe Straps	http://example.org/ontology/SC/braxtonharris_dhs-company-inst	HARRIS CO., INC., BRAXTON
+http://example.org/ontology/SC/CopperPipeStraps-product	Copper Pipe Straps	http://example.org/ontology/SC/braxtonharris_dhs-company-inst	HARRIS CO., INC., BRAXTON
+http://example.org/ontology/SC/GalvanizedPipeHangers-product	Galvanized Pipe Hangers	http://example.org/ontology/SC/braxtonharris_dhs-company-inst	HARRIS CO., INC., BRAXTON
+http://example.org/ontology/SC/GalvanizedPipeStraps-product	Galvanized Pipe Straps	http://example.org/ontology/SC/braxtonharris_dhs-company-inst	HARRIS CO., INC., BRAXTON
+http://example.org/ontology/SC/PipeHooks-product	Pipe Hooks	http://example.org/ontology/SC/braxtonharris_dhs-company-inst	HARRIS CO., INC., BRAXTON
+http://example.org/ontology/SC/PipeInsulators-product	Pipe Insulators	http://example.org/ontology/SC/braxtonharris_dhs-company-inst	HARRIS CO., INC., BRAXTON
+http://example.org/ontology/SC/PipeSupportBrackets-product	Pipe Support Brackets	http://example.org/ontology/SC/braxtonharris_dhs-company-inst	HARRIS CO., INC., BRAXTON
+http://example.org/ontology/SC/PipeInsulation-product	Pipe Insulation	http://example.org/ontology/SC/braxtonharris_dhs-company-inst	HARRIS CO., INC., BRAXTON
+http://example.org/ontology/SC/PolyPipeInsulation-product	Poly Pipe Insulation	http://example.org/ontology/SC/braxtonharris_dhs-company-inst	HARRIS CO., INC., BRAXTON
+http://example.org/ontology/SC/RubberPipeInsulation-product	Rubber Pipe Insulation	http://example.org/ontology/SC/braxtonharris_dhs-company-inst	HARRIS CO., INC., BRAXTON
+http://example.org/ontology/SC/PipeRepairClamps-product	Pipe Repair Clamps	http://example.org/ontology/SC/braxtonharris_dhs-company-inst	HARRIS CO., INC., BRAXTON
+http://example.org/ontology/SC/StampedMetalToProtectPipe-product	Stamped Metal To Protect Pipe	http://example.org/ontology/SC/braxtonharris_dhs-company-inst	HARRIS CO., INC., BRAXTON
+http://example.org/ontology/SC/PipeSpools-product	Pipe Spools	http://example.org/ontology/SC/brazospipe_dhs-company-inst	Brazos Pipe & Steel Fabricators, Inc.
+http://example.org/ontology/SC/Pipe-product	Pipe	http://example.org/ontology/SC/brooksbends_mskg-company-inst	D. Brooks Welding
+http://example.org/ontology/SC/PipeFabrication-product	Pipe Fabrication	http://example.org/ontology/SC/broomewelding_dhs-company-inst	Broome Welding & Machine Co.
+http://example.org/ontology/SC/AluminumPipe-product	Aluminum Pipe	http://example.org/ontology/SC/brunnerent_mskg-company-inst	Brunner Enterprises Inc.
+http://example.org/ontology/SC/PipeSupports-product	Pipe Supports	http://example.org/ontology/SC/bryantfuelsystems_dhs-company-inst	Bryant Fuel Systems, LLC
+http://example.org/ontology/SC/PipeManifolds-product	Pipe Manifolds	http://example.org/ontology/SC/bryantfuelsystems_dhs-company-inst	Bryant Fuel Systems, LLC
+http://example.org/ontology/SC/Pipe-product	Pipe	http://example.org/ontology/SC/btfab_dhs-company-inst	B & T Fabrication, Inc.
+http://example.org/ontology/SC/PipeSupports-product	Pipe Supports	http://example.org/ontology/SC/buckaroos_dhs-company-inst	Buckaroos, Inc.
+http://example.org/ontology/SC/InsulatedPipeSupportSystems-product	Insulated Pipe Support Systems	http://example.org/ontology/SC/buckaroos_dhs-company-inst	Buckaroos, Inc.
+http://example.org/ontology/SC/PipeInsulationProtectionShields-product	Pipe Insulation Protection Shields	http://example.org/ontology/SC/buckaroos_dhs-company-inst	Buckaroos, Inc.
+http://example.org/ontology/SC/CooldryInsulatedPipeSupports-product	Cooldry Insulated Pipe Supports	http://example.org/ontology/SC/buckaroos_dhs-company-inst	Buckaroos, Inc.
+http://example.org/ontology/SC/PipeAndTube-product	Pipe And Tube	http://example.org/ontology/SC/buildersfence_dhs-company-inst	Builders Fence Company, Inc.
+http://example.org/ontology/SC/WeldedSteelStandpipes-product	Welded Steel Standpipes	http://example.org/ontology/SC/bulldogsteel_dhs-company-inst	bulldog steel products, inc.
+http://example.org/ontology/SC/PipePile-product	Pipe Pile	http://example.org/ontology/SC/bullmoosetube_dhs-company-inst	BULL MOOSE TUBE OF CASA GRANDE
+http://example.org/ontology/SC/SprinklerPipeAa-product	Sprinkler Pipe Aa	http://example.org/ontology/SC/bullmoosetube_dhs-company-inst	BULL MOOSE TUBE OF CASA GRANDE
+http://example.org/ontology/SC/Reddipipe-product	Reddipipe	http://example.org/ontology/SC/bullmoosetube_dhs-company-inst	BULL MOOSE TUBE OF CASA GRANDE
+http://example.org/ontology/SC/Pipe-product	Pipe	http://example.org/ontology/SC/campbellsupplyco_dhs-company-inst	Campbell Supply Co.
+http://example.org/ontology/SC/Pipe-product	Pipe	http://example.org/ontology/SC/camposheetmetal_dhs-company-inst	Campo Sheet Metal Works, Inc.
+http://example.org/ontology/SC/SpiralPipe-product	Spiral Pipe	http://example.org/ontology/SC/casco-flex_dhs-company-inst	Casco C.A. Schroeder, Inc.
+http://example.org/ontology/SC/DuctileIronPipe-product	Ductile Iron Pipe	http://example.org/ontology/SC/cbpiping_dhs-company-inst	C&B Piping, Inc.
+http://example.org/ontology/SC/DiWallPenetrationPipe-product	Di Wall Penetration Pipe	http://example.org/ontology/SC/cbpiping_dhs-company-inst	C&B Piping, Inc.
+http://example.org/ontology/SC/GroovedFabricatedDiPipe-product	Grooved Fabricated Di Pipe	http://example.org/ontology/SC/cbpiping_dhs-company-inst	C&B Piping, Inc.
+http://example.org/ontology/SC/FlangedJointDuctileIronPipeSpools-product	Flanged Joint Ductile Iron Pipe Spools	http://example.org/ontology/SC/cbpiping_dhs-company-inst	C&B Piping, Inc.
+http://example.org/ontology/SC/PipeEnds-product	Pipe Ends	http://example.org/ontology/SC/cedarindustries_mskg-company-inst	Cedar Industries
+http://example.org/ontology/SC/PvcPipe-product	Pvc Pipe	http://example.org/ontology/SC/centralizers_mskg-company-inst	C&M Manufacturing Company, Inc.
+http://example.org/ontology/SC/PipePullers-product	Pipe Pullers	http://example.org/ontology/SC/cerdaindustries_dhs-company-inst	Cerda Industries
+http://example.org/ontology/SC/PipeNipples-product	Pipe Nipples	http://example.org/ontology/SC/cgpfittings_dhs-company-inst	CGP Manufacturing, Inc.
+http://example.org/ontology/SC/PipeDrivers-product	Pipe Drivers	http://example.org/ontology/SC/championchisel_dhs-company-inst	CHAMPION CHISEL WORKS, INC.
+http://example.org/ontology/SC/PipeFlashers-product	Pipe Flashers	http://example.org/ontology/SC/championmetal_dhs-company-inst	Champion Metal
+http://example.org/ontology/SC/PipeHangerClamps-product	Pipe Hanger Clamps	http://example.org/ontology/SC/chapcoinc_mskg-company-inst	Chapco, Inc.
+http://example.org/ontology/SC/ServiceweightPipe-product	Serviceweight Pipe	http://example.org/ontology/SC/charlottepipe_dhs-company-inst	Charlotte Pipe and Foundry
+http://example.org/ontology/SC/ExtraHeavyPipe-product	Extra Heavy Pipe	http://example.org/ontology/SC/charlottepipe_dhs-company-inst	Charlotte Pipe and Foundry
+http://example.org/ontology/SC/FoamCorePipe-product	Foam Core Pipe	http://example.org/ontology/SC/charlottepipe_dhs-company-inst	Charlotte Pipe and Foundry
+http://example.org/ontology/SC/PressurePipe-product	Pressure Pipe	http://example.org/ontology/SC/chemposite_mskg-company-inst	Chemposite Inc.
+http://example.org/ontology/SC/LightPipes-product	Light Pipes	http://example.org/ontology/SC/chemtechplastics_mskg-company-inst	Chemtech Plastics
+http://example.org/ontology/SC/Pipe-product	Pipe	http://example.org/ontology/SC/cherokeesteel_mskg-company-inst	Cherokee Steel Supply
+http://example.org/ontology/SC/CarbonSteelPipe-product	Carbon Steel Pipe	http://example.org/ontology/SC/chicagotube_mskg-company-inst	Chicago Tube and Iron
+http://example.org/ontology/SC/AluminumPipe-product	Aluminum Pipe	http://example.org/ontology/SC/chicagotube_mskg-company-inst	Chicago Tube and Iron
+http://example.org/ontology/SC/StainlessPipe-product	Stainless Pipe	http://example.org/ontology/SC/chicagotube_mskg-company-inst	Chicago Tube and Iron
+http://example.org/ontology/SC/MatchedTaperForPipeThreads-product	Matched Taper For Pipe Threads	http://example.org/ontology/SC/cjwinter_mskg-company-inst	CJWinter
+http://example.org/ontology/SC/CorrugatedSteelPipe-product	Corrugated Steel Pipe	http://example.org/ontology/SC/ckjohnsonind_mskg-company-inst	C&K Johnson Industries, Inc.
+http://example.org/ontology/SC/PolyethylenePipe-product	Polyethylene Pipe	http://example.org/ontology/SC/ckjohnsonind_mskg-company-inst	C&K Johnson Industries, Inc.
+http://example.org/ontology/SC/Pipelines-product	Pipelines	http://example.org/ontology/SC/clarkengineering_dhs-company-inst	Clark Engineering
+http://example.org/ontology/SC/SingleWallSpiralPipe-product	Single Wall Spiral Pipe	http://example.org/ontology/SC/cleatsmfg_dhs-company-inst	Cleats Manufacturing Company
+http://example.org/ontology/SC/DoubleWallSpiralPipe-product	Double Wall Spiral Pipe	http://example.org/ontology/SC/cleatsmfg_dhs-company-inst	Cleats Manufacturing Company
+http://example.org/ontology/SC/InternallyInsulatedSpiralPipe-product	Internally Insulated Spiral Pipe	http://example.org/ontology/SC/cleatsmfg_dhs-company-inst	Cleats Manufacturing Company
+http://example.org/ontology/SC/FlatOvalPipe-product	Flat Oval Pipe	http://example.org/ontology/SC/cleatsmfg_dhs-company-inst	Cleats Manufacturing Company
+http://example.org/ontology/SC/LowPressurePipe-product	Low Pressure Pipe	http://example.org/ontology/SC/cleatsmfg_dhs-company-inst	Cleats Manufacturing Company
+http://example.org/ontology/SC/AdapterPipes-product	Adapter Pipes	http://example.org/ontology/SC/cliffindustrial_mskg-company-inst	Cliff Industrial
+http://example.org/ontology/SC/PipeRacks-product	Pipe Racks	http://example.org/ontology/SC/climate-engr_dhs-company-inst	Climate Engineers
+http://example.org/ontology/SC/SpiralPipe-product	Spiral Pipe	http://example.org/ontology/SC/codycompany_dhs-company-inst	Cody Company LLC
+http://example.org/ontology/SC/SingleWallSpiralPipe-product	Single Wall Spiral Pipe	http://example.org/ontology/SC/codycompany_dhs-company-inst	Cody Company LLC
+http://example.org/ontology/SC/DoubleWallSpiralPipe-product	Double Wall Spiral Pipe	http://example.org/ontology/SC/codycompany_dhs-company-inst	Cody Company LLC
+http://example.org/ontology/SC/HorizontalDirectionalDrillPipe-product	Horizontal Directional Drill Pipe	http://example.org/ontology/SC/commercialforged_dhs-company-inst	Commercial Forged Products
+http://example.org/ontology/SC/Pipes-product	Pipes	http://example.org/ontology/SC/comstockindustries_mskg-company-inst	Comstock Industries
+http://example.org/ontology/SC/PipeStands-product	Pipe Stands	http://example.org/ontology/SC/conklinmetal_dhs-company-inst	CONKLIN METAL INDUSTRIES, INC.
+http://example.org/ontology/SC/SpiralPipeMachines-product	Spiral Pipe Machines	http://example.org/ontology/SC/conklinmetal_dhs-company-inst	CONKLIN METAL INDUSTRIES, INC.
+http://example.org/ontology/SC/PipeRack-product	Pipe Rack	http://example.org/ontology/SC/conxtech_dhs-company-inst	ConXtech, Inc.
+http://example.org/ontology/SC/MedicalCoilPipes-product	Medical Coil Pipes	http://example.org/ontology/SC/cookspring_dhs-company-inst	Cook Spring Company
+http://example.org/ontology/SC/Washpipe-product	Washpipe	http://example.org/ontology/SC/coopmfg_dhs-company-inst	Cooper Manufacturing & Supply, Inc.
+http://example.org/ontology/SC/Pipe-product	Pipe	http://example.org/ontology/SC/coosasteel_dhs-company-inst	Coosa Steel
+http://example.org/ontology/SC/Pipes-product	Pipes	http://example.org/ontology/SC/cornellforge_dhs-company-inst	Cornell Forge
+http://example.org/ontology/SC/ConcretePipe-product	Concrete Pipe	http://example.org/ontology/SC/countymaterials_dhs-company-inst	County Materials Corporation
+http://example.org/ontology/SC/PressurePipe-product	Pressure Pipe	http://example.org/ontology/SC/cpchem_dhs-company-inst	Chevron Phillips Chemical
+http://example.org/ontology/SC/Pipes-product	Pipes	http://example.org/ontology/SC/craigwelding_dhs-company-inst	Craig Welding & Manufacturing
+http://example.org/ontology/SC/Pipe-product	Pipe	http://example.org/ontology/SC/creststeel_mskg-company-inst	Crest Steel
+http://example.org/ontology/SC/CarbonSteelPipe-product	Carbon Steel Pipe	http://example.org/ontology/SC/crmechanical_dhs-company-inst	C&R Mechanical Company
+http://example.org/ontology/SC/StainlessSteelPipe-product	Stainless Steel Pipe	http://example.org/ontology/SC/crmechanical_dhs-company-inst	C&R Mechanical Company
+http://example.org/ontology/SC/PipeFabrication-product	Pipe Fabrication	http://example.org/ontology/SC/crmechanical_dhs-company-inst	C&R Mechanical Company
+http://example.org/ontology/SC/CopperPipe-product	Copper Pipe	http://example.org/ontology/SC/crmechanical_dhs-company-inst	C&R Mechanical Company
+http://example.org/ontology/SC/AluminumPipe-product	Aluminum Pipe	http://example.org/ontology/SC/crmechanical_dhs-company-inst	C&R Mechanical Company
+http://example.org/ontology/SC/DuctileIronPipe-product	Ductile Iron Pipe	http://example.org/ontology/SC/crmechanical_dhs-company-inst	C&R Mechanical Company
+http://example.org/ontology/SC/PvcPipe-product	Pvc Pipe	http://example.org/ontology/SC/crmechanical_dhs-company-inst	C&R Mechanical Company
+http://example.org/ontology/SC/CpvcPipe-product	Cpvc Pipe	http://example.org/ontology/SC/crmechanical_dhs-company-inst	C&R Mechanical Company
+http://example.org/ontology/SC/FiberglassPipe-product	Fiberglass Pipe	http://example.org/ontology/SC/crmechanical_dhs-company-inst	C&R Mechanical Company
+http://example.org/ontology/SC/PipetteTips-product	Pipette Tips	http://example.org/ontology/SC/currierplastics_mskg-company-inst	Currier Plastics
+http://example.org/ontology/SC/PipeRackModules-product	Pipe Rack Modules	http://example.org/ontology/SC/custofab_dhs-company-inst	Cust-O-Fab
+http://example.org/ontology/SC/PipeConnections-product	Pipe Connections	http://example.org/ontology/SC/customalloy_mskg-company-inst	Custom Alloy Corporation
+http://example.org/ontology/SC/SeamlessPipeConnections-product	Seamless Pipe Connections	http://example.org/ontology/SC/customalloy_mskg-company-inst	Custom Alloy Corporation
+http://example.org/ontology/SC/DuctileIronPipeFabrication-product	Ductile Iron Pipe Fabrication	http://example.org/ontology/SC/custompipe_dhs-company-inst	Custom Pipe & Fabrication Inc.
+http://example.org/ontology/SC/SmallSizePipeCutter-product	Small Size Pipe Cutter	http://example.org/ontology/SC/cut-group_mskg-company-inst	Cutting Underwater Technologies Ltd
+http://example.org/ontology/SC/CustomStainlessSteelPipeJoints-product	Custom Stainless Steel Pipe Joints	http://example.org/ontology/SC/dadmfg_dhs-company-inst	D.A.D. Manufacturing, Inc.
+http://example.org/ontology/SC/SmartpipeAluminumPipingSystem-product	Smartpipe Aluminum Piping System	http://example.org/ontology/SC/dandrmachinery_mskg-company-inst	D & R Machinery
+http://example.org/ontology/SC/PlasticPipe-product	Plastic Pipe	http://example.org/ontology/SC/daraplastics_mskg-company-inst	Dara, Inc.
+http://example.org/ontology/SC/PipeBendingMachines-product	Pipe Bending Machines	http://example.org/ontology/SC/darbyequip_dhs-company-inst	DARBY EQUIPMENT CO.
+http://example.org/ontology/SC/PipeBendingMandrels-product	Pipe Bending Mandrels	http://example.org/ontology/SC/darbyequip_dhs-company-inst	DARBY EQUIPMENT CO.
+http://example.org/ontology/SC/PipeRollerCradles-product	Pipe Roller Cradles	http://example.org/ontology/SC/darbyequip_dhs-company-inst	DARBY EQUIPMENT CO.
+http://example.org/ontology/SC/PipeFacingMachines-product	Pipe Facing Machines	http://example.org/ontology/SC/darbyequip_dhs-company-inst	DARBY EQUIPMENT CO.
+http://example.org/ontology/SC/PipelineSupplies-product	Pipeline Supplies	http://example.org/ontology/SC/darbyequip_dhs-company-inst	DARBY EQUIPMENT CO.
+http://example.org/ontology/SC/MetalPipes-product	Metal Pipes	http://example.org/ontology/SC/delagarzafence_dhs-company-inst	De La Garza Fence Co., Inc.
+http://example.org/ontology/SC/WetPipeSystems-product	Wet Pipe Systems	http://example.org/ontology/SC/deltafire_dhs-company-inst	Delta Fire, Inc.
+http://example.org/ontology/SC/DryPipeSystems-product	Dry Pipe Systems	http://example.org/ontology/SC/deltafire_dhs-company-inst	Delta Fire, Inc.
+http://example.org/ontology/SC/PipeShoes-product	Pipe Shoes	http://example.org/ontology/SC/deltakmfg_dhs-company-inst	Deltak Manufacturing Inc.
+http://example.org/ontology/SC/Pipes-product	Pipes	http://example.org/ontology/SC/dingwells_mskg-company-inst	Dingwell's Global
+http://example.org/ontology/SC/Pipes-product	Pipes	http://example.org/ontology/SC/dinsmorewelding_mskg-company-inst	Dinsmore Welding & Fabrication
+http://example.org/ontology/SC/StainlessSteelPipes-product	Stainless Steel Pipes	http://example.org/ontology/SC/dinsmorewelding_mskg-company-inst	Dinsmore Welding & Fabrication
+http://example.org/ontology/SC/SewagePipeCamera-product	Sewage Pipe Camera	http://example.org/ontology/SC/directindustry_mskg-company-inst	DirectIndustry
+http://example.org/ontology/SC/RolledAndWeldedSteelPipe-product	Rolled And Welded Steel Pipe	http://example.org/ontology/SC/dixiesouthern_dhs-company-inst	Dixie Southern
+http://example.org/ontology/SC/PipelineBendingMachines-product	Pipeline Bending Machines	http://example.org/ontology/SC/dmiinternational_dhs-company-inst	DMI International, LLC
+http://example.org/ontology/SC/DrillPipeFloatValve-product	Drill Pipe Float Valve	http://example.org/ontology/SC/downholestabilization_dhs-company-inst	Downhole Stabilization, Inc.
+http://example.org/ontology/SC/Pipe-product	Pipe	http://example.org/ontology/SC/dsmfg_dhs-company-inst	D&S Manufacturing
+http://example.org/ontology/SC/RivetedPipes-product	Riveted Pipes	http://example.org/ontology/SC/dubross_dhs-company-inst	Dub Ross Company
+http://example.org/ontology/SC/HelicalLockseamPipes-product	Helical Lockseam Pipes	http://example.org/ontology/SC/dubross_dhs-company-inst	Dub Ross Company
+http://example.org/ontology/SC/SpiralRibPipes-product	Spiral Rib Pipes	http://example.org/ontology/SC/dubross_dhs-company-inst	Dub Ross Company
+http://example.org/ontology/SC/CorrugatedSteelPipes-product	Corrugated Steel Pipes	http://example.org/ontology/SC/dubross_dhs-company-inst	Dub Ross Company
+http://example.org/ontology/SC/AluminizedSteelPipes-product	Aluminized Steel Pipes	http://example.org/ontology/SC/dubross_dhs-company-inst	Dub Ross Company
+http://example.org/ontology/SC/PolymercoatedCorrugatedSteelPipes-product	Polymercoated Corrugated Steel Pipes	http://example.org/ontology/SC/dubross_dhs-company-inst	Dub Ross Company
+http://example.org/ontology/SC/HdpePipes-product	Hdpe Pipes	http://example.org/ontology/SC/dubross_dhs-company-inst	Dub Ross Company
+http://example.org/ontology/SC/PipelineValvePitsAndCovers-product	Pipeline Valve Pits And Covers	http://example.org/ontology/SC/dubross_dhs-company-inst	Dub Ross Company
+http://example.org/ontology/SC/Pipe-product	Pipe	http://example.org/ontology/SC/dun-riteplastics_mskg-company-inst	Dun-Rite Plastics & Custom Fabrication Inc.
+http://example.org/ontology/SC/Stovepipe-product	Stovepipe	http://example.org/ontology/SC/duravent_dhs-company-inst	Duravent
+http://example.org/ontology/SC/PipeFabrication-product	Pipe Fabrication	http://example.org/ontology/SC/dynamicind_dhs-company-inst	Dynamic Industries, Inc.
+http://example.org/ontology/SC/PipeRackModules-product	Pipe Rack Modules	http://example.org/ontology/SC/dynamicind_dhs-company-inst	Dynamic Industries, Inc.
+http://example.org/ontology/SC/Pipe-product	Pipe	http://example.org/ontology/SC/eagletube_mskg-company-inst	Eagle Stainless Tube & Fabrication, Inc.
+http://example.org/ontology/SC/PipeNipples-product	Pipe Nipples	http://example.org/ontology/SC/eagray_dhs-company-inst	Edmund A. Gray Company
+http://example.org/ontology/SC/SteelPipeNipples-product	Steel Pipe Nipples	http://example.org/ontology/SC/eagray_dhs-company-inst	Edmund A. Gray Company
+http://example.org/ontology/SC/BrassPipeNipples-product	Brass Pipe Nipples	http://example.org/ontology/SC/eagray_dhs-company-inst	Edmund A. Gray Company
+http://example.org/ontology/SC/PlasticPipeNipples-product	Plastic Pipe Nipples	http://example.org/ontology/SC/eagray_dhs-company-inst	Edmund A. Gray Company
+http://example.org/ontology/SC/AluminumPipeNipples-product	Aluminum Pipe Nipples	http://example.org/ontology/SC/eagray_dhs-company-inst	Edmund A. Gray Company
+http://example.org/ontology/SC/PipeFlanges-product	Pipe Flanges	http://example.org/ontology/SC/eagray_dhs-company-inst	Edmund A. Gray Company
+http://example.org/ontology/SC/SpiralPipe-product	Spiral Pipe	http://example.org/ontology/SC/eccomfg_mskg-company-inst	Ecco Manufacturing
+http://example.org/ontology/SC/Pipe-product	Pipe	http://example.org/ontology/SC/eccomfg_mskg-company-inst	Ecco Manufacturing
+http://example.org/ontology/SC/PipeAndProbePenetrationSeals-product	Pipe And Probe Penetration Seals	http://example.org/ontology/SC/ejcon_dhs-company-inst	ejcon corporation
+http://example.org/ontology/SC/MetalPipelineExpansionJoints-product	Metal Pipeline Expansion Joints	http://example.org/ontology/SC/ejcon_dhs-company-inst	ejcon corporation
+http://example.org/ontology/SC/RubberPipelineExpansionJoints-product	Rubber Pipeline Expansion Joints	http://example.org/ontology/SC/ejcon_dhs-company-inst	ejcon corporation
+http://example.org/ontology/SC/StandpipeEquipment-product	Standpipe Equipment	http://example.org/ontology/SC/elkhartbrass_dhs-company-inst	ELKHART BRASS MFG. CO.
+http://example.org/ontology/SC/TubePipeCleaners-product	Tube  Pipe Cleaners	http://example.org/ontology/SC/elliott-tool_mskg-company-inst	Elliott Tool Technologies
+http://example.org/ontology/SC/PipeRattlingEquipment-product	Pipe Rattling Equipment	http://example.org/ontology/SC/elliott-tool_mskg-company-inst	Elliott Tool Technologies
+http://example.org/ontology/SC/FillerFuelPipes-product	Filler Fuel Pipes	http://example.org/ontology/SC/elsallc_dhs-company-inst	Elsa LLC
+http://example.org/ontology/SC/ExhaustPipes-product	Exhaust Pipes	http://example.org/ontology/SC/elsallc_dhs-company-inst	Elsa LLC
+http://example.org/ontology/SC/PipeFlanges-product	Pipe Flanges	http://example.org/ontology/SC/empirescrew_mskg-company-inst	Empire Screw Manufacturing Company
+http://example.org/ontology/SC/PipeAndTube-product	Pipe And Tube	http://example.org/ontology/SC/ericksonmetals_mskg-company-inst	Erickson Metals Corporation
+http://example.org/ontology/SC/HeatPipes-product	Heat Pipes	http://example.org/ontology/SC/etsmfg_mskg-company-inst	ETS Manufacturing
+http://example.org/ontology/SC/PipelineGateValves-product	Pipeline Gate Valves	http://example.org/ontology/SC/everestvalveusa_dhs-company-inst	Everest Valve Company
+http://example.org/ontology/SC/PipeSupports-product	Pipe Supports	http://example.org/ontology/SC/excelbridge_dhs-company-inst	Excel Bridge Manufacturing Co.
+http://example.org/ontology/SC/StandardPipeFlangeGasket-product	Standard Pipe Flange Gasket	http://example.org/ontology/SC/exoticautomation_mskg-company-inst	Exotic Automation & Supply
+http://example.org/ontology/SC/PipeClampAssemblies-product	Pipe Clamp Assemblies	http://example.org/ontology/SC/ezline_dhs-company-inst	e-z lineÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ® pipe support co., llc
+http://example.org/ontology/SC/AdjustablePipeSupport-product	Adjustable Pipe Support	http://example.org/ontology/SC/ezline_dhs-company-inst	e-z lineÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ® pipe support co., llc
+http://example.org/ontology/SC/CustomizedPipeClamps-product	Customized Pipe Clamps	http://example.org/ontology/SC/ezline_dhs-company-inst	e-z lineÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ® pipe support co., llc
+http://example.org/ontology/SC/StructuralSteelPipeRacks-product	Structural Steel Pipe Racks	http://example.org/ontology/SC/ezline_dhs-company-inst	e-z lineÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ® pipe support co., llc
+http://example.org/ontology/SC/Pipe-product	Pipe	http://example.org/ontology/SC/fabmet_dhs-company-inst	Fabricated Metal Products
+http://example.org/ontology/SC/PipeAndTankWraps-product	Pipe And Tank Wraps	http://example.org/ontology/SC/fabricationspecialties_mskg-company-inst	Fabrication Specialties, Inc.
+http://example.org/ontology/SC/PipeSpools-product	Pipe Spools	http://example.org/ontology/SC/fabriconintl_dhs-company-inst	Fabricon International
+http://example.org/ontology/SC/PipeBridges-product	Pipe Bridges	http://example.org/ontology/SC/fabtech_mskg-company-inst	Fabtech Manufacturing Inc.
+http://example.org/ontology/SC/WindingSystemForFoamPipesAndProfiles-product	Winding System For Foam Pipes And Profiles	http://example.org/ontology/SC/fapitaly_mskg-company-inst	FAP SRL
+http://example.org/ontology/SC/DrawingAndCuttingSystemsForPipesTubesAndProfiles-product	Drawing And Cutting Systems For Pipes Tubes And Profiles	http://example.org/ontology/SC/fapitaly_mskg-company-inst	FAP SRL
+http://example.org/ontology/SC/Pipe-product	Pipe	http://example.org/ontology/SC/farweststeel_dhs-company-inst	Farwest Steel Corporation
+http://example.org/ontology/SC/TubularDrainPipeConnector-product	Tubular Drain Pipe Connector	http://example.org/ontology/SC/fernco_dhs-company-inst	Fernco Inc.
+http://example.org/ontology/SC/AirConditioningPipe-product	Air Conditioning Pipe	http://example.org/ontology/SC/fine-blanking_mskg-company-inst	Jackson Precision Industries
+http://example.org/ontology/SC/HoseAndStandpipeSystems-product	Hose And Standpipe Systems	http://example.org/ontology/SC/fireengineeringco_dhs-company-inst	Fire Engineering Company Inc.
+http://example.org/ontology/SC/SprinklerPipeSystemsSteelCpvcPex-product	Sprinkler Pipe Systems Steel Cpvc Pex	http://example.org/ontology/SC/fireengineeringco_dhs-company-inst	Fire Engineering Company Inc.
+http://example.org/ontology/SC/DrainagePipes-product	Drainage Pipes	http://example.org/ontology/SC/flexcim_mskg-company-inst	Flexcim Manufacturing Services Inc.
+http://example.org/ontology/SC/PipelineStrainers-product	Pipeline Strainers	http://example.org/ontology/SC/flexicraft_dhs-company-inst	Flexicraft Industries
+http://example.org/ontology/SC/PipesealWallSeals-product	Pipeseal Wall Seals	http://example.org/ontology/SC/flexicraft_dhs-company-inst	Flexicraft Industries
+http://example.org/ontology/SC/PipeTube-product	Pipe  Tube	http://example.org/ontology/SC/flexyshop_mskg-company-inst	flexyshop ltd.
+http://example.org/ontology/SC/PvcPipe-product	Pvc Pipe	http://example.org/ontology/SC/flnmar_mskg-company-inst	FLN-Mar Rubber & Plastics, Inc.
+http://example.org/ontology/SC/PipeSpools-product	Pipe Spools	http://example.org/ontology/SC/flowlinealaska_dhs-company-inst	Flowline Alaska Inc.
+http://example.org/ontology/SC/InsulatedPipe-product	Insulated Pipe	http://example.org/ontology/SC/flowlinealaska_dhs-company-inst	Flowline Alaska Inc.
+http://example.org/ontology/SC/ValvePipe-product	Valve Pipe	http://example.org/ontology/SC/foremantool_mskg-company-inst	Foreman Tool and Mold
+http://example.org/ontology/SC/Lightpipe-product	Lightpipe	http://example.org/ontology/SC/foremantool_mskg-company-inst	Foreman Tool and Mold
+http://example.org/ontology/SC/TaperPipeReamers-product	Taper Pipe Reamers	http://example.org/ontology/SC/formrelief_dhs-company-inst	Form Relief Tool Co., Inc.
+http://example.org/ontology/SC/BritishStandardParallelPipe-product	British Standard Parallel Pipe	http://example.org/ontology/SC/formrelief_dhs-company-inst	Form Relief Tool Co., Inc.
+http://example.org/ontology/SC/CustomPipeReamers-product	Custom Pipe Reamers	http://example.org/ontology/SC/formrelief_dhs-company-inst	Form Relief Tool Co., Inc.
+http://example.org/ontology/SC/CustomParallelPipes-product	Custom Parallel Pipes	http://example.org/ontology/SC/formrelief_dhs-company-inst	Form Relief Tool Co., Inc.
+http://example.org/ontology/SC/PipeCoveringsAndSidewallSaws-product	Pipe Coverings And Sidewall Saws	http://example.org/ontology/SC/forrestmfg_mskg-company-inst	Forrest Manufacturing Co.
+http://example.org/ontology/SC/PipeGrinderrouter-product	Pipe Grinderrouter	http://example.org/ontology/SC/forrestmfg_mskg-company-inst	Forrest Manufacturing Co.
+http://example.org/ontology/SC/ForgedTubePipe-product	Forged Tube  Pipe	http://example.org/ontology/SC/foxvalleyforge_dhs-company-inst	Fox Valley Forge
+http://example.org/ontology/SC/ApiXLinePipe-product	Api X Line Pipe	http://example.org/ontology/SC/friedmanindustries_dhs-company-inst	Friedman Industries, Inc.
+http://example.org/ontology/SC/AstmAbPipe-product	Astm Ab Pipe	http://example.org/ontology/SC/friedmanindustries_dhs-company-inst	Friedman Industries, Inc.
+http://example.org/ontology/SC/AerationPipes-product	Aeration Pipes	http://example.org/ontology/SC/fukuvi-usa_mskg-company-inst	Fukuvi USA, Inc.
+http://example.org/ontology/SC/FiberglassPipe-product	Fiberglass Pipe	http://example.org/ontology/SC/fundinguniverse_mskg-company-inst	FUNDINGUNIVERSE
+http://example.org/ontology/SC/DipPipes-product	Dip Pipes	http://example.org/ontology/SC/fusibond_dhs-company-inst	Fusibond Piping Systems, Inc.
+http://example.org/ontology/SC/LargeDiameterPlasticLinedPipe-product	Large Diameter Plastic Lined Pipe	http://example.org/ontology/SC/fusibond_dhs-company-inst	Fusibond Piping Systems, Inc.
+http://example.org/ontology/SC/YPipes-product	Y Pipes	http://example.org/ontology/SC/gbemandrel_mskg-company-inst	gbe mandrel bending inc.
+http://example.org/ontology/SC/XPipes-product	X Pipes	http://example.org/ontology/SC/gbemandrel_mskg-company-inst	gbe mandrel bending inc.
+http://example.org/ontology/SC/SpecialtyPipe-product	Specialty Pipe	http://example.org/ontology/SC/gbpipemill_dhs-company-inst	Greens Bayou Pipe Mill
+http://example.org/ontology/SC/Pipe-product	Pipe	http://example.org/ontology/SC/gcaw_dhs-company-inst	Gulf Coast Alloy Welding, Inc.
+http://example.org/ontology/SC/PipeSupports-product	Pipe Supports	http://example.org/ontology/SC/gcaw_dhs-company-inst	Gulf Coast Alloy Welding, Inc.
+http://example.org/ontology/SC/PipeGuides-product	Pipe Guides	http://example.org/ontology/SC/gcaw_dhs-company-inst	Gulf Coast Alloy Welding, Inc.
+http://example.org/ontology/SC/RubberFlangedPipe-product	Rubber Flanged Pipe	http://example.org/ontology/SC/general-rubber_dhs-company-inst	General Rubber Corporation
+http://example.org/ontology/SC/VaporPipeShield-product	Vapor Pipe Shield	http://example.org/ontology/SC/generalairproducts_mskg-company-inst	General Air Products
+http://example.org/ontology/SC/PvcPipe-product	Pvc Pipe	http://example.org/ontology/SC/generalmetals_dhs-company-inst	GENERAL METALS MFG. & SUPPLY CO.
+http://example.org/ontology/SC/VentPipe-product	Vent Pipe	http://example.org/ontology/SC/generalmetals_dhs-company-inst	GENERAL METALS MFG. & SUPPLY CO.
+http://example.org/ontology/SC/PipePlugs-product	Pipe Plugs	http://example.org/ontology/SC/generalplug_dhs-company-inst	General Plug & Manufacturing
+http://example.org/ontology/SC/SteelPipeCaps-product	Steel Pipe Caps	http://example.org/ontology/SC/generalplug_dhs-company-inst	General Plug & Manufacturing
+http://example.org/ontology/SC/AlloySteelHexSocketPipePlugs-product	Alloy Steel Hex Socket Pipe Plugs	http://example.org/ontology/SC/generalplug_dhs-company-inst	General Plug & Manufacturing
+http://example.org/ontology/SC/IronRoundPipeCaps-product	Iron Round Pipe Caps	http://example.org/ontology/SC/generalplug_dhs-company-inst	General Plug & Manufacturing
+http://example.org/ontology/SC/IronBarHeadPipePlugs-product	Iron Bar Head Pipe Plugs	http://example.org/ontology/SC/generalplug_dhs-company-inst	General Plug & Manufacturing
+http://example.org/ontology/SC/StainlessPipe-product	Stainless Pipe	http://example.org/ontology/SC/gfwelding_dhs-company-inst	Grand Forks Welding & Machine
+http://example.org/ontology/SC/BlackPipe-product	Black Pipe	http://example.org/ontology/SC/gfwelding_dhs-company-inst	Grand Forks Welding & Machine
+http://example.org/ontology/SC/UniversalPipeGaskets-product	Universal Pipe Gaskets	http://example.org/ontology/SC/ghxinc_dhs-company-inst	GHX Industrial, LLC
+http://example.org/ontology/SC/PipeThreader-product	Pipe Threader	http://example.org/ontology/SC/globalfabinc_dhs-company-inst	Global Fab Inc.
+http://example.org/ontology/SC/RiserpipeClamps-product	Riserpipe Clamps	http://example.org/ontology/SC/globepipehanger_dhs-company-inst	Globe Pipe Hanger Products, Inc.
+http://example.org/ontology/SC/PipeSupportsaddlesstraps-product	Pipe Supportsaddlesstraps	http://example.org/ontology/SC/globepipehanger_dhs-company-inst	Globe Pipe Hanger Products, Inc.
+http://example.org/ontology/SC/StainlessSteelPipeHangers-product	Stainless Steel Pipe Hangers	http://example.org/ontology/SC/globepipehanger_dhs-company-inst	Globe Pipe Hanger Products, Inc.
+http://example.org/ontology/SC/PipeAndTubeComponents-product	Pipe And Tube Components	http://example.org/ontology/SC/gmfco_mskg-company-inst	Gilchrist Metal Fabricating Company (GMFCO)
+http://example.org/ontology/SC/Pipe-product	Pipe	http://example.org/ontology/SC/goldinmetals_dhs-company-inst	Goldin Metals, Inc.
+http://example.org/ontology/SC/PipeBoot-product	Pipe Boot	http://example.org/ontology/SC/goldinmetals_dhs-company-inst	Goldin Metals, Inc.
+http://example.org/ontology/SC/PipeFlanges-product	Pipe Flanges	http://example.org/ontology/SC/goodmansteelsupply_mskg-company-inst	Goodman Steel & Supply
+http://example.org/ontology/SC/PipeElbows-product	Pipe Elbows	http://example.org/ontology/SC/goodmansteelsupply_mskg-company-inst	Goodman Steel & Supply
+http://example.org/ontology/SC/PipeSkids-product	Pipe Skids	http://example.org/ontology/SC/grecobros_mskg-company-inst	Greco Bros. Manufacturing
+http://example.org/ontology/SC/PipeRackSupportSteel-product	Pipe Rack Support Steel	http://example.org/ontology/SC/grempsteel_dhs-company-inst	Gremp Steel Company
+http://example.org/ontology/SC/BeadedHoseBarbsToMalePipe-product	Beaded Hose Barbs To Male Pipe	http://example.org/ontology/SC/grovefittings_dhs-company-inst	Grove Products
+http://example.org/ontology/SC/PipeHangers-product	Pipe Hangers	http://example.org/ontology/SC/gshangers_dhs-company-inst	Gulf State Hangers & Support Manufacturers, Inc.
+http://example.org/ontology/SC/PipeGuides-product	Pipe Guides	http://example.org/ontology/SC/gshangers_dhs-company-inst	Gulf State Hangers & Support Manufacturers, Inc.
+http://example.org/ontology/SC/EngineeredPipeSupports-product	Engineered Pipe Supports	http://example.org/ontology/SC/gshangers_dhs-company-inst	Gulf State Hangers & Support Manufacturers, Inc.
+http://example.org/ontology/SC/PipeRackSystems-product	Pipe Rack Systems	http://example.org/ontology/SC/gtmetal_mskg-company-inst	GT Metal Products
+http://example.org/ontology/SC/CoatingsForPipeTanksAndVessels-product	Coatings For Pipe Tanks And Vessels	http://example.org/ontology/SC/gtmetal_mskg-company-inst	GT Metal Products
+http://example.org/ontology/SC/Pipe-product	Pipe	http://example.org/ontology/SC/guill_mskg-company-inst	GUILL
+http://example.org/ontology/SC/CorrugatedPipe-product	Corrugated Pipe	http://example.org/ontology/SC/guill_mskg-company-inst	GUILL
+http://example.org/ontology/SC/ShorePipeTaperEnds-product	Shore Pipe Taper Ends	http://example.org/ontology/SC/gulfcoastfabricators_dhs-company-inst	gulf coast fabricators, inc.
+http://example.org/ontology/SC/PipeNipples-product	Pipe Nipples	http://example.org/ontology/SC/gulfcoastmarine_dhs-company-inst	GULF COAST MARINE SUPPLY CO.
+http://example.org/ontology/SC/PipeFlanges-product	Pipe Flanges	http://example.org/ontology/SC/gulfcoastmarine_dhs-company-inst	GULF COAST MARINE SUPPLY CO.
+http://example.org/ontology/SC/PipeTubingTools-product	Pipe  Tubing Tools	http://example.org/ontology/SC/gulfcoastmarine_dhs-company-inst	GULF COAST MARINE SUPPLY CO.
+http://example.org/ontology/SC/Pipe-product	Pipe	http://example.org/ontology/SC/gulleymetalservices_mskg-company-inst	Gulley Metal Services, Inc.
+http://example.org/ontology/SC/PipePlugs-product	Pipe Plugs	http://example.org/ontology/SC/h-j_mskg-company-inst	H-J Family of Companies
+http://example.org/ontology/SC/EngineeredPipelineProducts-product	Engineered Pipeline Products	http://example.org/ontology/SC/hackneyladish_dhs-company-inst	Hackney Ladish, Inc.
+http://example.org/ontology/SC/EductionPipes-product	Eduction Pipes	http://example.org/ontology/SC/hammondmachine_dhs-company-inst	Hammond Machine Works
+http://example.org/ontology/SC/TubingPipe-product	Tubing  Pipe	http://example.org/ontology/SC/harborsteel_mskg-company-inst	Harbor Steel & Supply Corporation
+http://example.org/ontology/SC/PipeAndPipingSystems-product	Pipe And Piping Systems	http://example.org/ontology/SC/harrisfab_mskg-company-inst	Harris Fabrication
+http://example.org/ontology/SC/GasVentPipe-product	Gas Vent Pipe	http://example.org/ontology/SC/hartandcooley_dhs-company-inst	Hart & Cooley
+http://example.org/ontology/SC/PipeBridges-product	Pipe Bridges	http://example.org/ontology/SC/harvestvalleyspecialties_mskg-company-inst	Harvest Valley Specialties
+http://example.org/ontology/SC/SanitaryPipes-product	Sanitary Pipes	http://example.org/ontology/SC/harvestvalleyspecialties_mskg-company-inst	Harvest Valley Specialties
+http://example.org/ontology/SC/MainlinePipe-product	Mainline Pipe	http://example.org/ontology/SC/hastingsirrigation_mskg-company-inst	Hastings Irrigation Pipe Company
+http://example.org/ontology/SC/Pipes-product	Pipes	http://example.org/ontology/SC/hawkeyemetalspinning_dhs-company-inst	Hawkeye Metal Spinning
+http://example.org/ontology/SC/PvcSewerPipe-product	Pvc Sewer Pipe	http://example.org/ontology/SC/hawkplasticscorp_mskg-company-inst	Hawk Plastics
+http://example.org/ontology/SC/PvcPerforatedPipe-product	Pvc Perforated Pipe	http://example.org/ontology/SC/hawkplasticscorp_mskg-company-inst	Hawk Plastics
+http://example.org/ontology/SC/SpecialtyPvcPipeProducts-product	Specialty Pvc Pipe Products	http://example.org/ontology/SC/hawkplasticscorp_mskg-company-inst	Hawk Plastics
+http://example.org/ontology/SC/CustomFabricatedPvcPipe-product	Custom Fabricated Pvc Pipe	http://example.org/ontology/SC/hawkplasticscorp_mskg-company-inst	Hawk Plastics
+http://example.org/ontology/SC/FadedPvcPipeRecoveryProgram-product	Faded Pvc Pipe Recovery Program	http://example.org/ontology/SC/hawkplasticscorp_mskg-company-inst	Hawk Plastics
+http://example.org/ontology/SC/DSewerDrainPipe-product	D Sewer  Drain Pipe	http://example.org/ontology/SC/hawkplasticscorp_mskg-company-inst	Hawk Plastics
+http://example.org/ontology/SC/SchPvcPipe-product	Sch Pvc Pipe	http://example.org/ontology/SC/hawkplasticscorp_mskg-company-inst	Hawk Plastics
+http://example.org/ontology/SC/HeatPipes-product	Heat Pipes	http://example.org/ontology/SC/heatpipe_dhs-company-inst	Heat Pipe Technology, Inc.
+http://example.org/ontology/SC/DehumidificationHeatPipes-product	Dehumidification Heat Pipes	http://example.org/ontology/SC/heatpipe_dhs-company-inst	Heat Pipe Technology, Inc.
+http://example.org/ontology/SC/EnergyRecoveryHeatPipes-product	Energy Recovery Heat Pipes	http://example.org/ontology/SC/heatpipe_dhs-company-inst	Heat Pipe Technology, Inc.
+http://example.org/ontology/SC/TubePipeNotcher-product	Tube  Pipe Notcher	http://example.org/ontology/SC/heckind_dhs-company-inst	Heck Industries
+http://example.org/ontology/SC/StandardLinePipe-product	Standard Line Pipe	http://example.org/ontology/SC/hemcogages_dhs-company-inst	Hemco Gauge
+http://example.org/ontology/SC/PipeThreads-product	Pipe Threads	http://example.org/ontology/SC/hemcogages_dhs-company-inst	Hemco Gauge
+http://example.org/ontology/SC/VentPipe-product	Vent Pipe	http://example.org/ontology/SC/herculesindustries_dhs-company-inst	Hercules Industries
+http://example.org/ontology/SC/BlowMoldedPipe-product	Blow Molded Pipe	http://example.org/ontology/SC/heritage-plastics_mskg-company-inst	Heritage Plastics, Inc.
+http://example.org/ontology/SC/Pipe-product	Pipe	http://example.org/ontology/SC/hhwelding_dhs-company-inst	h&h welding and repair, llc
+http://example.org/ontology/SC/AluminumPipe-product	Aluminum Pipe	http://example.org/ontology/SC/hickeymetal_mskg-company-inst	Hickey Metal Fabrication
+http://example.org/ontology/SC/Pipes-product	Pipes	http://example.org/ontology/SC/hinzcompany_dhs-company-inst	The Hinz Company
+http://example.org/ontology/SC/SandpiperSpreader-product	Sandpiper Spreader	http://example.org/ontology/SC/hitchdoc_mskg-company-inst	Hitchdoc
+http://example.org/ontology/SC/HobasPipe-product	Hobas Pipe	http://example.org/ontology/SC/hobaspipe_dhs-company-inst	Hobas Pipe USA, Inc.
+http://example.org/ontology/SC/FiberglassReinforcedPolymerFrpPipes-product	Fiberglass Reinforced Polymer Frp Pipes	http://example.org/ontology/SC/hobaspipe_dhs-company-inst	Hobas Pipe USA, Inc.
+http://example.org/ontology/SC/PotableWaterPipes-product	Potable Water Pipes	http://example.org/ontology/SC/hobaspipe_dhs-company-inst	Hobas Pipe USA, Inc.
+http://example.org/ontology/SC/DrillPipe-product	Drill Pipe	http://example.org/ontology/SC/hollypipe_dhs-company-inst	Holly Pipe Corporation
+http://example.org/ontology/SC/HeavyWeightDrillPipe-product	Heavy Weight Drill Pipe	http://example.org/ontology/SC/hollypipe_dhs-company-inst	Holly Pipe Corporation
+http://example.org/ontology/SC/PipeTrussKits-product	Pipe Truss Kits	http://example.org/ontology/SC/honeyvillemetal_dhs-company-inst	Honeyville Metal, Inc.
+http://example.org/ontology/SC/WeldedPipe-product	Welded Pipe	http://example.org/ontology/SC/honeyvillemetal_dhs-company-inst	Honeyville Metal, Inc.
+http://example.org/ontology/SC/PipelineComponents-product	Pipeline Components	http://example.org/ontology/SC/htwmi_dhs-company-inst	High Tech Quality Manufacturing
+http://example.org/ontology/SC/BlackPipe-product	Black Pipe	http://example.org/ontology/SC/huffmanwelding_dhs-company-inst	Huffman Welding & Machine, Inc.
+http://example.org/ontology/SC/PipetteTips-product	Pipette Tips	http://example.org/ontology/SC/icpms_dhs-company-inst	ELEMENTAL SCIENTIFIC, INC.
+http://example.org/ontology/SC/PipeAndTube-product	Pipe And Tube	http://example.org/ontology/SC/ilscoextrusions_mskg-company-inst	nVent
+http://example.org/ontology/SC/PipeAndTubeStandardExtrusions-product	Pipe And Tube Standard Extrusions	http://example.org/ontology/SC/ilscoextrusions_mskg-company-inst	nVent
+http://example.org/ontology/SC/GeorgFischerFusealCorrosiveWastePpPipeSystem-product	Georg Fischer Fuseal Corrosive Waste Pp Pipe System	http://example.org/ontology/SC/indelco_mskg-company-inst	Indelco
+http://example.org/ontology/SC/GeorgFischerFusealCorrosiveWastePvdfPipeSystem-product	Georg Fischer Fuseal Corrosive Waste Pvdf Pipe System	http://example.org/ontology/SC/indelco_mskg-company-inst	Indelco
+http://example.org/ontology/SC/GeorgFischerPprosealNaturalPpPipeSystem-product	Georg Fischer Pproseal Natural Pp Pipe System	http://example.org/ontology/SC/indelco_mskg-company-inst	Indelco
+http://example.org/ontology/SC/GeorgFischerProgefStandardPipeSystem-product	Georg Fischer Progef Standard Pipe System	http://example.org/ontology/SC/indelco_mskg-company-inst	Indelco
+http://example.org/ontology/SC/HazmatPipePatchingKits-product	Hazmat Pipe Patching Kits	http://example.org/ontology/SC/indiansprings_mskg-company-inst	Indian Springs Manufacturing
+http://example.org/ontology/SC/UrethaneLinedPipe-product	Urethane Lined Pipe	http://example.org/ontology/SC/industrialscreen_dhs-company-inst	Industrial Screen & Maintenance
+http://example.org/ontology/SC/PipeDrifts-product	Pipe Drifts	http://example.org/ontology/SC/industrialscreen_dhs-company-inst	Industrial Screen & Maintenance
+http://example.org/ontology/SC/PipePigs-product	Pipe Pigs	http://example.org/ontology/SC/industrialscreen_dhs-company-inst	Industrial Screen & Maintenance
+http://example.org/ontology/SC/DrillPipeScreensStrainers-product	Drill Pipe Screens  Strainers	http://example.org/ontology/SC/industrialscreen_dhs-company-inst	Industrial Screen & Maintenance
+http://example.org/ontology/SC/TemporaryPipelineScreens-product	Temporary Pipeline Screens	http://example.org/ontology/SC/industrialscreen_dhs-company-inst	Industrial Screen & Maintenance
+http://example.org/ontology/SC/PipeSpools-product	Pipe Spools	http://example.org/ontology/SC/inservusa_dhs-company-inst	Inserv Integrated Service Company
+http://example.org/ontology/SC/PipeTubeFabrication-product	Pipe  Tube Fabrication	http://example.org/ontology/SC/integrityironworksnj_mskg-company-inst	Integrity Ironworks, Inc.
+http://example.org/ontology/SC/LinePipe-product	Line Pipe	http://example.org/ontology/SC/inter-mountain_dhs-company-inst	Inter-Mountain Pipe & Threading
+http://example.org/ontology/SC/SeamlessPipe-product	Seamless Pipe	http://example.org/ontology/SC/inter-mountain_dhs-company-inst	Inter-Mountain Pipe & Threading
+http://example.org/ontology/SC/ErwPipe-product	Erw Pipe	http://example.org/ontology/SC/inter-mountain_dhs-company-inst	Inter-Mountain Pipe & Threading
+http://example.org/ontology/SC/FiberglassPipe-product	Fiberglass Pipe	http://example.org/ontology/SC/ips-frp_dhs-company-inst	Industrial Plastic Systems (IPS)
+http://example.org/ontology/SC/PvcPipe-product	Pvc Pipe	http://example.org/ontology/SC/ipscorp_dhs-company-inst	IPS Corporation
+http://example.org/ontology/SC/CpvcPipe-product	Cpvc Pipe	http://example.org/ontology/SC/ipscorp_dhs-company-inst	IPS Corporation
+http://example.org/ontology/SC/PipeProtectionProducts-product	Pipe Protection Products	http://example.org/ontology/SC/ipscorp_dhs-company-inst	IPS Corporation
+http://example.org/ontology/SC/LightPipes-product	Light Pipes	http://example.org/ontology/SC/irdglass_mskg-company-inst	IRD Glass
+http://example.org/ontology/SC/HdpePipe-product	Hdpe Pipe	http://example.org/ontology/SC/isco-pipe_dhs-company-inst	ISCO Industries
+http://example.org/ontology/SC/LargeDiameterPipe-product	Large Diameter Pipe	http://example.org/ontology/SC/isco-pipe_dhs-company-inst	ISCO Industries
+http://example.org/ontology/SC/HightempPertPipe-product	Hightemp Pert Pipe	http://example.org/ontology/SC/isco-pipe_dhs-company-inst	ISCO Industries
+http://example.org/ontology/SC/ProfileWallPipe-product	Profile Wall Pipe	http://example.org/ontology/SC/isco-pipe_dhs-company-inst	ISCO Industries
+http://example.org/ontology/SC/PipeProducts-product	Pipe Products	http://example.org/ontology/SC/islandfitting_dhs-company-inst	Island Industries
+http://example.org/ontology/SC/HeavyWallPipe-product	Heavy Wall Pipe	http://example.org/ontology/SC/jackrabbitsteel_mskg-company-inst	Jackrabbit Steel Products, Inc.
+http://example.org/ontology/SC/HighStrengthPipe-product	High Strength Pipe	http://example.org/ontology/SC/jackrabbitsteel_mskg-company-inst	Jackrabbit Steel Products, Inc.
+http://example.org/ontology/SC/PipeNipples-product	Pipe Nipples	http://example.org/ontology/SC/jacomfg_mskg-company-inst	Jaco Manufacturing Company
+http://example.org/ontology/SC/Pipes-product	Pipes	http://example.org/ontology/SC/jacoproducts_mskg-company-inst	Jaco Products
+http://example.org/ontology/SC/ThePipeViper-product	The Pipe Viper	http://example.org/ontology/SC/jamesspring_mskg-company-inst	James Spring & Wire Company
+http://example.org/ontology/SC/DrainPipeSystems-product	Drain Pipe Systems	http://example.org/ontology/SC/jb-plastics_mskg-company-inst	JB Plastics, Inc.
+http://example.org/ontology/SC/CarbonSteelPipe-product	Carbon Steel Pipe	http://example.org/ontology/SC/jifco_dhs-company-inst	Jifco Inc.
+http://example.org/ontology/SC/StainlessSteelPipe-product	Stainless Steel Pipe	http://example.org/ontology/SC/jifco_dhs-company-inst	Jifco Inc.
+http://example.org/ontology/SC/CorrugatedSteelPipe-product	Corrugated Steel Pipe	http://example.org/ontology/SC/jjdrainage_dhs-company-inst	j and j drainage products co.
+http://example.org/ontology/SC/PipeStands-product	Pipe Stands	http://example.org/ontology/SC/jjdrainage_dhs-company-inst	j and j drainage products co.
+http://example.org/ontology/SC/CorrugatedPlasticPipe-product	Corrugated Plastic Pipe	http://example.org/ontology/SC/jjdrainage_dhs-company-inst	j and j drainage products co.
+http://example.org/ontology/SC/PipeRacks-product	Pipe Racks	http://example.org/ontology/SC/jmlfabrication_mskg-company-inst	JML Fabrication
+http://example.org/ontology/SC/DropPipes-product	Drop Pipes	http://example.org/ontology/SC/johnsonscreens_dhs-company-inst	Johnson Screens
+http://example.org/ontology/SC/PipeGuards-product	Pipe Guards	http://example.org/ontology/SC/jrhoe_mskg-company-inst	J.R. Hoe
+http://example.org/ontology/SC/PipeSupports-product	Pipe Supports	http://example.org/ontology/SC/jtijove_dhs-company-inst	JTI Companies, Inc.
+http://example.org/ontology/SC/CustomPipeSupports-product	Custom Pipe Supports	http://example.org/ontology/SC/jtijove_dhs-company-inst	JTI Companies, Inc.
+http://example.org/ontology/SC/JovePipeSupports-product	Jove Pipe Supports	http://example.org/ontology/SC/jtijove_dhs-company-inst	JTI Companies, Inc.
+http://example.org/ontology/SC/PipeClamps-product	Pipe Clamps	http://example.org/ontology/SC/kenwoodtelecom_dhs-company-inst	Kenwood Telecom Corp
+http://example.org/ontology/SC/PipeAngleThreadedRodStrut-product	Pipe Angle Threaded Rod  Strut	http://example.org/ontology/SC/kenwoodtelecom_dhs-company-inst	Kenwood Telecom Corp
+http://example.org/ontology/SC/PipeToPipeConnections-product	Pipe To Pipe Connections	http://example.org/ontology/SC/kenwoodtelecom_dhs-company-inst	Kenwood Telecom Corp
+http://example.org/ontology/SC/PipeMounts-product	Pipe Mounts	http://example.org/ontology/SC/kenwoodtelecom_dhs-company-inst	Kenwood Telecom Corp
+http://example.org/ontology/SC/TarmsSinglePipeSupportArms-product	Tarms Single Pipe Support Arms	http://example.org/ontology/SC/kenwoodtelecom_dhs-company-inst	Kenwood Telecom Corp
+http://example.org/ontology/SC/DoublePipeSupportArms-product	Double Pipe Support Arms	http://example.org/ontology/SC/kenwoodtelecom_dhs-company-inst	Kenwood Telecom Corp
+http://example.org/ontology/SC/CableToPipeMolds-product	Cable To Pipe Molds	http://example.org/ontology/SC/kenwoodtelecom_dhs-company-inst	Kenwood Telecom Corp
+http://example.org/ontology/SC/PipeRodChannelStrut-product	Pipe Rod Channel Strut	http://example.org/ontology/SC/kenwoodtelecom_dhs-company-inst	Kenwood Telecom Corp
+http://example.org/ontology/SC/PipeFlanges-product	Pipe Flanges	http://example.org/ontology/SC/kerkau_dhs-company-inst	Kerkau Manufacturing
+http://example.org/ontology/SC/Pipe-product	Pipe	http://example.org/ontology/SC/kewauneefabrications_dhs-company-inst	Kewaunee Fabrications
+http://example.org/ontology/SC/AluminumPipe-product	Aluminum Pipe	http://example.org/ontology/SC/keymarkcorp_mskg-company-inst	Keymark Corporation
+http://example.org/ontology/SC/Pipe-product	Pipe	http://example.org/ontology/SC/kivortsteel_mskg-company-inst	Kivort Steel
+http://example.org/ontology/SC/PipeFabrication-product	Pipe Fabrication	http://example.org/ontology/SC/kjservices_dhs-company-inst	KJ's Services, Inc.
+http://example.org/ontology/SC/DoublePipeHeatExchangers-product	Double Pipe Heat Exchangers	http://example.org/ontology/SC/kochheattransfer_dhs-company-inst	Koch Heat Transfer Company
+http://example.org/ontology/SC/PipeShields-product	Pipe Shields	http://example.org/ontology/SC/koller-craft_mskg-company-inst	Koller Craft
+http://example.org/ontology/SC/CalpipeSecurityBollards-product	Calpipe Security Bollards	http://example.org/ontology/SC/kontekindustries_dhs-company-inst	Kontek Industries
+http://example.org/ontology/SC/PipettePullers-product	Pipette Pullers	http://example.org/ontology/SC/kopfinstruments_dhs-company-inst	Kopf Instruments
+http://example.org/ontology/SC/PvcPipe-product	Pvc Pipe	http://example.org/ontology/SC/kroyind_dhs-company-inst	Kroy Industries
+http://example.org/ontology/SC/AluminumIndustrialPipe-product	Aluminum Industrial Pipe	http://example.org/ontology/SC/kroyind_dhs-company-inst	Kroy Industries
+http://example.org/ontology/SC/AluminumIrrigationPipe-product	Aluminum Irrigation Pipe	http://example.org/ontology/SC/kroyind_dhs-company-inst	Kroy Industries
+http://example.org/ontology/SC/PipeAssemblies-product	Pipe Assemblies	http://example.org/ontology/SC/kubesteel_mskg-company-inst	Kubes Steel
+http://example.org/ontology/SC/ModularPipeSkids-product	Modular Pipe Skids	http://example.org/ontology/SC/kubesteel_mskg-company-inst	Kubes Steel
+http://example.org/ontology/SC/PipeClamps-product	Pipe Clamps	http://example.org/ontology/SC/kuchersteels_mskg-company-inst	Kucher Steels
+http://example.org/ontology/SC/CustomPipeSleeveSizes-product	Custom Pipe Sleeve Sizes	http://example.org/ontology/SC/kuchersteels_mskg-company-inst	Kucher Steels
+http://example.org/ontology/SC/PipeWeldments-product	Pipe Weldments	http://example.org/ontology/SC/kuhnfab_mskg-company-inst	Kuhn Fabricating
+http://example.org/ontology/SC/Pipe-product	Pipe	http://example.org/ontology/SC/kustommachine_dhs-company-inst	Kustom Machine
+http://example.org/ontology/SC/PipeSupports-product	Pipe Supports	http://example.org/ontology/SC/lakesidesteel_dhs-company-inst	Lakeside Steel & Mfg. Co.
+http://example.org/ontology/SC/InletWaterPipe-product	Inlet Water Pipe	http://example.org/ontology/SC/lakesidesteel_dhs-company-inst	Lakeside Steel & Mfg. Co.
+http://example.org/ontology/SC/CpvcPipe-product	Cpvc Pipe	http://example.org/ontology/SC/ldrind_dhs-company-inst	LDR Global Industries
+http://example.org/ontology/SC/PipeStraps-product	Pipe Straps	http://example.org/ontology/SC/ldrind_dhs-company-inst	LDR Global Industries
+http://example.org/ontology/SC/SewerDrainPipe-product	Sewer  Drain Pipe	http://example.org/ontology/SC/ldrind_dhs-company-inst	LDR Global Industries
+http://example.org/ontology/SC/TaperPipeThreadGages-product	Taper Pipe Thread Gages	http://example.org/ontology/SC/leader-corp_mskg-company-inst	Leader Corporation
+http://example.org/ontology/SC/StraightPipeGages-product	Straight Pipe Gages	http://example.org/ontology/SC/leader-corp_mskg-company-inst	Leader Corporation
+http://example.org/ontology/SC/PoolPipeInspectionCamera-product	Pool Pipe Inspection Camera	http://example.org/ontology/SC/leaktools_mskg-company-inst	Anderson Manufacturing Co., Inc.
+http://example.org/ontology/SC/Pipelines-product	Pipelines	http://example.org/ontology/SC/leecosteel_mskg-company-inst	Leeco Steel
+http://example.org/ontology/SC/PipePlugs-product	Pipe Plugs	http://example.org/ontology/SC/leejensensales_dhs-company-inst	Lee Jensen Sales Co., Inc.
+http://example.org/ontology/SC/PipePullers-product	Pipe Pullers	http://example.org/ontology/SC/leejensensales_dhs-company-inst	Lee Jensen Sales Co., Inc.
+http://example.org/ontology/SC/PipelineTestingEquipment-product	Pipeline Testing Equipment	http://example.org/ontology/SC/leejensensales_dhs-company-inst	Lee Jensen Sales Co., Inc.
+http://example.org/ontology/SC/Pipe-product	Pipe	http://example.org/ontology/SC/leonardmachine_mskg-company-inst	Leonard Machine Co., LLC
+http://example.org/ontology/SC/PipeAndDuctingSystems-product	Pipe And Ducting Systems	http://example.org/ontology/SC/lfm-frp_mskg-company-inst	L.F. Manufacturing, Inc.
+http://example.org/ontology/SC/RoundPipeRolls-product	Round Pipe Rolls	http://example.org/ontology/SC/lighttoolsupply_mskg-company-inst	Light Tool Supply
+http://example.org/ontology/SC/DropPipes-product	Drop Pipes	http://example.org/ontology/SC/lincoln-plastics_mskg-company-inst	Lincoln Plastics
+http://example.org/ontology/SC/ExhaustPipes-product	Exhaust Pipes	http://example.org/ontology/SC/linfor_dhs-company-inst	Linfor Inc.
+http://example.org/ontology/SC/PipeFabrication-product	Pipe Fabrication	http://example.org/ontology/SC/lordon_mskg-company-inst	Lor-Don Limited
+http://example.org/ontology/SC/PipeAndTube-product	Pipe And Tube	http://example.org/ontology/SC/lpsteelindustries_dhs-company-inst	LP Steel Industries, LLC
+http://example.org/ontology/SC/BlackRoundPipe-product	Black Round Pipe	http://example.org/ontology/SC/lpsteelindustries_dhs-company-inst	LP Steel Industries, LLC
+http://example.org/ontology/SC/GalvanizedRoundPipe-product	Galvanized Round Pipe	http://example.org/ontology/SC/lpsteelindustries_dhs-company-inst	LP Steel Industries, LLC
+http://example.org/ontology/SC/PipePlugs-product	Pipe Plugs	http://example.org/ontology/SC/m-p_mskg-company-inst	M&P Flange & Pipe Protection, Inc.
+http://example.org/ontology/SC/PipeProtectionProducts-product	Pipe Protection Products	http://example.org/ontology/SC/m-p_mskg-company-inst	M&P Flange & Pipe Protection, Inc.
+http://example.org/ontology/SC/PlasticPipeCaps-product	Plastic Pipe Caps	http://example.org/ontology/SC/m-p_mskg-company-inst	M&P Flange & Pipe Protection, Inc.
+http://example.org/ontology/SC/PipeChocks-product	Pipe Chocks	http://example.org/ontology/SC/m-p_mskg-company-inst	M&P Flange & Pipe Protection, Inc.
+http://example.org/ontology/SC/DrillPipeThreadProtectors-product	Drill Pipe Thread Protectors	http://example.org/ontology/SC/m-p_mskg-company-inst	M&P Flange & Pipe Protection, Inc.
+http://example.org/ontology/SC/HeavyWallRigidPipe-product	Heavy Wall Rigid Pipe	http://example.org/ontology/SC/malishplastics_mskg-company-inst	Malish Corporation
+http://example.org/ontology/SC/Pipe-product	Pipe	http://example.org/ontology/SC/marberrymachine_dhs-company-inst	Marberry Machine, Inc.
+http://example.org/ontology/SC/PipeSpools-product	Pipe Spools	http://example.org/ontology/SC/marks-brothers_dhs-company-inst	Marks Brothers, Inc.
+http://example.org/ontology/SC/AlloyPipeSpools-product	Alloy Pipe Spools	http://example.org/ontology/SC/marks-brothers_dhs-company-inst	Marks Brothers, Inc.
+http://example.org/ontology/SC/HalfpipeJacketedReactors-product	Halfpipe Jacketed Reactors	http://example.org/ontology/SC/marks-brothers_dhs-company-inst	Marks Brothers, Inc.
+http://example.org/ontology/SC/InternalPipeCoils-product	Internal Pipe Coils	http://example.org/ontology/SC/marks-brothers_dhs-company-inst	Marks Brothers, Inc.
+http://example.org/ontology/SC/Pipes-product	Pipes	http://example.org/ontology/SC/marmonkeystone_mskg-company-inst	Marmon/Keystone
+http://example.org/ontology/SC/PlasticLinedPipe-product	Plastic Lined Pipe	http://example.org/ontology/SC/marspec_dhs-company-inst	marspec technical products
+http://example.org/ontology/SC/PipeFlashers-product	Pipe Flashers	http://example.org/ontology/SC/mastercraftmetals_dhs-company-inst	Mastercraft Metals
+http://example.org/ontology/SC/AluminumPipes-product	Aluminum Pipes	http://example.org/ontology/SC/materialtech_mskg-company-inst	Material Technology Solutions LLC
+http://example.org/ontology/SC/OverspeedpipeRuptureValves-product	Overspeedpipe Rupture Valves	http://example.org/ontology/SC/maxtonvalve_dhs-company-inst	Maxton Manufacturing Company
+http://example.org/ontology/SC/Pipes-product	Pipes	http://example.org/ontology/SC/maxweiss_dhs-company-inst	Max Weiss Company
+http://example.org/ontology/SC/ExtrudedLeadBarpipewire-product	Extruded Lead  Barpipewire	http://example.org/ontology/SC/maycoindustries_mskg-company-inst	Mayco Industries
+http://example.org/ontology/SC/TubeAndPipeCuttingMachines-product	Tube And Pipe Cutting Machines	http://example.org/ontology/SC/mazakoptonics_dhs-company-inst	Mazak Optonics Corporation
+http://example.org/ontology/SC/SpiralPipe-product	Spiral Pipe	http://example.org/ontology/SC/mccorvey_dhs-company-inst	McCorvey Sheet Metal Works, L.P.
+http://example.org/ontology/SC/OvalPipe-product	Oval Pipe	http://example.org/ontology/SC/mccorvey_dhs-company-inst	McCorvey Sheet Metal Works, L.P.
+http://example.org/ontology/SC/Pipes-product	Pipes	http://example.org/ontology/SC/meadmetals_dhs-company-inst	Mead Metals, Inc.
+http://example.org/ontology/SC/Pipe-product	Pipe	http://example.org/ontology/SC/megamex_mskg-company-inst	Mega Mex
+http://example.org/ontology/SC/LightPipes-product	Light Pipes	http://example.org/ontology/SC/megastar_dhs-company-inst	Megastar Electroniques Inc.
+http://example.org/ontology/SC/PipeCaps-product	Pipe Caps	http://example.org/ontology/SC/mesacastings_mskg-company-inst	Mesa Castings
+http://example.org/ontology/SC/StainlessSteelPipes-product	Stainless Steel Pipes	http://example.org/ontology/SC/metal-services_dhs-company-inst	Metal Services of Blooming Prairie, Inc.
+http://example.org/ontology/SC/AluminumPipes-product	Aluminum Pipes	http://example.org/ontology/SC/metal-services_dhs-company-inst	Metal Services of Blooming Prairie, Inc.
+http://example.org/ontology/SC/CarbonSteelPipes-product	Carbon Steel Pipes	http://example.org/ontology/SC/metal-services_dhs-company-inst	Metal Services of Blooming Prairie, Inc.
+http://example.org/ontology/SC/CorrugatedMetalPipe-product	Corrugated Metal Pipe	http://example.org/ontology/SC/metalculverts_dhs-company-inst	Metal Culverts, Inc.
+http://example.org/ontology/SC/CorrugatedAluminumPipe-product	Corrugated Aluminum Pipe	http://example.org/ontology/SC/metalculverts_dhs-company-inst	Metal Culverts, Inc.
+http://example.org/ontology/SC/PipeAndVesselProfiles-product	Pipe And Vessel Profiles	http://example.org/ontology/SC/metalcuttingusa_dhs-company-inst	Metal Cutting Specialists
+http://example.org/ontology/SC/PipeNipples-product	Pipe Nipples	http://example.org/ontology/SC/metalloyinc_dhs-company-inst	Metalloy, Inc.
+http://example.org/ontology/SC/CurvedPipe-product	Curved Pipe	http://example.org/ontology/SC/metalmoulding_dhs-company-inst	Metal Moulding Corporation
+http://example.org/ontology/SC/OneHolePipeStraps-product	One Hole Pipe Straps	http://example.org/ontology/SC/metalproducts_dhs-company-inst	Metal Products Company
+http://example.org/ontology/SC/TwoHolePipeStraps-product	Two Hole Pipe Straps	http://example.org/ontology/SC/metalproducts_dhs-company-inst	Metal Products Company
+http://example.org/ontology/SC/VentPipeHangers-product	Vent Pipe Hangers	http://example.org/ontology/SC/metalproducts_dhs-company-inst	Metal Products Company
+http://example.org/ontology/SC/WirePipeHangers-product	Wire Pipe Hangers	http://example.org/ontology/SC/metalproducts_dhs-company-inst	Metal Products Company
+http://example.org/ontology/SC/WirePipeHooks-product	Wire Pipe Hooks	http://example.org/ontology/SC/metalproducts_dhs-company-inst	Metal Products Company
+http://example.org/ontology/SC/RoundPipe-product	Round Pipe	http://example.org/ontology/SC/metalsolutions_mskg-company-inst	Metal Solutions
+http://example.org/ontology/SC/StainlessSteelPipes-product	Stainless Steel Pipes	http://example.org/ontology/SC/metalsupermarkets_mskg-company-inst	METALSUPERMARKETS
+http://example.org/ontology/SC/MetalPipes-product	Metal Pipes	http://example.org/ontology/SC/metalsupermarkets_mskg-company-inst	METALSUPERMARKETS
+http://example.org/ontology/SC/AluminumPipes-product	Aluminum Pipes	http://example.org/ontology/SC/metalsupermarkets_mskg-company-inst	METALSUPERMARKETS
+http://example.org/ontology/SC/MildSteelPipes-product	Mild Steel Pipes	http://example.org/ontology/SC/metalsupermarkets_mskg-company-inst	METALSUPERMARKETS
+http://example.org/ontology/SC/StructuralSteelPipe-product	Structural Steel Pipe	http://example.org/ontology/SC/metalsusa_dhs-company-inst	Metals USA
+http://example.org/ontology/SC/StainlessSteelPipe-product	Stainless Steel Pipe	http://example.org/ontology/SC/metalworldinc_dhs-company-inst	Metalworld, Inc.
+http://example.org/ontology/SC/AluminumPipe-product	Aluminum Pipe	http://example.org/ontology/SC/metalworldinc_dhs-company-inst	Metalworld, Inc.
+http://example.org/ontology/SC/PipeFlanges-product	Pipe Flanges	http://example.org/ontology/SC/metalworldinc_dhs-company-inst	Metalworld, Inc.
+http://example.org/ontology/SC/StandardBlackPipe-product	Standard Black Pipe	http://example.org/ontology/SC/metalworldinc_dhs-company-inst	Metalworld, Inc.
+http://example.org/ontology/SC/PipeGuidesAndAnchors-product	Pipe Guides And Anchors	http://example.org/ontology/SC/metraflex_dhs-company-inst	Metraflex
+http://example.org/ontology/SC/Pipe-product	Pipe	http://example.org/ontology/SC/michelmann_dhs-company-inst	Michelmann Companies
+http://example.org/ontology/SC/PipeRacks-product	Pipe Racks	http://example.org/ontology/SC/michelmann_dhs-company-inst	Michelmann Companies
+http://example.org/ontology/SC/PipeLiners-product	Pipe Liners	http://example.org/ontology/SC/millerwireworks_dhs-company-inst	Miller Wire Works, Inc.
+http://example.org/ontology/SC/PipeClamps-product	Pipe Clamps	http://example.org/ontology/SC/millsupplies_dhs-company-inst	Mill Supplies Inc.
+http://example.org/ontology/SC/PipeWrenches-product	Pipe Wrenches	http://example.org/ontology/SC/milwtool_dhs-company-inst	Milwaukee Tool & Equipment Company
+http://example.org/ontology/SC/PipeSupports-product	Pipe Supports	http://example.org/ontology/SC/miroind_dhs-company-inst	Miro Industries
+http://example.org/ontology/SC/VitrifiedClayGravitySewerPipe-product	Vitrified Clay Gravity Sewer Pipe	http://example.org/ontology/SC/missionclay_dhs-company-inst	Mission Clay Products, LLC
+http://example.org/ontology/SC/BandSealPipe-product	Band Seal Pipe	http://example.org/ontology/SC/missionclay_dhs-company-inst	Mission Clay Products, LLC
+http://example.org/ontology/SC/BellSpigotJointedClayPipe-product	Bell  Spigot Jointed Clay Pipe	http://example.org/ontology/SC/missionclay_dhs-company-inst	Mission Clay Products, LLC
+http://example.org/ontology/SC/PipeBenders-product	Pipe Benders	http://example.org/ontology/SC/mittlerbros_dhs-company-inst	Mittler Brothers Machine & Tool
+http://example.org/ontology/SC/PilePipes-product	Pile Pipes	http://example.org/ontology/SC/mjspackaging_mskg-company-inst	MJS Packaging
+http://example.org/ontology/SC/StainlessSteelPipes-product	Stainless Steel Pipes	http://example.org/ontology/SC/mkmetal_mskg-company-inst	M & K Metal
+http://example.org/ontology/SC/SteelPipes-product	Steel Pipes	http://example.org/ontology/SC/mkmetal_mskg-company-inst	M & K Metal
+http://example.org/ontology/SC/AluminumPipettes-product	Aluminum Pipettes	http://example.org/ontology/SC/mmfinc_dhs-company-inst	Modern Metal Finishing, Inc.
+http://example.org/ontology/SC/SpiralPipe-product	Spiral Pipe	http://example.org/ontology/SC/mmmfg_dhs-company-inst	M&M Manufacturing
+http://example.org/ontology/SC/GalvanizedRoundSnaplockPipe-product	Galvanized Round Snaplock Pipe	http://example.org/ontology/SC/mmmfg_dhs-company-inst	M&M Manufacturing
+http://example.org/ontology/SC/PipeSupports-product	Pipe Supports	http://example.org/ontology/SC/mobilsteel_dhs-company-inst	mobil steel international, inc.
+http://example.org/ontology/SC/PipeRackBents-product	Pipe Rack Bents	http://example.org/ontology/SC/mobilsteel_dhs-company-inst	mobil steel international, inc.
+http://example.org/ontology/SC/HdpePressurePipe-product	Hdpe Pressure Pipe	http://example.org/ontology/SC/modernusa_dhs-company-inst	Modern Polymer Pipe & Extrusions
+http://example.org/ontology/SC/Pipe-product	Pipe	http://example.org/ontology/SC/moldingdynamics_mskg-company-inst	Molding Dynamics, Inc.
+http://example.org/ontology/SC/PipeSupportBrackets-product	Pipe Support Brackets	http://example.org/ontology/SC/montmech_dhs-company-inst	Monterey Mechanical
+http://example.org/ontology/SC/ProcessPipeSystems-product	Process Pipe Systems	http://example.org/ontology/SC/montmech_dhs-company-inst	Monterey Mechanical
+http://example.org/ontology/SC/ExtractorPipeCaps-product	Extractor Pipe Caps	http://example.org/ontology/SC/morbros_dhs-company-inst	MORRISON BROS. CO.
+http://example.org/ontology/SC/FillPipeExtensions-product	Fill Pipe Extensions	http://example.org/ontology/SC/morbros_dhs-company-inst	MORRISON BROS. CO.
+http://example.org/ontology/SC/PipeVaporizers-product	Pipe Vaporizers	http://example.org/ontology/SC/morfab_dhs-company-inst	Morfab Company, Inc.
+http://example.org/ontology/SC/ConduitRiserPipeStraps-product	Conduit Riser Pipe Straps	http://example.org/ontology/SC/morfab_dhs-company-inst	Morfab Company, Inc.
+http://example.org/ontology/SC/Pipes-product	Pipes	http://example.org/ontology/SC/morrisonwelding_mskg-company-inst	Morrison Custom Welding
+http://example.org/ontology/SC/FusedPolyPipe-product	Fused Poly Pipe	http://example.org/ontology/SC/mountainmanwelding_dhs-company-inst	Mountain Man Welding and Fabrication, Inc.
+http://example.org/ontology/SC/Pipe-product	Pipe	http://example.org/ontology/SC/mssfab_dhs-company-inst	Mid-States Steel Corporation
+http://example.org/ontology/SC/TubingAndPipe-product	Tubing And Pipe	http://example.org/ontology/SC/mtlwks_dhs-company-inst	Metal Works
+http://example.org/ontology/SC/PipeRepairProducts-product	Pipe Repair Products	http://example.org/ontology/SC/muellercompany_dhs-company-inst	Mueller Company
+http://example.org/ontology/SC/PipeSpools-product	Pipe Spools	http://example.org/ontology/SC/muellermfg_dhs-company-inst	Muller Manufacturing, Inc.
+http://example.org/ontology/SC/PipeConnectionProducts-product	Pipe Connection Products	http://example.org/ontology/SC/muellerwaterproducts_dhs-company-inst	Mueller Water Products
+http://example.org/ontology/SC/PipeConditionAssessmentProducts-product	Pipe Condition Assessment Products	http://example.org/ontology/SC/muellerwaterproducts_dhs-company-inst	Mueller Water Products
+http://example.org/ontology/SC/PipeClamps-product	Pipe Clamps	http://example.org/ontology/SC/mwindustries_dhs-company-inst	MW Industries, Inc.
+http://example.org/ontology/SC/PipeFittingsAdapters-product	Pipe Fittings  Adapters	http://example.org/ontology/SC/nashvillerubber_dhs-company-inst	Nashville Rubber & Gasket
+http://example.org/ontology/SC/PlasticCorrugatedPipe-product	Plastic Corrugated Pipe	http://example.org/ontology/SC/nelsonplastic_mskg-company-inst	Nelson Plastics, Inc.
+http://example.org/ontology/SC/SmoothPipe-product	Smooth Pipe	http://example.org/ontology/SC/nelsonplastic_mskg-company-inst	Nelson Plastics, Inc.
+http://example.org/ontology/SC/ReducingPipeFlanges-product	Reducing Pipe Flanges	http://example.org/ontology/SC/newmanflange_dhs-company-inst	Newman Flange & Fitting Co.
+http://example.org/ontology/SC/ThreadedPipeFlanges-product	Threaded Pipe Flanges	http://example.org/ontology/SC/newmanflange_dhs-company-inst	Newman Flange & Fitting Co.
+http://example.org/ontology/SC/BlindPipeFlanges-product	Blind Pipe Flanges	http://example.org/ontology/SC/newmanflange_dhs-company-inst	Newman Flange & Fitting Co.
+http://example.org/ontology/SC/SliponPipeFlanges-product	Slipon Pipe Flanges	http://example.org/ontology/SC/newmanflange_dhs-company-inst	Newman Flange & Fitting Co.
+http://example.org/ontology/SC/PipeCleaningEquipment-product	Pipe Cleaning Equipment	http://example.org/ontology/SC/newtechsystems_dhs-company-inst	New Tech Systems, Inc.
+http://example.org/ontology/SC/PipeServiceEquipment-product	Pipe Service Equipment	http://example.org/ontology/SC/newtechsystems_dhs-company-inst	New Tech Systems, Inc.
+http://example.org/ontology/SC/PipeThreadCleaningEquipment-product	Pipe Thread Cleaning Equipment	http://example.org/ontology/SC/newtechsystems_dhs-company-inst	New Tech Systems, Inc.
+http://example.org/ontology/SC/Blowpipe-product	Blowpipe	http://example.org/ontology/SC/nolinsteel_mskg-company-inst	Nolin Steel
+http://example.org/ontology/SC/PipeThread-product	Pipe Thread	http://example.org/ontology/SC/northernprecisionproducts_dhs-company-inst	Northern Precision Products
+http://example.org/ontology/SC/PipelineSupportStructures-product	Pipeline Support Structures	http://example.org/ontology/SC/northernsteelltd_mskg-company-inst	Northern Steel Ltd.
+http://example.org/ontology/SC/Pipes-product	Pipes	http://example.org/ontology/SC/northlandplastics_mskg-company-inst	Northland Plastics, Inc.
+http://example.org/ontology/SC/ExhaustPipes-product	Exhaust Pipes	http://example.org/ontology/SC/novelis_mskg-company-inst	Novelis
+http://example.org/ontology/SC/PipeSupports-product	Pipe Supports	http://example.org/ontology/SC/nugentsteel_dhs-company-inst	Nugent Steel
+http://example.org/ontology/SC/EngineeredSteelWaterPipe-product	Engineered Steel Water Pipe	http://example.org/ontology/SC/nwpipe_dhs-company-inst	Northwest Pipe Company
+http://example.org/ontology/SC/TrenchlessPipe-product	Trenchless Pipe	http://example.org/ontology/SC/nwpipe_dhs-company-inst	Northwest Pipe Company
+http://example.org/ontology/SC/PermalokSteelCasingPipe-product	Permalok Steel Casing Pipe	http://example.org/ontology/SC/nwpipe_dhs-company-inst	Northwest Pipe Company
+http://example.org/ontology/SC/ConcreteJackingPipe-product	Concrete Jacking Pipe	http://example.org/ontology/SC/nwpipe_dhs-company-inst	Northwest Pipe Company
+http://example.org/ontology/SC/RcpReinforcedConcretePipe-product	Rcp Reinforced Concrete Pipe	http://example.org/ontology/SC/nwpipe_dhs-company-inst	Northwest Pipe Company
+http://example.org/ontology/SC/PerfectPipe-product	Perfect Pipe	http://example.org/ontology/SC/nwpipe_dhs-company-inst	Northwest Pipe Company
+http://example.org/ontology/SC/BarwrappedConcretePipe-product	Barwrapped Concrete Pipe	http://example.org/ontology/SC/nwpipe_dhs-company-inst	Northwest Pipe Company
+http://example.org/ontology/SC/PipeSupport-product	Pipe Support	http://example.org/ontology/SC/oatey_dhs-company-inst	Oatey
+http://example.org/ontology/SC/ConcretePipeReinforcement-product	Concrete Pipe Reinforcement	http://example.org/ontology/SC/obrienwire_dhs-company-inst	O'Brien Wire Products
+http://example.org/ontology/SC/PipeWipers-product	Pipe Wipers	http://example.org/ontology/SC/oilstates_dhs-company-inst	Oil States Industries, Inc.
+http://example.org/ontology/SC/DrillPipecasingProtector-product	Drill Pipecasing Protector	http://example.org/ontology/SC/oilstates_dhs-company-inst	Oil States Industries, Inc.
+http://example.org/ontology/SC/SubseaPipelineProducts-product	Subsea Pipeline Products	http://example.org/ontology/SC/oilstates_dhs-company-inst	Oil States Industries, Inc.
+http://example.org/ontology/SC/PipetteTips-product	Pipette Tips	http://example.org/ontology/SC/omni-inc_dhs-company-inst	OMNI INTERNATIONAL, INC.
+http://example.org/ontology/SC/SpiralPipe-product	Spiral Pipe	http://example.org/ontology/SC/omniduct_dhs-company-inst	Omniduct
+http://example.org/ontology/SC/StainlessSteelPipe-product	Stainless Steel Pipe	http://example.org/ontology/SC/onlinemetalsupply_mskg-company-inst	Online Metal Supply, Inc.
+http://example.org/ontology/SC/AluminumPipe-product	Aluminum Pipe	http://example.org/ontology/SC/onlinemetalsupply_mskg-company-inst	Online Metal Supply, Inc.
+http://example.org/ontology/SC/TitaniumTubeAndPipe-product	Titanium Tube And Pipe	http://example.org/ontology/SC/onlinemetalsupply_mskg-company-inst	Online Metal Supply, Inc.
+http://example.org/ontology/SC/CopperRoundTubeAndPipe-product	Copper Round Tube And Pipe	http://example.org/ontology/SC/onlinemetalsupply_mskg-company-inst	Online Metal Supply, Inc.
+http://example.org/ontology/SC/SteelPipe-product	Steel Pipe	http://example.org/ontology/SC/onlinemetalsupply_mskg-company-inst	Online Metal Supply, Inc.
+http://example.org/ontology/SC/ResinPipe-product	Resin Pipe	http://example.org/ontology/SC/ontariodie_dhs-company-inst	Ontario Die International
+http://example.org/ontology/SC/PipeGages-product	Pipe Gages	http://example.org/ontology/SC/osbornproducts_dhs-company-inst	Osborn Products, Inc.
+http://example.org/ontology/SC/LinePipe-product	Line Pipe	http://example.org/ontology/SC/paragonindinc_dhs-company-inst	Paragon Industries, Inc.
+http://example.org/ontology/SC/SprinklerPipe-product	Sprinkler Pipe	http://example.org/ontology/SC/paragonindinc_dhs-company-inst	Paragon Industries, Inc.
+http://example.org/ontology/SC/StandardPipe-product	Standard Pipe	http://example.org/ontology/SC/paragonindinc_dhs-company-inst	Paragon Industries, Inc.
+http://example.org/ontology/SC/PipePiles-product	Pipe Piles	http://example.org/ontology/SC/paragonindinc_dhs-company-inst	Paragon Industries, Inc.
+http://example.org/ontology/SC/TransferPipets-product	Transfer Pipets	http://example.org/ontology/SC/partermedical_dhs-company-inst	Parter Medical Products Incorporated
+http://example.org/ontology/SC/PipeRollerSupports-product	Pipe Roller Supports	http://example.org/ontology/SC/patecurbs_dhs-company-inst	The Pate Company
+http://example.org/ontology/SC/PipeCurbAssemblies-product	Pipe Curb Assemblies	http://example.org/ontology/SC/patecurbs_dhs-company-inst	The Pate Company
+http://example.org/ontology/SC/PipeSeals-product	Pipe Seals	http://example.org/ontology/SC/patecurbs_dhs-company-inst	The Pate Company
+http://example.org/ontology/SC/PipePenetrationProducts-product	Pipe Penetration Products	http://example.org/ontology/SC/patecurbs_dhs-company-inst	The Pate Company
+http://example.org/ontology/SC/Pipe-product	Pipe	http://example.org/ontology/SC/pccforgedproducts_mskg-company-inst	PCC Forged Products
+http://example.org/ontology/SC/ExtrudedSeamlessPipe-product	Extruded Seamless Pipe	http://example.org/ontology/SC/pccforgedproducts_mskg-company-inst	PCC Forged Products
+http://example.org/ontology/SC/PlasticPipe-product	Plastic Pipe	http://example.org/ontology/SC/pcpipe_dhs-company-inst	Pacific Corrugated Pipe Company
+http://example.org/ontology/SC/SteelPipe-product	Steel Pipe	http://example.org/ontology/SC/pcpipe_dhs-company-inst	Pacific Corrugated Pipe Company
+http://example.org/ontology/SC/CorrugatedPolyethylenePipe-product	Corrugated Polyethylene Pipe	http://example.org/ontology/SC/pcpipe_dhs-company-inst	Pacific Corrugated Pipe Company
+http://example.org/ontology/SC/SteelPipeAccessories-product	Steel Pipe Accessories	http://example.org/ontology/SC/pcpipe_dhs-company-inst	Pacific Corrugated Pipe Company
+http://example.org/ontology/SC/PlasticPipeAccessories-product	Plastic Pipe Accessories	http://example.org/ontology/SC/pcpipe_dhs-company-inst	Pacific Corrugated Pipe Company
+http://example.org/ontology/SC/DoubleContainmentPipeSystem-product	Double Containment Pipe System	http://example.org/ontology/SC/permapipe_dhs-company-inst	Perma-Pipe International Holdings, Inc.
+http://example.org/ontology/SC/PipeNipples-product	Pipe Nipples	http://example.org/ontology/SC/phoenixforge_dhs-company-inst	Phoenix Forge Group
+http://example.org/ontology/SC/StainlessSteelConduitPipe-product	Stainless Steel Conduit Pipe	http://example.org/ontology/SC/phoenixforge_dhs-company-inst	Phoenix Forge Group
+http://example.org/ontology/SC/PipeBends-product	Pipe Bends	http://example.org/ontology/SC/pipebends_dhs-company-inst	Metal Works Corporation
+http://example.org/ontology/SC/PipeFlanges-product	Pipe Flanges	http://example.org/ontology/SC/pipebends_dhs-company-inst	Metal Works Corporation
+http://example.org/ontology/SC/HalfpipeCoils-product	Halfpipe Coils	http://example.org/ontology/SC/pipebends_dhs-company-inst	Metal Works Corporation
+http://example.org/ontology/SC/PipeAdaptors-product	Pipe Adaptors	http://example.org/ontology/SC/pipebends_dhs-company-inst	Metal Works Corporation
+http://example.org/ontology/SC/PipeHangers-product	Pipe Hangers	http://example.org/ontology/SC/pipefabricatorsps_dhs-company-inst	Pipe Fabricators
+http://example.org/ontology/SC/SteelPipe-product	Steel Pipe	http://example.org/ontology/SC/pipefabricatorsps_dhs-company-inst	Pipe Fabricators
+http://example.org/ontology/SC/BrassPipe-product	Brass Pipe	http://example.org/ontology/SC/pipefabricatorsps_dhs-company-inst	Pipe Fabricators
+http://example.org/ontology/SC/PipeDope-product	Pipe Dope	http://example.org/ontology/SC/pipefabricatorsps_dhs-company-inst	Pipe Fabricators
+http://example.org/ontology/SC/PipeAndCableLocators-product	Pipe And Cable Locators	http://example.org/ontology/SC/pipehorn_mskg-company-inst	Utility Tool Company Inc.
+http://example.org/ontology/SC/PipeShoes-product	Pipe Shoes	http://example.org/ontology/SC/pipingtech_dhs-company-inst	SWECO FAB., INC.
+http://example.org/ontology/SC/PipeShields-product	Pipe Shields	http://example.org/ontology/SC/pipingtech_dhs-company-inst	SWECO FAB., INC.
+http://example.org/ontology/SC/GuidedPreinsulatedPipeSupports-product	Guided Preinsulated Pipe Supports	http://example.org/ontology/SC/pipingtech_dhs-company-inst	SWECO FAB., INC.
+http://example.org/ontology/SC/InsulatedPipeSupports-product	Insulated Pipe Supports	http://example.org/ontology/SC/pipingtech_dhs-company-inst	SWECO FAB., INC.
+http://example.org/ontology/SC/CryogenicInsulatedPipeSupports-product	Cryogenic Insulated Pipe Supports	http://example.org/ontology/SC/pipingtech_dhs-company-inst	SWECO FAB., INC.
+http://example.org/ontology/SC/CustomHolddownPipeClamps-product	Custom Holddown Pipe Clamps	http://example.org/ontology/SC/pipingtech_dhs-company-inst	SWECO FAB., INC.
+http://example.org/ontology/SC/SwayStrutAndPipeClampAssemblies-product	Sway Strut And Pipe Clamp Assemblies	http://example.org/ontology/SC/pipingtech_dhs-company-inst	SWECO FAB., INC.
+http://example.org/ontology/SC/PreinsulatedPipeSupports-product	Preinsulated Pipe Supports	http://example.org/ontology/SC/pipingtech_dhs-company-inst	SWECO FAB., INC.
+http://example.org/ontology/SC/PipingAlignmentAndPipeStrainSolutions-product	Piping Alignment And Pipe Strain Solutions	http://example.org/ontology/SC/pipingtech_dhs-company-inst	SWECO FAB., INC.
+http://example.org/ontology/SC/StainlessSteelPipe-product	Stainless Steel Pipe	http://example.org/ontology/SC/pittsburghpipe_dhs-company-inst	PITTSBURGH PIPE & SUPPLY CORP.
+http://example.org/ontology/SC/SteelCasingPipe-product	Steel Casing Pipe	http://example.org/ontology/SC/pittsburghpipe_dhs-company-inst	PITTSBURGH PIPE & SUPPLY CORP.
+http://example.org/ontology/SC/LargeDiameterRwSteelPipe-product	Large Diameter Rw Steel Pipe	http://example.org/ontology/SC/pittsburghpipe_dhs-company-inst	PITTSBURGH PIPE & SUPPLY CORP.
+http://example.org/ontology/SC/SteelPilePipe-product	Steel Pile Pipe	http://example.org/ontology/SC/pittsburghpipe_dhs-company-inst	PITTSBURGH PIPE & SUPPLY CORP.
+http://example.org/ontology/SC/RatholeCasingPipe-product	Rathole Casing Pipe	http://example.org/ontology/SC/pittsburghpipe_dhs-company-inst	PITTSBURGH PIPE & SUPPLY CORP.
+http://example.org/ontology/SC/SoilfreezingPipe-product	Soilfreezing Pipe	http://example.org/ontology/SC/pittsburghpipe_dhs-company-inst	PITTSBURGH PIPE & SUPPLY CORP.
+http://example.org/ontology/SC/GeothermalPipe-product	Geothermal Pipe	http://example.org/ontology/SC/pittsburghpipe_dhs-company-inst	PITTSBURGH PIPE & SUPPLY CORP.
+http://example.org/ontology/SC/ThreadedCoupledSteelCasingPipe-product	Threaded  Coupled Steel Casing Pipe	http://example.org/ontology/SC/pittsburghpipe_dhs-company-inst	PITTSBURGH PIPE & SUPPLY CORP.
+http://example.org/ontology/SC/PipelineReinforcementSleeves-product	Pipeline Reinforcement Sleeves	http://example.org/ontology/SC/plasmatec_mskg-company-inst	Plasma-Tec Industries Ltd.
+http://example.org/ontology/SC/Pipe-product	Pipe	http://example.org/ontology/SC/plasticstoragetanks_mskg-company-inst	Bailiff Enterprises, Inc.
+http://example.org/ontology/SC/SpiralPipe-product	Spiral Pipe	http://example.org/ontology/SC/plenumsplus_dhs-company-inst	Plenums Plus
+http://example.org/ontology/SC/PlasticPipePlugs-product	Plastic Pipe Plugs	http://example.org/ontology/SC/polymermolding_mskg-company-inst	Polymer Molding Inc.
+http://example.org/ontology/SC/Pipes-product	Pipes	http://example.org/ontology/SC/ppmmach_mskg-company-inst	Piedmont Precision Machine Co., Inc.
+http://example.org/ontology/SC/LedLightPipe-product	Led Light Pipe	http://example.org/ontology/SC/precisetooling_mskg-company-inst	Precise Tooling Solutions, Inc.
+http://example.org/ontology/SC/PipePlugs-product	Pipe Plugs	http://example.org/ontology/SC/precisionfittings_dhs-company-inst	Precision Fittings
+http://example.org/ontology/SC/StandardPipePlugs-product	Standard Pipe Plugs	http://example.org/ontology/SC/precisionfittings_dhs-company-inst	Precision Fittings
+http://example.org/ontology/SC/SpecialPipePlugs-product	Special Pipe Plugs	http://example.org/ontology/SC/precisionfittings_dhs-company-inst	Precision Fittings
+http://example.org/ontology/SC/MsMilitaryPipePlugs-product	Ms Military Pipe Plugs	http://example.org/ontology/SC/precisionfittings_dhs-company-inst	Precision Fittings
+http://example.org/ontology/SC/PipePlugs-product	Pipe Plugs	http://example.org/ontology/SC/precisionperformanceinc_dhs-company-inst	Precision Performance Inc.
+http://example.org/ontology/SC/PipeAdapters-product	Pipe Adapters	http://example.org/ontology/SC/precisionperformanceinc_dhs-company-inst	Precision Performance Inc.
+http://example.org/ontology/SC/ShallowWaterPipelines-product	Shallow Water Pipelines	http://example.org/ontology/SC/prem-ind_dhs-company-inst	Premier Industries, Inc.
+http://example.org/ontology/SC/HdpePipe-product	Hdpe Pipe	http://example.org/ontology/SC/premiummanufacturing_mskg-company-inst	Premium Manufacturing, LLC
+http://example.org/ontology/SC/Pipes-product	Pipes	http://example.org/ontology/SC/pridepolishing_dhs-company-inst	Pride Polishing, Inc.
+http://example.org/ontology/SC/WorksPipe-product	Works Pipe	http://example.org/ontology/SC/procircuit_dhs-company-inst	Pro Circuit
+http://example.org/ontology/SC/PlatinumPipes-product	Platinum Pipes	http://example.org/ontology/SC/procircuit_dhs-company-inst	Pro Circuit
+http://example.org/ontology/SC/StainlessSteelHeadPipes-product	Stainless Steel Head Pipes	http://example.org/ontology/SC/procircuit_dhs-company-inst	Pro Circuit
+http://example.org/ontology/SC/StrokePlatinumPipesAtv-product	Stroke Platinum Pipes Atv	http://example.org/ontology/SC/procircuit_dhs-company-inst	Pro Circuit
+http://example.org/ontology/SC/BraidedPipeConnectors-product	Braided Pipe Connectors	http://example.org/ontology/SC/procoproducts_dhs-company-inst	Proco Products, Inc.
+http://example.org/ontology/SC/PipePenetrationSeals-product	Pipe Penetration Seals	http://example.org/ontology/SC/procoproducts_dhs-company-inst	Proco Products, Inc.
+http://example.org/ontology/SC/SpiralPipe-product	Spiral Pipe	http://example.org/ontology/SC/profabsm_dhs-company-inst	Pro-Fab Sheet Metal
+http://example.org/ontology/SC/DoubleWallSpiralPipe-product	Double Wall Spiral Pipe	http://example.org/ontology/SC/profabsm_dhs-company-inst	Pro-Fab Sheet Metal
+http://example.org/ontology/SC/LowPressurePipe-product	Low Pressure Pipe	http://example.org/ontology/SC/profabsm_dhs-company-inst	Pro-Fab Sheet Metal
+http://example.org/ontology/SC/OvalSpiralPipe-product	Oval Spiral Pipe	http://example.org/ontology/SC/profabsm_dhs-company-inst	Pro-Fab Sheet Metal
+http://example.org/ontology/SC/RepairPipeParts-product	Repair Pipe Parts	http://example.org/ontology/SC/proflex_mskg-company-inst	Pro-Flex Rubber
+http://example.org/ontology/SC/FlexibleLightPipes-product	Flexible Light Pipes	http://example.org/ontology/SC/i-fiberoptics_az-company-inst	Industrial Fiber Optics, Inc.
+http://example.org/ontology/SC/CustomLightPipes-product	Custom Light Pipes	http://example.org/ontology/SC/i-fiberoptics_az-company-inst	Industrial Fiber Optics, Inc.
+http://example.org/ontology/SC/LightPipeEvaluationKits-product	Light Pipe Evaluation Kits	http://example.org/ontology/SC/i-fiberoptics_az-company-inst	Industrial Fiber Optics, Inc.
+http://example.org/ontology/SC/CarbonsealPipeVesselRepair-product	Carbonseal Pipe  Vessel Repair	http://example.org/ontology/SC/hj3_az-company-inst	HJ3 Composite Technologies
+http://example.org/ontology/SC/CarbonsealPipelineRepair-product	Carbonseal Pipeline Repair	http://example.org/ontology/SC/hj3_az-company-inst	HJ3 Composite Technologies
+http://example.org/ontology/SC/GlasssealMCUPipeRepair-product	Glassseal MCU Pipe Repair	http://example.org/ontology/SC/hj3_az-company-inst	HJ3 Composite Technologies
+http://example.org/ontology/SC/LinedPipe-product	Lined Pipe	http://example.org/ontology/SC/craneco_az-company-inst	Crane Company
+http://example.org/ontology/SC/PipeConnectors-product	Pipe Connectors	http://example.org/ontology/SC/craneco_az-company-inst	Crane Company
+http://example.org/ontology/SC/ExhaustPipes-product	Exhaust Pipes	http://example.org/ontology/SC/fbmfg_az-company-inst	F&B MFG LLC
+http://example.org/ontology/SC/ProcessPipeSystems-product	Process Pipe Systems	http://example.org/ontology/SC/valormissioncritical_az-company-inst	Valor Mission Critical
+http://example.org/ontology/SC/PipeandVesselSystems-product	Pipe and Vessel Systems	http://example.org/ontology/SC/valormissioncritical_az-company-inst	Valor Mission Critical
+http://example.org/ontology/SC/PipeMedicRepairSystems-product	PipeMedic Repair Systems	http://example.org/ontology/SC/quakewrap_az-company-inst	QuakeWrap, Inc.
+http://example.org/ontology/SC/StifPipe-product	StifPipe	http://example.org/ontology/SC/quakewrap_az-company-inst	QuakeWrap, Inc.
+http://example.org/ontology/SC/InfinitPipe-product	InfinitPipe	http://example.org/ontology/SC/quakewrap_az-company-inst	QuakeWrap, Inc.
+http://example.org/ontology/SC/HeatPipeTechnology-product	Heat Pipe Technology	http://example.org/ontology/SC/air2o_az-company-inst	Air2O
+http://example.org/ontology/SC/DualHeatPipeTechnologyDHP-product	Dual Heat Pipe Technology DHP	http://example.org/ontology/SC/air2o_az-company-inst	Air2O
+http://example.org/ontology/SC/ACOStainlessSteelPipe-product	ACO Stainless Steel Pipe	http://example.org/ontology/SC/acousa_az-company-inst	ACO, Inc.
+http://example.org/ontology/SC/VitrifiedClayPipeVCP-product	Vitrified Clay Pipe VCP	http://example.org/ontology/SC/buildingproductscompany_az-company-inst	Building Products Company LLC
+http://example.org/ontology/SC/SteelPipe-product	Steel Pipe	http://example.org/ontology/SC/kloecknermetals_az-company-inst	Kloeckner Metals Corporation
+http://example.org/ontology/SC/ASteelPipeGradeB-product	A Steel Pipe Grade B	http://example.org/ontology/SC/kloecknermetals_az-company-inst	Kloeckner Metals Corporation
+http://example.org/ontology/SC/ASteelPipeGradeC-product	A Steel Pipe Grade C	http://example.org/ontology/SC/kloecknermetals_az-company-inst	Kloeckner Metals Corporation
+http://example.org/ontology/SC/SpiralPipe-product	Spiral Pipe	http://example.org/ontology/SC/kolstenindustrial_az-company-inst	Kolsten Industrial
+http://example.org/ontology/SC/Extrudedseamlesspipe-product	Extruded seamless pipe	http://example.org/ontology/SC/precast_az-company-inst	Precision Castparts Corp.
+http://example.org/ontology/SC/IntercoolerPipes-product	Intercooler Pipes	http://example.org/ontology/SC/pmfsuspension_az-company-inst	PMF Suspension
+http://example.org/ontology/SC/PipeGaskets-product	Pipe Gaskets	http://example.org/ontology/SC/gore_az-company-inst	Gore
+http://example.org/ontology/SC/ExhaustPipes-product	Exhaust Pipes	http://example.org/ontology/SC/hummelengines_az-company-inst	Hummel Engines
+http://example.org/ontology/SC/PipeWrap-product	Pipe Wrap	http://example.org/ontology/SC/foxgal_az-company-inst	Foxgal
+http://example.org/ontology/SC/ExternalStaticPipes-product	External Static Pipes	http://example.org/ontology/SC/waterlinecontrols_az-company-inst	Waterline ControlsÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢
+http://example.org/ontology/SC/InternalStaticPipes-product	Internal Static Pipes	http://example.org/ontology/SC/waterlinecontrols_az-company-inst	Waterline ControlsÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢
+http://example.org/ontology/SC/Pipe-product	Pipe	http://example.org/ontology/SC/upgllc_az-company-inst	UPG Enterprises LLC
+http://example.org/ontology/SC/Pipe-product	Pipe	http://example.org/ontology/SC/a1pma_az-company-inst	A1 Precision Metal & Aerospace, LLC
+http://example.org/ontology/SC/PipeLiningSystems-product	Pipe Lining Systems	http://example.org/ontology/SC/corroeng_az-company-inst	Corrosion Engineering
+http://example.org/ontology/SC/DrillPipe-product	Drill Pipe	http://example.org/ontology/SC/billjohnsonequipment_az-company-inst	Bill Johnson Equipment
+http://example.org/ontology/SC/Valves,PipeandFittings-product	Valves, Pipe and Fittings	http://example.org/ontology/SC/remichel_d&b-company-inst	R.E. Michel Company, LLC
+http://example.org/ontology/SC/VentPipes-product	Vent Pipes	http://example.org/ontology/SC/pressurecooker-canner_d&b-company-inst	Pressure Cooker Canner Co.
+http://example.org/ontology/SC/PipeLagging-product	Pipe Lagging	http://example.org/ontology/SC/techlite_d&b-company-inst	Techlite
+http://example.org/ontology/SC/PipeBeddingSand-product	Pipe Bedding Sand	http://example.org/ontology/SC/snsconcrete_d&b-company-inst	s & s concrete
+http://example.org/ontology/SC/Pipes-product	Pipes	http://example.org/ontology/SC/steelaz_d&b-company-inst	Parsons Steel Builders
+http://example.org/ontology/SC/Bagpipes-product	Bagpipes	http://example.org/ontology/SC/thefolkshop_d&b-company-inst	The Folk Shop
+http://example.org/ontology/SC/PipeBendingEquipment-product	Pipe Bending Equipment	http://example.org/ontology/SC/taigtools_d&b-company-inst	Taig Tools
+http://example.org/ontology/SC/Cured-in-PlacePipeLining(CIPP)-product	Cured-in-Place Pipe Lining (CIPP)	http://example.org/ontology/SC/textechindustries_d&b-company-inst	Tex Tech Industries
+http://example.org/ontology/SC/ProcessPipe-product	Process Pipe	http://example.org/ontology/SC/strictlycustommetals_d&b-company-inst	Strictly Custom Metals, LLC
+http://example.org/ontology/SC/Pipes/Tubes-product	Pipes/Tubes	http://example.org/ontology/SC/ucgenergy_d&b-company-inst	United Capital Group Energy L.L.C
+http://example.org/ontology/SC/FillPipeTags-product	Fill Pipe Tags	http://example.org/ontology/SC/unitedsign_d&b-company-inst	unitedsign
+http://example.org/ontology/SC/PVCGravitySewerPipe-product	PVC Gravity Sewer Pipe	http://example.org/ontology/SC/westlakepipe_d&b-company-inst	Westlake Pipe & Fittings
+http://example.org/ontology/SC/PVCPressurePipe-product	PVC Pressure Pipe	http://example.org/ontology/SC/westlakepipe_d&b-company-inst	Westlake Pipe & Fittings
+http://example.org/ontology/SC/FoamCorePVCPipe-product	Foam Core PVC Pipe	http://example.org/ontology/SC/westlakepipe_d&b-company-inst	Westlake Pipe & Fittings
+http://example.org/ontology/SC/PVCSewer&DrainPipe-product	PVC Sewer & Drain Pipe	http://example.org/ontology/SC/westlakepipe_d&b-company-inst	Westlake Pipe & Fittings
+http://example.org/ontology/SC/PVCIrrigationPipe-product	PVC Irrigation Pipe	http://example.org/ontology/SC/westlakepipe_d&b-company-inst	Westlake Pipe & Fittings
+http://example.org/ontology/SC/PVCDropPipeSystems-product	PVC Drop Pipe Systems	http://example.org/ontology/SC/westlakepipe_d&b-company-inst	Westlake Pipe & Fittings
+http://example.org/ontology/SC/MagneticUrethanePipePatches-product	Magnetic Urethane Pipe Patches	http://example.org/ontology/SC/unifiedscreening_d&b-company-inst	Unified Screening & Crushing
+http://example.org/ontology/SC/Pipettes-product	Pipettes	http://example.org/ontology/SC/thermofisher_d&b-company-inst	thermofisher
+http://example.org/ontology/SC/Pipettetips-product	Pipette tips	http://example.org/ontology/SC/thermofisher_d&b-company-inst	thermofisher
+http://example.org/ontology/SC/Serologicalpipettes-product	Serological pipettes	http://example.org/ontology/SC/thermofisher_d&b-company-inst	thermofisher
+http://example.org/ontology/SC/LinedPipe-product	Lined Pipe	http://example.org/ontology/SC/townley_d&b-company-inst	Townley Engineering and Manufacturing Co., Inc.
+http://example.org/ontology/SC/RubberLinedPipe-product	Rubber Lined Pipe	http://example.org/ontology/SC/townley_d&b-company-inst	Townley Engineering and Manufacturing Co., Inc.
+http://example.org/ontology/SC/PipeFittings-product	Pipe Fittings	http://example.org/ontology/SC/vanmarckeplumbingsupply_d&b-company-inst	Van Marcke Plumbing Supply
+http://example.org/ontology/SC/Pipe-product	Pipe	http://example.org/ontology/SC/westernfencecompany_d&b-company-inst	Western Fence Company, Inc.
+http://example.org/ontology/SC/CodePipe-product	Code Pipe	http://example.org/ontology/SC/integrityindustrialservices_d&b-company-inst	Integrity Industrial Services
+http://example.org/ontology/SC/StandpipeLock-product	Standpipe Lock	http://example.org/ontology/SC/knoxbox_d&b-company-inst	knoxbox
+http://example.org/ontology/SC/Pipe-product	Pipe	http://example.org/ontology/SC/jet-pipe_d&b-company-inst	Jet Pipe Industries
+http://example.org/ontology/SC/CPVCPipe-product	CPVC Pipe	http://example.org/ontology/SC/jet-pipe_d&b-company-inst	Jet Pipe Industries
+http://example.org/ontology/SC/ConcretePipe-product	Concrete Pipe	http://example.org/ontology/SC/jensenprecast_d&b-company-inst	Jensen Precast
+http://example.org/ontology/SC/PipeInsulation-product	Pipe Insulation	http://example.org/ontology/SC/hsmsolutions_d&b-company-inst	HSM Solutions
+http://example.org/ontology/SC/PipeWelding-product	Pipe Welding	http://example.org/ontology/SC/mansellwelding_d&b-company-inst	Mansell Welding Inc.
+http://example.org/ontology/SC/BlackPipe-product	Black Pipe	http://example.org/ontology/SC/mikesmetalworks_d&b-company-inst	mike's metal works
+http://example.org/ontology/SC/SewerPipes-product	Sewer Pipes	http://example.org/ontology/SC/mesaaz_d&b-company-inst	mesaaz.gov
+http://example.org/ontology/SC/PipeBlasters-product	Pipe Blasters	http://example.org/ontology/SC/lsindustries_d&b-company-inst	Little Swede Industries
+http://example.org/ontology/SC/AutodropPipettes-product	Autodrop Pipettes	http://example.org/ontology/SC/microdrop_d&b-company-inst	Microdrop Technologies GmbH
+http://example.org/ontology/SC/TubeandPipeSystems-product	Tube and Pipe Systems	http://example.org/ontology/SC/polysoude_d&b-company-inst	Polysoude
+http://example.org/ontology/SC/PipeFabrication-product	Pipe Fabrication	http://example.org/ontology/SC/ppsphx_d&b-company-inst	Professional Piping Systems, LLC
+http://example.org/ontology/SC/CementMortarLinedPipe-product	Cement Mortar Lined Pipe	http://example.org/ontology/SC/ppsphx_d&b-company-inst	Professional Piping Systems, LLC
+http://example.org/ontology/SC/CNCPipe-product	CNC Pipe	http://example.org/ontology/SC/ppsphx_d&b-company-inst	Professional Piping Systems, LLC
+http://example.org/ontology/SC/APUExhaustTailpipe-product	APU Exhaust Tailpipe	http://example.org/ontology/SC/precise-metals_d&b-company-inst	Precise Metal Products LLC
+http://example.org/ontology/SC/PlasticPipeSystems-product	Plastic Pipe Systems	http://example.org/ontology/SC/philipsplastics_d&b-company-inst	philip's plastics, ltd.
+http://example.org/ontology/SC/PVCPipe-product	PVC Pipe	http://example.org/ontology/SC/philipsplastics_d&b-company-inst	philip's plastics, ltd.
+http://example.org/ontology/SC/PVDFPipe-product	PVDF Pipe	http://example.org/ontology/SC/philipsplastics_d&b-company-inst	philip's plastics, ltd.
+http://example.org/ontology/SC/ABSPipe-product	ABS Pipe	http://example.org/ontology/SC/philipsplastics_d&b-company-inst	philip's plastics, ltd.
+http://example.org/ontology/SC/PolypropylenePipe-product	Polypropylene Pipe	http://example.org/ontology/SC/philipsplastics_d&b-company-inst	philip's plastics, ltd.
+http://example.org/ontology/SC/PipeSpools(Manifolds)-product	Pipe Spools (Manifolds)	http://example.org/ontology/SC/philipsplastics_d&b-company-inst	philip's plastics, ltd.
+http://example.org/ontology/SC/ConcretePipe-product	Concrete Pipe	http://example.org/ontology/SC/oldcastleinfrastructure_d&b-company-inst	oldcastleinfrastructure
+http://example.org/ontology/SC/PlasticPipeandFittings-product	Plastic Pipe and Fittings	http://example.org/ontology/SC/perkinsprecast_d&b-company-inst	Perkins Precast
+http://example.org/ontology/SC/Pipettes/PipetteTips-product	Pipettes/Pipette Tips	http://example.org/ontology/SC/nolato_d&b-company-inst	nolato
+http://example.org/ontology/SC/Pipe-product	Pipe	http://example.org/ontology/SC/chukarpts_d&b-company-inst	Chukar PTS LLC
+http://example.org/ontology/SC/WaterPipes-product	Water Pipes	http://example.org/ontology/SC/borderprecastinc_d&b-company-inst	Border Precast Inc.
+http://example.org/ontology/SC/SewagePipes-product	Sewage Pipes	http://example.org/ontology/SC/borderprecastinc_d&b-company-inst	Border Precast Inc.
+http://example.org/ontology/SC/StainlessSteelPipe-product	Stainless Steel Pipe	http://example.org/ontology/SC/calsierrapipe_d&b-company-inst	Cal-Sierra Pipe, LLC
+http://example.org/ontology/SC/CorrugatedPlasticPipe-product	Corrugated Plastic Pipe	http://example.org/ontology/SC/calsierrapipe_d&b-company-inst	Cal-Sierra Pipe, LLC
+http://example.org/ontology/SC/SteelPipe-product	Steel Pipe	http://example.org/ontology/SC/calsierrapipe_d&b-company-inst	Cal-Sierra Pipe, LLC
+http://example.org/ontology/SC/PipeFittings-product	Pipe Fittings	http://example.org/ontology/SC/calsierrapipe_d&b-company-inst	Cal-Sierra Pipe, LLC
+http://example.org/ontology/SC/PerforatedPipe-product	Perforated Pipe	http://example.org/ontology/SC/calsierrapipe_d&b-company-inst	Cal-Sierra Pipe, LLC
+http://example.org/ontology/SC/LinedandCoatedPipe-product	Lined and Coated Pipe	http://example.org/ontology/SC/calsierrapipe_d&b-company-inst	Cal-Sierra Pipe, LLC
+http://example.org/ontology/SC/GaugePipe-product	Gauge Pipe	http://example.org/ontology/SC/calsierrapipe_d&b-company-inst	Cal-Sierra Pipe, LLC
+http://example.org/ontology/SC/RolledandWeldedCarbonSteelPipe-product	Rolled and Welded Carbon Steel Pipe	http://example.org/ontology/SC/calsierrapipe_d&b-company-inst	Cal-Sierra Pipe, LLC
+http://example.org/ontology/SC/Schedule40PVCPipe-product	Schedule 40 PVC Pipe	http://example.org/ontology/SC/cantexinc_d&b-company-inst	Cantex Inc.
+http://example.org/ontology/SC/Schedule80PVCPipe-product	Schedule 80 PVC Pipe	http://example.org/ontology/SC/cantexinc_d&b-company-inst	Cantex Inc.
+http://example.org/ontology/SC/PipeSupports-product	Pipe Supports	http://example.org/ontology/SC/csssteelfab_d&b-company-inst	CSS Steel Fabrication
+http://example.org/ontology/SC/IndianPeacePipePerformanceExhaust-product	Indian Peace Pipe Performance Exhaust	http://example.org/ontology/SC/dirtybirdconcepts_d&b-company-inst	Dirty Bird Concepts
+http://example.org/ontology/SC/SpiralPipe-product	Spiral Pipe	http://example.org/ontology/SC/empiremetalproducts_d&b-company-inst	Empire Metal Products
+http://example.org/ontology/SC/RoboticPipettingPlatforms-product	Robotic Pipetting Platforms	http://example.org/ontology/SC/dynamicdevices_d&b-company-inst	Dynamic Devices
+http://example.org/ontology/SC/VolumeVerifiedPipetting(VVP)Tools-product	Volume Verified Pipetting (VVP) Tools	http://example.org/ontology/SC/dynamicdevices_d&b-company-inst	Dynamic Devices
+http://example.org/ontology/SC/StandardTechnology(ST)PipettingTools-product	Standard Technology (ST) Pipetting Tools	http://example.org/ontology/SC/dynamicdevices_d&b-company-inst	Dynamic Devices
+http://example.org/ontology/SC/PVCPressurePipe-product	PVC Pressure Pipe	http://example.org/ontology/SC/cresline_d&b-company-inst	Cresline Plastic Pipe Co., Inc.
+http://example.org/ontology/SC/PVCIrrigationPipe-product	PVC Irrigation Pipe	http://example.org/ontology/SC/cresline_d&b-company-inst	Cresline Plastic Pipe Co., Inc.
+http://example.org/ontology/SC/PolyethyleneFlexiblePipe-product	Polyethylene Flexible Pipe	http://example.org/ontology/SC/cresline_d&b-company-inst	Cresline Plastic Pipe Co., Inc.
+http://example.org/ontology/SC/Drain,Waste,andVentPipe-product	Drain, Waste, and Vent Pipe	http://example.org/ontology/SC/cresline_d&b-company-inst	Cresline Plastic Pipe Co., Inc.
+http://example.org/ontology/SC/PVCDrainandSewerPipe-product	PVC Drain and Sewer Pipe	http://example.org/ontology/SC/cresline_d&b-company-inst	Cresline Plastic Pipe Co., Inc.
+http://example.org/ontology/SC/FlowguardGoldCPVCPipe-product	Flowguard Gold CPVC Pipe	http://example.org/ontology/SC/cresline_d&b-company-inst	Cresline Plastic Pipe Co., Inc.
+http://example.org/ontology/SC/PVCWellCasingandThreadedDropPipe-product	PVC Well Casing and Threaded Drop Pipe	http://example.org/ontology/SC/cresline_d&b-company-inst	Cresline Plastic Pipe Co., Inc.
+http://example.org/ontology/SC/PVCGasketPressurePipe-product	PVC Gasket Pressure Pipe	http://example.org/ontology/SC/cresline_d&b-company-inst	Cresline Plastic Pipe Co., Inc.
+http://example.org/ontology/SC/PVCElectricalConduitPipe-product	PVC Electrical Conduit Pipe	http://example.org/ontology/SC/cresline_d&b-company-inst	Cresline Plastic Pipe Co., Inc.
+http://example.org/ontology/SC/PVCSchedule80PressurePipe-product	PVC Schedule 80 Pressure Pipe	http://example.org/ontology/SC/cresline_d&b-company-inst	Cresline Plastic Pipe Co., Inc.
+http://example.org/ontology/SC/PVCPressurePipe-product	PVC Pressure Pipe	http://example.org/ontology/SC/dpcpipe_d&b-company-inst	Diamond Plastics Corporation
+http://example.org/ontology/SC/PVCIrrigationPipe-product	PVC Irrigation Pipe	http://example.org/ontology/SC/dpcpipe_d&b-company-inst	Diamond Plastics Corporation
+http://example.org/ontology/SC/PVCSewerPipe-product	PVC Sewer Pipe	http://example.org/ontology/SC/dpcpipe_d&b-company-inst	Diamond Plastics Corporation
+http://example.org/ontology/SC/Solid-WallPVCPipe-product	Solid-Wall PVC Pipe	http://example.org/ontology/SC/dpcpipe_d&b-company-inst	Diamond Plastics Corporation
+http://example.org/ontology/SC/GasketedPVCPipe-product	Gasketed PVC Pipe	http://example.org/ontology/SC/dpcpipe_d&b-company-inst	Diamond Plastics Corporation
+http://example.org/ontology/SC/Sani-21Ã%C2%83Â%C2%83Ã%C2%82Â%C2%83Ã%C2%83Â%C2%82Ã%C2%82Â¢Ã%C2%83Â%C2%83Ã%C2%82Â%C2%82Ã%C2%83Â%C2%82Ã%C2%82Â%C2%84Ã%C2%83Â%C2%83Ã%C2%82Â%C2%82Ã%C2%83Â%C2%82Ã%C2%82Â¢SewerPipe-product	Sani-21ÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ Sewer Pipe	http://example.org/ontology/SC/dpcpipe_d&b-company-inst	Diamond Plastics Corporation
+http://example.org/ontology/SC/C900PressurePipe-product	C900 Pressure Pipe	http://example.org/ontology/SC/dpcpipe_d&b-company-inst	Diamond Plastics Corporation
+http://example.org/ontology/SC/C900/Trans-21Ã%C2%83Â%C2%83Ã%C2%82Â%C2%83Ã%C2%83Â%C2%82Ã%C2%82Â¢Ã%C2%83Â%C2%83Ã%C2%82Â%C2%82Ã%C2%83Â%C2%82Ã%C2%82Â%C2%84Ã%C2%83Â%C2%83Ã%C2%82Â%C2%82Ã%C2%83Â%C2%82Ã%C2%82Â¢Pipe-product	C900/Trans-21ÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ Pipe	http://example.org/ontology/SC/dpcpipe_d&b-company-inst	Diamond Plastics Corporation
+http://example.org/ontology/SC/Lok-21Ã%C2%83Â%C2%83Ã%C2%82Â%C2%83Ã%C2%83Â%C2%82Ã%C2%82Â¢Ã%C2%83Â%C2%83Ã%C2%82Â%C2%82Ã%C2%83Â%C2%82Ã%C2%82Â%C2%84Ã%C2%83Â%C2%83Ã%C2%82Â%C2%82Ã%C2%83Â%C2%82Ã%C2%82Â¢Pipe-product	Lok-21ÃÂÃÂÃÂÃÂ¢ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¢ Pipe	http://example.org/ontology/SC/dpcpipe_d&b-company-inst	Diamond Plastics Corporation
+http://example.org/ontology/SC/PIP(PlasticIrrigationPipe)-product	PIP (Plastic Irrigation Pipe)	http://example.org/ontology/SC/dpcpipe_d&b-company-inst	Diamond Plastics Corporation
+http://example.org/ontology/SC/Components(Pipes,Fittings,Valves)-product	Components (Pipes, Fittings, Valves)	http://example.org/ontology/SC/fusionhpx_d&b-company-inst	Fusion HPX
+http://example.org/ontology/SC/PipeJacks-product	Pipe Jacks	http://example.org/ontology/SC/getmetalbent_d&b-company-inst	Get Metal Bent
+http://example.org/ontology/SC/FRPPipeHeaders-product	FRP Pipe Headers	http://example.org/ontology/SC/fibracan_d&b-company-inst	Fibracan
+http://example.org/ontology/SC/Pipe-product	Pipe	http://example.org/ontology/SC/gracesteelandfab_d&b-company-inst	Grace Steel & Fabrication, LLC
+http://example.org/ontology/SC/FiberglassPipe-product	Fiberglass Pipe	http://example.org/ontology/SC/georgeyardley_d&b-company-inst	George Yardley Company
+http://example.org/ontology/SC/WaterworksPipe-product	Waterworks Pipe	http://example.org/ontology/SC/jmeagle_d&b-company-inst	JM Eagle
+http://example.org/ontology/SC/HDPEPressurePipe-product	HDPE Pressure Pipe	http://example.org/ontology/SC/jmeagle_d&b-company-inst	JM Eagle
+http://example.org/ontology/SC/IrrigationPipe-product	Irrigation Pipe	http://example.org/ontology/SC/jmeagle_d&b-company-inst	JM Eagle
+http://example.org/ontology/SC/SewerPipeandFittings-product	Sewer Pipe and Fittings	http://example.org/ontology/SC/jmeagle_d&b-company-inst	JM Eagle
+http://example.org/ontology/SC/PlumbingPipe-product	Plumbing Pipe	http://example.org/ontology/SC/jmeagle_d&b-company-inst	JM Eagle
+http://example.org/ontology/SC/PolyvinylChloride(PVC)Pipe-product	Polyvinyl Chloride (PVC) Pipe	http://example.org/ontology/SC/jmeagle_d&b-company-inst	JM Eagle
+http://example.org/ontology/SC/Polyethylene(PE)Pipe-product	Polyethylene (PE) Pipe	http://example.org/ontology/SC/jmeagle_d&b-company-inst	JM Eagle
+http://example.org/ontology/SC/GravitySewerPipe-product	Gravity Sewer Pipe	http://example.org/ontology/SC/jmeagle_d&b-company-inst	JM Eagle
+http://example.org/ontology/SC/GasSleevePipe-product	Gas Sleeve Pipe	http://example.org/ontology/SC/jmeagle_d&b-company-inst	JM Eagle
+http://example.org/ontology/SC/HDPEWaterServicePipe-product	HDPE Water Service Pipe	http://example.org/ontology/SC/jmeagle_d&b-company-inst	JM Eagle
+http://example.org/ontology/SC/HDPEGasDistributionPipe-product	HDPE Gas Distribution Pipe	http://example.org/ontology/SC/jmeagle_d&b-company-inst	JM Eagle
+http://example.org/ontology/SC/PipeFence-product	Pipe Fence	http://example.org/ontology/SC/baremetalfabaz_d&b-company-inst	Bare Metal Fabrication
+http://example.org/ontology/SC/DrillPipeFencing-product	Drill Pipe Fencing	http://example.org/ontology/SC/baremetalfabaz_d&b-company-inst	Bare Metal Fabrication
+http://example.org/ontology/SC/PipeTubing&Insulation-product	Pipe Tubing & Insulation	http://example.org/ontology/SC/appliancepartscompany_d&b-company-inst	appliancepartscompany
+http://example.org/ontology/SC/PipeTapes-product	Pipe Tapes	http://example.org/ontology/SC/appliancepartscompany_d&b-company-inst	appliancepartscompany
+http://example.org/ontology/SC/PipeThreadSealant-product	Pipe Thread Sealant	http://example.org/ontology/SC/appliancepartscompany_d&b-company-inst	appliancepartscompany
+http://example.org/ontology/SC/RiserPipes&WireGuards-product	Riser Pipes & Wire Guards	http://example.org/ontology/SC/amphenolbroadband_d&b-company-inst	Amphenol Broadband Solutions
+http://example.org/ontology/SC/PlasticPipe-product	Plastic Pipe	http://example.org/ontology/SC/ameriflowwater_d&b-company-inst	Ameriflow Water Systems
+http://example.org/ontology/SC/DuctandPipe-product	Duct and Pipe	http://example.org/ontology/SC/advancedlining_d&b-company-inst	Advanced Lining Solutions, Inc.
+http://example.org/ontology/SC/PipeProducts-product	Pipe Products	http://example.org/ontology/SC/abl-services_d&b-company-inst	ABL Services, Inc.
+http://example.org/ontology/SC/AbrasionResistantPipe-product	Abrasion Resistant Pipe	http://example.org/ontology/SC/abl-services_d&b-company-inst	ABL Services, Inc.
+http://example.org/ontology/SC/TrenchlessPipeReplacement-product	Trenchless Pipe Replacement	http://example.org/ontology/SC/americanleakdetection_d&b-company-inst	American Leak Detection
+http://example.org/ontology/SC/Cat/TestPipes-product	Cat/Test Pipes	http://example.org/ontology/SC/agencypower_d&b-company-inst	Agency Power
+http://example.org/ontology/SC/PolyflexPressurePipe-product	Polyflex Pressure Pipe	http://example.org/ontology/SC/adspipe_d&b-company-inst	Advanced Drainage Systems
+http://example.org/ontology/SC/UtilityIPSPipe-product	Utility IPS Pipe	http://example.org/ontology/SC/adspipe_d&b-company-inst	Advanced Drainage Systems
+http://example.org/ontology/SC/PotableIPSPipe-product	Potable IPS Pipe	http://example.org/ontology/SC/adspipe_d&b-company-inst	Advanced Drainage Systems
+http://example.org/ontology/SC/SteelDrillingPipe-product	Steel Drilling Pipe	http://example.org/ontology/SC/blacknitride_d&b-company-inst	H&M Metal Processing
+http://example.org/ontology/SC/ExhaustManifold/PipeKits-product	Exhaust Manifold / Pipe Kits	http://example.org/ontology/SC/azspeed_d&b-company-inst	Arizona Speed & Marine
+http://example.org/ontology/SC/PipeLocks-product	Pipe Locks	http://example.org/ontology/SC/bakercommodities_d&b-company-inst	Baker Commodities, Inc.
+http://example.org/ontology/SC/Pipe-product	Pipe	http://example.org/ontology/SC/benoist_d&b-company-inst	Benoist Brothers Supply Co.
+http://example.org/ontology/SC/CorrugatedMetalPipe-product	Corrugated Metal Pipe	http://example.org/ontology/SC/conteches_d&b-company-inst	conteches
+http://example.org/ontology/SC/PVCPipe-product	PVC Pipe	http://example.org/ontology/SC/conteches_d&b-company-inst	conteches
+http://example.org/ontology/SC/SanitarySewerPipe-product	Sanitary Sewer Pipe	http://example.org/ontology/SC/conteches_d&b-company-inst	conteches
+http://example.org/ontology/SC/StormSewerPipe-product	Storm Sewer Pipe	http://example.org/ontology/SC/conteches_d&b-company-inst	conteches
+http://example.org/ontology/SC/SolidWallPipe-product	Solid Wall Pipe	http://example.org/ontology/SC/conteches_d&b-company-inst	conteches
+http://example.org/ontology/SC/SteelReinforcedPolyethylenePipe-product	Steel Reinforced Polyethylene Pipe	http://example.org/ontology/SC/conteches_d&b-company-inst	conteches
+http://example.org/ontology/SC/DuromaxxPipe-product	Duromaxx Pipe	http://example.org/ontology/SC/conteches_d&b-company-inst	conteches
+http://example.org/ontology/SC/PipeFabrication-product	Pipe Fabrication	http://example.org/ontology/SC/capitolaz_d&b-company-inst	Capitol Engineering Co.
+Total rows output: 825

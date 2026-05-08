@@ -1,0 +1,48 @@
+{
+  "clauses": [
+    {
+      "enum_values": [
+        "Directed Energy Deposition"
+      ],
+      "type": "spo",
+      "subject_hint": "manufacturers",
+      "connective": "AND",
+      "relation_hint": "has process capability"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "Powder Deposition",
+      "iri": "http://example.org/ontology/SC/PowderDepositionCapability"
+    },
+    {
+      "label": "Metal Additive Manufacturing",
+      "iri": "http://example.org/ontology/SC/AdditiveManufacturingCapability"
+    },
+    {
+      "label": "Drop On Demand",
+      "iri": "http://example.org/ontology/SC/DropOnDemandCapability"
+    },
+    {
+      "label": "Polymer Deposition",
+      "iri": "http://example.org/ontology/SC/PolymerDepositionCapability"
+    },
+    {
+      "label": "Fused Deposition Modeling",
+      "iri": "http://example.org/ontology/SC/FusedDepositionModelingCapability"
+    },
+    {
+      "label": "Solid Deposition",
+      "iri": "http://example.org/ontology/SC/SolidDepositionCapability"
+    },
+    {
+      "label": "Additive Manufacturing",
+      "iri": "http://example.org/ontology/SC/AdditiveManufacturingCapability"
+    },
+    {
+      "label": "Selective Laser Melting",
+      "iri": "http://example.org/ontology/SC/SelectiveLaserMeltingCapability"
+    }
+  ]
+}

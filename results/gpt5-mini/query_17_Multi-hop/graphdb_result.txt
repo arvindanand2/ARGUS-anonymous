@@ -1,0 +1,40 @@
+manufacturer	name	state	stateLabel
+http://example.org/ontology/SC/aquatrol_dhs-company-inst	Aquatrol Valve Company, Inc.	http://example.org/ontology/SC/Illinois-State	Illinois
+http://example.org/ontology/SC/automaticvalve_dhs-company-inst	Automatic Valve	http://example.org/ontology/SC/Michigan-State	Michigan
+http://example.org/ontology/SC/ballvalve_dhs-company-inst	Ball Valve Manufacturer	http://example.org/ontology/SC/California-State	California
+http://example.org/ontology/SC/bericvalves_dhs-company-inst	Beric Valves	http://example.org/ontology/SC/Texas-State	Texas
+http://example.org/ontology/SC/cdvalve_dhs-company-inst	C&D Valve	http://example.org/ontology/SC/Oklahoma-State	Oklahoma
+http://example.org/ontology/SC/checkall_dhs-company-inst	Check-All Valve Manufacturing Company	http://example.org/ontology/SC/Iowa-State	Iowa
+http://example.org/ontology/SC/clowvalve_dhs-company-inst	Clow Valve Company	http://example.org/ontology/SC/Iowa-State	Iowa
+http://example.org/ontology/SC/cyclonic_dhs-company-inst	Cyclonic Valve Company	http://example.org/ontology/SC/Oklahoma-State	Oklahoma
+http://example.org/ontology/SC/deltavalve_dhs-company-inst	DeltaValve	http://example.org/ontology/SC/Utah-State	Utah
+http://example.org/ontology/SC/dowcovalve_dhs-company-inst	Dowco Valve Company	http://example.org/ontology/SC/Minnesota-State	Minnesota
+http://example.org/ontology/SC/engvalves_dhs-company-inst	ITT Engineered Valves	http://example.org/ontology/SC/Pennsylvania-State	Pennsylvania
+http://example.org/ontology/SC/everestvalveusa_dhs-company-inst	Everest Valve Company	http://example.org/ontology/SC/Texas-State	Texas
+http://example.org/ontology/SC/fasse_dhs-company-inst	Fasse Valves	http://example.org/ontology/SC/Nebraska-State	Nebraska
+http://example.org/ontology/SC/fresnovalves_dhs-company-inst	Fresno Valves & Castings, Inc.	http://example.org/ontology/SC/California-State	California
+http://example.org/ontology/SC/geminivalve_mskg-company-inst	Gemini Valve	http://example.org/ontology/SC/New%20Hampshire-State	New Hampshire
+http://example.org/ontology/SC/houmavalve_dhs-company-inst	Houma Valve Service	http://example.org/ontology/SC/Louisiana-State	Louisiana
+http://example.org/ontology/SC/indvalve_dhs-company-inst	Industrial Valve Services	http://example.org/ontology/SC/Tennessee-State	Tennessee
+http://example.org/ontology/SC/lamvalves_dhs-company-inst	Lam Valves	http://example.org/ontology/SC/Texas-State	Texas
+http://example.org/ontology/SC/macvalves_dhs-company-inst	MAC VALVES, INC.	http://example.org/ontology/SC/Michigan-State	Michigan
+http://example.org/ontology/SC/mediavalve_dhs-company-inst	Media Valve Co., Inc.	http://example.org/ontology/SC/Texas-State	Texas
+http://example.org/ontology/SC/mercervalve_dhs-company-inst	Mercer Valve Co., Inc.	http://example.org/ontology/SC/Oklahoma-State	Oklahoma
+http://example.org/ontology/SC/mh-valve_dhs-company-inst	M&H Valve Company	http://example.org/ontology/SC/Alabama-State	Alabama
+http://example.org/ontology/SC/milwaukeevalve_dhs-company-inst	Milwaukee Valve	http://example.org/ontology/SC/Wisconsin-State	Wisconsin
+http://example.org/ontology/SC/mjvalve_dhs-company-inst	M&J Valve Services	http://example.org/ontology/SC/Louisiana-State	Louisiana
+http://example.org/ontology/SC/pedalvalve_dhs-company-inst	Pedal Valves, Inc.	http://example.org/ontology/SC/Louisiana-State	Louisiana
+http://example.org/ontology/SC/petrovalve_dhs-company-inst	Petro Valve, Inc.	http://example.org/ontology/SC/Texas-State	Texas
+http://example.org/ontology/SC/precisionglobal_dhs-company-inst	Precision Valve Corporation	http://example.org/ontology/SC/South%20Carolina-State	South Carolina
+http://example.org/ontology/SC/renewvalve_dhs-company-inst	Renew Valve & Machine Company	http://example.org/ontology/SC/Michigan-State	Michigan
+http://example.org/ontology/SC/satsumavalve_dhs-company-inst	Satsuma Valve & Controls	http://example.org/ontology/SC/Louisiana-State	Louisiana
+http://example.org/ontology/SC/southernvalve_dhs-company-inst	Southern Valve Service	http://example.org/ontology/SC/Louisiana-State	Louisiana
+http://example.org/ontology/SC/stainlessvalveco_mskg-company-inst	Stainless Valve Company, Inc.	http://example.org/ontology/SC/North%20Carolina-State	North Carolina
+http://example.org/ontology/SC/stocktonvalve_dhs-company-inst	VALVE STOCKTON VALVE PRODUCTS	http://example.org/ontology/SC/Texas-State	Texas
+http://example.org/ontology/SC/totalvalve_dhs-company-inst	TOTAL VALVE SYSTEMS, INC.	http://example.org/ontology/SC/Oklahoma-State	Oklahoma
+http://example.org/ontology/SC/tycovalves_dhs-company-inst	Tyco Valves	http://example.org/ontology/SC/Georgia-State	Georgia
+http://example.org/ontology/SC/valmatic_dhs-company-inst	Val-Matic Valve & Mfg. Corporation	http://example.org/ontology/SC/Illinois-State	Illinois
+http://example.org/ontology/SC/valveworksusa_dhs-company-inst	Valveworks USA	http://example.org/ontology/SC/Louisiana-State	Louisiana
+http://example.org/ontology/SC/watermanusa_dhs-company-inst	Waterman Valve	http://example.org/ontology/SC/California-State	California
+http://example.org/ontology/SC/weyvalve_dhs-company-inst	Wey Valve Inc.	http://example.org/ontology/SC/Mississippi-State	Mississippi
+Total rows output: 38

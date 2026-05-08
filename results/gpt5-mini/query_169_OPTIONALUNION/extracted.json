@@ -1,0 +1,71 @@
+{
+  "clauses": [
+    {
+      "type": "spo",
+      "subject_hint": "manufacturers",
+      "connective": "OR",
+      "filter": {
+        "op": "eq",
+        "value": "ends with 'ing'",
+        "unit": "",
+        "min": null,
+        "max": null
+      },
+      "relation_hint": "has process capability",
+      "object_hint": "ends with \"ing\""
+    },
+    {
+      "type": "spo",
+      "subject_hint": "manufacturers",
+      "connective": "OR",
+      "filter": {
+        "op": "eq",
+        "value": "exists",
+        "unit": "",
+        "min": null,
+        "max": null
+      },
+      "relation_hint": "has material capability",
+      "object_hint": "any"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "Quality",
+      "iri": "http://example.org/ontology/SC/QualityCertificate"
+    },
+    {
+      "label": "ISO 9001",
+      "iri": "http://example.org/ontology/SC/ISO9001"
+    },
+    {
+      "label": "Forming",
+      "iri": "http://example.org/ontology/SC/FormingCapability"
+    },
+    {
+      "label": "ISO Quality",
+      "iri": "http://example.org/ontology/SC/ISOQualityCertificate"
+    },
+    {
+      "label": "NADCAP",
+      "iri": "http://example.org/ontology/SC/NADCAP"
+    },
+    {
+      "label": "Professional",
+      "iri": "http://example.org/ontology/SC/Professional"
+    },
+    {
+      "label": "ASME",
+      "iri": "http://example.org/ontology/SC/ASME"
+    },
+    {
+      "label": "Machining",
+      "iri": "http://example.org/ontology/SC/MachiningCapability"
+    },
+    {
+      "label": "HACCP",
+      "iri": "http://example.org/ontology/SC/HACCP"
+    }
+  ]
+}

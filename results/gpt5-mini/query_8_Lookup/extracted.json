@@ -1,0 +1,59 @@
+{
+  "clauses": [
+    {
+      "type": "spo",
+      "subject_hint": "sites",
+      "connective": "AND",
+      "relation_hint": "has latitude"
+    },
+    {
+      "type": "scope",
+      "subject_hint": "sites",
+      "connective": "AND",
+      "filter": {
+        "op": "on",
+        "value": "Springfield",
+        "unit": "string",
+        "min": null,
+        "max": null
+      },
+      "relation_hint": "has city name containing",
+      "object_hint": "Springfield"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "Stretching",
+      "iri": "http://example.org/ontology/SC/EtchingCapability"
+    },
+    {
+      "label": "Wire Bending",
+      "iri": "http://example.org/ontology/SC/WireBendingCapability"
+    },
+    {
+      "label": "Silver",
+      "iri": "http://example.org/ontology/SC/SilverProcessingCapability"
+    },
+    {
+      "label": "Phosphor Bronze",
+      "iri": "http://example.org/ontology/SC/PhosphorBronzeProcessingCapability"
+    },
+    {
+      "label": "Low Alloy Steel Lead",
+      "iri": "http://example.org/ontology/SC/LowAlloySteelLeadProcessingCapability"
+    },
+    {
+      "label": "Soldering",
+      "iri": "http://example.org/ontology/SC/SolderingCapability"
+    },
+    {
+      "label": "Shear Spinning",
+      "iri": "http://example.org/ontology/SC/SpinningCapability"
+    },
+    {
+      "label": "Graphite",
+      "iri": "http://example.org/ontology/SC/GraphiteProcessingCapability"
+    }
+  ]
+}

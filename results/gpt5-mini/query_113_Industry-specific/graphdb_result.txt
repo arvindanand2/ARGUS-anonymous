@@ -1,0 +1,157 @@
+manufacturer	manufacturerLabel
+http://example.org/ontology/SC/accoes_dhs-company-inst	Acco Engineered Systems
+http://example.org/ontology/SC/actionawards_dhs-company-inst	Action Awards
+http://example.org/ontology/SC/alpineawards_dhs-company-inst	Alpine Awards
+http://example.org/ontology/SC/amdekinc_mskg-company-inst	Amdek, Inc.
+http://example.org/ontology/SC/aromaticsonline_mskg-company-inst	Aromatics Producers Association
+http://example.org/ontology/SC/auburnmfg_mskg-company-inst	Auburn Manufacturing, Inc.
+http://example.org/ontology/SC/averydennison_dhs-company-inst	Avery Dennison
+http://example.org/ontology/SC/clark-ind_dhs-company-inst	Clark Industries, Inc.
+http://example.org/ontology/SC/clarkemfg_dhs-company-inst	Clarke Manufacturing
+http://example.org/ontology/SC/cmtc_mskg-company-inst	California Manufacturing Technology Consulting (CMTC)
+http://example.org/ontology/SC/cosanti_dhs-company-inst	Cosanti Originals
+http://example.org/ontology/SC/csharpsarms_dhs-company-inst	C. Sharps Arms Co., Inc.
+http://example.org/ontology/SC/deluxeplastics_mskg-company-inst	Deluxe Plastics
+http://example.org/ontology/SC/demdaco_mskg-company-inst	Demdaco
+http://example.org/ontology/SC/dicketool_dhs-company-inst	Dicke Safety Products, Inc.
+http://example.org/ontology/SC/diecraftsmen_dhs-company-inst	Die Craftsmen International
+http://example.org/ontology/SC/dolcegabbana_mskg-company-inst	Dolce & Gabbana
+http://example.org/ontology/SC/dpmachining_mskg-company-inst	DP Machining
+http://example.org/ontology/SC/dsisystems_dhs-company-inst	Diversified Systems Inc.
+http://example.org/ontology/SC/dunmore_mskg-company-inst	Dunmore
+http://example.org/ontology/SC/elyriaspring_dhs-company-inst	Elyria Spring & Stamping
+http://example.org/ontology/SC/ericscott_dhs-company-inst	Eric Scott
+http://example.org/ontology/SC/fabri-tech_mskg-company-inst	Fabri-Tech, Inc.
+http://example.org/ontology/SC/foamcreations_mskg-company-inst	Foam Creations
+http://example.org/ontology/SC/framesaver_dhs-company-inst	Frame Saver Eyeglass Repair
+http://example.org/ontology/SC/freedomarms_dhs-company-inst	Freedom Arms, Inc.
+http://example.org/ontology/SC/gosignet_mskg-company-inst	Signet, Inc.
+http://example.org/ontology/SC/granby-industriel_mskg-company-inst	Granby Industriel
+http://example.org/ontology/SC/grothmfg_dhs-company-inst	Groth Manufacturing
+http://example.org/ontology/SC/hallmarkmetals_mskg-company-inst	Hallmark Metals Corporation
+http://example.org/ontology/SC/harodite_mskg-company-inst	Harodite Industries, Inc.
+http://example.org/ontology/SC/industrialplating_dhs-company-inst	Industrial Plating Company
+http://example.org/ontology/SC/industrialsupportinc_mskg-company-inst	Industrial Support Inc.
+http://example.org/ontology/SC/jamestownplastics_mskg-company-inst	Jamestown Plastics
+http://example.org/ontology/SC/joncoind_dhs-company-inst	Jonco Industries
+http://example.org/ontology/SC/lambkmc_mskg-company-inst	Lamb Knitting Machine Corporation
+http://example.org/ontology/SC/laneaward_dhs-company-inst	Lane Award Manufacturing
+http://example.org/ontology/SC/ldrind_dhs-company-inst	LDR Global Industries
+http://example.org/ontology/SC/madein-israel_mskg-company-inst	Made in Israel
+http://example.org/ontology/SC/marq_dhs-company-inst	Marq Packaging Systems II LLC
+http://example.org/ontology/SC/mauser_dhs-company-inst	Mauser
+http://example.org/ontology/SC/maximumpro_dhs-company-inst	Maximum Promotions
+http://example.org/ontology/SC/milwaukeetool_dhs-company-inst	Milwaukee Tool
+http://example.org/ontology/SC/mstindustries_mskg-company-inst	MST Industries
+http://example.org/ontology/SC/otco_dhs-company-inst	OTCO, Inc.
+http://example.org/ontology/SC/pittsandspitts_dhs-company-inst	Pitts & Spitts
+http://example.org/ontology/SC/plantech_mskg-company-inst	Plan Tech, Inc.
+http://example.org/ontology/SC/ponoko_mskg-company-inst	Ponoko
+http://example.org/ontology/SC/precisioncoatings_mskg-company-inst	Precision Coatings, Inc.
+http://example.org/ontology/SC/prgprototyping_mskg-company-inst	PRG Prototyping
+http://example.org/ontology/SC/purpleporcupine_mskg-company-inst	purple porcupine
+http://example.org/ontology/SC/rgapparel_mskg-company-inst	RG Apparel Co.
+http://example.org/ontology/SC/satterfieldinc_dhs-company-inst	Satterfield Inc.
+http://example.org/ontology/SC/sigmaplasticsgroup_mskg-company-inst	Sigma Plastics Group
+http://example.org/ontology/SC/signalplating_dhs-company-inst	Signal Plating, Inc.
+http://example.org/ontology/SC/simcut_dhs-company-inst	Simmons Knife & Saw
+http://example.org/ontology/SC/smart-sourcing_mskg-company-inst	Smart Sourcing, Inc.
+http://example.org/ontology/SC/stimpson_mskg-company-inst	Stimpson
+http://example.org/ontology/SC/tciinc_mskg-company-inst	Technical Coating International Inc.
+http://example.org/ontology/SC/tmdholdings_mskg-company-inst	TMD Holdings
+http://example.org/ontology/SC/tolcocorp_mskg-company-inst	Tolco Corporation
+http://example.org/ontology/SC/trexel_mskg-company-inst	Trexel, Inc.
+http://example.org/ontology/SC/triadmfg_dhs-company-inst	Triad Manufacturing, Inc.
+http://example.org/ontology/SC/tuncomfg_mskg-company-inst	Tunco Manufacturing
+http://example.org/ontology/SC/unionspecial_mskg-company-inst	Union Special
+http://example.org/ontology/SC/unverferth_dhs-company-inst	Unverferth Manufacturing Co., Inc.
+http://example.org/ontology/SC/vacuumformedplastics_mskg-company-inst	Quality Plastics Inc.
+http://example.org/ontology/SC/valleprecision_mskg-company-inst	valle precision machine, inc.
+http://example.org/ontology/SC/waitzcorp_mskg-company-inst	Waitz Corporation
+http://example.org/ontology/SC/wenig_dhs-company-inst	Wenig Custom Gunstocks
+http://example.org/ontology/SC/whiterail_mskg-company-inst	White Rail
+http://example.org/ontology/SC/woodstockplastics_mskg-company-inst	Woodstock Plastics Co., Inc.
+http://example.org/ontology/SC/diversifiedprintsolutions_az-company-inst	Diversified Print Solutions
+http://example.org/ontology/SC/expressscreenprinting_az-company-inst	Express Screen Printing
+http://example.org/ontology/SC/bmc_az-company-inst	Bespoke Manufacturing Company (BMC)
+http://example.org/ontology/SC/dixongolf_az-company-inst	Dixon Golf
+http://example.org/ontology/SC/azfashionsource_az-company-inst	Arizona Fashion Source
+http://example.org/ontology/SC/printingsolutions_az-company-inst	Printing Solutions
+http://example.org/ontology/SC/brandedbills_az-company-inst	branded bills
+http://example.org/ontology/SC/dashmeshglobal_az-company-inst	Dashmesh Global
+http://example.org/ontology/SC/asskickin_az-company-inst	Ass Kickin'
+http://example.org/ontology/SC/houseofholmes_az-company-inst	House of Holmes
+http://example.org/ontology/SC/groupimaging_az-company-inst	Group Imaging
+http://example.org/ontology/SC/redbull_az-company-inst	Red Bull
+http://example.org/ontology/SC/smith-southwestern_az-company-inst	Smith-Southwestern
+http://example.org/ontology/SC/printingspecialists_az-company-inst	Printing Specialists, LLC
+http://example.org/ontology/SC/fossiloutdoor_az-company-inst	Fossil Outdoor Inc.
+http://example.org/ontology/SC/rubies_az-company-inst	Rubies II LLC
+http://example.org/ontology/SC/roto-fab_az-company-inst	Roto-Fab
+http://example.org/ontology/SC/griffonprinting_az-company-inst	Griffon Printing
+http://example.org/ontology/SC/thinkpro_az-company-inst	Think Pro Graphics & Printing
+http://example.org/ontology/SC/tucsoncontainer_az-company-inst	Tucson Container
+http://example.org/ontology/SC/acmeprints_az-company-inst	Acme Prints
+http://example.org/ontology/SC/schustercompany_d&b-company-inst	Schuster Print & Marketing
+http://example.org/ontology/SC/sertasimmons_d&b-company-inst	Serta Simmons Bedding
+http://example.org/ontology/SC/printapc_d&b-company-inst	Action Print & Copy
+http://example.org/ontology/SC/skindinavia_d&b-company-inst	Skindinavia
+http://example.org/ontology/SC/swdistinctions_d&b-company-inst	Southwest Distinctions
+http://example.org/ontology/SC/sportswearexpress_d&b-company-inst	Sportswear Express
+http://example.org/ontology/SC/techniprintaz_d&b-company-inst	Techniprint, Inc.
+http://example.org/ontology/SC/thegoodnewstee_d&b-company-inst	The Good News Tee
+http://example.org/ontology/SC/teesigndesign_d&b-company-inst	Tee Sign Design, LLC
+http://example.org/ontology/SC/stage3printing_d&b-company-inst	Stage 3 Printing, Inc.
+http://example.org/ontology/SC/textechindustries_d&b-company-inst	Tex Tech Industries
+http://example.org/ontology/SC/tribeamericaleathers_d&b-company-inst	Tribe America Leathers
+http://example.org/ontology/SC/totallyawesomeprinting_d&b-company-inst	Totally Awesome Printing
+http://example.org/ontology/SC/tomjames_d&b-company-inst	Tom James Company
+http://example.org/ontology/SC/williamtburnett_d&b-company-inst	wm. t. burnett & co.
+http://example.org/ontology/SC/threadmasters_d&b-company-inst	Threadmasters LLC
+http://example.org/ontology/SC/thrivescreenprinting_d&b-company-inst	Thrive Screen Printing
+http://example.org/ontology/SC/tranetechnologies_d&b-company-inst	Trane Technologies
+http://example.org/ontology/SC/westpress_d&b-company-inst	West Press
+http://example.org/ontology/SC/wilzoni_d&b-company-inst	Wilzoni International LLC
+http://example.org/ontology/SC/heatherbaileystore_d&b-company-inst	Heather Bailey
+http://example.org/ontology/SC/hsmsolutions_d&b-company-inst	HSM Solutions
+http://example.org/ontology/SC/impressiveimaging_d&b-company-inst	Impressive Imaging
+http://example.org/ontology/SC/jamesculver_d&b-company-inst	James Culver
+http://example.org/ontology/SC/kwikprinter_d&b-company-inst	Wickenburg Kwikprint LLC
+http://example.org/ontology/SC/houseofdiamondsaz_d&b-company-inst	House of Diamonds
+http://example.org/ontology/SC/mooregraphicsaz_d&b-company-inst	Moore Graphics
+http://example.org/ontology/SC/libertysignstx_d&b-company-inst	Liberty Signs, Inc.
+http://example.org/ontology/SC/neroprints_d&b-company-inst	Nero Prints
+http://example.org/ontology/SC/olsensgrain_d&b-company-inst	Olsen's Grain
+http://example.org/ontology/SC/optimohatworks_d&b-company-inst	ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂptimo Hatworks
+http://example.org/ontology/SC/sdrifles_d&b-company-inst	Specialized Dynamics
+http://example.org/ontology/SC/rtresearch_d&b-company-inst	RT Research
+http://example.org/ontology/SC/bowdaciouscreations_d&b-company-inst	Bowdacious Creations
+http://example.org/ontology/SC/capitollitho_d&b-company-inst	Capitol Litho Corporation
+http://example.org/ontology/SC/brixun_d&b-company-inst	Brixun Corporation
+http://example.org/ontology/SC/byassee_d&b-company-inst	Byassee Screen Printing & Embroidery
+http://example.org/ontology/SC/cornelishollander_d&b-company-inst	Cornelis Hollander Jewelry Designs
+http://example.org/ontology/SC/davidsww_d&b-company-inst	David's Western Wear
+http://example.org/ontology/SC/createproofprint_d&b-company-inst	Create Proof Print
+http://example.org/ontology/SC/customconverting_d&b-company-inst	Custom Converting, Inc.
+http://example.org/ontology/SC/crystalcustomapparel_d&b-company-inst	Crystal Custom Apparel
+http://example.org/ontology/SC/design10_d&b-company-inst	Design 10
+http://example.org/ontology/SC/dyper_d&b-company-inst	Dyper Inc.
+http://example.org/ontology/SC/flyersdirect_d&b-company-inst	Flyers Direct
+http://example.org/ontology/SC/gemmall_d&b-company-inst	Gem Mall
+http://example.org/ontology/SC/fabtexgraphics_d&b-company-inst	Fabtex Graphics
+http://example.org/ontology/SC/goacd_d&b-company-inst	Advanced Calibration Designs, Inc.
+http://example.org/ontology/SC/gtcocalcomp_d&b-company-inst	GTCO Calcomp
+http://example.org/ontology/SC/karaskustoms_d&b-company-inst	Karas Kustoms
+http://example.org/ontology/SC/int-color_d&b-company-inst	International Color Services
+http://example.org/ontology/SC/industrial_d&b-company-inst	Softing Inc.
+http://example.org/ontology/SC/a3dmfg_d&b-company-inst	A3D Manufacturing
+http://example.org/ontology/SC/azprecisiongraphics_d&b-company-inst	Precision Graphics
+http://example.org/ontology/SC/aztecprintingsolutions_d&b-company-inst	Aztec Printing Solutions Inc.
+http://example.org/ontology/SC/barnoneaz_d&b-company-inst	Barnone
+http://example.org/ontology/SC/bajaracingsupply_d&b-company-inst	Baja Racing Supply
+http://example.org/ontology/SC/bigtimethreads_d&b-company-inst	Big Time Threads
+http://example.org/ontology/SC/absolutescreenprinting_d&b-company-inst	Zumblee
+http://example.org/ontology/SC/qcontrary_d&b-company-inst	Q. Contrary
+http://example.org/ontology/SC/euinc_d&b-company-inst	Embroidery Unlimited, Inc.
+http://example.org/ontology/SC/florasurfaces_d&b-company-inst	Flora Surfaces
+Total rows output: 155

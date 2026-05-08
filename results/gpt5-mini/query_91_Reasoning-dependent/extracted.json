@@ -1,0 +1,57 @@
+{
+  "clauses": [
+    {
+      "type": "spo",
+      "subject_hint": "manufacturers",
+      "connective": "AND",
+      "relation_hint": "has process capability",
+      "object_hint": "subclass of Surface Finishing"
+    },
+    {
+      "modifier": {
+        "kind": "group",
+        "k": null,
+        "by": "count"
+      },
+      "type": "modifier",
+      "subject_hint": "manufacturers",
+      "connective": "IMPLIED",
+      "relation_hint": "has process capability"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "Surface Finishing",
+      "iri": "http://example.org/ontology/SC/SurfaceFinishingCapability"
+    },
+    {
+      "label": "Surface Coating",
+      "iri": "http://example.org/ontology/SC/CoatingCapability"
+    },
+    {
+      "label": "Machining",
+      "iri": "http://example.org/ontology/SC/MachiningCapability"
+    },
+    {
+      "label": "Chemical Coating",
+      "iri": "http://example.org/ontology/SC/ChemicalCoatingCapability"
+    },
+    {
+      "label": "Quality",
+      "iri": "http://example.org/ontology/SC/QualityCertificate"
+    },
+    {
+      "label": "Press Forming",
+      "iri": "http://example.org/ontology/SC/FormingCapability"
+    },
+    {
+      "label": "Press Forming",
+      "iri": "http://example.org/ontology/SC/FormingCapability"
+    },
+    {
+      "label": "Machining Of Casting",
+      "iri": "http://example.org/ontology/SC/MachiningOfCastingCapability"
+    }
+  ]
+}

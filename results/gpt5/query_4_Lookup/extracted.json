@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "object_hint": "Machining",
+      "connective": "IMPLIED",
+      "type": "spo",
+      "filter": {
+        "op": "eq",
+        "value": "Machining",
+        "unit": "",
+        "min": null,
+        "max": null
+      },
+      "subject_hint": "process capabilities",
+      "relation_hint": "name contains"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "Machining",
+      "iri": "http://example.org/ontology/SC/MachiningCapability"
+    },
+    {
+      "label": "Standard Machining",
+      "iri": "http://example.org/ontology/SC/MachiningCapability"
+    },
+    {
+      "label": "Specialized Machining",
+      "iri": "http://example.org/ontology/SC/SpecializedMachiningCapability"
+    },
+    {
+      "label": "Milling",
+      "iri": "http://example.org/ontology/SC/MillingCapability"
+    },
+    {
+      "label": "Hole Making",
+      "iri": "http://example.org/ontology/SC/HoleMakingCapability"
+    },
+    {
+      "label": "CNC Machining",
+      "iri": "http://example.org/ontology/SC/CNCMachiningCapability"
+    },
+    {
+      "label": "Tool Making",
+      "iri": "http://example.org/ontology/SC/ToolMakingCapability"
+    },
+    {
+      "label": "Swiss Machining",
+      "iri": "http://example.org/ontology/SC/SwissMachiningCapability"
+    },
+    {
+      "label": "Five Axis Machining",
+      "iri": "http://example.org/ontology/SC/FiveAxisMachiningCapability"
+    },
+    {
+      "label": "Plastic Machining",
+      "iri": "http://example.org/ontology/SC/PlasticMachiningCapability"
+    }
+  ]
+}

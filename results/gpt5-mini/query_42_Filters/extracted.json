@@ -1,0 +1,49 @@
+{
+  "clauses": [
+    {
+      "type": "scope",
+      "subject_hint": "NAICS classifiers",
+      "connective": "IMPLIED",
+      "filter": {
+        "op": "on",
+        "value": "PIPE",
+        "unit": "case-insensitive",
+        "min": null,
+        "max": null
+      },
+      "relation_hint": "has text containing",
+      "object_hint": "PIPE (case-insensitive)"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "ASME",
+      "iri": "http://example.org/ontology/SC/ASME"
+    },
+    {
+      "label": "Pipe Bending",
+      "iri": "http://example.org/ontology/SC/BendingCapability"
+    },
+    {
+      "label": "NADCAP",
+      "iri": "http://example.org/ontology/SC/NADCAP"
+    },
+    {
+      "label": "PVC",
+      "iri": "http://example.org/ontology/SC/PVCProcessingCapability"
+    },
+    {
+      "label": "Tubing",
+      "iri": "http://example.org/ontology/SC/TubingCapability"
+    },
+    {
+      "label": "AWS Welder",
+      "iri": "http://example.org/ontology/SC/AWSWelder"
+    },
+    {
+      "label": "Textile Process",
+      "iri": "http://example.org/ontology/SC/TextileProcessCapability"
+    }
+  ]
+}

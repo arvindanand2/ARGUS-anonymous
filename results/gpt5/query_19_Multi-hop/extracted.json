@@ -1,0 +1,60 @@
+{
+  "clauses": [
+    {
+      "object_hint": "Surface Finish",
+      "connective": "AND",
+      "type": "spo",
+      "subject_hint": "companies",
+      "relation_hint": "company name term"
+    },
+    {
+      "connective": "AND",
+      "type": "spo",
+      "subject_hint": "companies",
+      "relation_hint": "has site"
+    },
+    {
+      "connective": "IMPLIED",
+      "type": "spo",
+      "subject_hint": "sites",
+      "relation_hint": "has latitude"
+    },
+    {
+      "connective": "IMPLIED",
+      "type": "spo",
+      "subject_hint": "sites",
+      "relation_hint": "has longitude"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "Surface Finishing",
+      "iri": "http://example.org/ontology/SC/SurfaceFinishingCapability"
+    },
+    {
+      "label": "Diamond Machining",
+      "iri": "http://example.org/ontology/SC/DiamondMachiningCapability"
+    },
+    {
+      "label": "Lapping",
+      "iri": "http://example.org/ontology/SC/LappingCapability"
+    },
+    {
+      "label": "Surface Preparation",
+      "iri": "http://example.org/ontology/SC/SurfacePreparationCapability"
+    },
+    {
+      "label": "Chemical Coating",
+      "iri": "http://example.org/ontology/SC/ChemicalCoatingCapability"
+    },
+    {
+      "label": "Honing",
+      "iri": "http://example.org/ontology/SC/HoningCapability"
+    },
+    {
+      "label": "Planarization",
+      "iri": "http://example.org/ontology/SC/PlanarizationCapability"
+    }
+  ]
+}

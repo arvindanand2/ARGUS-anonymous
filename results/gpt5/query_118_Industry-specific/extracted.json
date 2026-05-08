@@ -1,0 +1,67 @@
+{
+  "clauses": [
+    {
+      "connective": "AND",
+      "type": "spo",
+      "subject_hint": "manufacturers",
+      "relation_hint": "supplies to industry"
+    },
+    {
+      "connective": "IMPLIED",
+      "type": "modifier",
+      "filter": {
+        "op": "lt",
+        "value": 5,
+        "unit": "",
+        "min": null,
+        "max": null
+      },
+      "modifier": {
+        "kind": "group",
+        "k": null,
+        "by": "industry"
+      },
+      "subject_hint": "industries",
+      "relation_hint": "number of distinct manufacturers supplying to"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "ITAR",
+      "iri": "http://example.org/ontology/SC/ITAR"
+    },
+    {
+      "label": "Aerospace Quality",
+      "iri": "http://example.org/ontology/SC/AerospaceQualityCertificate"
+    },
+    {
+      "label": "NIST",
+      "iri": "http://example.org/ontology/SC/nist"
+    },
+    {
+      "label": "QS Quality",
+      "iri": "http://example.org/ontology/SC/QSQuality"
+    },
+    {
+      "label": "Quality",
+      "iri": "http://example.org/ontology/SC/QualityCertificate"
+    },
+    {
+      "label": "ISO Quality",
+      "iri": "http://example.org/ontology/SC/ISOQualityCertificate"
+    },
+    {
+      "label": "NIST 800171",
+      "iri": "http://example.org/ontology/SC/NIST800171"
+    },
+    {
+      "label": "Professional",
+      "iri": "http://example.org/ontology/SC/Professional"
+    },
+    {
+      "label": "TL 9000",
+      "iri": "http://example.org/ontology/SC/TL9000"
+    }
+  ]
+}

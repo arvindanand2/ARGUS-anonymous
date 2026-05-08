@@ -1,0 +1,56 @@
+{
+  "clauses": [
+    {
+      "connective": "AND",
+      "type": "spo",
+      "enum_values": [
+        "Carbide"
+      ],
+      "subject_hint": "manufacturers",
+      "relation_hint": "has material capability"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "Carbide",
+      "iri": "http://example.org/ontology/SC/CarbideProcessingCapability"
+    },
+    {
+      "label": "Carbide Machining",
+      "iri": "http://example.org/ontology/SC/CarbideMachiningCapability"
+    },
+    {
+      "label": "Diamond Machining",
+      "iri": "http://example.org/ontology/SC/DiamondMachiningCapability"
+    },
+    {
+      "label": "Tungsten",
+      "iri": "http://example.org/ontology/SC/TungstenProcessingCapability"
+    },
+    {
+      "label": "Polycrystalline Diamond Machining",
+      "iri": "http://example.org/ontology/SC/PolycrystallineDiamondMachiningCapability"
+    },
+    {
+      "label": "Titanium",
+      "iri": "http://example.org/ontology/SC/TitaniumProcessingCapability"
+    },
+    {
+      "label": "Carbon Fiber",
+      "iri": "http://example.org/ontology/SC/CarbonFiberProcessingCapability"
+    },
+    {
+      "label": "Carbonitriding",
+      "iri": "http://example.org/ontology/SC/CarbonitridingCapability"
+    },
+    {
+      "label": "Specialized Machining",
+      "iri": "http://example.org/ontology/SC/SpecializedMachiningCapability"
+    },
+    {
+      "label": "CNC Cylindrical Grinding",
+      "iri": "http://example.org/ontology/SC/CNCCylindricalGrindingCapability"
+    }
+  ]
+}

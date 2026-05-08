@@ -1,0 +1,3 @@
+count
+3146
+Total rows output: 1

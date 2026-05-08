@@ -1,0 +1,45 @@
+{
+  "clauses": [
+    {
+      "enum_values": [
+        "RenewableEnergy",
+        "Utilities"
+      ],
+      "type": "spo",
+      "subject_hint": "manufacturers",
+      "connective": "AND",
+      "relation_hint": "supplies to industry"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "ISO 50001",
+      "iri": "http://example.org/ontology/SC/ISO50001"
+    },
+    {
+      "label": "LEED",
+      "iri": "http://example.org/ontology/SC/LEED"
+    },
+    {
+      "label": "ISO 14000",
+      "iri": "http://example.org/ontology/SC/ISO14000"
+    },
+    {
+      "label": "ISO 14001",
+      "iri": "http://example.org/ontology/SC/ISO14001"
+    },
+    {
+      "label": "ASME",
+      "iri": "http://example.org/ontology/SC/ASME"
+    },
+    {
+      "label": "Professional",
+      "iri": "http://example.org/ontology/SC/Professional"
+    },
+    {
+      "label": "TL Quality",
+      "iri": "http://example.org/ontology/SC/TLQuality"
+    }
+  ]
+}

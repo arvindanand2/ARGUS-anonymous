@@ -1,0 +1,3 @@
+manufacturer	label	numEmployees
+http://example.org/ontology/SC/brooklynbedding_az-company-inst	Brooklyn Bedding	2
+Total rows output: 1

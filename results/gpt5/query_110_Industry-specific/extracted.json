@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "object_hint": "Aerospace",
+      "connective": "AND",
+      "type": "spo",
+      "filter": {
+        "op": "eq",
+        "value": "Aerospace",
+        "unit": "",
+        "min": null,
+        "max": null
+      },
+      "subject_hint": "manufacturers",
+      "relation_hint": "supplies to industry"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "Aerospace Quality",
+      "iri": "http://example.org/ontology/SC/AerospaceQualityCertificate"
+    },
+    {
+      "label": "AS 9120",
+      "iri": "http://example.org/ontology/SC/AS9120"
+    },
+    {
+      "label": "AS 9100",
+      "iri": "http://example.org/ontology/SC/AS9100Certificate"
+    },
+    {
+      "label": "AS 9102",
+      "iri": "http://example.org/ontology/SC/AS9102"
+    },
+    {
+      "label": "AS 9003",
+      "iri": "http://example.org/ontology/SC/AS9003"
+    },
+    {
+      "label": "AS 9000",
+      "iri": "http://example.org/ontology/SC/AS9000"
+    },
+    {
+      "label": "NADCAP",
+      "iri": "http://example.org/ontology/SC/NADCAP"
+    },
+    {
+      "label": "AWS Welder",
+      "iri": "http://example.org/ontology/SC/AWSWelder"
+    },
+    {
+      "label": "ASME",
+      "iri": "http://example.org/ontology/SC/ASME"
+    },
+    {
+      "label": "QS Quality",
+      "iri": "http://example.org/ontology/SC/QSQuality"
+    }
+  ]
+}

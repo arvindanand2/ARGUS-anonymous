@@ -1,0 +1,11 @@
+industry	industryLabel	supplierCount
+http://example.org/ontology/SC/construction-inst	Construction	214
+http://example.org/ontology/SC/construction-inst	construction	214
+http://example.org/ontology/SC/automotive-inst	Automotive	130
+http://example.org/ontology/SC/oilandgas-inst	Oil And Gas	126
+http://example.org/ontology/SC/oilandgas-inst	oil and gas	126
+http://example.org/ontology/SC/energy-inst	Energy	123
+http://example.org/ontology/SC/aerospace-inst	Aerospace	118
+http://example.org/ontology/SC/aerospace-inst	aerospace	118
+http://example.org/ontology/SC/chemicalandpetrochemical-inst	Chemical And Petrochemical	104
+Total rows output: 9

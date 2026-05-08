@@ -1,0 +1,1037 @@
+industry	industryLabel	manu	manuLabel	employees	avgEmployees
+http://example.org/ontology/SC/aerospace-inst	Aerospace	http://example.org/ontology/SC/agmcontainer_az-company-inst	AGM Container Controls, Inc.	110	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	Aerospace	http://example.org/ontology/SC/abrams_dhs-company-inst	Abrams Airborne Manufacturing, Inc.	205	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	Aerospace	http://example.org/ontology/SC/carlisleit_d&b-company-inst	Amphenol CIT	8533	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	Aerospace	http://example.org/ontology/SC/archglobalprecision_d&b-company-inst	Arch Global Precision	1080	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	Aerospace	http://example.org/ontology/SC/armorworks_az-company-inst	ArmorWorks	182	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	Aerospace	http://example.org/ontology/SC/barrierworks_d&b-company-inst	ArmorWorks	175	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	Aerospace	http://example.org/ontology/SC/ascentmro_az-company-inst	Ascent Aviation Services	125	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	Aerospace	http://example.org/ontology/SC/auerprecision_dhs-company-inst	Auer Precision	105	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	Aerospace	http://example.org/ontology/SC/bruker_d&b-company-inst	Bruker Corporation	224	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	Aerospace	http://example.org/ontology/SC/cmigrp_d&b-company-inst	CMI Group	469	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	Aerospace	http://example.org/ontology/SC/car-graph_az-company-inst	Car-Graph, Inc	111	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	Aerospace	http://example.org/ontology/SC/comtechefdata_az-company-inst	Comtech EF Data	600	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	Aerospace	http://example.org/ontology/SC/crafco_az-company-inst	Crafco, Inc.	350	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	Aerospace	http://example.org/ontology/SC/fbmfg_az-company-inst	F&B MFG LLC	139	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	Aerospace	http://example.org/ontology/SC/finetechusa_d&b-company-inst	Finetech GmbH & Co. KG	110	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	Aerospace	http://example.org/ontology/SC/forceengineering_d&b-company-inst	Force Engineering	401	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	Aerospace	http://example.org/ontology/SC/galcogunleather_az-company-inst	Galco International, Ltd.	130	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	Aerospace	http://example.org/ontology/SC/icaholdings_d&b-company-inst	ICA Holdings	750	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	Aerospace	http://example.org/ontology/SC/isola-group_az-company-inst	Isola Group	500	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	Aerospace	http://example.org/ontology/SC/micro-tronics_dhs-company-inst	Micro-Tronics, Inc.	140	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	Aerospace	http://example.org/ontology/SC/microchip_d&b-company-inst	Microchip Technology Inc.	22600	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	Aerospace	http://example.org/ontology/SC/mitekusa_az-company-inst	Mitek Corporation	350	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	Aerospace	http://example.org/ontology/SC/modinds_dhs-company-inst	Modern Industries Inc.	600	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	Aerospace	http://example.org/ontology/SC/moldeddevices_az-company-inst	Molded Devices Inc.	222	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	Aerospace	http://example.org/ontology/SC/nikolamotor_az-company-inst	Nikola Corporation	1500	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	Aerospace	http://example.org/ontology/SC/otcindustrial_d&b-company-inst	OTC Industrial Technologies	270	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	Aerospace	http://example.org/ontology/SC/pccaero_mskg-company-inst	PCC Aerostructures	190	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	Aerospace	http://example.org/ontology/SC/precise-metals_d&b-company-inst	Precise Metal Products LLC	150	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	Aerospace	http://example.org/ontology/SC/ppsphx_d&b-company-inst	Professional Piping Systems, LLC	130	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	Aerospace	http://example.org/ontology/SC/pursuitaero_d&b-company-inst	Pursuit Aerospace	577	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	Aerospace	http://example.org/ontology/SC/radiusaerospace_az-company-inst	Radius Aerospace, Inc.	160	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	Aerospace	http://example.org/ontology/SC/sargentaerospace_az-company-inst	Sargent Aerospace & Defense	800	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	Aerospace	http://example.org/ontology/SC/sfscratch_d&b-company-inst	Strictly From Scratch	211	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	Aerospace	http://example.org/ontology/SC/systems3_az-company-inst	Systems 3, Inc.	126	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	Aerospace	http://example.org/ontology/SC/toohdineh_az-company-inst	Tooh Dineh Industries, Incorporated	164	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	Aerospace	http://example.org/ontology/SC/tucsoncontainer_az-company-inst	Tucson Container	105	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	Aerospace	http://example.org/ontology/SC/turbineaero_az-company-inst	Turbineaero, Inc.	167	104.526946107784431137724551
+http://example.org/ontology/SC/agriculture-inst	Agriculture	http://example.org/ontology/SC/air2o_az-company-inst	Air2O	58	43.068181818181818181818182
+http://example.org/ontology/SC/agriculture-inst	Agriculture	http://example.org/ontology/SC/apitire_d&b-company-inst	American Pacific Industries, Inc.	69	43.068181818181818181818182
+http://example.org/ontology/SC/agriculture-inst	Agriculture	http://example.org/ontology/SC/apachenitrogen_d&b-company-inst	Apache Nitrogen Products, Inc.	75	43.068181818181818181818182
+http://example.org/ontology/SC/agriculture-inst	Agriculture	http://example.org/ontology/SC/archglobalprecision_d&b-company-inst	Arch Global Precision	1080	43.068181818181818181818182
+http://example.org/ontology/SC/agriculture-inst	Agriculture	http://example.org/ontology/SC/bltcompanies_d&b-company-inst	BLT Companies	103	43.068181818181818181818182
+http://example.org/ontology/SC/agriculture-inst	Agriculture	http://example.org/ontology/SC/barronltg_d&b-company-inst	Barron Lighting Group	114	43.068181818181818181818182
+http://example.org/ontology/SC/agriculture-inst	Agriculture	http://example.org/ontology/SC/ctmmagnetics_az-company-inst	CTM Magnetics	70	43.068181818181818181818182
+http://example.org/ontology/SC/agriculture-inst	Agriculture	http://example.org/ontology/SC/comtechefdata_az-company-inst	Comtech EF Data	600	43.068181818181818181818182
+http://example.org/ontology/SC/agriculture-inst	Agriculture	http://example.org/ontology/SC/desertextrusion_d&b-company-inst	Desert Extrusion	60	43.068181818181818181818182
+http://example.org/ontology/SC/agriculture-inst	Agriculture	http://example.org/ontology/SC/firminc_d&b-company-inst	F.I.R.M. Inc.	48	43.068181818181818181818182
+http://example.org/ontology/SC/agriculture-inst	Agriculture	http://example.org/ontology/SC/fertizona_d&b-company-inst	Fertizona	138	43.068181818181818181818182
+http://example.org/ontology/SC/agriculture-inst	Agriculture	http://example.org/ontology/SC/firetrace_az-company-inst	Firetrace International	63	43.068181818181818181818182
+http://example.org/ontology/SC/agriculture-inst	Agriculture	http://example.org/ontology/SC/foxfarm_d&b-company-inst	FoxFarm Soil & Fertilizer Company	90	43.068181818181818181818182
+http://example.org/ontology/SC/agriculture-inst	Agriculture	http://example.org/ontology/SC/globalthermoforming_az-company-inst	Global Thermoforming, Inc.	100	43.068181818181818181818182
+http://example.org/ontology/SC/agriculture-inst	Agriculture	http://example.org/ontology/SC/gowanmilling_d&b-company-inst	Gowan Milling	350	43.068181818181818181818182
+http://example.org/ontology/SC/agriculture-inst	Agriculture	http://example.org/ontology/SC/tubebending_d&b-company-inst	Harco Metal Products, Inc.	45	43.068181818181818181818182
+http://example.org/ontology/SC/agriculture-inst	Agriculture	http://example.org/ontology/SC/hemispheregnss_d&b-company-inst	Hemisphere GNSS, Inc.	56	43.068181818181818181818182
+http://example.org/ontology/SC/agriculture-inst	Agriculture	http://example.org/ontology/SC/icaholdings_d&b-company-inst	ICA Holdings	750	43.068181818181818181818182
+http://example.org/ontology/SC/agriculture-inst	Agriculture	http://example.org/ontology/SC/assemblysystems_d&b-company-inst	Interstate Assembly Systems	120	43.068181818181818181818182
+http://example.org/ontology/SC/agriculture-inst	Agriculture	http://example.org/ontology/SC/kjdiversified_d&b-company-inst	KJ Diversified	69	43.068181818181818181818182
+http://example.org/ontology/SC/agriculture-inst	Agriculture	http://example.org/ontology/SC/moldeddevices_az-company-inst	Molded Devices Inc.	222	43.068181818181818181818182
+http://example.org/ontology/SC/agriculture-inst	Agriculture	http://example.org/ontology/SC/omcoform_d&b-company-inst	OMCO	150	43.068181818181818181818182
+http://example.org/ontology/SC/agriculture-inst	Agriculture	http://example.org/ontology/SC/otcindustrial_d&b-company-inst	OTC Industrial Technologies	270	43.068181818181818181818182
+http://example.org/ontology/SC/agriculture-inst	Agriculture	http://example.org/ontology/SC/photometals_d&b-company-inst	PMA Photometals	86	43.068181818181818181818182
+http://example.org/ontology/SC/agriculture-inst	Agriculture	http://example.org/ontology/SC/phoenixmanufacturing_d&b-company-inst	Phoenix Manufacturing, Inc.	130	43.068181818181818181818182
+http://example.org/ontology/SC/agriculture-inst	Agriculture	http://example.org/ontology/SC/pinalenergyllc_d&b-company-inst	Pinal Energy	50	43.068181818181818181818182
+http://example.org/ontology/SC/agriculture-inst	Agriculture	http://example.org/ontology/SC/tkinet_d&b-company-inst	Tessenderlo Kerley, Inc.	46	43.068181818181818181818182
+http://example.org/ontology/SC/agriculture-inst	Agriculture	http://example.org/ontology/SC/tomar_az-company-inst	Tomar Electronics, Inc.	75	43.068181818181818181818182
+http://example.org/ontology/SC/agriculture-inst	Agriculture	http://example.org/ontology/SC/uda_az-company-inst	United Dairymen of Arizona	502	43.068181818181818181818182
+http://example.org/ontology/SC/agriculture-inst	Agriculture	http://example.org/ontology/SC/warepet_az-company-inst	Ware Pet Products	209	43.068181818181818181818182
+http://example.org/ontology/SC/agriculture-inst	Agriculture	http://example.org/ontology/SC/westernag_d&b-company-inst	Western Ag Enterprises	151	43.068181818181818181818182
+http://example.org/ontology/SC/agriculture-inst	Agriculture	http://example.org/ontology/SC/westernfencecompany_d&b-company-inst	Western Fence Company, Inc.	48	43.068181818181818181818182
+http://example.org/ontology/SC/agriculture-inst	Agriculture	http://example.org/ontology/SC/taeaerospace_d&b-company-inst	tae aerospace	100	43.068181818181818181818182
+http://example.org/ontology/SC/apparel-inst	Apparel	http://example.org/ontology/SC/a3dmfg_d&b-company-inst	A3D Manufacturing	22	13.158730158730158730158730
+http://example.org/ontology/SC/apparel-inst	Apparel	http://example.org/ontology/SC/azfashionsource_az-company-inst	Arizona Fashion Source	55	13.158730158730158730158730
+http://example.org/ontology/SC/apparel-inst	Apparel	http://example.org/ontology/SC/asskickin_az-company-inst	Ass Kickin'	25	13.158730158730158730158730
+http://example.org/ontology/SC/apparel-inst	Apparel	http://example.org/ontology/SC/capitollitho_d&b-company-inst	Capitol Litho Corporation	28	13.158730158730158730158730
+http://example.org/ontology/SC/apparel-inst	Apparel	http://example.org/ontology/SC/cosanti_dhs-company-inst	Cosanti Originals	32	13.158730158730158730158730
+http://example.org/ontology/SC/apparel-inst	Apparel	http://example.org/ontology/SC/dyper_d&b-company-inst	Dyper Inc.	48	13.158730158730158730158730
+http://example.org/ontology/SC/apparel-inst	Apparel	http://example.org/ontology/SC/int-color_d&b-company-inst	International Color Services	85	13.158730158730158730158730
+http://example.org/ontology/SC/apparel-inst	Apparel	http://example.org/ontology/SC/sportswearexpress_d&b-company-inst	Sportswear Express	60	13.158730158730158730158730
+http://example.org/ontology/SC/apparel-inst	Apparel	http://example.org/ontology/SC/techniprintaz_d&b-company-inst	Techniprint, Inc.	26	13.158730158730158730158730
+http://example.org/ontology/SC/apparel-inst	Apparel	http://example.org/ontology/SC/tucsoncontainer_az-company-inst	Tucson Container	105	13.158730158730158730158730
+http://example.org/ontology/SC/apparel-inst	Apparel	http://example.org/ontology/SC/westpress_d&b-company-inst	West Press	45	13.158730158730158730158730
+http://example.org/ontology/SC/audioandvisual-inst	Audio And Visual	http://example.org/ontology/SC/channelmaster_d&b-company-inst	Channel Master	29	12
+http://example.org/ontology/SC/audioandvisual-inst	Audio And Visual	http://example.org/ontology/SC/coiltec_d&b-company-inst	Coil Tec of Arizona, Inc.	20	12
+http://example.org/ontology/SC/audioandvisual-inst	Audio And Visual	http://example.org/ontology/SC/covid_az-company-inst	Covid, Inc.	25	12
+http://example.org/ontology/SC/audioandvisual-inst	Audio And Visual	http://example.org/ontology/SC/qtechsys_d&b-company-inst	Quiet Technology Systems	27	12
+http://example.org/ontology/SC/audioandvisual-inst	Audio And Visual	http://example.org/ontology/SC/severtsonscreens_d&b-company-inst	Severtson Screens	35	12
+http://example.org/ontology/SC/audioandvisual-inst	Audio And Visual	http://example.org/ontology/SC/telonics_az-company-inst	Telonics, Inc.	100	12
+http://example.org/ontology/SC/automotive-inst	Automotive	http://example.org/ontology/SC/agmcontainer_az-company-inst	AGM Container Controls, Inc.	110	101.670673076923076923076923
+http://example.org/ontology/SC/automotive-inst	Automotive	http://example.org/ontology/SC/archglobalprecision_d&b-company-inst	Arch Global Precision	1080	101.670673076923076923076923
+http://example.org/ontology/SC/automotive-inst	Automotive	http://example.org/ontology/SC/coreslab_az-company-inst	Coreslab Structures	150	101.670673076923076923076923
+http://example.org/ontology/SC/automotive-inst	Automotive	http://example.org/ontology/SC/edsmanufacturing_d&b-company-inst	EDS Manufacturing, Inc.	1900	101.670673076923076923076923
+http://example.org/ontology/SC/automotive-inst	Automotive	http://example.org/ontology/SC/finetechusa_d&b-company-inst	Finetech GmbH & Co. KG	110	101.670673076923076923076923
+http://example.org/ontology/SC/automotive-inst	Automotive	http://example.org/ontology/SC/firstsolar_d&b-company-inst	First Solar	5500	101.670673076923076923076923
+http://example.org/ontology/SC/automotive-inst	Automotive	http://example.org/ontology/SC/galcogunleather_az-company-inst	Galco International, Ltd.	130	101.670673076923076923076923
+http://example.org/ontology/SC/automotive-inst	Automotive	http://example.org/ontology/SC/good-fibers_az-company-inst	Goodfibers	135	101.670673076923076923076923
+http://example.org/ontology/SC/automotive-inst	Automotive	http://example.org/ontology/SC/icaholdings_d&b-company-inst	ICA Holdings	750	101.670673076923076923076923
+http://example.org/ontology/SC/automotive-inst	Automotive	http://example.org/ontology/SC/assemblysystems_d&b-company-inst	Interstate Assembly Systems	120	101.670673076923076923076923
+http://example.org/ontology/SC/automotive-inst	Automotive	http://example.org/ontology/SC/isola-group_az-company-inst	Isola Group	500	101.670673076923076923076923
+http://example.org/ontology/SC/automotive-inst	Automotive	http://example.org/ontology/SC/micro-tronics_dhs-company-inst	Micro-Tronics, Inc.	140	101.670673076923076923076923
+http://example.org/ontology/SC/automotive-inst	Automotive	http://example.org/ontology/SC/microchip_d&b-company-inst	Microchip Technology Inc.	22600	101.670673076923076923076923
+http://example.org/ontology/SC/automotive-inst	Automotive	http://example.org/ontology/SC/moldeddevices_az-company-inst	Molded Devices Inc.	222	101.670673076923076923076923
+http://example.org/ontology/SC/automotive-inst	Automotive	http://example.org/ontology/SC/nikolamotor_az-company-inst	Nikola Corporation	1500	101.670673076923076923076923
+http://example.org/ontology/SC/automotive-inst	Automotive	http://example.org/ontology/SC/omcoform_d&b-company-inst	OMCO	150	101.670673076923076923076923
+http://example.org/ontology/SC/automotive-inst	Automotive	http://example.org/ontology/SC/otcindustrial_d&b-company-inst	OTC Industrial Technologies	270	101.670673076923076923076923
+http://example.org/ontology/SC/automotive-inst	Automotive	http://example.org/ontology/SC/perma-finish_dhs-company-inst	Perma-Finish, Inc.	135	101.670673076923076923076923
+http://example.org/ontology/SC/automotive-inst	Automotive	http://example.org/ontology/SC/phoenixmanufacturing_d&b-company-inst	Phoenix Manufacturing, Inc.	130	101.670673076923076923076923
+http://example.org/ontology/SC/automotive-inst	Automotive	http://example.org/ontology/SC/sumcousa_az-company-inst	Sumco Phoenix Corporation	600	101.670673076923076923076923
+http://example.org/ontology/SC/automotive-inst	Automotive	http://example.org/ontology/SC/toohdineh_az-company-inst	Tooh Dineh Industries, Incorporated	164	101.670673076923076923076923
+http://example.org/ontology/SC/beverage-inst	Beverage	http://example.org/ontology/SC/drgtech_az-company-inst	DRG Technologies	100	48.717391304347826086956522
+http://example.org/ontology/SC/beverage-inst	Beverage	http://example.org/ontology/SC/itcmfg_dhs-company-inst	ITC Manufacturing	370	48.717391304347826086956522
+http://example.org/ontology/SC/beverage-inst	Beverage	http://example.org/ontology/SC/kalilbottling_d&b-company-inst	Kalil Bottling Co.	972	48.717391304347826086956522
+http://example.org/ontology/SC/beverage-inst	Beverage	http://example.org/ontology/SC/otcindustrial_d&b-company-inst	OTC Industrial Technologies	270	48.717391304347826086956522
+http://example.org/ontology/SC/beverage-inst	Beverage	http://example.org/ontology/SC/tucsoncontainer_az-company-inst	Tucson Container	105	48.717391304347826086956522
+http://example.org/ontology/SC/businessequipment-inst	Business Equipment	http://example.org/ontology/SC/icaholdings_d&b-company-inst	ICA Holdings	750	46.809523809523809523809524
+http://example.org/ontology/SC/businessequipment-inst	Business Equipment	http://example.org/ontology/SC/pftechnologies_az-company-inst	PF Technologies	80	46.809523809523809523809524
+http://example.org/ontology/SC/chemicalandpetrochemical-inst	Chemical And Petrochemical	http://example.org/ontology/SC/agmcontainer_az-company-inst	AGM Container Controls, Inc.	110	34.220930232558139534883721
+http://example.org/ontology/SC/chemicalandpetrochemical-inst	Chemical And Petrochemical	http://example.org/ontology/SC/arizonacastings_az-company-inst	Arizona Castings II LLC	49	34.220930232558139534883721
+http://example.org/ontology/SC/chemicalandpetrochemical-inst	Chemical And Petrochemical	http://example.org/ontology/SC/bruker_d&b-company-inst	Bruker Corporation	224	34.220930232558139534883721
+http://example.org/ontology/SC/chemicalandpetrochemical-inst	Chemical And Petrochemical	http://example.org/ontology/SC/cadenterprises_d&b-company-inst	CAD Enterprises, Inc.	90	34.220930232558139534883721
+http://example.org/ontology/SC/chemicalandpetrochemical-inst	Chemical And Petrochemical	http://example.org/ontology/SC/desertcoating_az-company-inst	Desert Coating Solutions	60	34.220930232558139534883721
+http://example.org/ontology/SC/chemicalandpetrochemical-inst	Chemical And Petrochemical	http://example.org/ontology/SC/durusindustrial_d&b-company-inst	Durus Industrial	60	34.220930232558139534883721
+http://example.org/ontology/SC/chemicalandpetrochemical-inst	Chemical And Petrochemical	http://example.org/ontology/SC/fsttechnical_d&b-company-inst	FST Technical Services	345	34.220930232558139534883721
+http://example.org/ontology/SC/chemicalandpetrochemical-inst	Chemical And Petrochemical	http://example.org/ontology/SC/flowmd_az-company-inst	Flow Management Devices (FMD)	160	34.220930232558139534883721
+http://example.org/ontology/SC/chemicalandpetrochemical-inst	Chemical And Petrochemical	http://example.org/ontology/SC/general-rubber_dhs-company-inst	General Rubber Corporation	85	34.220930232558139534883721
+http://example.org/ontology/SC/chemicalandpetrochemical-inst	Chemical And Petrochemical	http://example.org/ontology/SC/gowanmilling_d&b-company-inst	Gowan Milling	350	34.220930232558139534883721
+http://example.org/ontology/SC/chemicalandpetrochemical-inst	Chemical And Petrochemical	http://example.org/ontology/SC/hj3_az-company-inst	HJ3 Composite Technologies	40	34.220930232558139534883721
+http://example.org/ontology/SC/chemicalandpetrochemical-inst	Chemical And Petrochemical	http://example.org/ontology/SC/kzell_dhs-company-inst	K-Zell Metals, Inc.	35	34.220930232558139534883721
+http://example.org/ontology/SC/chemicalandpetrochemical-inst	Chemical And Petrochemical	http://example.org/ontology/SC/otcindustrial_d&b-company-inst	OTC Industrial Technologies	270	34.220930232558139534883721
+http://example.org/ontology/SC/chemicalandpetrochemical-inst	Chemical And Petrochemical	http://example.org/ontology/SC/ppsphx_d&b-company-inst	Professional Piping Systems, LLC	130	34.220930232558139534883721
+http://example.org/ontology/SC/chemicalandpetrochemical-inst	Chemical And Petrochemical	http://example.org/ontology/SC/stateseal_mskg-company-inst	State Seal Company	85	34.220930232558139534883721
+http://example.org/ontology/SC/chemicalandpetrochemical-inst	Chemical And Petrochemical	http://example.org/ontology/SC/tomar_az-company-inst	Tomar Electronics, Inc.	75	34.220930232558139534883721
+http://example.org/ontology/SC/chemicalandpetrochemical-inst	Chemical And Petrochemical	http://example.org/ontology/SC/truckworksllc_d&b-company-inst	TruckWorks	39	34.220930232558139534883721
+http://example.org/ontology/SC/chemicalandpetrochemical-inst	Chemical And Petrochemical	http://example.org/ontology/SC/vfbolts_az-company-inst	Valley Forge & Bolt Mfg. Co.	74	34.220930232558139534883721
+http://example.org/ontology/SC/coal-inst	Coal	http://example.org/ontology/SC/aurasourceinc_d&b-company-inst	Aurasource, Inc.	16	11
+http://example.org/ontology/SC/communications-inst	Communications	http://example.org/ontology/SC/atdpmfg_az-company-inst	ATD Precision Manufacturing	78	41.783783783783783783783784
+http://example.org/ontology/SC/communications-inst	Communications	http://example.org/ontology/SC/aerospacecontacts_az-company-inst	Aerospace Contacts, LLC	48	41.783783783783783783783784
+http://example.org/ontology/SC/communications-inst	Communications	http://example.org/ontology/SC/bdatech_az-company-inst	Black Diamond Advanced Technology (BDA Tech)	70	41.783783783783783783783784
+http://example.org/ontology/SC/communications-inst	Communications	http://example.org/ontology/SC/cepainc_az-company-inst	C.E. Precision Assemblies, LLC	75	41.783783783783783783783784
+http://example.org/ontology/SC/communications-inst	Communications	http://example.org/ontology/SC/cadenterprises_d&b-company-inst	CAD Enterprises, Inc.	90	41.783783783783783783783784
+http://example.org/ontology/SC/communications-inst	Communications	http://example.org/ontology/SC/eyetechds_d&b-company-inst	Eyetech Digital Systems	65	41.783783783783783783783784
+http://example.org/ontology/SC/communications-inst	Communications	http://example.org/ontology/SC/isola-group_az-company-inst	Isola Group	500	41.783783783783783783783784
+http://example.org/ontology/SC/communications-inst	Communications	http://example.org/ontology/SC/toohdineh_az-company-inst	Tooh Dineh Industries, Incorporated	164	41.783783783783783783783784
+http://example.org/ontology/SC/communications-inst	Communications	http://example.org/ontology/SC/utilityconstructionco_d&b-company-inst	Utility Construction Company, Inc.	80	41.783783783783783783783784
+http://example.org/ontology/SC/computer-inst	Computer	http://example.org/ontology/SC/isola-group_az-company-inst	Isola Group	500	83.285714285714285714285714
+http://example.org/ontology/SC/construction-inst	Construction	http://example.org/ontology/SC/agmcontainer_az-company-inst	AGM Container Controls, Inc.	110	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	Construction	http://example.org/ontology/SC/actionscaffold_dhs-company-inst	Action Equipment and Scaffold Company	120	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	Construction	http://example.org/ontology/SC/agatesteel_d&b-company-inst	Agate Steel, Inc.	100	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	Construction	http://example.org/ontology/SC/alarmcontrols_d&b-company-inst	Alarm Controls	400	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	Construction	http://example.org/ontology/SC/alphaprotech_az-company-inst	Alpha Pro Tech, Inc.	399	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	Construction	http://example.org/ontology/SC/americandirectco_d&b-company-inst	American Direct	100	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	Construction	http://example.org/ontology/SC/arizonamaterials_d&b-company-inst	Arizona Materials	100	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	Construction	http://example.org/ontology/SC/bltcompanies_d&b-company-inst	BLT Companies	103	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	Construction	http://example.org/ontology/SC/bell-steel_az-company-inst	Bell Steel, Inc.	98	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	Construction	http://example.org/ontology/SC/corereadymix_d&b-company-inst	Core Ready Mix	105	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	Construction	http://example.org/ontology/SC/coreslab_az-company-inst	Coreslab Structures	150	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	Construction	http://example.org/ontology/SC/crafco_az-company-inst	Crafco, Inc.	350	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	Construction	http://example.org/ontology/SC/dbmglobal_az-company-inst	DBM Global	1500	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	Construction	http://example.org/ontology/SC/deserttruss_d&b-company-inst	Desert Truss	180	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	Construction	http://example.org/ontology/SC/ericksoncompanies_az-company-inst	Erickson Companies	1074	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	Construction	http://example.org/ontology/SC/fsttechnical_d&b-company-inst	FST Technical Services	345	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	Construction	http://example.org/ontology/SC/fcx_d&b-company-inst	Freeport-McMoRan Inc.	96	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	Construction	http://example.org/ontology/SC/galcogunleather_az-company-inst	Galco International, Ltd.	130	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	Construction	http://example.org/ontology/SC/icaholdings_d&b-company-inst	ICA Holdings	750	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	Construction	http://example.org/ontology/SC/assemblysystems_d&b-company-inst	Interstate Assembly Systems	120	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	Construction	http://example.org/ontology/SC/maderacomponents_d&b-company-inst	Madera Component Systems, Inc.	100	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	Construction	http://example.org/ontology/SC/microchip_d&b-company-inst	Microchip Technology Inc.	22600	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	Construction	http://example.org/ontology/SC/moldeddevices_az-company-inst	Molded Devices Inc.	222	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	Construction	http://example.org/ontology/SC/omcoform_d&b-company-inst	OMCO	150	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	Construction	http://example.org/ontology/SC/otcindustrial_d&b-company-inst	OTC Industrial Technologies	270	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	Construction	http://example.org/ontology/SC/ozzies_d&b-company-inst	Ozzie's Inc.	133	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	Construction	http://example.org/ontology/SC/photometals_d&b-company-inst	PMA Photometals	86	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	Construction	http://example.org/ontology/SC/perma-finish_dhs-company-inst	Perma-Finish, Inc.	135	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	Construction	http://example.org/ontology/SC/ppsphx_d&b-company-inst	Professional Piping Systems, LLC	130	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	Construction	http://example.org/ontology/SC/swdurethane_az-company-inst	SWD Urethane	92	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	Construction	http://example.org/ontology/SC/swmobilestorage_d&b-company-inst	Southwest Mobile Storage	120	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	Construction	http://example.org/ontology/SC/stehlcorp_d&b-company-inst	Stehl Corporation	90	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	Construction	http://example.org/ontology/SC/stonecreekfurniture_az-company-inst	Stone Creek Furniture	98	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	Construction	http://example.org/ontology/SC/sunbeltmodular_d&b-company-inst	Sunbelt Modular, Inc.	400	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	Construction	http://example.org/ontology/SC/vercodeck_dhs-company-inst	Verco Decking, Inc.	100	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	Construction	http://example.org/ontology/SC/westmillaz_d&b-company-inst	Western Millwork	100	82.262582056892778993435449
+http://example.org/ontology/SC/consumergoods-inst	Consumer Goods	http://example.org/ontology/SC/aligntech_az-company-inst	Align Technology, Inc.	21610	761.555555555555555555555556
+http://example.org/ontology/SC/consumergoods-inst	Consumer Goods	http://example.org/ontology/SC/footprintus_az-company-inst	Footprint	3043	761.555555555555555555555556
+http://example.org/ontology/SC/consumergoods-inst	Consumer Goods	http://example.org/ontology/SC/microchip_d&b-company-inst	Microchip Technology Inc.	22600	761.555555555555555555555556
+http://example.org/ontology/SC/consumergoods-inst	Consumer Goods	http://example.org/ontology/SC/uei_d&b-company-inst	Universal Electronics Inc.	4177	761.555555555555555555555556
+http://example.org/ontology/SC/consumergoods-inst	Consumer Goods	http://example.org/ontology/SC/westfall-technik_d&b-company-inst	Westfall Technik, LLC	1081	761.555555555555555555555556
+http://example.org/ontology/SC/defense-inst	Defense	http://example.org/ontology/SC/abrams_dhs-company-inst	Abrams Airborne Manufacturing, Inc.	205	159.399293286219081272084806
+http://example.org/ontology/SC/defense-inst	Defense	http://example.org/ontology/SC/ammoinc_d&b-company-inst	Ammo, Inc.	342	159.399293286219081272084806
+http://example.org/ontology/SC/defense-inst	Defense	http://example.org/ontology/SC/carlisleit_d&b-company-inst	Amphenol CIT	8533	159.399293286219081272084806
+http://example.org/ontology/SC/defense-inst	Defense	http://example.org/ontology/SC/archglobalprecision_d&b-company-inst	Arch Global Precision	1080	159.399293286219081272084806
+http://example.org/ontology/SC/defense-inst	Defense	http://example.org/ontology/SC/armorworks_az-company-inst	ArmorWorks	182	159.399293286219081272084806
+http://example.org/ontology/SC/defense-inst	Defense	http://example.org/ontology/SC/barrierworks_d&b-company-inst	ArmorWorks	175	159.399293286219081272084806
+http://example.org/ontology/SC/defense-inst	Defense	http://example.org/ontology/SC/bruker_d&b-company-inst	Bruker Corporation	224	159.399293286219081272084806
+http://example.org/ontology/SC/defense-inst	Defense	http://example.org/ontology/SC/cmigrp_d&b-company-inst	CMI Group	469	159.399293286219081272084806
+http://example.org/ontology/SC/defense-inst	Defense	http://example.org/ontology/SC/forceengineering_d&b-company-inst	Force Engineering	401	159.399293286219081272084806
+http://example.org/ontology/SC/defense-inst	Defense	http://example.org/ontology/SC/gigatronics_d&b-company-inst	Giga-tronics	197	159.399293286219081272084806
+http://example.org/ontology/SC/defense-inst	Defense	http://example.org/ontology/SC/icaholdings_d&b-company-inst	ICA Holdings	750	159.399293286219081272084806
+http://example.org/ontology/SC/defense-inst	Defense	http://example.org/ontology/SC/isola-group_az-company-inst	Isola Group	500	159.399293286219081272084806
+http://example.org/ontology/SC/defense-inst	Defense	http://example.org/ontology/SC/microchip_d&b-company-inst	Microchip Technology Inc.	22600	159.399293286219081272084806
+http://example.org/ontology/SC/defense-inst	Defense	http://example.org/ontology/SC/moldeddevices_az-company-inst	Molded Devices Inc.	222	159.399293286219081272084806
+http://example.org/ontology/SC/defense-inst	Defense	http://example.org/ontology/SC/nikolamotor_az-company-inst	Nikola Corporation	1500	159.399293286219081272084806
+http://example.org/ontology/SC/defense-inst	Defense	http://example.org/ontology/SC/otcindustrial_d&b-company-inst	OTC Industrial Technologies	270	159.399293286219081272084806
+http://example.org/ontology/SC/defense-inst	Defense	http://example.org/ontology/SC/pccaero_mskg-company-inst	PCC Aerostructures	190	159.399293286219081272084806
+http://example.org/ontology/SC/defense-inst	Defense	http://example.org/ontology/SC/radiusaerospace_az-company-inst	Radius Aerospace, Inc.	160	159.399293286219081272084806
+http://example.org/ontology/SC/defense-inst	Defense	http://example.org/ontology/SC/sargentaerospace_az-company-inst	Sargent Aerospace & Defense	800	159.399293286219081272084806
+http://example.org/ontology/SC/education-inst	Education	http://example.org/ontology/SC/alarmcontrols_d&b-company-inst	Alarm Controls	400	181.126436781609195402298851
+http://example.org/ontology/SC/education-inst	Education	http://example.org/ontology/SC/aligntech_az-company-inst	Align Technology, Inc.	21610	181.126436781609195402298851
+http://example.org/ontology/SC/education-inst	Education	http://example.org/ontology/SC/crafco_az-company-inst	Crafco, Inc.	350	181.126436781609195402298851
+http://example.org/ontology/SC/education-inst	Education	http://example.org/ontology/SC/fsttechnical_d&b-company-inst	FST Technical Services	345	181.126436781609195402298851
+http://example.org/ontology/SC/education-inst	Education	http://example.org/ontology/SC/firstsolar_d&b-company-inst	First Solar	5500	181.126436781609195402298851
+http://example.org/ontology/SC/education-inst	Education	http://example.org/ontology/SC/royalpaper_az-company-inst	Royal Paper	200	181.126436781609195402298851
+http://example.org/ontology/SC/education-inst	Education	http://example.org/ontology/SC/sunbeltmodular_d&b-company-inst	Sunbelt Modular, Inc.	400	181.126436781609195402298851
+http://example.org/ontology/SC/electricautomotive-inst	Electric Automotive	http://example.org/ontology/SC/agencypower_d&b-company-inst	Agency Power	24	7.6
+http://example.org/ontology/SC/electricautomotive-inst	Electric Automotive	http://example.org/ontology/SC/azspeed_d&b-company-inst	Arizona Speed & Marine	10	7.6
+http://example.org/ontology/SC/electronicproduct-inst	Electronic Product	http://example.org/ontology/SC/microchip_d&b-company-inst	Microchip Technology Inc.	22600	288.252873563218390804597701
+http://example.org/ontology/SC/electronicproduct-inst	Electronic Product	http://example.org/ontology/SC/sumcousa_az-company-inst	Sumco Phoenix Corporation	600	288.252873563218390804597701
+http://example.org/ontology/SC/energy-inst	Energy	http://example.org/ontology/SC/archglobalprecision_d&b-company-inst	Arch Global Precision	1080	176.366666666666666666666667
+http://example.org/ontology/SC/energy-inst	Energy	http://example.org/ontology/SC/fsttechnical_d&b-company-inst	FST Technical Services	345	176.366666666666666666666667
+http://example.org/ontology/SC/energy-inst	Energy	http://example.org/ontology/SC/firstsolar_d&b-company-inst	First Solar	5500	176.366666666666666666666667
+http://example.org/ontology/SC/energy-inst	Energy	http://example.org/ontology/SC/icaholdings_d&b-company-inst	ICA Holdings	750	176.366666666666666666666667
+http://example.org/ontology/SC/energy-inst	Energy	http://example.org/ontology/SC/microchip_d&b-company-inst	Microchip Technology Inc.	22600	176.366666666666666666666667
+http://example.org/ontology/SC/energy-inst	Energy	http://example.org/ontology/SC/moldeddevices_az-company-inst	Molded Devices Inc.	222	176.366666666666666666666667
+http://example.org/ontology/SC/energy-inst	Energy	http://example.org/ontology/SC/nikolamotor_az-company-inst	Nikola Corporation	1500	176.366666666666666666666667
+http://example.org/ontology/SC/energy-inst	Energy	http://example.org/ontology/SC/otcindustrial_d&b-company-inst	OTC Industrial Technologies	270	176.366666666666666666666667
+http://example.org/ontology/SC/energy-inst	Energy	http://example.org/ontology/SC/pccaero_mskg-company-inst	PCC Aerostructures	190	176.366666666666666666666667
+http://example.org/ontology/SC/entertainmentandmedia-inst	Entertainment And Media	http://example.org/ontology/SC/aeilighting_d&b-company-inst	AEI Lighting	60	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	Entertainment And Media	http://example.org/ontology/SC/bluemedia_d&b-company-inst	Bluemedia	23	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	Entertainment And Media	http://example.org/ontology/SC/capitollitho_d&b-company-inst	Capitol Litho Corporation	28	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	Entertainment And Media	http://example.org/ontology/SC/cemrock_d&b-company-inst	Cemrock Landscapes, Inc.	100	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	Entertainment And Media	http://example.org/ontology/SC/channelmaster_d&b-company-inst	Channel Master	29	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	Entertainment And Media	http://example.org/ontology/SC/covid_az-company-inst	Covid, Inc.	25	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	Entertainment And Media	http://example.org/ontology/SC/cycloneclean_d&b-company-inst	Cyclone Technology	19	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	Entertainment And Media	http://example.org/ontology/SC/dixonstudios_d&b-company-inst	Dixon Studios, LLC	25	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	Entertainment And Media	http://example.org/ontology/SC/driverindustrialsafety_d&b-company-inst	Driver Industrial Safety	31	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	Entertainment And Media	http://example.org/ontology/SC/forestdesignsfurniture_d&b-company-inst	Forest Designs Furniture	45	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	Entertainment And Media	http://example.org/ontology/SC/galtronics_d&b-company-inst	Galtronics	25	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	Entertainment And Media	http://example.org/ontology/SC/impressionmakers_d&b-company-inst	Impression Makers Printing LLC	24	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	Entertainment And Media	http://example.org/ontology/SC/kjdiversified_d&b-company-inst	KJ Diversified	69	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	Entertainment And Media	http://example.org/ontology/SC/kovach_d&b-company-inst	Kovach	44	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	Entertainment And Media	http://example.org/ontology/SC/lioncraft_d&b-company-inst	Lion Craft	20	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	Entertainment And Media	http://example.org/ontology/SC/m3-metals_d&b-company-inst	M3 Metals	21	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	Entertainment And Media	http://example.org/ontology/SC/mistamerica_az-company-inst	MistAmerica	37	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	Entertainment And Media	http://example.org/ontology/SC/netsunlimited_d&b-company-inst	Nets Unlimited, Inc.	25	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	Entertainment And Media	http://example.org/ontology/SC/qtechsys_d&b-company-inst	Quiet Technology Systems	27	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	Entertainment And Media	http://example.org/ontology/SC/senestech_az-company-inst	Senestech, Inc.	25	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	Entertainment And Media	http://example.org/ontology/SC/tsievents_d&b-company-inst	TSI Events	20	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	Entertainment And Media	http://example.org/ontology/SC/techniprintaz_d&b-company-inst	Techniprint, Inc.	26	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	Entertainment And Media	http://example.org/ontology/SC/trademarkvisual_az-company-inst	Trademark Visual	95	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	Entertainment And Media	http://example.org/ontology/SC/tucsoncontainer_az-company-inst	Tucson Container	105	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	Entertainment And Media	http://example.org/ontology/SC/usdigitalmedia_d&b-company-inst	US Digital Media	65	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	Entertainment And Media	http://example.org/ontology/SC/unitedmetal_az-company-inst	United Metal Products	100	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	Entertainment And Media	http://example.org/ontology/SC/mesaenergy_d&b-company-inst	mesa energy systems, inc.	25	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	Entertainment And Media	http://example.org/ontology/SC/msr-fsr_d&b-company-inst	msr-fsr	50	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	Entertainment And Media	http://example.org/ontology/SC/apre-inst_d&b-company-inst	ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¤pre instruments	23	16.567010309278350515463918
+http://example.org/ontology/SC/food-inst	Food	http://example.org/ontology/SC/aeilighting_d&b-company-inst	AEI Lighting	60	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	Food	http://example.org/ontology/SC/agmcontainer_az-company-inst	AGM Container Controls, Inc.	110	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	Food	http://example.org/ontology/SC/azlitho_d&b-company-inst	AZ Litho	55	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	Food	http://example.org/ontology/SC/air2o_az-company-inst	Air2O	58	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	Food	http://example.org/ontology/SC/alejandrostortillafactory_d&b-company-inst	Alejandro's Tortilla Factory	65	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	Food	http://example.org/ontology/SC/acbmfg_az-company-inst	Arizona Custom Blends Manufacturing, LLC	70	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	Food	http://example.org/ontology/SC/aznutritional_az-company-inst	Arizona Nutritional Supplements	600	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	Food	http://example.org/ontology/SC/bruker_d&b-company-inst	Bruker Corporation	224	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	Food	http://example.org/ontology/SC/coreslab_az-company-inst	Coreslab Structures	150	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	Food	http://example.org/ontology/SC/drgtech_az-company-inst	DRG Technologies	100	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	Food	http://example.org/ontology/SC/datepac_az-company-inst	Datepac, LLC	501	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	Food	http://example.org/ontology/SC/desertcoating_az-company-inst	Desert Coating Solutions	60	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	Food	http://example.org/ontology/SC/fiestacanning_d&b-company-inst	Fiesta Canning	75	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	Food	http://example.org/ontology/SC/flavorright_d&b-company-inst	Flavor Right	103	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	Food	http://example.org/ontology/SC/footprintus_az-company-inst	Footprint	3043	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	Food	http://example.org/ontology/SC/icaholdings_d&b-company-inst	ICA Holdings	750	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	Food	http://example.org/ontology/SC/iconex_d&b-company-inst	Iconex	70	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	Food	http://example.org/ontology/SC/mynanasbesttasting_d&b-company-inst	La Canasta Mexican Foods	131	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	Food	http://example.org/ontology/SC/mppgroup_dhs-company-inst	MPP Group	66	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	Food	http://example.org/ontology/SC/mamalola_d&b-company-inst	Mama Lola's	100	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	Food	http://example.org/ontology/SC/micro-tronics_dhs-company-inst	Micro-Tronics, Inc.	140	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	Food	http://example.org/ontology/SC/moldeddevices_az-company-inst	Molded Devices Inc.	222	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	Food	http://example.org/ontology/SC/naturally_d&b-company-inst	Naturally Vitamins	80	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	Food	http://example.org/ontology/SC/omcoform_d&b-company-inst	OMCO	150	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	Food	http://example.org/ontology/SC/otcindustrial_d&b-company-inst	OTC Industrial Technologies	270	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	Food	http://example.org/ontology/SC/ppsphx_d&b-company-inst	Professional Piping Systems, LLC	130	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	Food	http://example.org/ontology/SC/rsmexfoods_d&b-company-inst	R&S Mexican Foods	60	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	Food	http://example.org/ontology/SC/royalpaper_az-company-inst	Royal Paper	200	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	Food	http://example.org/ontology/SC/sfscratch_d&b-company-inst	Strictly From Scratch	211	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	Food	http://example.org/ontology/SC/supplyone_mskg-company-inst	SupplyOne	87	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	Food	http://example.org/ontology/SC/tomar_az-company-inst	Tomar Electronics, Inc.	75	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	Food	http://example.org/ontology/SC/tucsoncontainer_az-company-inst	Tucson Container	105	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	Food	http://example.org/ontology/SC/unitedmetal_az-company-inst	United Metal Products	100	53.612565445026178010471204
+http://example.org/ontology/SC/furniture-inst	Furniture	http://example.org/ontology/SC/capitolaz_d&b-company-inst	Capitol Engineering Co.	33	29.411764705882352941176471
+http://example.org/ontology/SC/furniture-inst	Furniture	http://example.org/ontology/SC/desertcoating_az-company-inst	Desert Coating Solutions	60	29.411764705882352941176471
+http://example.org/ontology/SC/furniture-inst	Furniture	http://example.org/ontology/SC/forestdesignsfurniture_d&b-company-inst	Forest Designs Furniture	45	29.411764705882352941176471
+http://example.org/ontology/SC/furniture-inst	Furniture	http://example.org/ontology/SC/tubebending_d&b-company-inst	Harco Metal Products, Inc.	45	29.411764705882352941176471
+http://example.org/ontology/SC/furniture-inst	Furniture	http://example.org/ontology/SC/mffinc_az-company-inst	Mesa Fully Formed	170	29.411764705882352941176471
+http://example.org/ontology/SC/furniture-inst	Furniture	http://example.org/ontology/SC/moranpallets_d&b-company-inst	Moran Pallets & Wood Products	30	29.411764705882352941176471
+http://example.org/ontology/SC/furniture-inst	Furniture	http://example.org/ontology/SC/omcoform_d&b-company-inst	OMCO	150	29.411764705882352941176471
+http://example.org/ontology/SC/furniture-inst	Furniture	http://example.org/ontology/SC/sav-onplating_dhs-company-inst	Sav-On Plating	80	29.411764705882352941176471
+http://example.org/ontology/SC/furniture-inst	Furniture	http://example.org/ontology/SC/stonecreekfurniture_az-company-inst	Stone Creek Furniture	98	29.411764705882352941176471
+http://example.org/ontology/SC/furniture-inst	Furniture	http://example.org/ontology/SC/trendwood_d&b-company-inst	Trendwood	350	29.411764705882352941176471
+http://example.org/ontology/SC/furniture-inst	Furniture	http://example.org/ontology/SC/tucsoncontainer_az-company-inst	Tucson Container	105	29.411764705882352941176471
+http://example.org/ontology/SC/government-inst	Government	http://example.org/ontology/SC/agmcontainer_az-company-inst	AGM Container Controls, Inc.	110	24.492063492063492063492063
+http://example.org/ontology/SC/government-inst	Government	http://example.org/ontology/SC/accelerateconstruction_d&b-company-inst	Accelerated Construction Technologies Inc.	35	24.492063492063492063492063
+http://example.org/ontology/SC/government-inst	Government	http://example.org/ontology/SC/advancedlining_d&b-company-inst	Advanced Lining Solutions, Inc.	37	24.492063492063492063492063
+http://example.org/ontology/SC/government-inst	Government	http://example.org/ontology/SC/americandirectco_d&b-company-inst	American Direct	100	24.492063492063492063492063
+http://example.org/ontology/SC/government-inst	Government	http://example.org/ontology/SC/amexaz_d&b-company-inst	American Manufacturing Excellence	28	24.492063492063492063492063
+http://example.org/ontology/SC/government-inst	Government	http://example.org/ontology/SC/bdatech_az-company-inst	Black Diamond Advanced Technology (BDA Tech)	70	24.492063492063492063492063
+http://example.org/ontology/SC/government-inst	Government	http://example.org/ontology/SC/capitollitho_d&b-company-inst	Capitol Litho Corporation	28	24.492063492063492063492063
+http://example.org/ontology/SC/government-inst	Government	http://example.org/ontology/SC/comtechefdata_az-company-inst	Comtech EF Data	600	24.492063492063492063492063
+http://example.org/ontology/SC/government-inst	Government	http://example.org/ontology/SC/crafco_az-company-inst	Crafco, Inc.	350	24.492063492063492063492063
+http://example.org/ontology/SC/government-inst	Government	http://example.org/ontology/SC/driverindustrialsafety_d&b-company-inst	Driver Industrial Safety	31	24.492063492063492063492063
+http://example.org/ontology/SC/government-inst	Government	http://example.org/ontology/SC/esbdesignbuild_az-company-inst	ESB Design+Build	48	24.492063492063492063492063
+http://example.org/ontology/SC/government-inst	Government	http://example.org/ontology/SC/hydronalix_az-company-inst	Hydronalix	30	24.492063492063492063492063
+http://example.org/ontology/SC/government-inst	Government	http://example.org/ontology/SC/kovach_d&b-company-inst	Kovach	44	24.492063492063492063492063
+http://example.org/ontology/SC/government-inst	Government	http://example.org/ontology/SC/modularsolutionsltd_d&b-company-inst	Modular Solutions, Ltd.	36	24.492063492063492063492063
+http://example.org/ontology/SC/government-inst	Government	http://example.org/ontology/SC/netsunlimited_d&b-company-inst	Nets Unlimited, Inc.	25	24.492063492063492063492063
+http://example.org/ontology/SC/government-inst	Government	http://example.org/ontology/SC/nivisys_d&b-company-inst	Nivisys LLC	26	24.492063492063492063492063
+http://example.org/ontology/SC/government-inst	Government	http://example.org/ontology/SC/photometals_d&b-company-inst	PMA Photometals	86	24.492063492063492063492063
+http://example.org/ontology/SC/government-inst	Government	http://example.org/ontology/SC/parkerfasteners_d&b-company-inst	Parker Fasteners	27	24.492063492063492063492063
+http://example.org/ontology/SC/government-inst	Government	http://example.org/ontology/SC/photocentricgroup_az-company-inst	Photocentric Ltd	35	24.492063492063492063492063
+http://example.org/ontology/SC/government-inst	Government	http://example.org/ontology/SC/printsaverepeat_d&b-company-inst	Print.Save.Repeat.	40	24.492063492063492063492063
+http://example.org/ontology/SC/government-inst	Government	http://example.org/ontology/SC/ppsphx_d&b-company-inst	Professional Piping Systems, LLC	130	24.492063492063492063492063
+http://example.org/ontology/SC/government-inst	Government	http://example.org/ontology/SC/sealmaster_d&b-company-inst	SealMaster	25	24.492063492063492063492063
+http://example.org/ontology/SC/government-inst	Government	http://example.org/ontology/SC/senestech_az-company-inst	Senestech, Inc.	25	24.492063492063492063492063
+http://example.org/ontology/SC/government-inst	Government	http://example.org/ontology/SC/shade-n-net_d&b-company-inst	Shade N Net of Arizona Inc	38	24.492063492063492063492063
+http://example.org/ontology/SC/government-inst	Government	http://example.org/ontology/SC/sherwoodbedding_d&b-company-inst	Sherwood Bedding	40	24.492063492063492063492063
+http://example.org/ontology/SC/government-inst	Government	http://example.org/ontology/SC/techniprintaz_d&b-company-inst	Techniprint, Inc.	26	24.492063492063492063492063
+http://example.org/ontology/SC/government-inst	Government	http://example.org/ontology/SC/truckworksllc_d&b-company-inst	TruckWorks	39	24.492063492063492063492063
+http://example.org/ontology/SC/government-inst	Government	http://example.org/ontology/SC/valleymachineworks_mskg-company-inst	Valley Machine Works	25	24.492063492063492063492063
+http://example.org/ontology/SC/government-inst	Government	http://example.org/ontology/SC/westernfencecompany_d&b-company-inst	Western Fence Company, Inc.	48	24.492063492063492063492063
+http://example.org/ontology/SC/government-inst	Government	http://example.org/ontology/SC/asimro_az-company-inst	air services int'l., llc	40	24.492063492063492063492063
+http://example.org/ontology/SC/government-inst	Government	http://example.org/ontology/SC/entrepix_d&b-company-inst	entrepix, inc.	74	24.492063492063492063492063
+http://example.org/ontology/SC/government-inst	Government	http://example.org/ontology/SC/mesaenergy_d&b-company-inst	mesa energy systems, inc.	25	24.492063492063492063492063
+http://example.org/ontology/SC/hardwareanddevices-inst	Hardware And Devices	http://example.org/ontology/SC/car-graph_az-company-inst	Car-Graph, Inc	111	38.666666666666666666666667
+http://example.org/ontology/SC/hardwareanddevices-inst	Hardware And Devices	http://example.org/ontology/SC/isola-group_az-company-inst	Isola Group	500	38.666666666666666666666667
+http://example.org/ontology/SC/hardwareanddevices-inst	Hardware And Devices	http://example.org/ontology/SC/pccaero_mskg-company-inst	PCC Aerostructures	190	38.666666666666666666666667
+http://example.org/ontology/SC/hardwareanddevices-inst	Hardware And Devices	http://example.org/ontology/SC/photometals_d&b-company-inst	PMA Photometals	86	38.666666666666666666666667
+http://example.org/ontology/SC/hardwareanddevices-inst	Hardware And Devices	http://example.org/ontology/SC/stangreer_d&b-company-inst	Stan Greer Millworks	60	38.666666666666666666666667
+http://example.org/ontology/SC/healthcare-inst	Healthcare	http://example.org/ontology/SC/4frontventures_d&b-company-inst	4front Ventures	514	141.945132743362831858407080
+http://example.org/ontology/SC/healthcare-inst	Healthcare	http://example.org/ontology/SC/abrams_dhs-company-inst	Abrams Airborne Manufacturing, Inc.	205	141.945132743362831858407080
+http://example.org/ontology/SC/healthcare-inst	Healthcare	http://example.org/ontology/SC/alarmcontrols_d&b-company-inst	Alarm Controls	400	141.945132743362831858407080
+http://example.org/ontology/SC/healthcare-inst	Healthcare	http://example.org/ontology/SC/aligntech_az-company-inst	Align Technology, Inc.	21610	141.945132743362831858407080
+http://example.org/ontology/SC/healthcare-inst	Healthcare	http://example.org/ontology/SC/alphaprotech_az-company-inst	Alpha Pro Tech, Inc.	399	141.945132743362831858407080
+http://example.org/ontology/SC/healthcare-inst	Healthcare	http://example.org/ontology/SC/carlisleit_d&b-company-inst	Amphenol CIT	8533	141.945132743362831858407080
+http://example.org/ontology/SC/healthcare-inst	Healthcare	http://example.org/ontology/SC/archglobalprecision_d&b-company-inst	Arch Global Precision	1080	141.945132743362831858407080
+http://example.org/ontology/SC/healthcare-inst	Healthcare	http://example.org/ontology/SC/bruker_d&b-company-inst	Bruker Corporation	224	141.945132743362831858407080
+http://example.org/ontology/SC/healthcare-inst	Healthcare	http://example.org/ontology/SC/confluentmedical_d&b-company-inst	Confluent Medical Technologies	716	141.945132743362831858407080
+http://example.org/ontology/SC/healthcare-inst	Healthcare	http://example.org/ontology/SC/coreslab_az-company-inst	Coreslab Structures	150	141.945132743362831858407080
+http://example.org/ontology/SC/healthcare-inst	Healthcare	http://example.org/ontology/SC/cranialtech_az-company-inst	Cranial Technologies	325	141.945132743362831858407080
+http://example.org/ontology/SC/healthcare-inst	Healthcare	http://example.org/ontology/SC/fsttechnical_d&b-company-inst	FST Technical Services	345	141.945132743362831858407080
+http://example.org/ontology/SC/healthcare-inst	Healthcare	http://example.org/ontology/SC/farnam_d&b-company-inst	Farnam Companies, Inc.	300	141.945132743362831858407080
+http://example.org/ontology/SC/healthcare-inst	Healthcare	http://example.org/ontology/SC/firstsolar_d&b-company-inst	First Solar	5500	141.945132743362831858407080
+http://example.org/ontology/SC/healthcare-inst	Healthcare	http://example.org/ontology/SC/icmedical_az-company-inst	I.C. Medical	240	141.945132743362831858407080
+http://example.org/ontology/SC/healthcare-inst	Healthcare	http://example.org/ontology/SC/icaholdings_d&b-company-inst	ICA Holdings	750	141.945132743362831858407080
+http://example.org/ontology/SC/healthcare-inst	Healthcare	http://example.org/ontology/SC/isola-group_az-company-inst	Isola Group	500	141.945132743362831858407080
+http://example.org/ontology/SC/healthcare-inst	Healthcare	http://example.org/ontology/SC/emdgroup_d&b-company-inst	Merck KGaA, Darmstadt, Germany	2300	141.945132743362831858407080
+http://example.org/ontology/SC/healthcare-inst	Healthcare	http://example.org/ontology/SC/microchip_d&b-company-inst	Microchip Technology Inc.	22600	141.945132743362831858407080
+http://example.org/ontology/SC/healthcare-inst	Healthcare	http://example.org/ontology/SC/moldeddevices_az-company-inst	Molded Devices Inc.	222	141.945132743362831858407080
+http://example.org/ontology/SC/healthcare-inst	Healthcare	http://example.org/ontology/SC/otcindustrial_d&b-company-inst	OTC Industrial Technologies	270	141.945132743362831858407080
+http://example.org/ontology/SC/healthcare-inst	Healthcare	http://example.org/ontology/SC/precise-metals_d&b-company-inst	Precise Metal Products LLC	150	141.945132743362831858407080
+http://example.org/ontology/SC/healthcare-inst	Healthcare	http://example.org/ontology/SC/diagnostics_d&b-company-inst	Roche Diagnostics	1200	141.945132743362831858407080
+http://example.org/ontology/SC/healthcare-inst	Healthcare	http://example.org/ontology/SC/royalpaper_az-company-inst	Royal Paper	200	141.945132743362831858407080
+http://example.org/ontology/SC/healthcare-inst	Healthcare	http://example.org/ontology/SC/silent-aire_az-company-inst	Silent-Aire	150	141.945132743362831858407080
+http://example.org/ontology/SC/healthcare-inst	Healthcare	http://example.org/ontology/SC/sunbeltmodular_d&b-company-inst	Sunbelt Modular, Inc.	400	141.945132743362831858407080
+http://example.org/ontology/SC/healthcare-inst	Healthcare	http://example.org/ontology/SC/westfall-technik_d&b-company-inst	Westfall Technik, LLC	1081	141.945132743362831858407080
+http://example.org/ontology/SC/hightech-inst	High Tech	http://example.org/ontology/SC/microchip_d&b-company-inst	Microchip Technology Inc.	22600	809.866666666666666666666667
+http://example.org/ontology/SC/informationtechnology-inst	Information Technology	http://example.org/ontology/SC/comtechefdata_az-company-inst	Comtech EF Data	600	377.541176470588235294117647
+http://example.org/ontology/SC/informationtechnology-inst	Information Technology	http://example.org/ontology/SC/firstsolar_d&b-company-inst	First Solar	5500	377.541176470588235294117647
+http://example.org/ontology/SC/informationtechnology-inst	Information Technology	http://example.org/ontology/SC/icaholdings_d&b-company-inst	ICA Holdings	750	377.541176470588235294117647
+http://example.org/ontology/SC/informationtechnology-inst	Information Technology	http://example.org/ontology/SC/isola-group_az-company-inst	Isola Group	500	377.541176470588235294117647
+http://example.org/ontology/SC/informationtechnology-inst	Information Technology	http://example.org/ontology/SC/microchip_d&b-company-inst	Microchip Technology Inc.	22600	377.541176470588235294117647
+http://example.org/ontology/SC/machineryandequipment-inst	Machinery And Equipment	http://example.org/ontology/SC/arizonacastings_az-company-inst	Arizona Castings II LLC	49	25.954022988505747126436782
+http://example.org/ontology/SC/machineryandequipment-inst	Machinery And Equipment	http://example.org/ontology/SC/capitollitho_d&b-company-inst	Capitol Litho Corporation	28	25.954022988505747126436782
+http://example.org/ontology/SC/machineryandequipment-inst	Machinery And Equipment	http://example.org/ontology/SC/chemresearchco_dhs-company-inst	Chemresearch Corporation	80	25.954022988505747126436782
+http://example.org/ontology/SC/machineryandequipment-inst	Machinery And Equipment	http://example.org/ontology/SC/driverindustrialsafety_d&b-company-inst	Driver Industrial Safety	31	25.954022988505747126436782
+http://example.org/ontology/SC/machineryandequipment-inst	Machinery And Equipment	http://example.org/ontology/SC/firetrace_az-company-inst	Firetrace International	63	25.954022988505747126436782
+http://example.org/ontology/SC/machineryandequipment-inst	Machinery And Equipment	http://example.org/ontology/SC/tubebending_d&b-company-inst	Harco Metal Products, Inc.	45	25.954022988505747126436782
+http://example.org/ontology/SC/machineryandequipment-inst	Machinery And Equipment	http://example.org/ontology/SC/icaholdings_d&b-company-inst	ICA Holdings	750	25.954022988505747126436782
+http://example.org/ontology/SC/machineryandequipment-inst	Machinery And Equipment	http://example.org/ontology/SC/imaginemfg_az-company-inst	Imagine MFG	40	25.954022988505747126436782
+http://example.org/ontology/SC/machineryandequipment-inst	Machinery And Equipment	http://example.org/ontology/SC/klkinc_dhs-company-inst	KLK Inc.	35	25.954022988505747126436782
+http://example.org/ontology/SC/machineryandequipment-inst	Machinery And Equipment	http://example.org/ontology/SC/lwmachineco_d&b-company-inst	L&W Fluid Inc. and L&W Machine Co.	30	25.954022988505747126436782
+http://example.org/ontology/SC/machineryandequipment-inst	Machinery And Equipment	http://example.org/ontology/SC/omcoform_d&b-company-inst	OMCO	150	25.954022988505747126436782
+http://example.org/ontology/SC/machineryandequipment-inst	Machinery And Equipment	http://example.org/ontology/SC/pftechnologies_az-company-inst	PF Technologies	80	25.954022988505747126436782
+http://example.org/ontology/SC/machineryandequipment-inst	Machinery And Equipment	http://example.org/ontology/SC/photometals_d&b-company-inst	PMA Photometals	86	25.954022988505747126436782
+http://example.org/ontology/SC/machineryandequipment-inst	Machinery And Equipment	http://example.org/ontology/SC/prescottprecision_az-company-inst	Prescott Precision Die, Inc.	30	25.954022988505747126436782
+http://example.org/ontology/SC/machineryandequipment-inst	Machinery And Equipment	http://example.org/ontology/SC/ssi-mfg_d&b-company-inst	Service & Sales, Inc.	38	25.954022988505747126436782
+http://example.org/ontology/SC/machineryandequipment-inst	Machinery And Equipment	http://example.org/ontology/SC/techniprintaz_d&b-company-inst	Techniprint, Inc.	26	25.954022988505747126436782
+http://example.org/ontology/SC/machineryandequipment-inst	Machinery And Equipment	http://example.org/ontology/SC/triangleindustrial_az-company-inst	Triangle Industrial Solutions	39	25.954022988505747126436782
+http://example.org/ontology/SC/machineryandequipment-inst	Machinery And Equipment	http://example.org/ontology/SC/triontech_d&b-company-inst	Trion Technology	30	25.954022988505747126436782
+http://example.org/ontology/SC/machineryandequipment-inst	Machinery And Equipment	http://example.org/ontology/SC/tucsonalternator_d&b-company-inst	Tucson Alternator Exchange	38	25.954022988505747126436782
+http://example.org/ontology/SC/machineryandequipment-inst	Machinery And Equipment	http://example.org/ontology/SC/uniquemachine_az-company-inst	Unique Machine & Tool Company	35	25.954022988505747126436782
+http://example.org/ontology/SC/machineryandequipment-inst	Machinery And Equipment	http://example.org/ontology/SC/entrepix_d&b-company-inst	entrepix, inc.	74	25.954022988505747126436782
+http://example.org/ontology/SC/marineandshipbuilding-inst	Marine And Shipbuilding	http://example.org/ontology/SC/agmcontainer_az-company-inst	AGM Container Controls, Inc.	110	41.510638297872340425531915
+http://example.org/ontology/SC/marineandshipbuilding-inst	Marine And Shipbuilding	http://example.org/ontology/SC/armorworks_az-company-inst	ArmorWorks	182	41.510638297872340425531915
+http://example.org/ontology/SC/marineandshipbuilding-inst	Marine And Shipbuilding	http://example.org/ontology/SC/shockridellc_d&b-company-inst	ArmorWorks	63	41.510638297872340425531915
+http://example.org/ontology/SC/marineandshipbuilding-inst	Marine And Shipbuilding	http://example.org/ontology/SC/ctmmagnetics_az-company-inst	CTM Magnetics	70	41.510638297872340425531915
+http://example.org/ontology/SC/marineandshipbuilding-inst	Marine And Shipbuilding	http://example.org/ontology/SC/gillman_d&b-company-inst	Charles E. Gillman Company	100	41.510638297872340425531915
+http://example.org/ontology/SC/marineandshipbuilding-inst	Marine And Shipbuilding	http://example.org/ontology/SC/copperstaterubber_az-company-inst	Copper State Rubber	42	41.510638297872340425531915
+http://example.org/ontology/SC/marineandshipbuilding-inst	Marine And Shipbuilding	http://example.org/ontology/SC/forceengineering_d&b-company-inst	Force Engineering	401	41.510638297872340425531915
+http://example.org/ontology/SC/marineandshipbuilding-inst	Marine And Shipbuilding	http://example.org/ontology/SC/general-rubber_dhs-company-inst	General Rubber Corporation	85	41.510638297872340425531915
+http://example.org/ontology/SC/marineandshipbuilding-inst	Marine And Shipbuilding	http://example.org/ontology/SC/globalthermoforming_az-company-inst	Global Thermoforming, Inc.	100	41.510638297872340425531915
+http://example.org/ontology/SC/marineandshipbuilding-inst	Marine And Shipbuilding	http://example.org/ontology/SC/hemispheregnss_d&b-company-inst	Hemisphere GNSS, Inc.	56	41.510638297872340425531915
+http://example.org/ontology/SC/marineandshipbuilding-inst	Marine And Shipbuilding	http://example.org/ontology/SC/icaholdings_d&b-company-inst	ICA Holdings	750	41.510638297872340425531915
+http://example.org/ontology/SC/marineandshipbuilding-inst	Marine And Shipbuilding	http://example.org/ontology/SC/assemblysystems_d&b-company-inst	Interstate Assembly Systems	120	41.510638297872340425531915
+http://example.org/ontology/SC/marineandshipbuilding-inst	Marine And Shipbuilding	http://example.org/ontology/SC/otcindustrial_d&b-company-inst	OTC Industrial Technologies	270	41.510638297872340425531915
+http://example.org/ontology/SC/marineandshipbuilding-inst	Marine And Shipbuilding	http://example.org/ontology/SC/rdmanco_dhs-company-inst	R&D Manco	77	41.510638297872340425531915
+http://example.org/ontology/SC/marineandshipbuilding-inst	Marine And Shipbuilding	http://example.org/ontology/SC/sargentaerospace_az-company-inst	Sargent Aerospace & Defense	800	41.510638297872340425531915
+http://example.org/ontology/SC/medicaldevices-inst	Medical Devices	http://example.org/ontology/SC/alphaprotech_az-company-inst	Alpha Pro Tech, Inc.	399	71.543209876543209876543210
+http://example.org/ontology/SC/medicaldevices-inst	Medical Devices	http://example.org/ontology/SC/archglobalprecision_d&b-company-inst	Arch Global Precision	1080	71.543209876543209876543210
+http://example.org/ontology/SC/medicaldevices-inst	Medical Devices	http://example.org/ontology/SC/auerprecision_dhs-company-inst	Auer Precision	105	71.543209876543209876543210
+http://example.org/ontology/SC/medicaldevices-inst	Medical Devices	http://example.org/ontology/SC/biocare-us_d&b-company-inst	Biocare Inc.	123	71.543209876543209876543210
+http://example.org/ontology/SC/medicaldevices-inst	Medical Devices	http://example.org/ontology/SC/confluentmedical_d&b-company-inst	Confluent Medical Technologies	716	71.543209876543209876543210
+http://example.org/ontology/SC/medicaldevices-inst	Medical Devices	http://example.org/ontology/SC/cranialtech_az-company-inst	Cranial Technologies	325	71.543209876543209876543210
+http://example.org/ontology/SC/medicaldevices-inst	Medical Devices	http://example.org/ontology/SC/drgtech_az-company-inst	DRG Technologies	100	71.543209876543209876543210
+http://example.org/ontology/SC/medicaldevices-inst	Medical Devices	http://example.org/ontology/SC/fsttechnical_d&b-company-inst	FST Technical Services	345	71.543209876543209876543210
+http://example.org/ontology/SC/medicaldevices-inst	Medical Devices	http://example.org/ontology/SC/finetechusa_d&b-company-inst	Finetech GmbH & Co. KG	110	71.543209876543209876543210
+http://example.org/ontology/SC/medicaldevices-inst	Medical Devices	http://example.org/ontology/SC/foresighttech_mskg-company-inst	Foresight Technologies	75	71.543209876543209876543210
+http://example.org/ontology/SC/medicaldevices-inst	Medical Devices	http://example.org/ontology/SC/gmsaz_dhs-company-inst	Group Manufacturing Services, Inc.	80	71.543209876543209876543210
+http://example.org/ontology/SC/medicaldevices-inst	Medical Devices	http://example.org/ontology/SC/icaholdings_d&b-company-inst	ICA Holdings	750	71.543209876543209876543210
+http://example.org/ontology/SC/medicaldevices-inst	Medical Devices	http://example.org/ontology/SC/machinesolutions_az-company-inst	Machine Solutions	80	71.543209876543209876543210
+http://example.org/ontology/SC/medicaldevices-inst	Medical Devices	http://example.org/ontology/SC/micro-tronics_dhs-company-inst	Micro-Tronics, Inc.	140	71.543209876543209876543210
+http://example.org/ontology/SC/medicaldevices-inst	Medical Devices	http://example.org/ontology/SC/oneilprint_az-company-inst	O'Neil Printing	80	71.543209876543209876543210
+http://example.org/ontology/SC/medicaldevices-inst	Medical Devices	http://example.org/ontology/SC/pccaero_mskg-company-inst	PCC Aerostructures	190	71.543209876543209876543210
+http://example.org/ontology/SC/medicaldevices-inst	Medical Devices	http://example.org/ontology/SC/pftechnologies_az-company-inst	PF Technologies	80	71.543209876543209876543210
+http://example.org/ontology/SC/medicaldevices-inst	Medical Devices	http://example.org/ontology/SC/ulsinc_az-company-inst	Universal Laser Systems, Inc.	82	71.543209876543209876543210
+http://example.org/ontology/SC/metalproduction-inst	Metal Production	http://example.org/ontology/SC/agmcontainer_az-company-inst	AGM Container Controls, Inc.	110	27.542857142857142857142857
+http://example.org/ontology/SC/metalproduction-inst	Metal Production	http://example.org/ontology/SC/bell-steel_az-company-inst	Bell Steel, Inc.	98	27.542857142857142857142857
+http://example.org/ontology/SC/metalproduction-inst	Metal Production	http://example.org/ontology/SC/dereeltech_d&b-company-inst	DeReelTech, LLC	28	27.542857142857142857142857
+http://example.org/ontology/SC/metalproduction-inst	Metal Production	http://example.org/ontology/SC/ftimeters_az-company-inst	FTI Flow Technology	76	27.542857142857142857142857
+http://example.org/ontology/SC/metalproduction-inst	Metal Production	http://example.org/ontology/SC/generalplasma_d&b-company-inst	General Plasma Inc.	65	27.542857142857142857142857
+http://example.org/ontology/SC/metalproduction-inst	Metal Production	http://example.org/ontology/SC/general-rubber_dhs-company-inst	General Rubber Corporation	85	27.542857142857142857142857
+http://example.org/ontology/SC/metalproduction-inst	Metal Production	http://example.org/ontology/SC/mppgroup_dhs-company-inst	MPP Group	66	27.542857142857142857142857
+http://example.org/ontology/SC/metalproduction-inst	Metal Production	http://example.org/ontology/SC/solaft_d&b-company-inst	Micronics Engineered Filtration Group, Inc.	29	27.542857142857142857142857
+http://example.org/ontology/SC/metalproduction-inst	Metal Production	http://example.org/ontology/SC/omcoform_d&b-company-inst	OMCO	150	27.542857142857142857142857
+http://example.org/ontology/SC/metalproduction-inst	Metal Production	http://example.org/ontology/SC/pftechnologies_az-company-inst	PF Technologies	80	27.542857142857142857142857
+http://example.org/ontology/SC/metalproduction-inst	Metal Production	http://example.org/ontology/SC/sav-onplating_dhs-company-inst	Sav-On Plating	80	27.542857142857142857142857
+http://example.org/ontology/SC/metalproduction-inst	Metal Production	http://example.org/ontology/SC/swmetalsmiths_dhs-company-inst	Southwest Metalsmiths, Inc.	62	27.542857142857142857142857
+http://example.org/ontology/SC/metalproduction-inst	Metal Production	http://example.org/ontology/SC/specialtycompaniesgroup_d&b-company-inst	Specialty Companies Group	43	27.542857142857142857142857
+http://example.org/ontology/SC/metalproduction-inst	Metal Production	http://example.org/ontology/SC/stehlcorp_d&b-company-inst	Stehl Corporation	90	27.542857142857142857142857
+http://example.org/ontology/SC/metalproduction-inst	Metal Production	http://example.org/ontology/SC/doerun_d&b-company-inst	The Doe Run Company	40	27.542857142857142857142857
+http://example.org/ontology/SC/metalproduction-inst	Metal Production	http://example.org/ontology/SC/tinworks_dhs-company-inst	Tin Works, Inc.	30	27.542857142857142857142857
+http://example.org/ontology/SC/metalproduction-inst	Metal Production	http://example.org/ontology/SC/utilityconstructionco_d&b-company-inst	Utility Construction Company, Inc.	80	27.542857142857142857142857
+http://example.org/ontology/SC/metalproduction-inst	Metal Production	http://example.org/ontology/SC/vfbolts_az-company-inst	Valley Forge & Bolt Mfg. Co.	74	27.542857142857142857142857
+http://example.org/ontology/SC/metalproduction-inst	Metal Production	http://example.org/ontology/SC/worldresourcescompany_d&b-company-inst	World Resources Company	230	27.542857142857142857142857
+http://example.org/ontology/SC/military-inst	Military	http://example.org/ontology/SC/aeilighting_d&b-company-inst	AEI Lighting	60	54.617647058823529411764706
+http://example.org/ontology/SC/military-inst	Military	http://example.org/ontology/SC/agmcontainer_az-company-inst	AGM Container Controls, Inc.	110	54.617647058823529411764706
+http://example.org/ontology/SC/military-inst	Military	http://example.org/ontology/SC/american-emergency-products_d&b-company-inst	American Emergency Products	117	54.617647058823529411764706
+http://example.org/ontology/SC/military-inst	Military	http://example.org/ontology/SC/ammoinc_d&b-company-inst	Ammo, Inc.	342	54.617647058823529411764706
+http://example.org/ontology/SC/military-inst	Military	http://example.org/ontology/SC/amsafe_az-company-inst	Amsafe Inc.	99	54.617647058823529411764706
+http://example.org/ontology/SC/military-inst	Military	http://example.org/ontology/SC/bdatech_az-company-inst	Black Diamond Advanced Technology (BDA Tech)	70	54.617647058823529411764706
+http://example.org/ontology/SC/military-inst	Military	http://example.org/ontology/SC/cepainc_az-company-inst	C.E. Precision Assemblies, LLC	75	54.617647058823529411764706
+http://example.org/ontology/SC/military-inst	Military	http://example.org/ontology/SC/ctmmagnetics_az-company-inst	CTM Magnetics	70	54.617647058823529411764706
+http://example.org/ontology/SC/military-inst	Military	http://example.org/ontology/SC/gillman_d&b-company-inst	Charles E. Gillman Company	100	54.617647058823529411764706
+http://example.org/ontology/SC/military-inst	Military	http://example.org/ontology/SC/firetrace_az-company-inst	Firetrace International	63	54.617647058823529411764706
+http://example.org/ontology/SC/military-inst	Military	http://example.org/ontology/SC/firstsolar_d&b-company-inst	First Solar	5500	54.617647058823529411764706
+http://example.org/ontology/SC/military-inst	Military	http://example.org/ontology/SC/forceengineering_d&b-company-inst	Force Engineering	401	54.617647058823529411764706
+http://example.org/ontology/SC/military-inst	Military	http://example.org/ontology/SC/galcogunleather_az-company-inst	Galco International, Ltd.	130	54.617647058823529411764706
+http://example.org/ontology/SC/military-inst	Military	http://example.org/ontology/SC/gigatronics_d&b-company-inst	Giga-tronics	197	54.617647058823529411764706
+http://example.org/ontology/SC/military-inst	Military	http://example.org/ontology/SC/gmsaz_dhs-company-inst	Group Manufacturing Services, Inc.	80	54.617647058823529411764706
+http://example.org/ontology/SC/military-inst	Military	http://example.org/ontology/SC/icaholdings_d&b-company-inst	ICA Holdings	750	54.617647058823529411764706
+http://example.org/ontology/SC/military-inst	Military	http://example.org/ontology/SC/itde_mskg-company-inst	Industrial Tool, Die & Engineering, Inc.	79	54.617647058823529411764706
+http://example.org/ontology/SC/military-inst	Military	http://example.org/ontology/SC/assemblysystems_d&b-company-inst	Interstate Assembly Systems	120	54.617647058823529411764706
+http://example.org/ontology/SC/military-inst	Military	http://example.org/ontology/SC/isola-group_az-company-inst	Isola Group	500	54.617647058823529411764706
+http://example.org/ontology/SC/military-inst	Military	http://example.org/ontology/SC/micro-tronics_dhs-company-inst	Micro-Tronics, Inc.	140	54.617647058823529411764706
+http://example.org/ontology/SC/military-inst	Military	http://example.org/ontology/SC/omcoform_d&b-company-inst	OMCO	150	54.617647058823529411764706
+http://example.org/ontology/SC/military-inst	Military	http://example.org/ontology/SC/pftechnologies_az-company-inst	PF Technologies	80	54.617647058823529411764706
+http://example.org/ontology/SC/military-inst	Military	http://example.org/ontology/SC/powill_dhs-company-inst	Powill Manufacturing & Engineering Inc.	89	54.617647058823529411764706
+http://example.org/ontology/SC/military-inst	Military	http://example.org/ontology/SC/precise-metals_d&b-company-inst	Precise Metal Products LLC	150	54.617647058823529411764706
+http://example.org/ontology/SC/military-inst	Military	http://example.org/ontology/SC/ppsphx_d&b-company-inst	Professional Piping Systems, LLC	130	54.617647058823529411764706
+http://example.org/ontology/SC/military-inst	Military	http://example.org/ontology/SC/radiusaerospace_az-company-inst	Radius Aerospace, Inc.	160	54.617647058823529411764706
+http://example.org/ontology/SC/military-inst	Military	http://example.org/ontology/SC/royalpaper_az-company-inst	Royal Paper	200	54.617647058823529411764706
+http://example.org/ontology/SC/military-inst	Military	http://example.org/ontology/SC/sav-onplating_dhs-company-inst	Sav-On Plating	80	54.617647058823529411764706
+http://example.org/ontology/SC/military-inst	Military	http://example.org/ontology/SC/southwestmicrowave_az-company-inst	Southwest Microwave	134	54.617647058823529411764706
+http://example.org/ontology/SC/military-inst	Military	http://example.org/ontology/SC/stateseal_mskg-company-inst	State Seal Company	85	54.617647058823529411764706
+http://example.org/ontology/SC/military-inst	Military	http://example.org/ontology/SC/triaxindustries_d&b-company-inst	Triax Industries	85	54.617647058823529411764706
+http://example.org/ontology/SC/military-inst	Military	http://example.org/ontology/SC/turbineaero_az-company-inst	Turbineaero, Inc.	167	54.617647058823529411764706
+http://example.org/ontology/SC/military-inst	Military	http://example.org/ontology/SC/unitedmetal_az-company-inst	United Metal Products	100	54.617647058823529411764706
+http://example.org/ontology/SC/mining-inst	Mining	http://example.org/ontology/SC/aerospecinc_az-company-inst	Aerospec Inc.	42	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	Mining	http://example.org/ontology/SC/agatesteel_d&b-company-inst	Agate Steel, Inc.	100	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	Mining	http://example.org/ontology/SC/apachenitrogen_d&b-company-inst	Apache Nitrogen Products, Inc.	75	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	Mining	http://example.org/ontology/SC/arizonamaterials_d&b-company-inst	Arizona Materials	100	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	Mining	http://example.org/ontology/SC/bruker_d&b-company-inst	Bruker Corporation	224	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	Mining	http://example.org/ontology/SC/ctmmagnetics_az-company-inst	CTM Magnetics	70	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	Mining	http://example.org/ontology/SC/chemresearchco_dhs-company-inst	Chemresearch Corporation	80	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	Mining	http://example.org/ontology/SC/corroeng_az-company-inst	Corrosion Engineering	110	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	Mining	http://example.org/ontology/SC/cuttingedgefabrication_d&b-company-inst	Cutting Edge Fabrication	68	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	Mining	http://example.org/ontology/SC/lasercutting_dhs-company-inst	Desert Metal Works	62	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	Mining	http://example.org/ontology/SC/durusindustrial_d&b-company-inst	Durus Industrial	60	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	Mining	http://example.org/ontology/SC/firetrace_az-company-inst	Firetrace International	63	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	Mining	http://example.org/ontology/SC/fcx_d&b-company-inst	Freeport-McMoRan Inc.	96	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	Mining	http://example.org/ontology/SC/general-rubber_dhs-company-inst	General Rubber Corporation	85	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	Mining	http://example.org/ontology/SC/hj3_az-company-inst	HJ3 Composite Technologies	40	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	Mining	http://example.org/ontology/SC/icaholdings_d&b-company-inst	ICA Holdings	750	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	Mining	http://example.org/ontology/SC/omcoform_d&b-company-inst	OMCO	150	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	Mining	http://example.org/ontology/SC/otcindustrial_d&b-company-inst	OTC Industrial Technologies	270	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	Mining	http://example.org/ontology/SC/openloop_d&b-company-inst	Open Loop Energy	115	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	Mining	http://example.org/ontology/SC/orange-sol_az-company-inst	Orange-Sol	107	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	Mining	http://example.org/ontology/SC/photometals_d&b-company-inst	PMA Photometals	86	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	Mining	http://example.org/ontology/SC/phoenix-heat-treating_dhs-company-inst	Phoenix Heat Treating	42	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	Mining	http://example.org/ontology/SC/ppsphx_d&b-company-inst	Professional Piping Systems, LLC	130	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	Mining	http://example.org/ontology/SC/tkinet_d&b-company-inst	Tessenderlo Kerley, Inc.	46	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	Mining	http://example.org/ontology/SC/doerun_d&b-company-inst	The Doe Run Company	40	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	Mining	http://example.org/ontology/SC/triangleindustrial_az-company-inst	Triangle Industrial Solutions	39	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	Mining	http://example.org/ontology/SC/unitedmetal_az-company-inst	United Metal Products	100	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	Mining	http://example.org/ontology/SC/vfbolts_az-company-inst	Valley Forge & Bolt Mfg. Co.	74	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	Mining	http://example.org/ontology/SC/vroomengineering_mskg-company-inst	Vroom Engineering & Manufacturing	52	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	Mining	http://example.org/ontology/SC/westernag_d&b-company-inst	Western Ag Enterprises	151	38.745614035087719298245614
+http://example.org/ontology/SC/nuclearenergy-inst	Nuclear Energy	http://example.org/ontology/SC/general-rubber_dhs-company-inst	General Rubber Corporation	85	47.642857142857142857142857
+http://example.org/ontology/SC/nuclearenergy-inst	Nuclear Energy	http://example.org/ontology/SC/otcindustrial_d&b-company-inst	OTC Industrial Technologies	270	47.642857142857142857142857
+http://example.org/ontology/SC/nuclearenergy-inst	Nuclear Energy	http://example.org/ontology/SC/southwestmicrowave_az-company-inst	Southwest Microwave	134	47.642857142857142857142857
+http://example.org/ontology/SC/nuclearenergy-inst	Nuclear Energy	http://example.org/ontology/SC/vfbolts_az-company-inst	Valley Forge & Bolt Mfg. Co.	74	47.642857142857142857142857
+http://example.org/ontology/SC/offshorewindenergy-inst	Offshore Wind Energy	http://example.org/ontology/SC/rentzelpump_d&b-company-inst	Rentzel Pump Manufacturing	20	13
+http://example.org/ontology/SC/oilandgas-inst	Oil And Gas	http://example.org/ontology/SC/agmcontainer_az-company-inst	AGM Container Controls, Inc.	110	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	Oil And Gas	http://example.org/ontology/SC/amt-america_az-company-inst	Advanced Materials Technologies	80	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	Oil And Gas	http://example.org/ontology/SC/aerospacecontacts_az-company-inst	Aerospace Contacts, LLC	48	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	Oil And Gas	http://example.org/ontology/SC/arizonacastings_az-company-inst	Arizona Castings II LLC	49	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	Oil And Gas	http://example.org/ontology/SC/bdatech_az-company-inst	Black Diamond Advanced Technology (BDA Tech)	70	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	Oil And Gas	http://example.org/ontology/SC/ctmmagnetics_az-company-inst	CTM Magnetics	70	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	Oil And Gas	http://example.org/ontology/SC/comtechefdata_az-company-inst	Comtech EF Data	600	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	Oil And Gas	http://example.org/ontology/SC/copperstaterubber_az-company-inst	Copper State Rubber	42	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	Oil And Gas	http://example.org/ontology/SC/desertcoating_az-company-inst	Desert Coating Solutions	60	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	Oil And Gas	http://example.org/ontology/SC/durusindustrial_d&b-company-inst	Durus Industrial	60	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	Oil And Gas	http://example.org/ontology/SC/dynamic-machine_dhs-company-inst	Dynamic Machine and Fabrication Corporation	40	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	Oil And Gas	http://example.org/ontology/SC/ftimeters_az-company-inst	FTI Flow Technology	76	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	Oil And Gas	http://example.org/ontology/SC/firetrace_az-company-inst	Firetrace International	63	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	Oil And Gas	http://example.org/ontology/SC/flowmd_az-company-inst	Flow Management Devices (FMD)	160	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	Oil And Gas	http://example.org/ontology/SC/foresighttech_mskg-company-inst	Foresight Technologies	75	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	Oil And Gas	http://example.org/ontology/SC/fcx_d&b-company-inst	Freeport-McMoRan Inc.	96	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	Oil And Gas	http://example.org/ontology/SC/hj3_az-company-inst	HJ3 Composite Technologies	40	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	Oil And Gas	http://example.org/ontology/SC/icaholdings_d&b-company-inst	ICA Holdings	750	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	Oil And Gas	http://example.org/ontology/SC/micro-tronics_dhs-company-inst	Micro-Tronics, Inc.	140	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	Oil And Gas	http://example.org/ontology/SC/otcindustrial_d&b-company-inst	OTC Industrial Technologies	270	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	Oil And Gas	http://example.org/ontology/SC/orange-sol_az-company-inst	Orange-Sol	107	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	Oil And Gas	http://example.org/ontology/SC/ozzies_d&b-company-inst	Ozzie's Inc.	133	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	Oil And Gas	http://example.org/ontology/SC/photometals_d&b-company-inst	PMA Photometals	86	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	Oil And Gas	http://example.org/ontology/SC/triaxindustries_d&b-company-inst	Triax Industries	85	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	Oil And Gas	http://example.org/ontology/SC/truckworksllc_d&b-company-inst	TruckWorks	39	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	Oil And Gas	http://example.org/ontology/SC/trustopinc_az-company-inst	Trustop Inc.	45	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	Oil And Gas	http://example.org/ontology/SC/unitedmetal_az-company-inst	United Metal Products	100	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	Oil And Gas	http://example.org/ontology/SC/vfbolts_az-company-inst	Valley Forge & Bolt Mfg. Co.	74	38.277310924369747899159664
+http://example.org/ontology/SC/paper-inst	Paper	http://example.org/ontology/SC/bindtechinc_az-company-inst	BindTech	100	54.789473684210526315789474
+http://example.org/ontology/SC/paper-inst	Paper	http://example.org/ontology/SC/durusindustrial_d&b-company-inst	Durus Industrial	60	54.789473684210526315789474
+http://example.org/ontology/SC/paper-inst	Paper	http://example.org/ontology/SC/general-rubber_dhs-company-inst	General Rubber Corporation	85	54.789473684210526315789474
+http://example.org/ontology/SC/paper-inst	Paper	http://example.org/ontology/SC/otcindustrial_d&b-company-inst	OTC Industrial Technologies	270	54.789473684210526315789474
+http://example.org/ontology/SC/paper-inst	Paper	http://example.org/ontology/SC/ppsphx_d&b-company-inst	Professional Piping Systems, LLC	130	54.789473684210526315789474
+http://example.org/ontology/SC/paper-inst	Paper	http://example.org/ontology/SC/royalpaper_az-company-inst	Royal Paper	200	54.789473684210526315789474
+http://example.org/ontology/SC/paperboardproducts-inst	Paperboard Products	http://example.org/ontology/SC/tucsoncontainer_az-company-inst	Tucson Container	105	53.5
+http://example.org/ontology/SC/pharmaceutical-inst	Pharmaceutical	http://example.org/ontology/SC/4frontventures_d&b-company-inst	4front Ventures	514	83.528846153846153846153846
+http://example.org/ontology/SC/pharmaceutical-inst	Pharmaceutical	http://example.org/ontology/SC/agmcontainer_az-company-inst	AGM Container Controls, Inc.	110	83.528846153846153846153846
+http://example.org/ontology/SC/pharmaceutical-inst	Pharmaceutical	http://example.org/ontology/SC/alphaprotech_az-company-inst	Alpha Pro Tech, Inc.	399	83.528846153846153846153846
+http://example.org/ontology/SC/pharmaceutical-inst	Pharmaceutical	http://example.org/ontology/SC/aznutritional_az-company-inst	Arizona Nutritional Supplements	600	83.528846153846153846153846
+http://example.org/ontology/SC/pharmaceutical-inst	Pharmaceutical	http://example.org/ontology/SC/biocare-us_d&b-company-inst	Biocare Inc.	123	83.528846153846153846153846
+http://example.org/ontology/SC/pharmaceutical-inst	Pharmaceutical	http://example.org/ontology/SC/bruker_d&b-company-inst	Bruker Corporation	224	83.528846153846153846153846
+http://example.org/ontology/SC/pharmaceutical-inst	Pharmaceutical	http://example.org/ontology/SC/covalence_az-company-inst	Covalence Laboratories	130	83.528846153846153846153846
+http://example.org/ontology/SC/pharmaceutical-inst	Pharmaceutical	http://example.org/ontology/SC/fsttechnical_d&b-company-inst	FST Technical Services	345	83.528846153846153846153846
+http://example.org/ontology/SC/pharmaceutical-inst	Pharmaceutical	http://example.org/ontology/SC/itcmfg_dhs-company-inst	ITC Manufacturing	370	83.528846153846153846153846
+http://example.org/ontology/SC/pharmaceutical-inst	Pharmaceutical	http://example.org/ontology/SC/emdgroup_d&b-company-inst	Merck KGaA, Darmstadt, Germany	2300	83.528846153846153846153846
+http://example.org/ontology/SC/pharmaceutical-inst	Pharmaceutical	http://example.org/ontology/SC/otcindustrial_d&b-company-inst	OTC Industrial Technologies	270	83.528846153846153846153846
+http://example.org/ontology/SC/pharmaceutical-inst	Pharmaceutical	http://example.org/ontology/SC/ppsphx_d&b-company-inst	Professional Piping Systems, LLC	130	83.528846153846153846153846
+http://example.org/ontology/SC/pharmaceutical-inst	Pharmaceutical	http://example.org/ontology/SC/diagnostics_d&b-company-inst	Roche Diagnostics	1200	83.528846153846153846153846
+http://example.org/ontology/SC/pharmaceutical-inst	Pharmaceutical	http://example.org/ontology/SC/silent-aire_az-company-inst	Silent-Aire	150	83.528846153846153846153846
+http://example.org/ontology/SC/pharmaceutical-inst	Pharmaceutical	http://example.org/ontology/SC/supplyone_mskg-company-inst	SupplyOne	87	83.528846153846153846153846
+http://example.org/ontology/SC/pharmaceutical-inst	Pharmaceutical	http://example.org/ontology/SC/unitedmetal_az-company-inst	United Metal Products	100	83.528846153846153846153846
+http://example.org/ontology/SC/plasticandrubber-inst	Plastic And Rubber	http://example.org/ontology/SC/capitolaz_d&b-company-inst	Capitol Engineering Co.	33	16.166666666666666666666667
+http://example.org/ontology/SC/plasticandrubber-inst	Plastic And Rubber	http://example.org/ontology/SC/generalplasma_d&b-company-inst	General Plasma Inc.	65	16.166666666666666666666667
+http://example.org/ontology/SC/plasticandrubber-inst	Plastic And Rubber	http://example.org/ontology/SC/hub_d&b-company-inst	Intech International Technical Rubber	40	16.166666666666666666666667
+http://example.org/ontology/SC/plasticandrubber-inst	Plastic And Rubber	http://example.org/ontology/SC/pftechnologies_az-company-inst	PF Technologies	80	16.166666666666666666666667
+http://example.org/ontology/SC/plasticandrubber-inst	Plastic And Rubber	http://example.org/ontology/SC/plasticsgeneral_d&b-company-inst	Plastics General Polymers	17	16.166666666666666666666667
+http://example.org/ontology/SC/plasticandrubber-inst	Plastic And Rubber	http://example.org/ontology/SC/prototech_mskg-company-inst	Proto Technologies Inc.	22	16.166666666666666666666667
+http://example.org/ontology/SC/plasticandrubber-inst	Plastic And Rubber	http://example.org/ontology/SC/hub_d&b-company-inst	Tri-West Machines	40	16.166666666666666666666667
+http://example.org/ontology/SC/plasticandrubber-inst	Plastic And Rubber	http://example.org/ontology/SC/hub_d&b-company-inst	Valley Cash Systems	40	16.166666666666666666666667
+http://example.org/ontology/SC/printingandinformation-inst	Printing And Information	http://example.org/ontology/SC/azlitho_d&b-company-inst	AZ Litho	55	23.134831460674157303370787
+http://example.org/ontology/SC/printingandinformation-inst	Printing And Information	http://example.org/ontology/SC/artisancolour_d&b-company-inst	Artisan Colour	54	23.134831460674157303370787
+http://example.org/ontology/SC/printingandinformation-inst	Printing And Information	http://example.org/ontology/SC/bctsouthwest_d&b-company-inst	BCT Southwest	73	23.134831460674157303370787
+http://example.org/ontology/SC/printingandinformation-inst	Printing And Information	http://example.org/ontology/SC/bindtechinc_az-company-inst	BindTech	100	23.134831460674157303370787
+http://example.org/ontology/SC/printingandinformation-inst	Printing And Information	http://example.org/ontology/SC/capitollitho_d&b-company-inst	Capitol Litho Corporation	28	23.134831460674157303370787
+http://example.org/ontology/SC/printingandinformation-inst	Printing And Information	http://example.org/ontology/SC/financialregisters_d&b-company-inst	Financial Registers, Inc.	50	23.134831460674157303370787
+http://example.org/ontology/SC/printingandinformation-inst	Printing And Information	http://example.org/ontology/SC/icaholdings_d&b-company-inst	ICA Holdings	750	23.134831460674157303370787
+http://example.org/ontology/SC/printingandinformation-inst	Printing And Information	http://example.org/ontology/SC/imaginemfg_az-company-inst	Imagine MFG	40	23.134831460674157303370787
+http://example.org/ontology/SC/printingandinformation-inst	Printing And Information	http://example.org/ontology/SC/kdcbindery_d&b-company-inst	KDC Mailing & Bindery, LLC	30	23.134831460674157303370787
+http://example.org/ontology/SC/printingandinformation-inst	Printing And Information	http://example.org/ontology/SC/laseroptionsinc_d&b-company-inst	Laser Options	34	23.134831460674157303370787
+http://example.org/ontology/SC/printingandinformation-inst	Printing And Information	http://example.org/ontology/SC/lithotechaz_az-company-inst	Lithotech	45	23.134831460674157303370787
+http://example.org/ontology/SC/printingandinformation-inst	Printing And Information	http://example.org/ontology/SC/metalmagic_az-company-inst	Metal Magic	25	23.134831460674157303370787
+http://example.org/ontology/SC/printingandinformation-inst	Printing And Information	http://example.org/ontology/SC/oneilprint_az-company-inst	O'Neil Printing	80	23.134831460674157303370787
+http://example.org/ontology/SC/printingandinformation-inst	Printing And Information	http://example.org/ontology/SC/pftechnologies_az-company-inst	PF Technologies	80	23.134831460674157303370787
+http://example.org/ontology/SC/printingandinformation-inst	Printing And Information	http://example.org/ontology/SC/photocentricgroup_az-company-inst	Photocentric Ltd	35	23.134831460674157303370787
+http://example.org/ontology/SC/printingandinformation-inst	Printing And Information	http://example.org/ontology/SC/pyramidacceptors_az-company-inst	Pyramid Technologies, Inc.	30	23.134831460674157303370787
+http://example.org/ontology/SC/printingandinformation-inst	Printing And Information	http://example.org/ontology/SC/spectrumprintingcompany_az-company-inst	Spectrum Printing Company	24	23.134831460674157303370787
+http://example.org/ontology/SC/printingandinformation-inst	Printing And Information	http://example.org/ontology/SC/techniprintaz_d&b-company-inst	Techniprint, Inc.	26	23.134831460674157303370787
+http://example.org/ontology/SC/printingandinformation-inst	Printing And Information	http://example.org/ontology/SC/westpress_d&b-company-inst	West Press	45	23.134831460674157303370787
+http://example.org/ontology/SC/recycling-inst	Recycling	http://example.org/ontology/SC/bltcompanies_d&b-company-inst	BLT Companies	103	25.84
+http://example.org/ontology/SC/recycling-inst	Recycling	http://example.org/ontology/SC/bearcatmfg_d&b-company-inst	Bearcat Manufacturing	45	25.84
+http://example.org/ontology/SC/recycling-inst	Recycling	http://example.org/ontology/SC/dereeltech_d&b-company-inst	DeReelTech, LLC	28	25.84
+http://example.org/ontology/SC/recycling-inst	Recycling	http://example.org/ontology/SC/solaft_d&b-company-inst	Micronics Engineered Filtration Group, Inc.	29	25.84
+http://example.org/ontology/SC/recycling-inst	Recycling	http://example.org/ontology/SC/doerun_d&b-company-inst	The Doe Run Company	40	25.84
+http://example.org/ontology/SC/recycling-inst	Recycling	http://example.org/ontology/SC/worldresourcescompany_d&b-company-inst	World Resources Company	230	25.84
+http://example.org/ontology/SC/renewableenergy-inst	Renewable Energy	http://example.org/ontology/SC/firstsolar_d&b-company-inst	First Solar	5500	110.246753246753246753246753
+http://example.org/ontology/SC/renewableenergy-inst	Renewable Energy	http://example.org/ontology/SC/flowmd_az-company-inst	Flow Management Devices (FMD)	160	110.246753246753246753246753
+http://example.org/ontology/SC/renewableenergy-inst	Renewable Energy	http://example.org/ontology/SC/icaholdings_d&b-company-inst	ICA Holdings	750	110.246753246753246753246753
+http://example.org/ontology/SC/renewableenergy-inst	Renewable Energy	http://example.org/ontology/SC/omcoform_d&b-company-inst	OMCO	150	110.246753246753246753246753
+http://example.org/ontology/SC/renewableenergy-inst	Renewable Energy	http://example.org/ontology/SC/otcindustrial_d&b-company-inst	OTC Industrial Technologies	270	110.246753246753246753246753
+http://example.org/ontology/SC/renewableenergy-inst	Renewable Energy	http://example.org/ontology/SC/ozzies_d&b-company-inst	Ozzie's Inc.	133	110.246753246753246753246753
+http://example.org/ontology/SC/restaurant-inst	Restaurant	http://example.org/ontology/SC/addisigns_d&b-company-inst	Addisigns, Inc.	27	22.587301587301587301587302
+http://example.org/ontology/SC/restaurant-inst	Restaurant	http://example.org/ontology/SC/arizonafresh_d&b-company-inst	Denmark Foods	53	22.587301587301587301587302
+http://example.org/ontology/SC/restaurant-inst	Restaurant	http://example.org/ontology/SC/everbrite_d&b-company-inst	Everbrite	32	22.587301587301587301587302
+http://example.org/ontology/SC/restaurant-inst	Restaurant	http://example.org/ontology/SC/gorillaindustrial_d&b-company-inst	Gorilla Industrial Coatings	23	22.587301587301587301587302
+http://example.org/ontology/SC/restaurant-inst	Restaurant	http://example.org/ontology/SC/iconex_d&b-company-inst	Iconex	70	22.587301587301587301587302
+http://example.org/ontology/SC/restaurant-inst	Restaurant	http://example.org/ontology/SC/jonathanrobinsbakery_d&b-company-inst	Jonathan Robins Bakery	33	22.587301587301587301587302
+http://example.org/ontology/SC/restaurant-inst	Restaurant	http://example.org/ontology/SC/lrccoil_az-company-inst	LRC Coil Company	35	22.587301587301587301587302
+http://example.org/ontology/SC/restaurant-inst	Restaurant	http://example.org/ontology/SC/mistamerica_az-company-inst	MistAmerica	37	22.587301587301587301587302
+http://example.org/ontology/SC/restaurant-inst	Restaurant	http://example.org/ontology/SC/oneilprint_az-company-inst	O'Neil Printing	80	22.587301587301587301587302
+http://example.org/ontology/SC/restaurant-inst	Restaurant	http://example.org/ontology/SC/printsaverepeat_d&b-company-inst	Print.Save.Repeat.	40	22.587301587301587301587302
+http://example.org/ontology/SC/restaurant-inst	Restaurant	http://example.org/ontology/SC/us_d&b-company-inst	Procter & Gamble	24	22.587301587301587301587302
+http://example.org/ontology/SC/restaurant-inst	Restaurant	http://example.org/ontology/SC/us_d&b-company-inst	Procter & Gamble	37	22.587301587301587301587302
+http://example.org/ontology/SC/restaurant-inst	Restaurant	http://example.org/ontology/SC/us_d&b-company-inst	Proteor	24	22.587301587301587301587302
+http://example.org/ontology/SC/restaurant-inst	Restaurant	http://example.org/ontology/SC/us_d&b-company-inst	Proteor	37	22.587301587301587301587302
+http://example.org/ontology/SC/restaurant-inst	Restaurant	http://example.org/ontology/SC/rsmexfoods_d&b-company-inst	R&S Mexican Foods	60	22.587301587301587301587302
+http://example.org/ontology/SC/restaurant-inst	Restaurant	http://example.org/ontology/SC/spectrumprintingcompany_az-company-inst	Spectrum Printing Company	24	22.587301587301587301587302
+http://example.org/ontology/SC/restaurant-inst	Restaurant	http://example.org/ontology/SC/sfscratch_d&b-company-inst	Strictly From Scratch	211	22.587301587301587301587302
+http://example.org/ontology/SC/restaurant-inst	Restaurant	http://example.org/ontology/SC/tucsoncontainer_az-company-inst	Tucson Container	105	22.587301587301587301587302
+http://example.org/ontology/SC/restaurant-inst	Restaurant	http://example.org/ontology/SC/tucsonfoods_d&b-company-inst	Tucson Tamale Company	35	22.587301587301587301587302
+http://example.org/ontology/SC/restaurant-inst	Restaurant	http://example.org/ontology/SC/valleymachineworks_mskg-company-inst	Valley Machine Works	25	22.587301587301587301587302
+http://example.org/ontology/SC/restaurant-inst	Restaurant	http://example.org/ontology/SC/westmillaz_d&b-company-inst	Western Millwork	100	22.587301587301587301587302
+http://example.org/ontology/SC/restaurant-inst	Restaurant	http://example.org/ontology/SC/gudpod_d&b-company-inst	gÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¼dpod	28	22.587301587301587301587302
+http://example.org/ontology/SC/restaurant-inst	Restaurant	http://example.org/ontology/SC/us_d&b-company-inst	us.gsk	24	22.587301587301587301587302
+http://example.org/ontology/SC/restaurant-inst	Restaurant	http://example.org/ontology/SC/us_d&b-company-inst	us.gsk	37	22.587301587301587301587302
+http://example.org/ontology/SC/restaurant-inst	Restaurant	http://example.org/ontology/SC/us_d&b-company-inst	us.pipglobal	24	22.587301587301587301587302
+http://example.org/ontology/SC/restaurant-inst	Restaurant	http://example.org/ontology/SC/us_d&b-company-inst	us.pipglobal	37	22.587301587301587301587302
+http://example.org/ontology/SC/retail-inst	Retail	http://example.org/ontology/SC/4frontventures_d&b-company-inst	4front Ventures	514	77.670967741935483870967742
+http://example.org/ontology/SC/retail-inst	Retail	http://example.org/ontology/SC/alphaprotech_az-company-inst	Alpha Pro Tech, Inc.	399	77.670967741935483870967742
+http://example.org/ontology/SC/retail-inst	Retail	http://example.org/ontology/SC/coreslab_az-company-inst	Coreslab Structures	150	77.670967741935483870967742
+http://example.org/ontology/SC/retail-inst	Retail	http://example.org/ontology/SC/footprintus_az-company-inst	Footprint	3043	77.670967741935483870967742
+http://example.org/ontology/SC/retail-inst	Retail	http://example.org/ontology/SC/itcmfg_dhs-company-inst	ITC Manufacturing	370	77.670967741935483870967742
+http://example.org/ontology/SC/retail-inst	Retail	http://example.org/ontology/SC/int-color_d&b-company-inst	International Color Services	85	77.670967741935483870967742
+http://example.org/ontology/SC/retail-inst	Retail	http://example.org/ontology/SC/mynanasbesttasting_d&b-company-inst	La Canasta Mexican Foods	131	77.670967741935483870967742
+http://example.org/ontology/SC/retail-inst	Retail	http://example.org/ontology/SC/mamalola_d&b-company-inst	Mama Lola's	100	77.670967741935483870967742
+http://example.org/ontology/SC/retail-inst	Retail	http://example.org/ontology/SC/otcindustrial_d&b-company-inst	OTC Industrial Technologies	270	77.670967741935483870967742
+http://example.org/ontology/SC/retail-inst	Retail	http://example.org/ontology/SC/royalpaper_az-company-inst	Royal Paper	200	77.670967741935483870967742
+http://example.org/ontology/SC/retail-inst	Retail	http://example.org/ontology/SC/sfscratch_d&b-company-inst	Strictly From Scratch	211	77.670967741935483870967742
+http://example.org/ontology/SC/retail-inst	Retail	http://example.org/ontology/SC/sunbeltmodular_d&b-company-inst	Sunbelt Modular, Inc.	400	77.670967741935483870967742
+http://example.org/ontology/SC/retail-inst	Retail	http://example.org/ontology/SC/supplyone_mskg-company-inst	SupplyOne	87	77.670967741935483870967742
+http://example.org/ontology/SC/retail-inst	Retail	http://example.org/ontology/SC/trademarkvisual_az-company-inst	Trademark Visual	95	77.670967741935483870967742
+http://example.org/ontology/SC/retail-inst	Retail	http://example.org/ontology/SC/tucsoncontainer_az-company-inst	Tucson Container	105	77.670967741935483870967742
+http://example.org/ontology/SC/retail-inst	Retail	http://example.org/ontology/SC/uei_d&b-company-inst	Universal Electronics Inc.	4177	77.670967741935483870967742
+http://example.org/ontology/SC/roboticinautomotive-inst	Robotic In Automotive	http://example.org/ontology/SC/archglobalprecision_d&b-company-inst	Arch Global Precision	1080	102.166666666666666666666667
+http://example.org/ontology/SC/semiconductor-inst	Semiconductor	http://example.org/ontology/SC/apexanalog_az-company-inst	Apex Microtechnology	87	58.916666666666666666666667
+http://example.org/ontology/SC/semiconductor-inst	Semiconductor	http://example.org/ontology/SC/archglobalprecision_d&b-company-inst	Arch Global Precision	1080	58.916666666666666666666667
+http://example.org/ontology/SC/semiconductor-inst	Semiconductor	http://example.org/ontology/SC/auerprecision_dhs-company-inst	Auer Precision	105	58.916666666666666666666667
+http://example.org/ontology/SC/semiconductor-inst	Semiconductor	http://example.org/ontology/SC/bruker_d&b-company-inst	Bruker Corporation	224	58.916666666666666666666667
+http://example.org/ontology/SC/semiconductor-inst	Semiconductor	http://example.org/ontology/SC/chemresearchco_dhs-company-inst	Chemresearch Corporation	80	58.916666666666666666666667
+http://example.org/ontology/SC/semiconductor-inst	Semiconductor	http://example.org/ontology/SC/fbmfg_az-company-inst	F&B MFG LLC	139	58.916666666666666666666667
+http://example.org/ontology/SC/semiconductor-inst	Semiconductor	http://example.org/ontology/SC/fsttechnical_d&b-company-inst	FST Technical Services	345	58.916666666666666666666667
+http://example.org/ontology/SC/semiconductor-inst	Semiconductor	http://example.org/ontology/SC/finetechusa_d&b-company-inst	Finetech GmbH & Co. KG	110	58.916666666666666666666667
+http://example.org/ontology/SC/semiconductor-inst	Semiconductor	http://example.org/ontology/SC/foresighttech_mskg-company-inst	Foresight Technologies	75	58.916666666666666666666667
+http://example.org/ontology/SC/semiconductor-inst	Semiconductor	http://example.org/ontology/SC/generalplasma_d&b-company-inst	General Plasma Inc.	65	58.916666666666666666666667
+http://example.org/ontology/SC/semiconductor-inst	Semiconductor	http://example.org/ontology/SC/gmsaz_dhs-company-inst	Group Manufacturing Services, Inc.	80	58.916666666666666666666667
+http://example.org/ontology/SC/semiconductor-inst	Semiconductor	http://example.org/ontology/SC/icaholdings_d&b-company-inst	ICA Holdings	750	58.916666666666666666666667
+http://example.org/ontology/SC/semiconductor-inst	Semiconductor	http://example.org/ontology/SC/mgcpure_az-company-inst	MGC Pure Chemicals America	106	58.916666666666666666666667
+http://example.org/ontology/SC/semiconductor-inst	Semiconductor	http://example.org/ontology/SC/modinds_dhs-company-inst	Modern Industries Inc.	600	58.916666666666666666666667
+http://example.org/ontology/SC/semiconductor-inst	Semiconductor	http://example.org/ontology/SC/svprobe_d&b-company-inst	Nidec SV Probe	703	58.916666666666666666666667
+http://example.org/ontology/SC/semiconductor-inst	Semiconductor	http://example.org/ontology/SC/purewafer_d&b-company-inst	Pure Wafer	237	58.916666666666666666666667
+http://example.org/ontology/SC/semiconductor-inst	Semiconductor	http://example.org/ontology/SC/rjrtechnologies_d&b-company-inst	RJR Technologies	77	58.916666666666666666666667
+http://example.org/ontology/SC/semiconductor-inst	Semiconductor	http://example.org/ontology/SC/silent-aire_az-company-inst	Silent-Aire	150	58.916666666666666666666667
+http://example.org/ontology/SC/semiconductor-inst	Semiconductor	http://example.org/ontology/SC/stateseal_mskg-company-inst	State Seal Company	85	58.916666666666666666666667
+http://example.org/ontology/SC/semiconductor-inst	Semiconductor	http://example.org/ontology/SC/sumcousa_az-company-inst	Sumco Phoenix Corporation	600	58.916666666666666666666667
+http://example.org/ontology/SC/semiconductor-inst	Semiconductor	http://example.org/ontology/SC/entrepix_d&b-company-inst	entrepix, inc.	74	58.916666666666666666666667
+http://example.org/ontology/SC/solarpower-inst	Solar Power	http://example.org/ontology/SC/firstsolar_d&b-company-inst	First Solar	5500	175.472222222222222222222222
+http://example.org/ontology/SC/sportsandleisure-inst	Sports And Leisure	http://example.org/ontology/SC/a3dmfg_d&b-company-inst	A3D Manufacturing	22	19.038709677419354838709677
+http://example.org/ontology/SC/sportsandleisure-inst	Sports And Leisure	http://example.org/ontology/SC/airaidfilter_d&b-company-inst	AIRAID	22	19.038709677419354838709677
+http://example.org/ontology/SC/sportsandleisure-inst	Sports And Leisure	http://example.org/ontology/SC/arizonaarchery_d&b-company-inst	Arizona Archery Enterprises, Inc.	40	19.038709677419354838709677
+http://example.org/ontology/SC/sportsandleisure-inst	Sports And Leisure	http://example.org/ontology/SC/biomechanical_d&b-company-inst	Biomechanical Services Inc.	22	19.038709677419354838709677
+http://example.org/ontology/SC/sportsandleisure-inst	Sports And Leisure	http://example.org/ontology/SC/bluemedia_d&b-company-inst	Bluemedia	23	19.038709677419354838709677
+http://example.org/ontology/SC/sportsandleisure-inst	Sports And Leisure	http://example.org/ontology/SC/capstonepg_d&b-company-inst	Capstone Precision Group	50	19.038709677419354838709677
+http://example.org/ontology/SC/sportsandleisure-inst	Sports And Leisure	http://example.org/ontology/SC/clinelabs_d&b-company-inst	Cline Labs, Inc.	25	19.038709677419354838709677
+http://example.org/ontology/SC/sportsandleisure-inst	Sports And Leisure	http://example.org/ontology/SC/coreslab_az-company-inst	Coreslab Structures	150	19.038709677419354838709677
+http://example.org/ontology/SC/sportsandleisure-inst	Sports And Leisure	http://example.org/ontology/SC/crafco_az-company-inst	Crafco, Inc.	350	19.038709677419354838709677
+http://example.org/ontology/SC/sportsandleisure-inst	Sports And Leisure	http://example.org/ontology/SC/desertsails_d&b-company-inst	DESERT SAILS LLC	20	19.038709677419354838709677
+http://example.org/ontology/SC/sportsandleisure-inst	Sports And Leisure	http://example.org/ontology/SC/dolphincasting_az-company-inst	Dolphin, Inc.	72	19.038709677419354838709677
+http://example.org/ontology/SC/sportsandleisure-inst	Sports And Leisure	http://example.org/ontology/SC/fertizona_d&b-company-inst	Fertizona	138	19.038709677419354838709677
+http://example.org/ontology/SC/sportsandleisure-inst	Sports And Leisure	http://example.org/ontology/SC/galtronics_d&b-company-inst	Galtronics	25	19.038709677419354838709677
+http://example.org/ontology/SC/sportsandleisure-inst	Sports And Leisure	http://example.org/ontology/SC/genuineinnovations_d&b-company-inst	Genuine Innovations	39	19.038709677419354838709677
+http://example.org/ontology/SC/sportsandleisure-inst	Sports And Leisure	http://example.org/ontology/SC/hangerclinic_az-company-inst	Hanger Clinic	26	19.038709677419354838709677
+http://example.org/ontology/SC/sportsandleisure-inst	Sports And Leisure	http://example.org/ontology/SC/tubebending_d&b-company-inst	Harco Metal Products, Inc.	45	19.038709677419354838709677
+http://example.org/ontology/SC/sportsandleisure-inst	Sports And Leisure	http://example.org/ontology/SC/legacylabel_d&b-company-inst	Legacy Label	21	19.038709677419354838709677
+http://example.org/ontology/SC/sportsandleisure-inst	Sports And Leisure	http://example.org/ontology/SC/medfordknife_az-company-inst	Medford Knife & Tool	25	19.038709677419354838709677
+http://example.org/ontology/SC/sportsandleisure-inst	Sports And Leisure	http://example.org/ontology/SC/naturally_d&b-company-inst	Naturally Vitamins	80	19.038709677419354838709677
+http://example.org/ontology/SC/sportsandleisure-inst	Sports And Leisure	http://example.org/ontology/SC/netsunlimited_d&b-company-inst	Nets Unlimited, Inc.	25	19.038709677419354838709677
+http://example.org/ontology/SC/sportsandleisure-inst	Sports And Leisure	http://example.org/ontology/SC/onixpickleball_d&b-company-inst	Onix Pickleball	55	19.038709677419354838709677
+http://example.org/ontology/SC/sportsandleisure-inst	Sports And Leisure	http://example.org/ontology/SC/pwathletic_az-company-inst	PW Athletic	25	19.038709677419354838709677
+http://example.org/ontology/SC/sportsandleisure-inst	Sports And Leisure	http://example.org/ontology/SC/steelaz_d&b-company-inst	Parsons Steel Builders	50	19.038709677419354838709677
+http://example.org/ontology/SC/sportsandleisure-inst	Sports And Leisure	http://example.org/ontology/SC/pennracquet_d&b-company-inst	Penn Racquet Sports	302	19.038709677419354838709677
+http://example.org/ontology/SC/sportsandleisure-inst	Sports And Leisure	http://example.org/ontology/SC/profileprecisionextrusions_az-company-inst	Profile Precision Extrusions	65	19.038709677419354838709677
+http://example.org/ontology/SC/sportsandleisure-inst	Sports And Leisure	http://example.org/ontology/SC/rainbowcottoncandy_az-company-inst	Rainbow Cotton Candy	35	19.038709677419354838709677
+http://example.org/ontology/SC/sportsandleisure-inst	Sports And Leisure	http://example.org/ontology/SC/smf-az_d&b-company-inst	Southwest Metal Finishing	20	19.038709677419354838709677
+http://example.org/ontology/SC/sportsandleisure-inst	Sports And Leisure	http://example.org/ontology/SC/sportswearexpress_d&b-company-inst	Sportswear Express	60	19.038709677419354838709677
+http://example.org/ontology/SC/sportsandleisure-inst	Sports And Leisure	http://example.org/ontology/SC/tsievents_d&b-company-inst	TSI Events	20	19.038709677419354838709677
+http://example.org/ontology/SC/sportsandleisure-inst	Sports And Leisure	http://example.org/ontology/SC/trademarkvisual_az-company-inst	Trademark Visual	95	19.038709677419354838709677
+http://example.org/ontology/SC/sportsandleisure-inst	Sports And Leisure	http://example.org/ontology/SC/tucsonalternator_d&b-company-inst	Tucson Alternator Exchange	38	19.038709677419354838709677
+http://example.org/ontology/SC/sportsandleisure-inst	Sports And Leisure	http://example.org/ontology/SC/westernag_d&b-company-inst	Western Ag Enterprises	151	19.038709677419354838709677
+http://example.org/ontology/SC/sportsandleisure-inst	Sports And Leisure	http://example.org/ontology/SC/westmillaz_d&b-company-inst	Western Millwork	100	19.038709677419354838709677
+http://example.org/ontology/SC/telecommunications-inst	Telecommunications	http://example.org/ontology/SC/comtechefdata_az-company-inst	Comtech EF Data	600	263.942857142857142857142857
+http://example.org/ontology/SC/telecommunications-inst	Telecommunications	http://example.org/ontology/SC/icaholdings_d&b-company-inst	ICA Holdings	750	263.942857142857142857142857
+http://example.org/ontology/SC/telecommunications-inst	Telecommunications	http://example.org/ontology/SC/isola-group_az-company-inst	Isola Group	500	263.942857142857142857142857
+http://example.org/ontology/SC/telecommunications-inst	Telecommunications	http://example.org/ontology/SC/microchip_d&b-company-inst	Microchip Technology Inc.	22600	263.942857142857142857142857
+http://example.org/ontology/SC/telecommunications-inst	Telecommunications	http://example.org/ontology/SC/pctinternational_az-company-inst	PCT International, Inc.	1000	263.942857142857142857142857
+http://example.org/ontology/SC/textiles-inst	Textiles	http://example.org/ontology/SC/teatucson_d&b-company-inst	Thermal Engineering of Arizona, Inc.	40	19.428571428571428571428571
+http://example.org/ontology/SC/textiles-inst	Textiles	http://example.org/ontology/SC/unitedmetal_az-company-inst	United Metal Products	100	19.428571428571428571428571
+http://example.org/ontology/SC/textiles-inst	Textiles	http://example.org/ontology/SC/vroomengineering_mskg-company-inst	Vroom Engineering & Manufacturing	52	19.428571428571428571428571
+http://example.org/ontology/SC/toolanddie-inst	Tool And Die	http://example.org/ontology/SC/auerprecision_dhs-company-inst	Auer Precision	105	20.727272727272727272727273
+http://example.org/ontology/SC/toolanddie-inst	Tool And Die	http://example.org/ontology/SC/phoenix-heat-treating_dhs-company-inst	Phoenix Heat Treating	42	20.727272727272727272727273
+http://example.org/ontology/SC/toolanddie-inst	Tool And Die	http://example.org/ontology/SC/pureon_d&b-company-inst	Pureon	30	20.727272727272727272727273
+http://example.org/ontology/SC/transportation-inst	Transportation	http://example.org/ontology/SC/crafco_az-company-inst	Crafco, Inc.	350	181.470930232558139534883721
+http://example.org/ontology/SC/transportation-inst	Transportation	http://example.org/ontology/SC/icaholdings_d&b-company-inst	ICA Holdings	750	181.470930232558139534883721
+http://example.org/ontology/SC/transportation-inst	Transportation	http://example.org/ontology/SC/isola-group_az-company-inst	Isola Group	500	181.470930232558139534883721
+http://example.org/ontology/SC/transportation-inst	Transportation	http://example.org/ontology/SC/microchip_d&b-company-inst	Microchip Technology Inc.	22600	181.470930232558139534883721
+http://example.org/ontology/SC/transportation-inst	Transportation	http://example.org/ontology/SC/mitekusa_az-company-inst	Mitek Corporation	350	181.470930232558139534883721
+http://example.org/ontology/SC/transportation-inst	Transportation	http://example.org/ontology/SC/nikolamotor_az-company-inst	Nikola Corporation	1500	181.470930232558139534883721
+http://example.org/ontology/SC/transportation-inst	Transportation	http://example.org/ontology/SC/southwestforestproducts_d&b-company-inst	Southwest Forest Products	225	181.470930232558139534883721
+http://example.org/ontology/SC/utilities-inst	Utilities	http://example.org/ontology/SC/comtechefdata_az-company-inst	Comtech EF Data	600	161.773333333333333333333333
+http://example.org/ontology/SC/utilities-inst	Utilities	http://example.org/ontology/SC/firstsolar_d&b-company-inst	First Solar	5500	161.773333333333333333333333
+http://example.org/ontology/SC/utilities-inst	Utilities	http://example.org/ontology/SC/otcindustrial_d&b-company-inst	OTC Industrial Technologies	270	161.773333333333333333333333
+http://example.org/ontology/SC/utilities-inst	Utilities	http://example.org/ontology/SC/uei_d&b-company-inst	Universal Electronics Inc.	4177	161.773333333333333333333333
+http://example.org/ontology/SC/warehousingandstorage-inst	Warehousing And Storage	http://example.org/ontology/SC/aeilighting_d&b-company-inst	AEI Lighting	60	45
+http://example.org/ontology/SC/warehousingandstorage-inst	Warehousing And Storage	http://example.org/ontology/SC/air2o_az-company-inst	Air2O	58	45
+http://example.org/ontology/SC/warehousingandstorage-inst	Warehousing And Storage	http://example.org/ontology/SC/bindtechinc_az-company-inst	BindTech	100	45
+http://example.org/ontology/SC/warehousingandstorage-inst	Warehousing And Storage	http://example.org/ontology/SC/coreslab_az-company-inst	Coreslab Structures	150	45
+http://example.org/ontology/SC/warehousingandstorage-inst	Warehousing And Storage	http://example.org/ontology/SC/itcmfg_dhs-company-inst	ITC Manufacturing	370	45
+http://example.org/ontology/SC/warehousingandstorage-inst	Warehousing And Storage	http://example.org/ontology/SC/omcoform_d&b-company-inst	OMCO	150	45
+http://example.org/ontology/SC/warehousingandstorage-inst	Warehousing And Storage	http://example.org/ontology/SC/tomar_az-company-inst	Tomar Electronics, Inc.	75	45
+http://example.org/ontology/SC/warehousingandstorage-inst	Warehousing And Storage	http://example.org/ontology/SC/unitedmetal_az-company-inst	United Metal Products	100	45
+http://example.org/ontology/SC/waterandsewerutilities-inst	Water And Sewer Utilities	http://example.org/ontology/SC/arizonacastings_az-company-inst	Arizona Castings II LLC	49	36.379310344827586206896552
+http://example.org/ontology/SC/waterandsewerutilities-inst	Water And Sewer Utilities	http://example.org/ontology/SC/desertcoating_az-company-inst	Desert Coating Solutions	60	36.379310344827586206896552
+http://example.org/ontology/SC/waterandsewerutilities-inst	Water And Sewer Utilities	http://example.org/ontology/SC/durusindustrial_d&b-company-inst	Durus Industrial	60	36.379310344827586206896552
+http://example.org/ontology/SC/waterandsewerutilities-inst	Water And Sewer Utilities	http://example.org/ontology/SC/gowanmilling_d&b-company-inst	Gowan Milling	350	36.379310344827586206896552
+http://example.org/ontology/SC/waterandsewerutilities-inst	Water And Sewer Utilities	http://example.org/ontology/SC/hj3_az-company-inst	HJ3 Composite Technologies	40	36.379310344827586206896552
+http://example.org/ontology/SC/waterandsewerutilities-inst	Water And Sewer Utilities	http://example.org/ontology/SC/olsonprecastaz_az-company-inst	Olson Precast of Arizona	45	36.379310344827586206896552
+http://example.org/ontology/SC/waterandsewerutilities-inst	Water And Sewer Utilities	http://example.org/ontology/SC/photometals_d&b-company-inst	PMA Photometals	86	36.379310344827586206896552
+http://example.org/ontology/SC/waterandsewerutilities-inst	Water And Sewer Utilities	http://example.org/ontology/SC/ppsphx_d&b-company-inst	Professional Piping Systems, LLC	130	36.379310344827586206896552
+http://example.org/ontology/SC/waterandsewerutilities-inst	Water And Sewer Utilities	http://example.org/ontology/SC/smythindustries_d&b-company-inst	Smyth Industries, Inc.	50	36.379310344827586206896552
+http://example.org/ontology/SC/windenergy-inst	Wind Energy	http://example.org/ontology/SC/icaholdings_d&b-company-inst	ICA Holdings	750	112.75
+http://example.org/ontology/SC/woodproductmanufacturing-inst	Wood Product Manufacturing	http://example.org/ontology/SC/elitewoodworking_az-company-inst	Elite Woodworking	34	21.030303030303030303030303
+http://example.org/ontology/SC/woodproductmanufacturing-inst	Wood Product Manufacturing	http://example.org/ontology/SC/executive-door_d&b-company-inst	Executive Door Company	24	21.030303030303030303030303
+http://example.org/ontology/SC/woodproductmanufacturing-inst	Wood Product Manufacturing	http://example.org/ontology/SC/lignetics_d&b-company-inst	Lignetics	40	21.030303030303030303030303
+http://example.org/ontology/SC/woodproductmanufacturing-inst	Wood Product Manufacturing	http://example.org/ontology/SC/moranpallets_d&b-company-inst	Moran Pallets & Wood Products	30	21.030303030303030303030303
+http://example.org/ontology/SC/woodproductmanufacturing-inst	Wood Product Manufacturing	http://example.org/ontology/SC/southwestforestproducts_d&b-company-inst	Southwest Forest Products	225	21.030303030303030303030303
+http://example.org/ontology/SC/woodproductmanufacturing-inst	Wood Product Manufacturing	http://example.org/ontology/SC/tucsoncontainer_az-company-inst	Tucson Container	105	21.030303030303030303030303
+http://example.org/ontology/SC/woodproductmanufacturing-inst	Wood Product Manufacturing	http://example.org/ontology/SC/volterraproducts_d&b-company-inst	Volterra Architectural Products	25	21.030303030303030303030303
+http://example.org/ontology/SC/woodproductmanufacturing-inst	Wood Product Manufacturing	http://example.org/ontology/SC/westerntruss_d&b-company-inst	Western Truss	53	21.030303030303030303030303
+http://example.org/ontology/SC/aerospace-inst	aerospace	http://example.org/ontology/SC/agmcontainer_az-company-inst	AGM Container Controls, Inc.	110	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	aerospace	http://example.org/ontology/SC/abrams_dhs-company-inst	Abrams Airborne Manufacturing, Inc.	205	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	aerospace	http://example.org/ontology/SC/carlisleit_d&b-company-inst	Amphenol CIT	8533	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	aerospace	http://example.org/ontology/SC/archglobalprecision_d&b-company-inst	Arch Global Precision	1080	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	aerospace	http://example.org/ontology/SC/armorworks_az-company-inst	ArmorWorks	182	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	aerospace	http://example.org/ontology/SC/barrierworks_d&b-company-inst	ArmorWorks	175	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	aerospace	http://example.org/ontology/SC/ascentmro_az-company-inst	Ascent Aviation Services	125	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	aerospace	http://example.org/ontology/SC/auerprecision_dhs-company-inst	Auer Precision	105	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	aerospace	http://example.org/ontology/SC/bruker_d&b-company-inst	Bruker Corporation	224	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	aerospace	http://example.org/ontology/SC/cmigrp_d&b-company-inst	CMI Group	469	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	aerospace	http://example.org/ontology/SC/car-graph_az-company-inst	Car-Graph, Inc	111	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	aerospace	http://example.org/ontology/SC/comtechefdata_az-company-inst	Comtech EF Data	600	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	aerospace	http://example.org/ontology/SC/crafco_az-company-inst	Crafco, Inc.	350	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	aerospace	http://example.org/ontology/SC/fbmfg_az-company-inst	F&B MFG LLC	139	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	aerospace	http://example.org/ontology/SC/finetechusa_d&b-company-inst	Finetech GmbH & Co. KG	110	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	aerospace	http://example.org/ontology/SC/forceengineering_d&b-company-inst	Force Engineering	401	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	aerospace	http://example.org/ontology/SC/galcogunleather_az-company-inst	Galco International, Ltd.	130	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	aerospace	http://example.org/ontology/SC/icaholdings_d&b-company-inst	ICA Holdings	750	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	aerospace	http://example.org/ontology/SC/isola-group_az-company-inst	Isola Group	500	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	aerospace	http://example.org/ontology/SC/micro-tronics_dhs-company-inst	Micro-Tronics, Inc.	140	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	aerospace	http://example.org/ontology/SC/microchip_d&b-company-inst	Microchip Technology Inc.	22600	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	aerospace	http://example.org/ontology/SC/mitekusa_az-company-inst	Mitek Corporation	350	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	aerospace	http://example.org/ontology/SC/modinds_dhs-company-inst	Modern Industries Inc.	600	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	aerospace	http://example.org/ontology/SC/moldeddevices_az-company-inst	Molded Devices Inc.	222	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	aerospace	http://example.org/ontology/SC/nikolamotor_az-company-inst	Nikola Corporation	1500	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	aerospace	http://example.org/ontology/SC/otcindustrial_d&b-company-inst	OTC Industrial Technologies	270	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	aerospace	http://example.org/ontology/SC/pccaero_mskg-company-inst	PCC Aerostructures	190	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	aerospace	http://example.org/ontology/SC/precise-metals_d&b-company-inst	Precise Metal Products LLC	150	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	aerospace	http://example.org/ontology/SC/ppsphx_d&b-company-inst	Professional Piping Systems, LLC	130	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	aerospace	http://example.org/ontology/SC/pursuitaero_d&b-company-inst	Pursuit Aerospace	577	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	aerospace	http://example.org/ontology/SC/radiusaerospace_az-company-inst	Radius Aerospace, Inc.	160	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	aerospace	http://example.org/ontology/SC/sargentaerospace_az-company-inst	Sargent Aerospace & Defense	800	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	aerospace	http://example.org/ontology/SC/sfscratch_d&b-company-inst	Strictly From Scratch	211	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	aerospace	http://example.org/ontology/SC/systems3_az-company-inst	Systems 3, Inc.	126	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	aerospace	http://example.org/ontology/SC/toohdineh_az-company-inst	Tooh Dineh Industries, Incorporated	164	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	aerospace	http://example.org/ontology/SC/tucsoncontainer_az-company-inst	Tucson Container	105	104.526946107784431137724551
+http://example.org/ontology/SC/aerospace-inst	aerospace	http://example.org/ontology/SC/turbineaero_az-company-inst	Turbineaero, Inc.	167	104.526946107784431137724551
+http://example.org/ontology/SC/apparel-inst	apparel	http://example.org/ontology/SC/a3dmfg_d&b-company-inst	A3D Manufacturing	22	13.158730158730158730158730
+http://example.org/ontology/SC/apparel-inst	apparel	http://example.org/ontology/SC/azfashionsource_az-company-inst	Arizona Fashion Source	55	13.158730158730158730158730
+http://example.org/ontology/SC/apparel-inst	apparel	http://example.org/ontology/SC/asskickin_az-company-inst	Ass Kickin'	25	13.158730158730158730158730
+http://example.org/ontology/SC/apparel-inst	apparel	http://example.org/ontology/SC/capitollitho_d&b-company-inst	Capitol Litho Corporation	28	13.158730158730158730158730
+http://example.org/ontology/SC/apparel-inst	apparel	http://example.org/ontology/SC/cosanti_dhs-company-inst	Cosanti Originals	32	13.158730158730158730158730
+http://example.org/ontology/SC/apparel-inst	apparel	http://example.org/ontology/SC/dyper_d&b-company-inst	Dyper Inc.	48	13.158730158730158730158730
+http://example.org/ontology/SC/apparel-inst	apparel	http://example.org/ontology/SC/int-color_d&b-company-inst	International Color Services	85	13.158730158730158730158730
+http://example.org/ontology/SC/apparel-inst	apparel	http://example.org/ontology/SC/sportswearexpress_d&b-company-inst	Sportswear Express	60	13.158730158730158730158730
+http://example.org/ontology/SC/apparel-inst	apparel	http://example.org/ontology/SC/techniprintaz_d&b-company-inst	Techniprint, Inc.	26	13.158730158730158730158730
+http://example.org/ontology/SC/apparel-inst	apparel	http://example.org/ontology/SC/tucsoncontainer_az-company-inst	Tucson Container	105	13.158730158730158730158730
+http://example.org/ontology/SC/apparel-inst	apparel	http://example.org/ontology/SC/westpress_d&b-company-inst	West Press	45	13.158730158730158730158730
+http://example.org/ontology/SC/beverage-inst	beverage	http://example.org/ontology/SC/drgtech_az-company-inst	DRG Technologies	100	48.717391304347826086956522
+http://example.org/ontology/SC/beverage-inst	beverage	http://example.org/ontology/SC/itcmfg_dhs-company-inst	ITC Manufacturing	370	48.717391304347826086956522
+http://example.org/ontology/SC/beverage-inst	beverage	http://example.org/ontology/SC/kalilbottling_d&b-company-inst	Kalil Bottling Co.	972	48.717391304347826086956522
+http://example.org/ontology/SC/beverage-inst	beverage	http://example.org/ontology/SC/otcindustrial_d&b-company-inst	OTC Industrial Technologies	270	48.717391304347826086956522
+http://example.org/ontology/SC/beverage-inst	beverage	http://example.org/ontology/SC/tucsoncontainer_az-company-inst	Tucson Container	105	48.717391304347826086956522
+http://example.org/ontology/SC/businessequipment-inst	business equipment	http://example.org/ontology/SC/icaholdings_d&b-company-inst	ICA Holdings	750	46.809523809523809523809524
+http://example.org/ontology/SC/businessequipment-inst	business equipment	http://example.org/ontology/SC/pftechnologies_az-company-inst	PF Technologies	80	46.809523809523809523809524
+http://example.org/ontology/SC/construction-inst	construction	http://example.org/ontology/SC/agmcontainer_az-company-inst	AGM Container Controls, Inc.	110	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	construction	http://example.org/ontology/SC/actionscaffold_dhs-company-inst	Action Equipment and Scaffold Company	120	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	construction	http://example.org/ontology/SC/agatesteel_d&b-company-inst	Agate Steel, Inc.	100	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	construction	http://example.org/ontology/SC/alarmcontrols_d&b-company-inst	Alarm Controls	400	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	construction	http://example.org/ontology/SC/alphaprotech_az-company-inst	Alpha Pro Tech, Inc.	399	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	construction	http://example.org/ontology/SC/americandirectco_d&b-company-inst	American Direct	100	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	construction	http://example.org/ontology/SC/arizonamaterials_d&b-company-inst	Arizona Materials	100	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	construction	http://example.org/ontology/SC/bltcompanies_d&b-company-inst	BLT Companies	103	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	construction	http://example.org/ontology/SC/bell-steel_az-company-inst	Bell Steel, Inc.	98	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	construction	http://example.org/ontology/SC/corereadymix_d&b-company-inst	Core Ready Mix	105	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	construction	http://example.org/ontology/SC/coreslab_az-company-inst	Coreslab Structures	150	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	construction	http://example.org/ontology/SC/crafco_az-company-inst	Crafco, Inc.	350	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	construction	http://example.org/ontology/SC/dbmglobal_az-company-inst	DBM Global	1500	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	construction	http://example.org/ontology/SC/deserttruss_d&b-company-inst	Desert Truss	180	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	construction	http://example.org/ontology/SC/ericksoncompanies_az-company-inst	Erickson Companies	1074	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	construction	http://example.org/ontology/SC/fsttechnical_d&b-company-inst	FST Technical Services	345	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	construction	http://example.org/ontology/SC/fcx_d&b-company-inst	Freeport-McMoRan Inc.	96	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	construction	http://example.org/ontology/SC/galcogunleather_az-company-inst	Galco International, Ltd.	130	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	construction	http://example.org/ontology/SC/icaholdings_d&b-company-inst	ICA Holdings	750	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	construction	http://example.org/ontology/SC/assemblysystems_d&b-company-inst	Interstate Assembly Systems	120	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	construction	http://example.org/ontology/SC/maderacomponents_d&b-company-inst	Madera Component Systems, Inc.	100	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	construction	http://example.org/ontology/SC/microchip_d&b-company-inst	Microchip Technology Inc.	22600	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	construction	http://example.org/ontology/SC/moldeddevices_az-company-inst	Molded Devices Inc.	222	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	construction	http://example.org/ontology/SC/omcoform_d&b-company-inst	OMCO	150	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	construction	http://example.org/ontology/SC/otcindustrial_d&b-company-inst	OTC Industrial Technologies	270	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	construction	http://example.org/ontology/SC/ozzies_d&b-company-inst	Ozzie's Inc.	133	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	construction	http://example.org/ontology/SC/photometals_d&b-company-inst	PMA Photometals	86	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	construction	http://example.org/ontology/SC/perma-finish_dhs-company-inst	Perma-Finish, Inc.	135	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	construction	http://example.org/ontology/SC/ppsphx_d&b-company-inst	Professional Piping Systems, LLC	130	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	construction	http://example.org/ontology/SC/swdurethane_az-company-inst	SWD Urethane	92	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	construction	http://example.org/ontology/SC/swmobilestorage_d&b-company-inst	Southwest Mobile Storage	120	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	construction	http://example.org/ontology/SC/stehlcorp_d&b-company-inst	Stehl Corporation	90	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	construction	http://example.org/ontology/SC/stonecreekfurniture_az-company-inst	Stone Creek Furniture	98	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	construction	http://example.org/ontology/SC/sunbeltmodular_d&b-company-inst	Sunbelt Modular, Inc.	400	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	construction	http://example.org/ontology/SC/vercodeck_dhs-company-inst	Verco Decking, Inc.	100	82.262582056892778993435449
+http://example.org/ontology/SC/construction-inst	construction	http://example.org/ontology/SC/westmillaz_d&b-company-inst	Western Millwork	100	82.262582056892778993435449
+http://example.org/ontology/SC/defense-inst	defense	http://example.org/ontology/SC/abrams_dhs-company-inst	Abrams Airborne Manufacturing, Inc.	205	159.399293286219081272084806
+http://example.org/ontology/SC/defense-inst	defense	http://example.org/ontology/SC/ammoinc_d&b-company-inst	Ammo, Inc.	342	159.399293286219081272084806
+http://example.org/ontology/SC/defense-inst	defense	http://example.org/ontology/SC/carlisleit_d&b-company-inst	Amphenol CIT	8533	159.399293286219081272084806
+http://example.org/ontology/SC/defense-inst	defense	http://example.org/ontology/SC/archglobalprecision_d&b-company-inst	Arch Global Precision	1080	159.399293286219081272084806
+http://example.org/ontology/SC/defense-inst	defense	http://example.org/ontology/SC/armorworks_az-company-inst	ArmorWorks	182	159.399293286219081272084806
+http://example.org/ontology/SC/defense-inst	defense	http://example.org/ontology/SC/barrierworks_d&b-company-inst	ArmorWorks	175	159.399293286219081272084806
+http://example.org/ontology/SC/defense-inst	defense	http://example.org/ontology/SC/bruker_d&b-company-inst	Bruker Corporation	224	159.399293286219081272084806
+http://example.org/ontology/SC/defense-inst	defense	http://example.org/ontology/SC/cmigrp_d&b-company-inst	CMI Group	469	159.399293286219081272084806
+http://example.org/ontology/SC/defense-inst	defense	http://example.org/ontology/SC/forceengineering_d&b-company-inst	Force Engineering	401	159.399293286219081272084806
+http://example.org/ontology/SC/defense-inst	defense	http://example.org/ontology/SC/gigatronics_d&b-company-inst	Giga-tronics	197	159.399293286219081272084806
+http://example.org/ontology/SC/defense-inst	defense	http://example.org/ontology/SC/icaholdings_d&b-company-inst	ICA Holdings	750	159.399293286219081272084806
+http://example.org/ontology/SC/defense-inst	defense	http://example.org/ontology/SC/isola-group_az-company-inst	Isola Group	500	159.399293286219081272084806
+http://example.org/ontology/SC/defense-inst	defense	http://example.org/ontology/SC/microchip_d&b-company-inst	Microchip Technology Inc.	22600	159.399293286219081272084806
+http://example.org/ontology/SC/defense-inst	defense	http://example.org/ontology/SC/moldeddevices_az-company-inst	Molded Devices Inc.	222	159.399293286219081272084806
+http://example.org/ontology/SC/defense-inst	defense	http://example.org/ontology/SC/nikolamotor_az-company-inst	Nikola Corporation	1500	159.399293286219081272084806
+http://example.org/ontology/SC/defense-inst	defense	http://example.org/ontology/SC/otcindustrial_d&b-company-inst	OTC Industrial Technologies	270	159.399293286219081272084806
+http://example.org/ontology/SC/defense-inst	defense	http://example.org/ontology/SC/pccaero_mskg-company-inst	PCC Aerostructures	190	159.399293286219081272084806
+http://example.org/ontology/SC/defense-inst	defense	http://example.org/ontology/SC/radiusaerospace_az-company-inst	Radius Aerospace, Inc.	160	159.399293286219081272084806
+http://example.org/ontology/SC/defense-inst	defense	http://example.org/ontology/SC/sargentaerospace_az-company-inst	Sargent Aerospace & Defense	800	159.399293286219081272084806
+http://example.org/ontology/SC/electronicproduct-inst	electronic product	http://example.org/ontology/SC/microchip_d&b-company-inst	Microchip Technology Inc.	22600	288.252873563218390804597701
+http://example.org/ontology/SC/electronicproduct-inst	electronic product	http://example.org/ontology/SC/sumcousa_az-company-inst	Sumco Phoenix Corporation	600	288.252873563218390804597701
+http://example.org/ontology/SC/entertainmentandmedia-inst	entertainment and media	http://example.org/ontology/SC/aeilighting_d&b-company-inst	AEI Lighting	60	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	entertainment and media	http://example.org/ontology/SC/bluemedia_d&b-company-inst	Bluemedia	23	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	entertainment and media	http://example.org/ontology/SC/capitollitho_d&b-company-inst	Capitol Litho Corporation	28	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	entertainment and media	http://example.org/ontology/SC/cemrock_d&b-company-inst	Cemrock Landscapes, Inc.	100	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	entertainment and media	http://example.org/ontology/SC/channelmaster_d&b-company-inst	Channel Master	29	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	entertainment and media	http://example.org/ontology/SC/covid_az-company-inst	Covid, Inc.	25	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	entertainment and media	http://example.org/ontology/SC/cycloneclean_d&b-company-inst	Cyclone Technology	19	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	entertainment and media	http://example.org/ontology/SC/dixonstudios_d&b-company-inst	Dixon Studios, LLC	25	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	entertainment and media	http://example.org/ontology/SC/driverindustrialsafety_d&b-company-inst	Driver Industrial Safety	31	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	entertainment and media	http://example.org/ontology/SC/forestdesignsfurniture_d&b-company-inst	Forest Designs Furniture	45	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	entertainment and media	http://example.org/ontology/SC/galtronics_d&b-company-inst	Galtronics	25	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	entertainment and media	http://example.org/ontology/SC/impressionmakers_d&b-company-inst	Impression Makers Printing LLC	24	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	entertainment and media	http://example.org/ontology/SC/kjdiversified_d&b-company-inst	KJ Diversified	69	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	entertainment and media	http://example.org/ontology/SC/kovach_d&b-company-inst	Kovach	44	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	entertainment and media	http://example.org/ontology/SC/lioncraft_d&b-company-inst	Lion Craft	20	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	entertainment and media	http://example.org/ontology/SC/m3-metals_d&b-company-inst	M3 Metals	21	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	entertainment and media	http://example.org/ontology/SC/mistamerica_az-company-inst	MistAmerica	37	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	entertainment and media	http://example.org/ontology/SC/netsunlimited_d&b-company-inst	Nets Unlimited, Inc.	25	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	entertainment and media	http://example.org/ontology/SC/qtechsys_d&b-company-inst	Quiet Technology Systems	27	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	entertainment and media	http://example.org/ontology/SC/senestech_az-company-inst	Senestech, Inc.	25	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	entertainment and media	http://example.org/ontology/SC/tsievents_d&b-company-inst	TSI Events	20	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	entertainment and media	http://example.org/ontology/SC/techniprintaz_d&b-company-inst	Techniprint, Inc.	26	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	entertainment and media	http://example.org/ontology/SC/trademarkvisual_az-company-inst	Trademark Visual	95	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	entertainment and media	http://example.org/ontology/SC/tucsoncontainer_az-company-inst	Tucson Container	105	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	entertainment and media	http://example.org/ontology/SC/usdigitalmedia_d&b-company-inst	US Digital Media	65	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	entertainment and media	http://example.org/ontology/SC/unitedmetal_az-company-inst	United Metal Products	100	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	entertainment and media	http://example.org/ontology/SC/mesaenergy_d&b-company-inst	mesa energy systems, inc.	25	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	entertainment and media	http://example.org/ontology/SC/msr-fsr_d&b-company-inst	msr-fsr	50	16.567010309278350515463918
+http://example.org/ontology/SC/entertainmentandmedia-inst	entertainment and media	http://example.org/ontology/SC/apre-inst_d&b-company-inst	ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ¤pre instruments	23	16.567010309278350515463918
+http://example.org/ontology/SC/food-inst	food	http://example.org/ontology/SC/aeilighting_d&b-company-inst	AEI Lighting	60	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	food	http://example.org/ontology/SC/agmcontainer_az-company-inst	AGM Container Controls, Inc.	110	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	food	http://example.org/ontology/SC/azlitho_d&b-company-inst	AZ Litho	55	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	food	http://example.org/ontology/SC/air2o_az-company-inst	Air2O	58	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	food	http://example.org/ontology/SC/alejandrostortillafactory_d&b-company-inst	Alejandro's Tortilla Factory	65	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	food	http://example.org/ontology/SC/acbmfg_az-company-inst	Arizona Custom Blends Manufacturing, LLC	70	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	food	http://example.org/ontology/SC/aznutritional_az-company-inst	Arizona Nutritional Supplements	600	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	food	http://example.org/ontology/SC/bruker_d&b-company-inst	Bruker Corporation	224	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	food	http://example.org/ontology/SC/coreslab_az-company-inst	Coreslab Structures	150	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	food	http://example.org/ontology/SC/drgtech_az-company-inst	DRG Technologies	100	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	food	http://example.org/ontology/SC/datepac_az-company-inst	Datepac, LLC	501	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	food	http://example.org/ontology/SC/desertcoating_az-company-inst	Desert Coating Solutions	60	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	food	http://example.org/ontology/SC/fiestacanning_d&b-company-inst	Fiesta Canning	75	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	food	http://example.org/ontology/SC/flavorright_d&b-company-inst	Flavor Right	103	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	food	http://example.org/ontology/SC/footprintus_az-company-inst	Footprint	3043	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	food	http://example.org/ontology/SC/icaholdings_d&b-company-inst	ICA Holdings	750	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	food	http://example.org/ontology/SC/iconex_d&b-company-inst	Iconex	70	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	food	http://example.org/ontology/SC/mynanasbesttasting_d&b-company-inst	La Canasta Mexican Foods	131	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	food	http://example.org/ontology/SC/mppgroup_dhs-company-inst	MPP Group	66	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	food	http://example.org/ontology/SC/mamalola_d&b-company-inst	Mama Lola's	100	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	food	http://example.org/ontology/SC/micro-tronics_dhs-company-inst	Micro-Tronics, Inc.	140	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	food	http://example.org/ontology/SC/moldeddevices_az-company-inst	Molded Devices Inc.	222	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	food	http://example.org/ontology/SC/naturally_d&b-company-inst	Naturally Vitamins	80	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	food	http://example.org/ontology/SC/omcoform_d&b-company-inst	OMCO	150	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	food	http://example.org/ontology/SC/otcindustrial_d&b-company-inst	OTC Industrial Technologies	270	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	food	http://example.org/ontology/SC/ppsphx_d&b-company-inst	Professional Piping Systems, LLC	130	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	food	http://example.org/ontology/SC/rsmexfoods_d&b-company-inst	R&S Mexican Foods	60	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	food	http://example.org/ontology/SC/royalpaper_az-company-inst	Royal Paper	200	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	food	http://example.org/ontology/SC/sfscratch_d&b-company-inst	Strictly From Scratch	211	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	food	http://example.org/ontology/SC/supplyone_mskg-company-inst	SupplyOne	87	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	food	http://example.org/ontology/SC/tomar_az-company-inst	Tomar Electronics, Inc.	75	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	food	http://example.org/ontology/SC/tucsoncontainer_az-company-inst	Tucson Container	105	53.612565445026178010471204
+http://example.org/ontology/SC/food-inst	food	http://example.org/ontology/SC/unitedmetal_az-company-inst	United Metal Products	100	53.612565445026178010471204
+http://example.org/ontology/SC/mining-inst	mining	http://example.org/ontology/SC/aerospecinc_az-company-inst	Aerospec Inc.	42	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	mining	http://example.org/ontology/SC/agatesteel_d&b-company-inst	Agate Steel, Inc.	100	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	mining	http://example.org/ontology/SC/apachenitrogen_d&b-company-inst	Apache Nitrogen Products, Inc.	75	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	mining	http://example.org/ontology/SC/arizonamaterials_d&b-company-inst	Arizona Materials	100	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	mining	http://example.org/ontology/SC/bruker_d&b-company-inst	Bruker Corporation	224	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	mining	http://example.org/ontology/SC/ctmmagnetics_az-company-inst	CTM Magnetics	70	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	mining	http://example.org/ontology/SC/chemresearchco_dhs-company-inst	Chemresearch Corporation	80	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	mining	http://example.org/ontology/SC/corroeng_az-company-inst	Corrosion Engineering	110	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	mining	http://example.org/ontology/SC/cuttingedgefabrication_d&b-company-inst	Cutting Edge Fabrication	68	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	mining	http://example.org/ontology/SC/lasercutting_dhs-company-inst	Desert Metal Works	62	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	mining	http://example.org/ontology/SC/durusindustrial_d&b-company-inst	Durus Industrial	60	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	mining	http://example.org/ontology/SC/firetrace_az-company-inst	Firetrace International	63	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	mining	http://example.org/ontology/SC/fcx_d&b-company-inst	Freeport-McMoRan Inc.	96	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	mining	http://example.org/ontology/SC/general-rubber_dhs-company-inst	General Rubber Corporation	85	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	mining	http://example.org/ontology/SC/hj3_az-company-inst	HJ3 Composite Technologies	40	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	mining	http://example.org/ontology/SC/icaholdings_d&b-company-inst	ICA Holdings	750	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	mining	http://example.org/ontology/SC/omcoform_d&b-company-inst	OMCO	150	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	mining	http://example.org/ontology/SC/otcindustrial_d&b-company-inst	OTC Industrial Technologies	270	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	mining	http://example.org/ontology/SC/openloop_d&b-company-inst	Open Loop Energy	115	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	mining	http://example.org/ontology/SC/orange-sol_az-company-inst	Orange-Sol	107	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	mining	http://example.org/ontology/SC/photometals_d&b-company-inst	PMA Photometals	86	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	mining	http://example.org/ontology/SC/phoenix-heat-treating_dhs-company-inst	Phoenix Heat Treating	42	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	mining	http://example.org/ontology/SC/ppsphx_d&b-company-inst	Professional Piping Systems, LLC	130	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	mining	http://example.org/ontology/SC/tkinet_d&b-company-inst	Tessenderlo Kerley, Inc.	46	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	mining	http://example.org/ontology/SC/doerun_d&b-company-inst	The Doe Run Company	40	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	mining	http://example.org/ontology/SC/triangleindustrial_az-company-inst	Triangle Industrial Solutions	39	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	mining	http://example.org/ontology/SC/unitedmetal_az-company-inst	United Metal Products	100	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	mining	http://example.org/ontology/SC/vfbolts_az-company-inst	Valley Forge & Bolt Mfg. Co.	74	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	mining	http://example.org/ontology/SC/vroomengineering_mskg-company-inst	Vroom Engineering & Manufacturing	52	38.745614035087719298245614
+http://example.org/ontology/SC/mining-inst	mining	http://example.org/ontology/SC/westernag_d&b-company-inst	Western Ag Enterprises	151	38.745614035087719298245614
+http://example.org/ontology/SC/oilandgas-inst	oil and gas	http://example.org/ontology/SC/agmcontainer_az-company-inst	AGM Container Controls, Inc.	110	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	oil and gas	http://example.org/ontology/SC/amt-america_az-company-inst	Advanced Materials Technologies	80	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	oil and gas	http://example.org/ontology/SC/aerospacecontacts_az-company-inst	Aerospace Contacts, LLC	48	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	oil and gas	http://example.org/ontology/SC/arizonacastings_az-company-inst	Arizona Castings II LLC	49	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	oil and gas	http://example.org/ontology/SC/bdatech_az-company-inst	Black Diamond Advanced Technology (BDA Tech)	70	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	oil and gas	http://example.org/ontology/SC/ctmmagnetics_az-company-inst	CTM Magnetics	70	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	oil and gas	http://example.org/ontology/SC/comtechefdata_az-company-inst	Comtech EF Data	600	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	oil and gas	http://example.org/ontology/SC/copperstaterubber_az-company-inst	Copper State Rubber	42	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	oil and gas	http://example.org/ontology/SC/desertcoating_az-company-inst	Desert Coating Solutions	60	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	oil and gas	http://example.org/ontology/SC/durusindustrial_d&b-company-inst	Durus Industrial	60	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	oil and gas	http://example.org/ontology/SC/dynamic-machine_dhs-company-inst	Dynamic Machine and Fabrication Corporation	40	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	oil and gas	http://example.org/ontology/SC/ftimeters_az-company-inst	FTI Flow Technology	76	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	oil and gas	http://example.org/ontology/SC/firetrace_az-company-inst	Firetrace International	63	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	oil and gas	http://example.org/ontology/SC/flowmd_az-company-inst	Flow Management Devices (FMD)	160	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	oil and gas	http://example.org/ontology/SC/foresighttech_mskg-company-inst	Foresight Technologies	75	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	oil and gas	http://example.org/ontology/SC/fcx_d&b-company-inst	Freeport-McMoRan Inc.	96	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	oil and gas	http://example.org/ontology/SC/hj3_az-company-inst	HJ3 Composite Technologies	40	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	oil and gas	http://example.org/ontology/SC/icaholdings_d&b-company-inst	ICA Holdings	750	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	oil and gas	http://example.org/ontology/SC/micro-tronics_dhs-company-inst	Micro-Tronics, Inc.	140	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	oil and gas	http://example.org/ontology/SC/otcindustrial_d&b-company-inst	OTC Industrial Technologies	270	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	oil and gas	http://example.org/ontology/SC/orange-sol_az-company-inst	Orange-Sol	107	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	oil and gas	http://example.org/ontology/SC/ozzies_d&b-company-inst	Ozzie's Inc.	133	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	oil and gas	http://example.org/ontology/SC/photometals_d&b-company-inst	PMA Photometals	86	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	oil and gas	http://example.org/ontology/SC/triaxindustries_d&b-company-inst	Triax Industries	85	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	oil and gas	http://example.org/ontology/SC/truckworksllc_d&b-company-inst	TruckWorks	39	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	oil and gas	http://example.org/ontology/SC/trustopinc_az-company-inst	Trustop Inc.	45	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	oil and gas	http://example.org/ontology/SC/unitedmetal_az-company-inst	United Metal Products	100	38.277310924369747899159664
+http://example.org/ontology/SC/oilandgas-inst	oil and gas	http://example.org/ontology/SC/vfbolts_az-company-inst	Valley Forge & Bolt Mfg. Co.	74	38.277310924369747899159664
+http://example.org/ontology/SC/pharmaceutical-inst	pharmaceutical	http://example.org/ontology/SC/4frontventures_d&b-company-inst	4front Ventures	514	83.528846153846153846153846
+http://example.org/ontology/SC/pharmaceutical-inst	pharmaceutical	http://example.org/ontology/SC/agmcontainer_az-company-inst	AGM Container Controls, Inc.	110	83.528846153846153846153846
+http://example.org/ontology/SC/pharmaceutical-inst	pharmaceutical	http://example.org/ontology/SC/alphaprotech_az-company-inst	Alpha Pro Tech, Inc.	399	83.528846153846153846153846
+http://example.org/ontology/SC/pharmaceutical-inst	pharmaceutical	http://example.org/ontology/SC/aznutritional_az-company-inst	Arizona Nutritional Supplements	600	83.528846153846153846153846
+http://example.org/ontology/SC/pharmaceutical-inst	pharmaceutical	http://example.org/ontology/SC/biocare-us_d&b-company-inst	Biocare Inc.	123	83.528846153846153846153846
+http://example.org/ontology/SC/pharmaceutical-inst	pharmaceutical	http://example.org/ontology/SC/bruker_d&b-company-inst	Bruker Corporation	224	83.528846153846153846153846
+http://example.org/ontology/SC/pharmaceutical-inst	pharmaceutical	http://example.org/ontology/SC/covalence_az-company-inst	Covalence Laboratories	130	83.528846153846153846153846
+http://example.org/ontology/SC/pharmaceutical-inst	pharmaceutical	http://example.org/ontology/SC/fsttechnical_d&b-company-inst	FST Technical Services	345	83.528846153846153846153846
+http://example.org/ontology/SC/pharmaceutical-inst	pharmaceutical	http://example.org/ontology/SC/itcmfg_dhs-company-inst	ITC Manufacturing	370	83.528846153846153846153846
+http://example.org/ontology/SC/pharmaceutical-inst	pharmaceutical	http://example.org/ontology/SC/emdgroup_d&b-company-inst	Merck KGaA, Darmstadt, Germany	2300	83.528846153846153846153846
+http://example.org/ontology/SC/pharmaceutical-inst	pharmaceutical	http://example.org/ontology/SC/otcindustrial_d&b-company-inst	OTC Industrial Technologies	270	83.528846153846153846153846
+http://example.org/ontology/SC/pharmaceutical-inst	pharmaceutical	http://example.org/ontology/SC/ppsphx_d&b-company-inst	Professional Piping Systems, LLC	130	83.528846153846153846153846
+http://example.org/ontology/SC/pharmaceutical-inst	pharmaceutical	http://example.org/ontology/SC/diagnostics_d&b-company-inst	Roche Diagnostics	1200	83.528846153846153846153846
+http://example.org/ontology/SC/pharmaceutical-inst	pharmaceutical	http://example.org/ontology/SC/silent-aire_az-company-inst	Silent-Aire	150	83.528846153846153846153846
+http://example.org/ontology/SC/pharmaceutical-inst	pharmaceutical	http://example.org/ontology/SC/supplyone_mskg-company-inst	SupplyOne	87	83.528846153846153846153846
+http://example.org/ontology/SC/pharmaceutical-inst	pharmaceutical	http://example.org/ontology/SC/unitedmetal_az-company-inst	United Metal Products	100	83.528846153846153846153846
+http://example.org/ontology/SC/renewableenergy-inst	renewable energy	http://example.org/ontology/SC/firstsolar_d&b-company-inst	First Solar	5500	110.246753246753246753246753
+http://example.org/ontology/SC/renewableenergy-inst	renewable energy	http://example.org/ontology/SC/flowmd_az-company-inst	Flow Management Devices (FMD)	160	110.246753246753246753246753
+http://example.org/ontology/SC/renewableenergy-inst	renewable energy	http://example.org/ontology/SC/icaholdings_d&b-company-inst	ICA Holdings	750	110.246753246753246753246753
+http://example.org/ontology/SC/renewableenergy-inst	renewable energy	http://example.org/ontology/SC/omcoform_d&b-company-inst	OMCO	150	110.246753246753246753246753
+http://example.org/ontology/SC/renewableenergy-inst	renewable energy	http://example.org/ontology/SC/otcindustrial_d&b-company-inst	OTC Industrial Technologies	270	110.246753246753246753246753
+http://example.org/ontology/SC/renewableenergy-inst	renewable energy	http://example.org/ontology/SC/ozzies_d&b-company-inst	Ozzie's Inc.	133	110.246753246753246753246753
+http://example.org/ontology/SC/retail-inst	retail	http://example.org/ontology/SC/4frontventures_d&b-company-inst	4front Ventures	514	77.670967741935483870967742
+http://example.org/ontology/SC/retail-inst	retail	http://example.org/ontology/SC/alphaprotech_az-company-inst	Alpha Pro Tech, Inc.	399	77.670967741935483870967742
+http://example.org/ontology/SC/retail-inst	retail	http://example.org/ontology/SC/coreslab_az-company-inst	Coreslab Structures	150	77.670967741935483870967742
+http://example.org/ontology/SC/retail-inst	retail	http://example.org/ontology/SC/footprintus_az-company-inst	Footprint	3043	77.670967741935483870967742
+http://example.org/ontology/SC/retail-inst	retail	http://example.org/ontology/SC/itcmfg_dhs-company-inst	ITC Manufacturing	370	77.670967741935483870967742
+http://example.org/ontology/SC/retail-inst	retail	http://example.org/ontology/SC/int-color_d&b-company-inst	International Color Services	85	77.670967741935483870967742
+http://example.org/ontology/SC/retail-inst	retail	http://example.org/ontology/SC/mynanasbesttasting_d&b-company-inst	La Canasta Mexican Foods	131	77.670967741935483870967742
+http://example.org/ontology/SC/retail-inst	retail	http://example.org/ontology/SC/mamalola_d&b-company-inst	Mama Lola's	100	77.670967741935483870967742
+http://example.org/ontology/SC/retail-inst	retail	http://example.org/ontology/SC/otcindustrial_d&b-company-inst	OTC Industrial Technologies	270	77.670967741935483870967742
+http://example.org/ontology/SC/retail-inst	retail	http://example.org/ontology/SC/royalpaper_az-company-inst	Royal Paper	200	77.670967741935483870967742
+http://example.org/ontology/SC/retail-inst	retail	http://example.org/ontology/SC/sfscratch_d&b-company-inst	Strictly From Scratch	211	77.670967741935483870967742
+http://example.org/ontology/SC/retail-inst	retail	http://example.org/ontology/SC/sunbeltmodular_d&b-company-inst	Sunbelt Modular, Inc.	400	77.670967741935483870967742
+http://example.org/ontology/SC/retail-inst	retail	http://example.org/ontology/SC/supplyone_mskg-company-inst	SupplyOne	87	77.670967741935483870967742
+http://example.org/ontology/SC/retail-inst	retail	http://example.org/ontology/SC/trademarkvisual_az-company-inst	Trademark Visual	95	77.670967741935483870967742
+http://example.org/ontology/SC/retail-inst	retail	http://example.org/ontology/SC/tucsoncontainer_az-company-inst	Tucson Container	105	77.670967741935483870967742
+http://example.org/ontology/SC/retail-inst	retail	http://example.org/ontology/SC/uei_d&b-company-inst	Universal Electronics Inc.	4177	77.670967741935483870967742
+http://example.org/ontology/SC/telecommunications-inst	telecommunications	http://example.org/ontology/SC/comtechefdata_az-company-inst	Comtech EF Data	600	263.942857142857142857142857
+http://example.org/ontology/SC/telecommunications-inst	telecommunications	http://example.org/ontology/SC/icaholdings_d&b-company-inst	ICA Holdings	750	263.942857142857142857142857
+http://example.org/ontology/SC/telecommunications-inst	telecommunications	http://example.org/ontology/SC/isola-group_az-company-inst	Isola Group	500	263.942857142857142857142857
+http://example.org/ontology/SC/telecommunications-inst	telecommunications	http://example.org/ontology/SC/microchip_d&b-company-inst	Microchip Technology Inc.	22600	263.942857142857142857142857
+http://example.org/ontology/SC/telecommunications-inst	telecommunications	http://example.org/ontology/SC/pctinternational_az-company-inst	PCT International, Inc.	1000	263.942857142857142857142857
+http://example.org/ontology/SC/transportation-inst	transportation	http://example.org/ontology/SC/crafco_az-company-inst	Crafco, Inc.	350	181.470930232558139534883721
+http://example.org/ontology/SC/transportation-inst	transportation	http://example.org/ontology/SC/icaholdings_d&b-company-inst	ICA Holdings	750	181.470930232558139534883721
+http://example.org/ontology/SC/transportation-inst	transportation	http://example.org/ontology/SC/isola-group_az-company-inst	Isola Group	500	181.470930232558139534883721
+http://example.org/ontology/SC/transportation-inst	transportation	http://example.org/ontology/SC/microchip_d&b-company-inst	Microchip Technology Inc.	22600	181.470930232558139534883721
+http://example.org/ontology/SC/transportation-inst	transportation	http://example.org/ontology/SC/mitekusa_az-company-inst	Mitek Corporation	350	181.470930232558139534883721
+http://example.org/ontology/SC/transportation-inst	transportation	http://example.org/ontology/SC/nikolamotor_az-company-inst	Nikola Corporation	1500	181.470930232558139534883721
+http://example.org/ontology/SC/transportation-inst	transportation	http://example.org/ontology/SC/southwestforestproducts_d&b-company-inst	Southwest Forest Products	225	181.470930232558139534883721
+http://example.org/ontology/SC/waterandsewerutilities-inst	water and sewer utilities	http://example.org/ontology/SC/arizonacastings_az-company-inst	Arizona Castings II LLC	49	36.379310344827586206896552
+http://example.org/ontology/SC/waterandsewerutilities-inst	water and sewer utilities	http://example.org/ontology/SC/desertcoating_az-company-inst	Desert Coating Solutions	60	36.379310344827586206896552
+http://example.org/ontology/SC/waterandsewerutilities-inst	water and sewer utilities	http://example.org/ontology/SC/durusindustrial_d&b-company-inst	Durus Industrial	60	36.379310344827586206896552
+http://example.org/ontology/SC/waterandsewerutilities-inst	water and sewer utilities	http://example.org/ontology/SC/gowanmilling_d&b-company-inst	Gowan Milling	350	36.379310344827586206896552
+http://example.org/ontology/SC/waterandsewerutilities-inst	water and sewer utilities	http://example.org/ontology/SC/hj3_az-company-inst	HJ3 Composite Technologies	40	36.379310344827586206896552
+http://example.org/ontology/SC/waterandsewerutilities-inst	water and sewer utilities	http://example.org/ontology/SC/olsonprecastaz_az-company-inst	Olson Precast of Arizona	45	36.379310344827586206896552
+http://example.org/ontology/SC/waterandsewerutilities-inst	water and sewer utilities	http://example.org/ontology/SC/photometals_d&b-company-inst	PMA Photometals	86	36.379310344827586206896552
+http://example.org/ontology/SC/waterandsewerutilities-inst	water and sewer utilities	http://example.org/ontology/SC/ppsphx_d&b-company-inst	Professional Piping Systems, LLC	130	36.379310344827586206896552
+http://example.org/ontology/SC/waterandsewerutilities-inst	water and sewer utilities	http://example.org/ontology/SC/smythindustries_d&b-company-inst	Smyth Industries, Inc.	50	36.379310344827586206896552
+Total rows output: 1035

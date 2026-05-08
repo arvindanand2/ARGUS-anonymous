@@ -1,0 +1,5 @@
+manufacturer	manufacturerLabel	product	productLabel
+http://example.org/ontology/SC/tubebending_d&b-company-inst	Harco Metal Products, Inc.	http://example.org/ontology/SC/TubeBending-product	Tube Bending
+http://example.org/ontology/SC/msaofwny_d&b-company-inst	MSA of WNY	http://example.org/ontology/SC/TubeBending-product	Tube Bending
+http://example.org/ontology/SC/abmaz_d&b-company-inst	American Bindery & Mailing	http://example.org/ontology/SC/Punching-product	Punching
+Total rows output: 3

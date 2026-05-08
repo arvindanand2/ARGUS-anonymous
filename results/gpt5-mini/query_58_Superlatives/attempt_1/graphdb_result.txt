@@ -1,0 +1,3 @@
+naicsClassifier	naicsText	numManufacturers
+http://example.org/ontology/SC/naics-332710.0-inst	MACHINE SHOPS	1624
+Total rows output: 1

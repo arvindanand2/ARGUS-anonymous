@@ -1,0 +1,54 @@
+{
+  "clauses": [
+    {
+      "object_hint": "Steel",
+      "connective": "AND",
+      "type": "spo",
+      "subject_hint": "materials",
+      "relation_hint": "name contains"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "Steel",
+      "iri": "http://example.org/ontology/SC/SteelProcessingCapability"
+    },
+    {
+      "label": "Cast Steel",
+      "iri": "http://example.org/ontology/SC/CastSteelProcessingCapability"
+    },
+    {
+      "label": "Alloy Steel",
+      "iri": "http://example.org/ontology/SC/AlloySteelProcessingCapability"
+    },
+    {
+      "label": "Super Alloy",
+      "iri": "http://example.org/ontology/SC/SuperAlloyProcessingCapability"
+    },
+    {
+      "label": "Blue Temp Steel",
+      "iri": "http://example.org/ontology/SC/BlueTempSteelProcessingCapability"
+    },
+    {
+      "label": "Stainless Steel",
+      "iri": "http://example.org/ontology/SC/StainlessSteelProcessingCapability"
+    },
+    {
+      "label": "Low Alloy Steel Lead",
+      "iri": "http://example.org/ontology/SC/LowAlloySteelLeadProcessingCapability"
+    },
+    {
+      "label": "Exotic Material",
+      "iri": "http://example.org/ontology/SC/ExoticMaterialProcessingCapability"
+    },
+    {
+      "label": "Alloy",
+      "iri": "http://example.org/ontology/SC/AlloyProcessingCapability"
+    },
+    {
+      "label": "Metal",
+      "iri": "http://example.org/ontology/SC/MetalProcessingCapability"
+    }
+  ]
+}

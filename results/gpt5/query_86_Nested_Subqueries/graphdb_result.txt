@@ -1,0 +1,5 @@
+state	stateLabel	avgEmployees
+http://example.org/ontology/SC/Arizona-State	Arizona	27.857142857142857142857143
+http://example.org/ontology/SC/California-State	California	9
+http://example.org/ontology/SC/Kansas-State	Kansas	30
+Total rows output: 3

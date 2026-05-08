@@ -1,0 +1,5 @@
+stateName
+California
+Texas
+Arizona
+Total rows output: 3

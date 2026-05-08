@@ -1,0 +1,79 @@
+{
+  "clauses": [
+    {
+      "modifier": {
+        "kind": "group",
+        "k": null,
+        "by": "state"
+      },
+      "type": "modifier",
+      "subject_hint": "manufacturers",
+      "connective": "IMPLIED"
+    },
+    {
+      "modifier": {
+        "kind": "order",
+        "k": null,
+        "by": "number of distinct process capabilities"
+      },
+      "type": "modifier",
+      "subject_hint": "manufacturers",
+      "connective": "IMPLIED",
+      "relation_hint": "number of distinct process capabilities"
+    },
+    {
+      "modifier": {
+        "kind": "order",
+        "k": null,
+        "by": "number of distinct material capabilities"
+      },
+      "type": "modifier",
+      "subject_hint": "manufacturers",
+      "connective": "IMPLIED",
+      "relation_hint": "number of distinct material capabilities"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "Zero Stock Machining",
+      "iri": "http://example.org/ontology/SC/ZeroStockMachiningCapability"
+    },
+    {
+      "label": "Specialized Machining",
+      "iri": "http://example.org/ontology/SC/SpecializedMachiningCapability"
+    },
+    {
+      "label": "Five Axis Machining",
+      "iri": "http://example.org/ontology/SC/FiveAxisMachiningCapability"
+    },
+    {
+      "label": "Tool Making",
+      "iri": "http://example.org/ontology/SC/ToolMakingCapability"
+    },
+    {
+      "label": "Machining",
+      "iri": "http://example.org/ontology/SC/MachiningCapability"
+    },
+    {
+      "label": "Standard Machining",
+      "iri": "http://example.org/ontology/SC/MachiningCapability"
+    },
+    {
+      "label": "Seven Axis Machining",
+      "iri": "http://example.org/ontology/SC/SevenAxisMachiningCapability"
+    },
+    {
+      "label": "Quality",
+      "iri": "http://example.org/ontology/SC/QualityCertificate"
+    },
+    {
+      "label": "AS 9102",
+      "iri": "http://example.org/ontology/SC/AS9102"
+    },
+    {
+      "label": "Live Tooling",
+      "iri": "http://example.org/ontology/SC/LiveToolingCapability"
+    }
+  ]
+}

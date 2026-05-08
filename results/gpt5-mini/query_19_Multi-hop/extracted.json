@@ -1,0 +1,65 @@
+{
+  "clauses": [
+    {
+      "type": "spo",
+      "subject_hint": "companies",
+      "connective": "AND",
+      "filter": {
+        "op": "eq",
+        "value": "contains",
+        "unit": "",
+        "min": null,
+        "max": null
+      },
+      "relation_hint": "company name term",
+      "object_hint": "Surface Finish"
+    },
+    {
+      "type": "spo",
+      "subject_hint": "sites",
+      "connective": "AND",
+      "relation_hint": "linked to company"
+    },
+    {
+      "type": "spo",
+      "subject_hint": "sites",
+      "connective": "AND",
+      "relation_hint": "has latitude",
+      "object_hint": "latitude"
+    },
+    {
+      "type": "spo",
+      "subject_hint": "sites",
+      "connective": "AND",
+      "relation_hint": "has longitude",
+      "object_hint": "longitude"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "Surface Finishing",
+      "iri": "http://example.org/ontology/SC/SurfaceFinishingCapability"
+    },
+    {
+      "label": "Diamond Machining",
+      "iri": "http://example.org/ontology/SC/DiamondMachiningCapability"
+    },
+    {
+      "label": "Lapping",
+      "iri": "http://example.org/ontology/SC/LappingCapability"
+    },
+    {
+      "label": "Surface Preparation",
+      "iri": "http://example.org/ontology/SC/SurfacePreparationCapability"
+    },
+    {
+      "label": "Chemical Coating",
+      "iri": "http://example.org/ontology/SC/ChemicalCoatingCapability"
+    },
+    {
+      "label": "Surface Coating",
+      "iri": "http://example.org/ontology/SC/CoatingCapability"
+    }
+  ]
+}

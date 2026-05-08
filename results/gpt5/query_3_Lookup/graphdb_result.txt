@@ -1,0 +1,5 @@
+code
+332996.0
+332996.0
+326122.0
+Total rows output: 3

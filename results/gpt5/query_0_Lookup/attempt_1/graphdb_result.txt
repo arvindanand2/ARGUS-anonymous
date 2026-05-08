@@ -1,0 +1,21 @@
+company	numEmployees
+http://example.org/ontology/SC/ablesteel_dhs-company-inst	50
+http://example.org/ontology/SC/lpsteelindustries_dhs-company-inst	35
+http://example.org/ontology/SC/saguarosteel_dhs-company-inst	50
+http://example.org/ontology/SC/bell-steel_az-company-inst	98
+http://example.org/ontology/SC/bluedotsteel_az-company-inst	7
+http://example.org/ontology/SC/alstatesteel_az-company-inst	13
+http://example.org/ontology/SC/norfabsteel_az-company-inst	8
+http://example.org/ontology/SC/steelaz_d&b-company-inst	50
+http://example.org/ontology/SC/kaplanmfg_d&b-company-inst	3
+http://example.org/ontology/SC/libertysteeltargets_d&b-company-inst	2
+http://example.org/ontology/SC/plasteelaz_d&b-company-inst	50
+http://example.org/ontology/SC/cavescanopies_d&b-company-inst	12
+http://example.org/ontology/SC/csssteelfab_d&b-company-inst	1
+http://example.org/ontology/SC/geckosteeltruss_d&b-company-inst	5
+http://example.org/ontology/SC/gracesteelandfab_d&b-company-inst	5
+http://example.org/ontology/SC/absoluterv_d&b-company-inst	9
+http://example.org/ontology/SC/agatesteel_d&b-company-inst	100
+http://example.org/ontology/SC/arizona-steel_d&b-company-inst	3
+http://example.org/ontology/SC/powerssteel_d&b-company-inst	60
+Total rows output: 19

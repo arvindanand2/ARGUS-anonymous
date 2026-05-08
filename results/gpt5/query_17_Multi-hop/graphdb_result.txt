@@ -1,0 +1,21 @@
+state	stateLabel
+http://example.org/ontology/SC/Illinois-State	Illinois
+http://example.org/ontology/SC/Michigan-State	Michigan
+http://example.org/ontology/SC/California-State	California
+http://example.org/ontology/SC/Texas-State	Texas
+http://example.org/ontology/SC/Oklahoma-State	Oklahoma
+http://example.org/ontology/SC/Iowa-State	Iowa
+http://example.org/ontology/SC/Utah-State	Utah
+http://example.org/ontology/SC/Minnesota-State	Minnesota
+http://example.org/ontology/SC/Pennsylvania-State	Pennsylvania
+http://example.org/ontology/SC/Nebraska-State	Nebraska
+http://example.org/ontology/SC/New%20Hampshire-State	New Hampshire
+http://example.org/ontology/SC/Louisiana-State	Louisiana
+http://example.org/ontology/SC/Tennessee-State	Tennessee
+http://example.org/ontology/SC/Alabama-State	Alabama
+http://example.org/ontology/SC/Wisconsin-State	Wisconsin
+http://example.org/ontology/SC/South%20Carolina-State	South Carolina
+http://example.org/ontology/SC/North%20Carolina-State	North Carolina
+http://example.org/ontology/SC/Georgia-State	Georgia
+http://example.org/ontology/SC/Mississippi-State	Mississippi
+Total rows output: 19

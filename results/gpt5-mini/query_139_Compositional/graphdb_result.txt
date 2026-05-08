@@ -1,0 +1,39 @@
+manufacturer	name	stateLabel
+http://example.org/ontology/SC/advantechindustries_mskg-company-inst	Advantech Industries Inc.	New York
+http://example.org/ontology/SC/agstech_mskg-company-inst	AGS-Tech, Inc.	New Mexico
+http://example.org/ontology/SC/aremco_mskg-company-inst	Aremco Products Inc.	New York
+http://example.org/ontology/SC/armotool_mskg-company-inst	Armo Tool	New York
+http://example.org/ontology/SC/bestmachineinc_mskg-company-inst	Best Machine Inc.	New Hampshire
+http://example.org/ontology/SC/betar_mskg-company-inst	Betar, Inc.	New Jersey
+http://example.org/ontology/SC/bgatechnology_mskg-company-inst	BGA Test & Technology	New York
+http://example.org/ontology/SC/blissmachine_mskg-company-inst	Bliss Machine, Inc.	New York
+http://example.org/ontology/SC/candk_dhs-company-inst	Chalmers & Kubeck	New Jersey
+http://example.org/ontology/SC/crystexcompositesllc_mskg-company-inst	Crystex Composites, LLC	New Jersey
+http://example.org/ontology/SC/elliottmfg_mskg-company-inst	Elliott Manufacturing	New York
+http://example.org/ontology/SC/emachineshop_mskg-company-inst	emachineshop	New Jersey
+http://example.org/ontology/SC/evsmetal_mskg-company-inst	EVS Metal	New Jersey
+http://example.org/ontology/SC/filtrosltd_mskg-company-inst	Filtros Limited	New York
+http://example.org/ontology/SC/helixindustries_mskg-company-inst	Helix Industries	New Jersey
+http://example.org/ontology/SC/homeseer_mskg-company-inst	Homeseer Technologies LLC	New Hampshire
+http://example.org/ontology/SC/howemachine_mskg-company-inst	Howe Machine & Tool Corp	New York
+http://example.org/ontology/SC/intechpower_mskg-company-inst	Intech Power Corporation	New Jersey
+http://example.org/ontology/SC/mediray_mskg-company-inst	Medi-Ray, Inc.	New York
+http://example.org/ontology/SC/micro-co_mskg-company-inst	Micro	New Jersey
+http://example.org/ontology/SC/mimfactories_mskg-company-inst	mimfactories	New Jersey
+http://example.org/ontology/SC/morengmetal_mskg-company-inst	Moreng Metal Products	New Jersey
+http://example.org/ontology/SC/njpt_mskg-company-inst	New Jersey Precision Technologies, Inc.	New Jersey
+http://example.org/ontology/SC/ondrivesus_mskg-company-inst	ondrives.us	New York
+http://example.org/ontology/SC/optimation_mskg-company-inst	Optimation Technology, Inc.	New York
+http://example.org/ontology/SC/pekoprecision_mskg-company-inst	Peko Precision Products	New York
+http://example.org/ontology/SC/pgmcorp_mskg-company-inst	PGM Corporation	New York
+http://example.org/ontology/SC/podmoremfg_mskg-company-inst	Podmore Manufacturing, Inc.	New Hampshire
+http://example.org/ontology/SC/precipart_mskg-company-inst	Precipart	New York
+http://example.org/ontology/SC/precisecomponents_mskg-company-inst	Precise Components & Tool Design, Inc.	New Jersey
+http://example.org/ontology/SC/prgprototyping_mskg-company-inst	PRG Prototyping	New York
+http://example.org/ontology/SC/quadprecisiontool_mskg-company-inst	Quad Precision Tool	New Jersey
+http://example.org/ontology/SC/silganplastics_mskg-company-inst	Silgan Plastics	New York
+http://example.org/ontology/SC/squaredealinc_mskg-company-inst	Square Deal Machining, Inc.	New York
+http://example.org/ontology/SC/tigerfoam_mskg-company-inst	Tiger Foam	New Jersey
+http://example.org/ontology/SC/triadtool_mskg-company-inst	Triad Tool Company Inc.	New Jersey
+http://example.org/ontology/SC/conaxtechnologies_az-company-inst	Conax Technologies	New York
+Total rows output: 37

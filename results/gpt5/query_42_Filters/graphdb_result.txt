@@ -1,0 +1,9 @@
+naics	text
+http://example.org/ontology/SC/naics-332996.0-inst	FABRICATED PIPE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/naics-332996.0-inst	Fabricated Pipe and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/naics-332919.0-inst	OTHER METAL VALVE AND PIPE FITTING MANUFACTURING
+http://example.org/ontology/SC/naics-332919.0-inst	Other Metal Valve and Pipe Fitting Manufacturing
+http://example.org/ontology/SC/naics-327332.0-inst	Concrete Pipe Manufacturing
+http://example.org/ontology/SC/naics-331210.0-inst	Iron and Steel Pipe and Tube Manufacturing from Purchased Steel
+http://example.org/ontology/SC/naics-326122.0-inst	Plastics Pipe and Pipe Fitting Manufacturing
+Total rows output: 7

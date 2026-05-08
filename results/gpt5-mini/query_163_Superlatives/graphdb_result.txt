@@ -1,0 +1,3 @@
+company	label	totalCapabilities
+http://example.org/ontology/SC/cnc-machining_mskg-company-inst	CNC Machining	81
+Total rows output: 1

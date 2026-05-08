@@ -1,0 +1,51 @@
+{
+  "clauses": [
+    {
+      "enum_values": [
+        "Renewable Energy"
+      ],
+      "type": "scope",
+      "subject_hint": "manufacturers",
+      "connective": "IMPLIED",
+      "relation_hint": "supplies to industry"
+    },
+    {
+      "type": "spo",
+      "subject_hint": "manufacturers",
+      "connective": "AND",
+      "relation_hint": "has process capability",
+      "object_hint": "Coating"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "ISO 50001",
+      "iri": "http://example.org/ontology/SC/ISO50001"
+    },
+    {
+      "label": "LEED",
+      "iri": "http://example.org/ontology/SC/LEED"
+    },
+    {
+      "label": "Thermal Coating",
+      "iri": "http://example.org/ontology/SC/ThermalCoatingCapability"
+    },
+    {
+      "label": "ISO 14000",
+      "iri": "http://example.org/ontology/SC/ISO14000"
+    },
+    {
+      "label": "ASME",
+      "iri": "http://example.org/ontology/SC/ASME"
+    },
+    {
+      "label": "Coating",
+      "iri": "http://example.org/ontology/SC/CoatingCapability"
+    },
+    {
+      "label": "NADCAP",
+      "iri": "http://example.org/ontology/SC/NADCAP"
+    }
+  ]
+}

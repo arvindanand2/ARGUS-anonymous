@@ -1,0 +1,102 @@
+manufacturer	manufacturerLabel
+http://example.org/ontology/SC/5wordsmedia_d&b-company-inst	5 Words Media
+http://example.org/ontology/SC/asmprecision_mskg-company-inst	ASM Precision Inc.
+http://example.org/ontology/SC/aicfast_mskg-company-inst	Abbott Interfast
+http://example.org/ontology/SC/accuratemetalfab_mskg-company-inst	Accurate Metal Fabricating
+http://example.org/ontology/SC/accurateperforating_dhs-company-inst	Accurate Perforating
+http://example.org/ontology/SC/allerc_d&b-company-inst	All E RC
+http://example.org/ontology/SC/ameristarmfg_dhs-company-inst	Ameristar Manufacturing, Inc.
+http://example.org/ontology/SC/amphenolbroadband_d&b-company-inst	Amphenol Broadband Solutions
+http://example.org/ontology/SC/assmann-wsw_d&b-company-inst	Assmann WSW Components
+http://example.org/ontology/SC/auton_dhs-company-inst	Auton Motorized Systems
+http://example.org/ontology/SC/bigskyprecision_dhs-company-inst	Big Sky Precision, Inc.
+http://example.org/ontology/SC/blondertongue_mskg-company-inst	Blonder Tongue Laboratories, Inc.
+http://example.org/ontology/SC/bose_az-company-inst	Bose Corporation
+http://example.org/ontology/SC/clsupreme_dhs-company-inst	C&L Supreme
+http://example.org/ontology/SC/cowind_mskg-company-inst	C.O.W. Industries, Inc.
+http://example.org/ontology/SC/centralsheet_dhs-company-inst	Central Sheet Metal Products
+http://example.org/ontology/SC/channelmaster_d&b-company-inst	Channel Master
+http://example.org/ontology/SC/cwcems_d&b-company-inst	Circuit Works Corporation
+http://example.org/ontology/SC/cleancutmetals_d&b-company-inst	Clean Cut Metals
+http://example.org/ontology/SC/coastalsigngraphics_d&b-company-inst	Coastal Signs
+http://example.org/ontology/SC/coiltec_d&b-company-inst	Coil Tec of Arizona, Inc.
+http://example.org/ontology/SC/ecommercialplastics_mskg-company-inst	Commercial Plastics
+http://example.org/ontology/SC/compaxinc_dhs-company-inst	Compax, Inc.
+http://example.org/ontology/SC/covid_az-company-inst	Covid, Inc.
+http://example.org/ontology/SC/cryogenicsinternational_d&b-company-inst	Cryogenics International
+http://example.org/ontology/SC/cygnetstamping_dhs-company-inst	Cygnet Stamping & Fabricating
+http://example.org/ontology/SC/cytekmfg_dhs-company-inst	Cytek Manufacturing, Inc.
+http://example.org/ontology/SC/dctassemblies_d&b-company-inst	DCT Assemblies
+http://example.org/ontology/SC/dandagostino_d&b-company-inst	Dan D'Agostino Master Audio Systems
+http://example.org/ontology/SC/davidengineering_dhs-company-inst	David Engineering & Manufacturing, Inc.
+http://example.org/ontology/SC/dirtybirdconcepts_d&b-company-inst	Dirty Bird Concepts
+http://example.org/ontology/SC/displayit-info_d&b-company-inst	Display It LLC
+http://example.org/ontology/SC/dynamicsourcemfg_mskg-company-inst	Dynamic Source Manufacturing Inc.
+http://example.org/ontology/SC/emjd_dhs-company-inst	EMJD Corporation
+http://example.org/ontology/SC/evsmetal_mskg-company-inst	EVS Metal
+http://example.org/ontology/SC/elma_dhs-company-inst	Elma Electronic
+http://example.org/ontology/SC/fabprotech_mskg-company-inst	Fabpro Technologies
+http://example.org/ontology/SC/fourstarwire_mskg-company-inst	Four Star Wire & Cable
+http://example.org/ontology/SC/gpsheetmetal_mskg-company-inst	GP Precision, Inc.
+http://example.org/ontology/SC/hitachi_mskg-company-inst	Hitachi
+http://example.org/ontology/SC/homeseer_mskg-company-inst	Homeseer Technologies LLC
+http://example.org/ontology/SC/iconn-ems_mskg-company-inst	Iconn Technologies
+http://example.org/ontology/SC/intricon_dhs-company-inst	Intricon
+http://example.org/ontology/SC/jamindustries_d&b-company-inst	Jam Industries
+http://example.org/ontology/SC/klw-mfg_mskg-company-inst	KLW Manufacturing and Design, Inc.
+http://example.org/ontology/SC/kpimachining_mskg-company-inst	KPI Machining Inc.
+http://example.org/ontology/SC/lmcases_mskg-company-inst	LM Cases
+http://example.org/ontology/SC/lmg_mskg-company-inst	LMG
+http://example.org/ontology/SC/limecitymfg_dhs-company-inst	Lime City Manufacturing
+http://example.org/ontology/SC/lividinstruments_mskg-company-inst	Livid Instruments
+http://example.org/ontology/SC/loyalmfg_dhs-company-inst	Loyal Manufacturing Corporation
+http://example.org/ontology/SC/megastar_dhs-company-inst	Megastar Electroniques Inc.
+http://example.org/ontology/SC/metrofab_dhs-company-inst	Metro Fabricating
+http://example.org/ontology/SC/micromaticspring_dhs-company-inst	Micromatic Spring
+http://example.org/ontology/SC/millardmachine_mskg-company-inst	Millard Machine
+http://example.org/ontology/SC/missioncriticalsolutions_mskg-company-inst	Mission Critical Solutions (MCS)
+http://example.org/ontology/SC/mobilesolutions-usa_d&b-company-inst	Mobile Solutions, LLC
+http://example.org/ontology/SC/mooreaddison_dhs-company-inst	Moore Addison
+http://example.org/ontology/SC/nkkswitches_az-company-inst	NKK Switches of America, Inc.
+http://example.org/ontology/SC/na_d&b-company-inst	Nice North America
+http://example.org/ontology/SC/orban_d&b-company-inst	Orban Labs, Inc.
+http://example.org/ontology/SC/oregonswiss_dhs-company-inst	Oregon Swiss Precision
+http://example.org/ontology/SC/pcbway_mskg-company-inst	PCBWay
+http://example.org/ontology/SC/pnconline_mskg-company-inst	PNC Inc.
+http://example.org/ontology/SC/psicases_mskg-company-inst	Packaging Strategies Incorporated
+http://example.org/ontology/SC/pen-data_d&b-company-inst	Pen-Data
+http://example.org/ontology/SC/pentzcastsolutions_mskg-company-inst	Pentz Cast Solutions
+http://example.org/ontology/SC/perforated-metals_mskg-company-inst	Perforated Metals
+http://example.org/ontology/SC/phoenixdrumco_d&b-company-inst	Phoenix Drum Company
+http://example.org/ontology/SC/phoenixmetal_dhs-company-inst	Phoenix Metal Fabricating Inc.
+http://example.org/ontology/SC/plurainc_d&b-company-inst	Plura Inc.
+http://example.org/ontology/SC/ponoko_mskg-company-inst	Ponoko
+http://example.org/ontology/SC/productionsunlimitedinc_mskg-company-inst	Productions Unlimited, Inc.
+http://example.org/ontology/SC/na_d&b-company-inst	Prysmian Group
+http://example.org/ontology/SC/qtechsys_d&b-company-inst	Quiet Technology Systems
+http://example.org/ontology/SC/rathburntool_dhs-company-inst	Rathburn Tool & Manufacturing
+http://example.org/ontology/SC/sdproducts_dhs-company-inst	S & D Products, Inc.
+http://example.org/ontology/SC/severtsonscreens_d&b-company-inst	Severtson Screens
+http://example.org/ontology/SC/sharpusa_mskg-company-inst	Sharp Electronics Corporation
+http://example.org/ontology/SC/siamprecision_d&b-company-inst	Siam Precision Components
+http://example.org/ontology/SC/sicon_mskg-company-inst	Sicon International
+http://example.org/ontology/SC/sievertelectric_dhs-company-inst	Sievert Electric
+http://example.org/ontology/SC/sound-image_d&b-company-inst	Sound Image, Inc.
+http://example.org/ontology/SC/superiorsoundtechnology_d&b-company-inst	Superior Sound Technology
+http://example.org/ontology/SC/synaptics_d&b-company-inst	Synaptics Incorporated
+http://example.org/ontology/SC/techlite_d&b-company-inst	Techlite
+http://example.org/ontology/SC/telonics_az-company-inst	Telonics, Inc.
+http://example.org/ontology/SC/totalstructures_dhs-company-inst	Total Structures
+http://example.org/ontology/SC/triaxtool_mskg-company-inst	Triax Tool & Machining
+http://example.org/ontology/SC/varbroscorp_mskg-company-inst	Varbros, LLC
+http://example.org/ontology/SC/versafabcorp_dhs-company-inst	Versafab Corp
+http://example.org/ontology/SC/vertectool_dhs-company-inst	Vertec Inc.
+http://example.org/ontology/SC/wesco_az-company-inst	WESCO International, Inc.
+http://example.org/ontology/SC/westfab_dhs-company-inst	Westfab Manufacturing Inc.
+http://example.org/ontology/SC/wolgrammfg_mskg-company-inst	Wolgram Engineered Plastics, LLC
+http://example.org/ontology/SC/xtremestainless_mskg-company-inst	Xtreme Stainless, LLC
+http://example.org/ontology/SC/allcases_mskg-company-inst	allcases
+http://example.org/ontology/SC/arizonastage_d&b-company-inst	arizona stage
+http://example.org/ontology/SC/azstage_d&b-company-inst	arizona stage
+http://example.org/ontology/SC/reedex_mskg-company-inst	reedex, inc.
+Total rows output: 100

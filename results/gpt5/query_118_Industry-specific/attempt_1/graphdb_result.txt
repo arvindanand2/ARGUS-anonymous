@@ -1,0 +1,12 @@
+industry	manufacturerCount
+http://example.org/ontology/SC//AerospaceIndustry_1	1
+http://example.org/ontology/SC/chemical-inst	1
+http://example.org/ontology/SC/communication-inst	1
+http://example.org/ontology/SC/foodandbeverage-inst	1
+http://example.org/ontology/SC/healthcareservices-inst	1
+http://example.org/ontology/SC/medical-inst	1
+http://example.org/ontology/SC/petrochemical-inst	1
+http://example.org/ontology/SC/professionalservices-inst	1
+http://example.org/ontology/SC/energyproduction-inst	2
+http://example.org/ontology/SC/watertreatmentandmanagement-inst	2
+Total rows output: 10

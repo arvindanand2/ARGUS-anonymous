@@ -1,0 +1,53 @@
+{
+  "clauses": [
+    {
+      "object_hint": "state",
+      "connective": "IMPLIED",
+      "type": "scope",
+      "filter": {
+        "op": "on",
+        "value": "^New ",
+        "unit": "regex",
+        "min": null,
+        "max": null
+      },
+      "subject_hint": "manufacturers",
+      "relation_hint": "located in"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "NIST",
+      "iri": "http://example.org/ontology/SC/nist"
+    },
+    {
+      "label": "FDA",
+      "iri": "http://example.org/ontology/SC/FDA"
+    },
+    {
+      "label": "BABA",
+      "iri": "http://example.org/ontology/SC/BABA"
+    },
+    {
+      "label": "LEED",
+      "iri": "http://example.org/ontology/SC/LEED"
+    },
+    {
+      "label": "Professional",
+      "iri": "http://example.org/ontology/SC/Professional"
+    },
+    {
+      "label": "FDA GMP",
+      "iri": "http://example.org/ontology/SC/FDAGMP"
+    },
+    {
+      "label": "Kosher Approved",
+      "iri": "http://example.org/ontology/SC/KosherApproved"
+    },
+    {
+      "label": "ASME",
+      "iri": "http://example.org/ontology/SC/ASME"
+    }
+  ]
+}

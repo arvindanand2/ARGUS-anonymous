@@ -1,0 +1,71 @@
+{
+  "clauses": [
+    {
+      "enum_values": [
+        "Ceramic"
+      ],
+      "type": "spo",
+      "subject_hint": "manufacturers",
+      "connective": "AND",
+      "relation_hint": "has material capability"
+    },
+    {
+      "enum_values": [
+        "New Hampshire",
+        "New Jersey",
+        "New Mexico",
+        "New York"
+      ],
+      "type": "scope",
+      "subject_hint": "manufacturers",
+      "connective": "IMPLIED",
+      "filter": {
+        "op": "near",
+        "value": "New",
+        "unit": "prefix",
+        "min": null,
+        "max": null
+      },
+      "relation_hint": "located in"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "Ceramic",
+      "iri": "http://example.org/ontology/SC/CeramicProcessingCapability"
+    },
+    {
+      "label": "Ceramic Mold Casting",
+      "iri": "http://example.org/ontology/SC/CeramicMoldCastingCapability"
+    },
+    {
+      "label": "Chemical Processing",
+      "iri": "http://example.org/ontology/SC/ChemicalProcessingCapability"
+    },
+    {
+      "label": "NIST",
+      "iri": "http://example.org/ontology/SC/nist"
+    },
+    {
+      "label": "Forming",
+      "iri": "http://example.org/ontology/SC/FormingCapability"
+    },
+    {
+      "label": "Nonconventional Machining",
+      "iri": "http://example.org/ontology/SC/MachiningCapability"
+    },
+    {
+      "label": "Specialized Machining",
+      "iri": "http://example.org/ontology/SC/SpecializedMachiningCapability"
+    },
+    {
+      "label": "Zero Stock Machining",
+      "iri": "http://example.org/ontology/SC/ZeroStockMachiningCapability"
+    },
+    {
+      "label": "Diamond Machining",
+      "iri": "http://example.org/ontology/SC/DiamondMachiningCapability"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "clauses": [
+    {
+      "connective": "AND",
+      "type": "spo",
+      "enum_values": [
+        "Ceramic",
+        "Zircon"
+      ],
+      "subject_hint": "manufacturers",
+      "relation_hint": "has material capability"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "Ceramic",
+      "iri": "http://example.org/ontology/SC/CeramicProcessingCapability"
+    },
+    {
+      "label": "Zircon",
+      "iri": "http://example.org/ontology/SC/ZirconProcessingCapability"
+    },
+    {
+      "label": "Ceramic Mold Casting",
+      "iri": "http://example.org/ontology/SC/CeramicMoldCastingCapability"
+    },
+    {
+      "label": "Titanium",
+      "iri": "http://example.org/ontology/SC/TitaniumProcessingCapability"
+    },
+    {
+      "label": "Zinc Alloy",
+      "iri": "http://example.org/ontology/SC/ZincAlloyProcessingCapability"
+    },
+    {
+      "label": "Zytel",
+      "iri": "http://example.org/ontology/SC/ZytelProcessingCapability"
+    },
+    {
+      "label": "Carbide",
+      "iri": "http://example.org/ontology/SC/CarbideProcessingCapability"
+    },
+    {
+      "label": "Quality",
+      "iri": "http://example.org/ontology/SC/QualityCertificate"
+    },
+    {
+      "label": "ISO Quality",
+      "iri": "http://example.org/ontology/SC/ISOQualityCertificate"
+    },
+    {
+      "label": "ITAR",
+      "iri": "http://example.org/ontology/SC/ITAR"
+    }
+  ]
+}

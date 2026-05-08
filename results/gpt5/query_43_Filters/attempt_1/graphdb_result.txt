@@ -1,0 +1,8 @@
+manufacturer
+http://example.org/ontology/SC/admiraleng_mskg-company-inst
+http://example.org/ontology/SC/dimfg_mskg-company-inst
+http://example.org/ontology/SC/mcmfamily_dhs-company-inst
+http://example.org/ontology/SC/osbornproducts_dhs-company-inst
+http://example.org/ontology/SC/powill_dhs-company-inst
+http://example.org/ontology/SC/stewartmfg_dhs-company-inst
+Total rows output: 6

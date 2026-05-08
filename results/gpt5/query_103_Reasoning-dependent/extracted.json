@@ -1,0 +1,51 @@
+{
+  "clauses": [
+    {
+      "connective": "AND",
+      "type": "spo",
+      "filter": {
+        "op": "eq",
+        "value": "Polymer Deposition",
+        "unit": "",
+        "min": null,
+        "max": null
+      },
+      "enum_values": [
+        "Polymer Deposition"
+      ],
+      "subject_hint": "manufacturers",
+      "relation_hint": "has process capability"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "Polymer Deposition",
+      "iri": "http://example.org/ontology/SC/PolymerDepositionCapability"
+    },
+    {
+      "label": "Powder Deposition",
+      "iri": "http://example.org/ontology/SC/PowderDepositionCapability"
+    },
+    {
+      "label": "Solid Deposition",
+      "iri": "http://example.org/ontology/SC/SolidDepositionCapability"
+    },
+    {
+      "label": "Fused Deposition Modeling",
+      "iri": "http://example.org/ontology/SC/FusedDepositionModelingCapability"
+    },
+    {
+      "label": "Drop On Demand",
+      "iri": "http://example.org/ontology/SC/DropOnDemandCapability"
+    },
+    {
+      "label": "Additive Manufacturing",
+      "iri": "http://example.org/ontology/SC/AdditiveManufacturingCapability"
+    },
+    {
+      "label": "Selective Laser Sintering",
+      "iri": "http://example.org/ontology/SC/SelectiveLaserSinteringCapability"
+    }
+  ]
+}

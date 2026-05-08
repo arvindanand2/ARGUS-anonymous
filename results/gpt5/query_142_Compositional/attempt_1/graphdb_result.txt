@@ -1,0 +1,170 @@
+manufacturer	manufacturerLabel	state	stateLabel
+http://example.org/ontology/SC/abilityengineering_dhs-company-inst	Ability Engineering Technology, Inc.	http://example.org/ontology/SC/Illinois-State	Illinois
+http://example.org/ontology/SC/adron_dhs-company-inst	Adron Tool Corporation	http://example.org/ontology/SC/Wisconsin-State	Wisconsin
+http://example.org/ontology/SC/aerographite_mskg-company-inst	Aero Industries LLC	http://example.org/ontology/SC/Illinois-State	Illinois
+http://example.org/ontology/SC/ajaxtocco_dhs-company-inst	Ajax Tocco Magnethermic	http://example.org/ontology/SC/Michigan-State	Michigan
+http://example.org/ontology/SC/alfalaval_dhs-company-inst	Alfa Laval	http://example.org/ontology/SC/Texas-State	Texas
+http://example.org/ontology/SC/allmetalsprocessing_dhs-company-inst	All Metals Processing of Orange County, LLC	http://example.org/ontology/SC/California-State	California
+http://example.org/ontology/SC/alnitak_mskg-company-inst	Alnitak Corporation	http://example.org/ontology/SC/Florida-State	Florida
+http://example.org/ontology/SC/alpharesources_dhs-company-inst	Alpha Resources LLC	http://example.org/ontology/SC/Michigan-State	Michigan
+http://example.org/ontology/SC/alside_dhs-company-inst	AlsidÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂµ	http://example.org/ontology/SC/North%20Carolina-State	North Carolina
+http://example.org/ontology/SC/alternativecuttingmethods_mskg-company-inst	Alternative Cutting Methods	http://example.org/ontology/SC/Texas-State	Texas
+http://example.org/ontology/SC/alumiplate_dhs-company-inst	Alumiplate	http://example.org/ontology/SC/Minnesota-State	Minnesota
+http://example.org/ontology/SC/ameri-source_mskg-company-inst	Ameri-Source Specialty Products	http://example.org/ontology/SC/Pennsylvania-State	Pennsylvania
+http://example.org/ontology/SC/amsted_dhs-company-inst	Amsted Industries	http://example.org/ontology/SC/Illinois-State	Illinois
+http://example.org/ontology/SC/apsmaterials_mskg-company-inst	APS Materials, Inc.	http://example.org/ontology/SC/Texas-State	Texas
+http://example.org/ontology/SC/aremco_mskg-company-inst	Aremco Products Inc.	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/armstrongrm_mskg-company-inst	Armstrong RM	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/arrowsprings_dhs-company-inst	Arrow Springs	http://example.org/ontology/SC/California-State	California
+http://example.org/ontology/SC/bellandcarlson_dhs-company-inst	Bell and Carlson	http://example.org/ontology/SC/Kansas-State	Kansas
+http://example.org/ontology/SC/bencotechnology_mskg-company-inst	Benco Technology	http://example.org/ontology/SC/Pennsylvania-State	Pennsylvania
+http://example.org/ontology/SC/betar_mskg-company-inst	Betar, Inc.	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/blueridgetool_dhs-company-inst	blue ridge tool & machine co.	http://example.org/ontology/SC/South%20Carolina-State	South Carolina
+http://example.org/ontology/SC/c-hmachine_dhs-company-inst	C&H Machine, Inc.	http://example.org/ontology/SC/California-State	California
+http://example.org/ontology/SC/calfaucets_dhs-company-inst	California Faucets	http://example.org/ontology/SC/California-State	California
+http://example.org/ontology/SC/candk_dhs-company-inst	Chalmers & Kubeck	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/carmanindustries_dhs-company-inst	Carman Industries	http://example.org/ontology/SC/Indiana-State	Indiana
+http://example.org/ontology/SC/castechnologies_mskg-company-inst	Castechnologies Inc.	http://example.org/ontology/SC/Connecticut-State	Connecticut
+http://example.org/ontology/SC/ceramicmanufacturing_mskg-company-inst	LSP Industrial Ceramics, Inc.	http://example.org/ontology/SC/Michigan-State	Michigan
+http://example.org/ontology/SC/chemresearchco_dhs-company-inst	Chemresearch Corporation	http://example.org/ontology/SC/Arizona-State	Arizona
+http://example.org/ontology/SC/chicagogasket_mskg-company-inst	Chicago Gasket Company	http://example.org/ontology/SC/Illinois-State	Illinois
+http://example.org/ontology/SC/cnc-machining_mskg-company-inst	CNC Machining	http://example.org/ontology/SC/Michigan-State	Michigan
+http://example.org/ontology/SC/columbiamw_mskg-company-inst	Columbia Machine Works	http://example.org/ontology/SC/Tennessee-State	Tennessee
+http://example.org/ontology/SC/comcoinc_dhs-company-inst	Comco Inc.	http://example.org/ontology/SC/California-State	California
+http://example.org/ontology/SC/craddockfinishing_dhs-company-inst	Craddock Finishing Corporation	http://example.org/ontology/SC/Indiana-State	Indiana
+http://example.org/ontology/SC/crowcorp_dhs-company-inst	Crow Corporation	http://example.org/ontology/SC/Texas-State	Texas
+http://example.org/ontology/SC/daco-precision_dhs-company-inst	Daco Precision-Tool	http://example.org/ontology/SC/Wisconsin-State	Wisconsin
+http://example.org/ontology/SC/datron_mskg-company-inst	Datron Dynamics, Inc.	http://example.org/ontology/SC/New%20Hampshire-State	New Hampshire
+http://example.org/ontology/SC/deltahi-tech_dhs-company-inst	Delta Hi-Tech Group	http://example.org/ontology/SC/California-State	California
+http://example.org/ontology/SC/denvermachine_mskg-company-inst	Denver Machine Shop	http://example.org/ontology/SC/Colorado-State	Colorado
+http://example.org/ontology/SC/deublin_dhs-company-inst	Deublin Company	http://example.org/ontology/SC/Illinois-State	Illinois
+http://example.org/ontology/SC/diameters-inc_dhs-company-inst	Diameters, Inc.	http://example.org/ontology/SC/Wisconsin-State	Wisconsin
+http://example.org/ontology/SC/diversifiedbronze_mskg-company-inst	Diversified Bronze & Manufacturing, Inc.	http://example.org/ontology/SC/Minnesota-State	Minnesota
+http://example.org/ontology/SC/dynamiccoatingsinc_mskg-company-inst	Dynamic Coatings, Inc.	http://example.org/ontology/SC/Illinois-State	Illinois
+http://example.org/ontology/SC/dynomaxinc_mskg-company-inst	Dynomax, Inc.	http://example.org/ontology/SC/Illinois-State	Illinois
+http://example.org/ontology/SC/eddington_mskg-company-inst	Eddington Industries	http://example.org/ontology/SC/Pennsylvania-State	Pennsylvania
+http://example.org/ontology/SC/edmdept_mskg-company-inst	EDM Intelligent Solutions	http://example.org/ontology/SC/Illinois-State	Illinois
+http://example.org/ontology/SC/enbigroup_mskg-company-inst	Enbi Group	http://example.org/ontology/SC/Singapore-State	Singapore
+http://example.org/ontology/SC/erdmanmachine_mskg-company-inst	Erdman Machine Co.	http://example.org/ontology/SC/Michigan-State	Michigan
+http://example.org/ontology/SC/etmgraphite_mskg-company-inst	Electro Tech Machining	http://example.org/ontology/SC/California-State	California
+http://example.org/ontology/SC/ewt3dcnc_dhs-company-inst	ewt/3dcnc, inc.	http://example.org/ontology/SC/Illinois-State	Illinois
+http://example.org/ontology/SC/falconeprecisionmachine_mskg-company-inst	falcone precision machine, inc.	http://example.org/ontology/SC/Pennsylvania-State	Pennsylvania
+http://example.org/ontology/SC/finkl_dhs-company-inst	Finkl Steel	http://example.org/ontology/SC/Illinois-State	Illinois
+http://example.org/ontology/SC/flangeprotection_dhs-company-inst	Flange Protection & Gaskets, Inc.	http://example.org/ontology/SC/Texas-State	Texas
+http://example.org/ontology/SC/fluidsealingproducts_dhs-company-inst	Fluid Sealing Products, Inc.	http://example.org/ontology/SC/Texas-State	Texas
+http://example.org/ontology/SC/forrestmfg_mskg-company-inst	Forrest Manufacturing Co.	http://example.org/ontology/SC/Texas-State	Texas
+http://example.org/ontology/SC/frasersdirectory_mskg-company-inst	Frasers	http://example.org/ontology/SC/Michigan-State	Michigan
+http://example.org/ontology/SC/fruehaufmfg_mskg-company-inst	Fruehauf Manufacturing, LLC	http://example.org/ontology/SC/Pennsylvania-State	Pennsylvania
+http://example.org/ontology/SC/gbemandrel_mskg-company-inst	gbe mandrel bending inc.	http://example.org/ontology/SC/Oregon-State	Oregon
+http://example.org/ontology/SC/ghxinc_dhs-company-inst	GHX Industrial, LLC	http://example.org/ontology/SC/Louisiana-State	Louisiana
+http://example.org/ontology/SC/graphicast_mskg-company-inst	Graphicast	http://example.org/ontology/SC/New%20Hampshire-State	New Hampshire
+http://example.org/ontology/SC/hannarubbercompany_mskg-company-inst	Hanna Rubber Company	http://example.org/ontology/SC/Missouri-State	Missouri
+http://example.org/ontology/SC/harbec_mskg-company-inst	Harbec Inc.	http://example.org/ontology/SC/Florida-State	Florida
+http://example.org/ontology/SC/hitechseals_mskg-company-inst	Hi-Tech Seals	http://example.org/ontology/SC/Louisiana-State	Louisiana
+http://example.org/ontology/SC/hitekmfg_mskg-company-inst	Hi-Tek Manufacturing	http://example.org/ontology/SC/Ohio-State	Ohio
+http://example.org/ontology/SC/hmdunn_dhs-company-inst	HM Dunn Aerosystems	http://example.org/ontology/SC/Texas-State	Texas
+http://example.org/ontology/SC/houstonplating_dhs-company-inst	Houston Plating & Coatings	http://example.org/ontology/SC/Texas-State	Texas
+http://example.org/ontology/SC/howardtool_mskg-company-inst	Howard Tool Company, Inc.	http://example.org/ontology/SC/Maine-State	Maine
+http://example.org/ontology/SC/iftworldwide_dhs-company-inst	Imagineering Finishing Technologies	http://example.org/ontology/SC/Indiana-State	Indiana
+http://example.org/ontology/SC/jltroupe_dhs-company-inst	JL Troupe Company	http://example.org/ontology/SC/Alabama-State	Alabama
+http://example.org/ontology/SC/jpm-ms_dhs-company-inst	JPM of Mississippi	http://example.org/ontology/SC/Mississippi-State	Mississippi
+http://example.org/ontology/SC/kalcomachine_dhs-company-inst	Kalco Machine & Manufacturing	http://example.org/ontology/SC/Texas-State	Texas
+http://example.org/ontology/SC/kmtwaterjet_dhs-company-inst	KMT Waterjet Systems	http://example.org/ontology/SC/Kansas-State	Kansas
+http://example.org/ontology/SC/kosmomachine_mskg-company-inst	Kosmo Machine, Inc.	http://example.org/ontology/SC/Virginia-State	Virginia
+http://example.org/ontology/SC/lach-diamond_dhs-company-inst	Lach Diamond Inc.	http://example.org/ontology/SC/Michigan-State	Michigan
+http://example.org/ontology/SC/lacinybros_dhs-company-inst	Laciny Bros., Inc.	http://example.org/ontology/SC/Missouri-State	Missouri
+http://example.org/ontology/SC/leco_dhs-company-inst	Leco Corporation	http://example.org/ontology/SC/Michigan-State	Michigan
+http://example.org/ontology/SC/leonardmachine_mskg-company-inst	Leonard Machine Co., LLC	http://example.org/ontology/SC/Tennessee-State	Tennessee
+http://example.org/ontology/SC/louisvilledryer_dhs-company-inst	Louisville Dryer Company	http://example.org/ontology/SC/Kentucky-State	Kentucky
+http://example.org/ontology/SC/louisvillegraphite_dhs-company-inst	Louisville Graphite Incorporated	http://example.org/ontology/SC/Kentucky-State	Kentucky
+http://example.org/ontology/SC/lukeeng_dhs-company-inst	Luke Engineering & Anodizing Co.	http://example.org/ontology/SC/Ohio-State	Ohio
+http://example.org/ontology/SC/markingmethods_mskg-company-inst	Marking Methods, Inc.	http://example.org/ontology/SC/California-State	California
+http://example.org/ontology/SC/maroneycompany_mskg-company-inst	Maroney Company	http://example.org/ontology/SC/California-State	California
+http://example.org/ontology/SC/maumeepattern_dhs-company-inst	Maumee Pattern Company	http://example.org/ontology/SC/Ohio-State	Ohio
+http://example.org/ontology/SC/megaprecisiono-rings_mskg-company-inst	Mega Precision O-Rings	http://example.org/ontology/SC/California-State	California
+http://example.org/ontology/SC/metal-fabricators_mskg-company-inst	Metal Fabricators	http://example.org/ontology/SC/Michigan-State	Michigan
+http://example.org/ontology/SC/milcowireedm_dhs-company-inst	Milco Wire EDM	http://example.org/ontology/SC/California-State	California
+http://example.org/ontology/SC/mimfactories_mskg-company-inst	mimfactories	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/mooreaddison_dhs-company-inst	Moore Addison	http://example.org/ontology/SC/Illinois-State	Illinois
+http://example.org/ontology/SC/morganadvancedmaterials_mskg-company-inst	Morgan Advanced Materials	http://example.org/ontology/SC/Indiana-State	Indiana
+http://example.org/ontology/SC/mp-sealing_mskg-company-inst	M&P Sealing	http://example.org/ontology/SC/Texas-State	Texas
+http://example.org/ontology/SC/nashvillerubber_dhs-company-inst	Nashville Rubber & Gasket	http://example.org/ontology/SC/Tennessee-State	Tennessee
+http://example.org/ontology/SC/nedc_mskg-company-inst	New England Die Cutting (NEDC)	http://example.org/ontology/SC/Massachusetts-State	Massachusetts
+http://example.org/ontology/SC/njpt_mskg-company-inst	New Jersey Precision Technologies, Inc.	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/northernlightslaser_dhs-company-inst	Northern Lights Laser	http://example.org/ontology/SC/Minnesota-State	Minnesota
+http://example.org/ontology/SC/noveltymachine_dhs-company-inst	Novelty Machine & Supply Co.	http://example.org/ontology/SC/Iowa-State	Iowa
+http://example.org/ontology/SC/ogsupply_mskg-company-inst	O.G. Supply, LLC	http://example.org/ontology/SC/Texas-State	Texas
+http://example.org/ontology/SC/orioncoat_dhs-company-inst	Orion Industries, Ltd.	http://example.org/ontology/SC/Illinois-State	Illinois
+http://example.org/ontology/SC/owensind_dhs-company-inst	Owens Industries	http://example.org/ontology/SC/Wisconsin-State	Wisconsin
+http://example.org/ontology/SC/pacificcontrols_dhs-company-inst	Pacific Controls	http://example.org/ontology/SC/California-State	California
+http://example.org/ontology/SC/pdpeterka_dhs-company-inst	P.D. Peterka & Associates, Inc.	http://example.org/ontology/SC/Wisconsin-State	Wisconsin
+http://example.org/ontology/SC/performancecoating_dhs-company-inst	STP Performance Coating, LLC	http://example.org/ontology/SC/Arizona-State	Arizona
+http://example.org/ontology/SC/performexmachining_dhs-company-inst	Performex Machining Inc.	http://example.org/ontology/SC/California-State	California
+http://example.org/ontology/SC/pfi-plastics_mskg-company-inst	Precision Fluorocarbon Inc.	http://example.org/ontology/SC/Texas-State	Texas
+http://example.org/ontology/SC/plastic-bags_mskg-company-inst	Action Bags	http://example.org/ontology/SC/Michigan-State	Michigan
+http://example.org/ontology/SC/precisioncoating_mskg-company-inst	Precision Coating Company, LLC	http://example.org/ontology/SC/Massachusetts-State	Massachusetts
+http://example.org/ontology/SC/pressuretek_dhs-company-inst	Pressure Tek	http://example.org/ontology/SC/California-State	California
+http://example.org/ontology/SC/primewayedm_dhs-company-inst	Primeway Tool & Engineering	http://example.org/ontology/SC/Michigan-State	Michigan
+http://example.org/ontology/SC/prototype-shortrun_dhs-company-inst	Prototype & Short-Run Services, Inc.	http://example.org/ontology/SC/California-State	California
+http://example.org/ontology/SC/pyrometry_mskg-company-inst	Far Associates	http://example.org/ontology/SC/Ohio-State	Ohio
+http://example.org/ontology/SC/quadprecisiontool_mskg-company-inst	Quad Precision Tool	http://example.org/ontology/SC/New%20Jersey-State	New Jersey
+http://example.org/ontology/SC/quality-mold_mskg-company-inst	Quality Mold Shop, Inc.	http://example.org/ontology/SC/Tennessee-State	Tennessee
+http://example.org/ontology/SC/qualitygrinding_dhs-company-inst	Quality Grinding Co., Inc.	http://example.org/ontology/SC/California-State	California
+http://example.org/ontology/SC/qualitymd_mskg-company-inst	Quality Machining & Design, Inc. (QMD)	http://example.org/ontology/SC/California-State	California
+http://example.org/ontology/SC/rdmathis_dhs-company-inst	R.D. Mathis Company	http://example.org/ontology/SC/California-State	California
+http://example.org/ontology/SC/rebermachine_dhs-company-inst	Reber Machine & Tool Co., Inc.	http://example.org/ontology/SC/Indiana-State	Indiana
+http://example.org/ontology/SC/sandsmachine_dhs-company-inst	s and s machine	http://example.org/ontology/SC/California-State	California
+http://example.org/ontology/SC/saturnedm_mskg-company-inst	Saturn Industries	http://example.org/ontology/SC/New%20York-State	New York
+http://example.org/ontology/SC/schgo_mskg-company-inst	Schgo Engineered Products	http://example.org/ontology/SC/California-State	California
+http://example.org/ontology/SC/sealmethodsinc_mskg-company-inst	Seal Methods Inc.	http://example.org/ontology/SC/Texas-State	Texas
+http://example.org/ontology/SC/selflube_dhs-company-inst	Selflube	http://example.org/ontology/SC/Michigan-State	Michigan
+http://example.org/ontology/SC/sharpdimension_dhs-company-inst	Sharp Dimension, Inc.	http://example.org/ontology/SC/California-State	California
+http://example.org/ontology/SC/southernvalve_dhs-company-inst	Southern Valve Service	http://example.org/ontology/SC/Louisiana-State	Louisiana
+http://example.org/ontology/SC/spectrummachine_mskg-company-inst	Spectrum Machine Inc.	http://example.org/ontology/SC/Ohio-State	Ohio
+http://example.org/ontology/SC/standarddie_dhs-company-inst	Standard Die International	http://example.org/ontology/SC/Michigan-State	Michigan
+http://example.org/ontology/SC/stmarystoolanddie_mskg-company-inst	St. Marys Tool and Die	http://example.org/ontology/SC/Pennsylvania-State	Pennsylvania
+http://example.org/ontology/SC/sturdygrinding_dhs-company-inst	Sturdy Grinding & Machining	http://example.org/ontology/SC/Michigan-State	Michigan
+http://example.org/ontology/SC/summersrubber_dhs-company-inst	Summers Rubber Company	http://example.org/ontology/SC/Ohio-State	Ohio
+http://example.org/ontology/SC/surfacefinishes_dhs-company-inst	Surface Finishes	http://example.org/ontology/SC/Illinois-State	Illinois
+http://example.org/ontology/SC/swedm_dhs-company-inst	Swiss Wire E.D.M.	http://example.org/ontology/SC/California-State	California
+http://example.org/ontology/SC/tiodize_dhs-company-inst	Tiodize Company, Inc.	http://example.org/ontology/SC/California-State	California
+http://example.org/ontology/SC/trirtooling_mskg-company-inst	tri-r tooling, inc.	http://example.org/ontology/SC/Ohio-State	Ohio
+http://example.org/ontology/SC/tru-form_mskg-company-inst	Tru-Form Tool & Manufacturing	http://example.org/ontology/SC/California-State	California
+http://example.org/ontology/SC/tubeformingmachinery_mskg-company-inst	Tube Forming Machinery	http://example.org/ontology/SC/Michigan-State	Michigan
+http://example.org/ontology/SC/twincityedm_dhs-company-inst	Twin City EDM and Manufacturing	http://example.org/ontology/SC/Minnesota-State	Minnesota
+http://example.org/ontology/SC/udash_mskg-company-inst	Udash Inc.	http://example.org/ontology/SC/California-State	California
+http://example.org/ontology/SC/ultramet_mskg-company-inst	Ultramet	http://example.org/ontology/SC/California-State	California
+http://example.org/ontology/SC/universalgrinding_dhs-company-inst	Universal Grinding Corporation	http://example.org/ontology/SC/Ohio-State	Ohio
+http://example.org/ontology/SC/uptonindustries_dhs-company-inst	Upton Industries	http://example.org/ontology/SC/Michigan-State	Michigan
+http://example.org/ontology/SC/valtorc_dhs-company-inst	Valtorc International	http://example.org/ontology/SC/Georgia-State	Georgia
+http://example.org/ontology/SC/walkerproducts_dhs-company-inst	Walker Products	http://example.org/ontology/SC/Colorado-State	Colorado
+http://example.org/ontology/SC/warsaweng_dhs-company-inst	Warsaw Engineering & Fabrication	http://example.org/ontology/SC/Indiana-State	Indiana
+http://example.org/ontology/SC/whaut_dhs-company-inst	W. Haut Specialty Co.	http://example.org/ontology/SC/Wisconsin-State	Wisconsin
+http://example.org/ontology/SC/williamsform_dhs-company-inst	Williams Form Engineering Corporation	http://example.org/ontology/SC/Colorado-State	Colorado
+http://example.org/ontology/SC/wztool_mskg-company-inst	WZ Tool Inc.	http://example.org/ontology/SC/Wisconsin-State	Wisconsin
+http://example.org/ontology/SC/cwst_az-company-inst	Curtiss-Wright Surface Technologies	http://example.org/ontology/SC/Massachusetts-State	Massachusetts
+http://example.org/ontology/SC/car-graph_az-company-inst	Car-Graph, Inc	http://example.org/ontology/SC/Arizona-State	Arizona
+http://example.org/ontology/SC/praxisresources_az-company-inst	Praxis Resources, Inc.	http://example.org/ontology/SC/Arizona-State	Arizona
+http://example.org/ontology/SC/rogersprecision_d&b-company-inst	Rogers Precision	http://example.org/ontology/SC/Arizona-State	Arizona
+http://example.org/ontology/SC/reflektech_d&b-company-inst	Reflek Technologies Corporation	http://example.org/ontology/SC/Arizona-State	Arizona
+http://example.org/ontology/SC/taipanrods_d&b-company-inst	Taipan Rods	http://example.org/ontology/SC/Arizona-State	Arizona
+http://example.org/ontology/SC/sonorasystems_d&b-company-inst	Sonora Systems	http://example.org/ontology/SC/Arizona-State	Arizona
+http://example.org/ontology/SC/tnemec_d&b-company-inst	Tnemec Company, Inc.	http://example.org/ontology/SC/Arizona-State	Arizona
+http://example.org/ontology/SC/kingkoil_d&b-company-inst	King Koil	http://example.org/ontology/SC/Arizona-State	Arizona
+http://example.org/ontology/SC/msr-fsr_d&b-company-inst	msr-fsr	http://example.org/ontology/SC/Arizona-State	Arizona
+http://example.org/ontology/SC/nmgaerospace_d&b-company-inst	NMG Aerospace	http://example.org/ontology/SC/Arizona-State	Arizona
+http://example.org/ontology/SC/onixpickleball_d&b-company-inst	Onix Pickleball	http://example.org/ontology/SC/Arizona-State	Arizona
+http://example.org/ontology/SC/clim-a-tech_d&b-company-inst	Climatech Industries	http://example.org/ontology/SC/Arizona-State	Arizona
+http://example.org/ontology/SC/entegris_d&b-company-inst	Entegris	http://example.org/ontology/SC/Arizona-State	Arizona
+http://example.org/ontology/SC/custom-packaging-products_d&b-company-inst	Custom Packaging Products	http://example.org/ontology/SC/Arizona-State	Arizona
+http://example.org/ontology/SC/graphitesales_d&b-company-inst	Graphite Sales, Inc.	http://example.org/ontology/SC/Arizona-State	Arizona
+http://example.org/ontology/SC/na_d&b-company-inst	Nice North America	http://example.org/ontology/SC/Arizona-State	Arizona
+http://example.org/ontology/SC/na_d&b-company-inst	Prysmian Group	http://example.org/ontology/SC/Arizona-State	Arizona
+http://example.org/ontology/SC/arizonaafo_d&b-company-inst	Arizona AFO	http://example.org/ontology/SC/Arizona-State	Arizona
+http://example.org/ontology/SC/american-hi-tek_d&b-company-inst	American Hi-Tek	http://example.org/ontology/SC/Arizona-State	Arizona
+http://example.org/ontology/SC/acf-metals_d&b-company-inst	the arizona carbon foil co., inc.	http://example.org/ontology/SC/Arizona-State	Arizona
+http://example.org/ontology/SC/aid-az_d&b-company-inst	AID Aerospace	http://example.org/ontology/SC/Arizona-State	Arizona
+http://example.org/ontology/SC/alanscustomclubs_d&b-company-inst	Alan's Custom Clubs	http://example.org/ontology/SC/Arizona-State	Arizona
+http://example.org/ontology/SC/tmsinternational_d&b-company-inst	TMS International	http://example.org/ontology/SC/Arizona-State	Arizona
+http://example.org/ontology/SC/florasurfaces_d&b-company-inst	Flora Surfaces	http://example.org/ontology/SC/Arizona-State	Arizona
+Total rows output: 168

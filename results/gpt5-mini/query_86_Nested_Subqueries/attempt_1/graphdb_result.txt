@@ -1,0 +1,5 @@
+stateLabel	averageEmployees
+California	9
+Kansas	30
+Arizona	32.057692307692307692307692
+Total rows output: 3

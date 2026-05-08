@@ -1,0 +1,59 @@
+{
+  "clauses": [
+    {
+      "modifier": {
+        "kind": "group",
+        "k": null,
+        "by": "include subclasses"
+      },
+      "type": "spo",
+      "subject_hint": "manufacturers",
+      "connective": "AND",
+      "relation_hint": "has process capability",
+      "object_hint": "Heat Treating (including subclasses)"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "Heat Treating",
+      "iri": "http://example.org/ontology/SC/HeatTreatingCapability"
+    },
+    {
+      "label": "Surface Hardening",
+      "iri": "http://example.org/ontology/SC/SurfaceHardeningCapability"
+    },
+    {
+      "label": "Hardening",
+      "iri": "http://example.org/ontology/SC/HardeningCapability"
+    },
+    {
+      "label": "Through Hardening",
+      "iri": "http://example.org/ontology/SC/ThroughHardeningCapability"
+    },
+    {
+      "label": "Stress Relieving",
+      "iri": "http://example.org/ontology/SC/StressRelievingCapability"
+    },
+    {
+      "label": "Tempering",
+      "iri": "http://example.org/ontology/SC/TemperingCapability"
+    },
+    {
+      "label": "Austempering",
+      "iri": "http://example.org/ontology/SC/AustemperingCapability"
+    },
+    {
+      "label": "ASME",
+      "iri": "http://example.org/ontology/SC/ASME"
+    },
+    {
+      "label": "Cold Treatment",
+      "iri": "http://example.org/ontology/SC/ColdTreatmentCapability"
+    },
+    {
+      "label": "Quality",
+      "iri": "http://example.org/ontology/SC/QualityCertificate"
+    }
+  ]
+}

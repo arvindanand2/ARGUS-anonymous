@@ -1,0 +1,63 @@
+{
+  "clauses": [
+    {
+      "object_hint": "Tooling",
+      "connective": "AND",
+      "type": "spo",
+      "filter": {
+        "op": "eq",
+        "value": "Tooling",
+        "unit": "",
+        "min": null,
+        "max": null
+      },
+      "subject_hint": "companies",
+      "relation_hint": "company name term"
+    },
+    {
+      "connective": "AND",
+      "type": "spo",
+      "subject_hint": "companies",
+      "relation_hint": "manufactures"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "Tool Making",
+      "iri": "http://example.org/ontology/SC/ToolMakingCapability"
+    },
+    {
+      "label": "Live Tooling",
+      "iri": "http://example.org/ontology/SC/LiveToolingCapability"
+    },
+    {
+      "label": "Carbide Machining",
+      "iri": "http://example.org/ontology/SC/CarbideMachiningCapability"
+    },
+    {
+      "label": "Diamond Machining",
+      "iri": "http://example.org/ontology/SC/DiamondMachiningCapability"
+    },
+    {
+      "label": "Thin Wall Machining",
+      "iri": "http://example.org/ontology/SC/ThinWallMachiningCapability"
+    },
+    {
+      "label": "Tubing",
+      "iri": "http://example.org/ontology/SC/TubingCapability"
+    },
+    {
+      "label": "Specialized Machining",
+      "iri": "http://example.org/ontology/SC/SpecializedMachiningCapability"
+    },
+    {
+      "label": "Hole Making",
+      "iri": "http://example.org/ontology/SC/HoleMakingCapability"
+    },
+    {
+      "label": "Tapping",
+      "iri": "http://example.org/ontology/SC/TappingCapability"
+    }
+  ]
+}

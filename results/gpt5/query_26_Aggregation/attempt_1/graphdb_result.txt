@@ -1,0 +1,329 @@
+naics	naicsCode	naicsText	manufacturerCount
+http://example.org/ontology/SC/naics-311111.0-inst	311111.0	Dog and Cat Food Manufacturing	2
+http://example.org/ontology/SC/naics-311119.0-inst	311119.0	Other Animal Food Manufacturing	6
+http://example.org/ontology/SC/naics-311225.0-inst	311225.0	Fats and Oils Refining and Blending	3
+http://example.org/ontology/SC/naics-311340.0-inst	311340.0	Nonchocolate Confectionery Manufacturing	1
+http://example.org/ontology/SC/naics-311412.0-inst	311412.0	Frozen Specialty Food Manufacturing	2
+http://example.org/ontology/SC/naics-311421.0-inst	311421.0	Fruit and Vegetable Canning	5
+http://example.org/ontology/SC/naics-311422.0-inst	311422.0	Specialty Canning	7
+http://example.org/ontology/SC/naics-311423.0-inst	311423.0	Dried and Dehydrated Food Manufacturing	1
+http://example.org/ontology/SC/naics-311511.0-inst	311511.0	Fluid Milk Manufacturing	3
+http://example.org/ontology/SC/naics-311514.0-inst	311514.0	Dry, Condensed, and Evaporated Dairy Product Manufacturing	12
+http://example.org/ontology/SC/naics-311520.0-inst	311520.0	Ice Cream and Frozen Dessert Manufacturing	5
+http://example.org/ontology/SC/naics-311611.0-inst	311611.0	Animal (except Poultry) Slaughtering	2
+http://example.org/ontology/SC/naics-311612.0-inst	311612.0	Meat Processed from Carcasses	3
+http://example.org/ontology/SC/naics-311613.0-inst	311613.0	Rendering and Meat Byproduct Processing	2
+http://example.org/ontology/SC/naics-311710.0-inst	311710.0	Seafood Product Preparation and Packaging	2
+http://example.org/ontology/SC/naics-311812.0-inst	311812.0	Commercial Bakeries	10
+http://example.org/ontology/SC/naics-311813.0-inst	311813.0	Frozen Cakes, Pies, and Other Pastries Manufacturing	2
+http://example.org/ontology/SC/naics-311821.0-inst	311821.0	Cookie and Cracker Manufacturing	2
+http://example.org/ontology/SC/naics-311830.0-inst	311830.0	Tortilla Manufacturing	5
+http://example.org/ontology/SC/naics-311919.0-inst	311919.0	Other Snack Food Manufacturing	2
+http://example.org/ontology/SC/naics-311920.0-inst	311920.0	Coffee and Tea Manufacturing	3
+http://example.org/ontology/SC/naics-311941.0-inst	311941.0	Mayonnaise, Dressing, and Other Prepared Sauce Manufacturing	1
+http://example.org/ontology/SC/naics-311942.0-inst	311942.0	Spice and Extract Manufacturing	3
+http://example.org/ontology/SC/naics-311999.0-inst	311999.0	All Other Miscellaneous Food Manufacturing	13
+http://example.org/ontology/SC/naics-312111.0-inst	312111.0	Soft Drink Manufacturing	6
+http://example.org/ontology/SC/naics-312112.0-inst	312112.0	Bottled Water Manufacturing	7
+http://example.org/ontology/SC/naics-312113.0-inst	312113.0	Ice Manufacturing	3
+http://example.org/ontology/SC/naics-312120.0-inst	312120.0	Breweries	3
+http://example.org/ontology/SC/naics-312130.0-inst	312130.0	Wineries	9
+http://example.org/ontology/SC/naics-312140.0-inst	312140.0	Distilleries	2
+http://example.org/ontology/SC/naics-313110.0-inst	313110.0	Fiber, Yarn, and Thread Mills	5
+http://example.org/ontology/SC/naics-313210.0-inst	313210.0	Broadwoven Fabric Mills	12
+http://example.org/ontology/SC/naics-313310.0-inst	313310.0	Textile and Fabric Finishing Mills	3
+http://example.org/ontology/SC/naics-314110.0-inst	314110.0	Carpet and Rug Mills	3
+http://example.org/ontology/SC/naics-314120.0-inst	314120.0	Curtain and Linen Mills	7
+http://example.org/ontology/SC/naics-314910.0-inst	314910.0	Textile Bag and Canvas Mills	13
+http://example.org/ontology/SC/naics-314994.0-inst	314994.0	Rope, Cordage, Twine, Tire Cord, and Tire Fabric Mills	5
+http://example.org/ontology/SC/naics-314999.0-inst	314999.0	All Other Miscellaneous Textile Product Mills	23
+http://example.org/ontology/SC/naics-315120.0-inst	315120.0	Apparel Knitting Mills	4
+http://example.org/ontology/SC/naics-315250.0-inst	315250.0	Cut and Sew Apparel Manufacturing (except Contractors)	13
+http://example.org/ontology/SC/naics-315990.0-inst	315990.0	Apparel Accessories and Other Apparel Manufacturing	6
+http://example.org/ontology/SC/naics-316110.0-inst	316110.0	Leather and Hide Tanning and Finishing	2
+http://example.org/ontology/SC/naics-316210.0-inst	316210.0	Footwear Manufacturing	1
+http://example.org/ontology/SC/naics-316990.0-inst	316990.0	Other Leather and Allied Product Manufacturing	15
+http://example.org/ontology/SC/naics-321113.0-inst	321113.0	Sawmills	2
+http://example.org/ontology/SC/naics-321114.0-inst	321114.0	Wood Preservation	1
+http://example.org/ontology/SC/naics-321215.0-inst	321215.0	Engineered Wood Member Manufacturing	6
+http://example.org/ontology/SC/naics-321911.0-inst	321911.0	Wood Window and Door Manufacturing	14
+http://example.org/ontology/SC/naics-321912.0-inst	321912.0	Cut Stock, Resawing Lumber, and Planing	3
+http://example.org/ontology/SC/naics-321918.0-inst	321918.0	Other Millwork (including Flooring)	42
+http://example.org/ontology/SC/naics-321920.0-inst	321920.0	Wood Container and Pallet Manufacturing	14
+http://example.org/ontology/SC/naics-321991.0-inst	321991.0	Manufactured Home (Mobile Home) Manufacturing	7
+http://example.org/ontology/SC/naics-321992.0-inst	321992.0	Prefabricated Wood Building Manufacturing	7
+http://example.org/ontology/SC/naics-321999.0-inst	321999.0	All Other Miscellaneous Wood Product Manufacturing	9
+http://example.org/ontology/SC/naics-322110.0-inst	322110.0	Pulp Mills	2
+http://example.org/ontology/SC/naics-322120.0-inst	322120.0	Paper Mills	5
+http://example.org/ontology/SC/naics-322130.0-inst	322130.0	Paperboard Mills	1
+http://example.org/ontology/SC/naics-322211.0-inst	322211.0	Corrugated and Solid Fiber Box Manufacturing	2
+http://example.org/ontology/SC/naics-322219.0-inst	322219.0	Other Paperboard Container Manufacturing	3
+http://example.org/ontology/SC/naics-322220.0-inst	322220.0	Paper Bag and Coated and Treated Paper Manufacturing	5
+http://example.org/ontology/SC/naics-322230.0-inst	322230.0	Stationery Product Manufacturing	1
+http://example.org/ontology/SC/naics-322291.0-inst	322291.0	Sanitary Paper Product Manufacturing	1
+http://example.org/ontology/SC/naics-322299.0-inst	322299.0	All Other Converted Paper Product Manufacturing	7
+http://example.org/ontology/SC/naics-323111.0-inst	323111.0	Commercial Printing (except Screen and Books)	126
+http://example.org/ontology/SC/naics-323113.0-inst	323113.0	Commercial Screen Printing	22
+http://example.org/ontology/SC/naics-323117.0-inst	323117.0	Books Printing	2
+http://example.org/ontology/SC/naics-323120.0-inst	323120.0	Support Activities for Printing	13
+http://example.org/ontology/SC/naics-324110.0-inst	324110.0	Petroleum Refineries	7
+http://example.org/ontology/SC/naics-324121.0-inst	324121.0	Asphalt Paving Mixture and Block Manufacturing	10
+http://example.org/ontology/SC/naics-324122.0-inst	324122.0	Asphalt Shingle and Coating Materials Manufacturing	4
+http://example.org/ontology/SC/naics-324191.0-inst	324191.0	Petroleum Lubricating Oil and Grease Manufacturing	2
+http://example.org/ontology/SC/naics-325110.0-inst	325110.0	Petrochemical Manufacturing	2
+http://example.org/ontology/SC/naics-325120.0-inst	325120.0	Industrial Gas Manufacturing	5
+http://example.org/ontology/SC/naics-325180.0-inst	325180.0	Other Basic Inorganic Chemical Manufacturing	7
+http://example.org/ontology/SC/naics-325199.0-inst	325199.0	All Other Basic Organic Chemical Manufacturing	3
+http://example.org/ontology/SC/naics-325211.0-inst	325211.0	Plastics Material and Resin Manufacturing	9
+http://example.org/ontology/SC/naics-325311.0-inst	325311.0	Nitrogenous Fertilizer Manufacturing	7
+http://example.org/ontology/SC/naics-325312.0-inst	325312.0	Phosphatic Fertilizer Manufacturing	1
+http://example.org/ontology/SC/naics-325314.0-inst	325314.0	Fertilizer (Mixing Only) Manufacturing	1
+http://example.org/ontology/SC/naics-325315.0-inst	325315.0	Compost Manufacturing	2
+http://example.org/ontology/SC/naics-325320.0-inst	325320.0	Pesticide and Other Agricultural Chemical Manufacturing	8
+http://example.org/ontology/SC/naics-325411.0-inst	325411.0	Medicinal and Botanical Manufacturing	11
+http://example.org/ontology/SC/naics-325412.0-inst	325412.0	Pharmaceutical Preparation Manufacturing	47
+http://example.org/ontology/SC/naics-325413.0-inst	325413.0	In-Vitro Diagnostic Substance Manufacturing	1
+http://example.org/ontology/SC/naics-325414.0-inst	325414.0	Biological Product (except Diagnostic) Manufacturing	10
+http://example.org/ontology/SC/naics-325510.0-inst	325510.0	Paint and Coating Manufacturing	16
+http://example.org/ontology/SC/naics-325520.0-inst	325520.0	Adhesive Manufacturing	6
+http://example.org/ontology/SC/naics-325611.0-inst	325611.0	Soap and Other Detergent Manufacturing	7
+http://example.org/ontology/SC/naics-325612.0-inst	325612.0	Polish and Other Sanitation Good Manufacturing	12
+http://example.org/ontology/SC/naics-325620.0-inst	325620.0	Toilet Preparation Manufacturing	28
+http://example.org/ontology/SC/naics-325910.0-inst	325910.0	Printing Ink Manufacturing	1
+http://example.org/ontology/SC/naics-325920.0-inst	325920.0	Explosives Manufacturing	1
+http://example.org/ontology/SC/naics-325992.0-inst	325992.0	Photographic Film, Paper, Plate, Chemical, and Copy Toner Manufacturing	1
+http://example.org/ontology/SC/naics-325998.0-inst	325998.0	All Other Miscellaneous Chemical Product and Preparation Manufacturing	17
+http://example.org/ontology/SC/naics-326111.0-inst	326111.0	Plastics Bag and Pouch Manufacturing	3
+http://example.org/ontology/SC/naics-326112.0-inst	326112.0	Plastics Packaging Film and Sheet (including Laminated) Manufacturing	2
+http://example.org/ontology/SC/naics-326121.0-inst	326121.0	Unlaminated Plastics Profile Shape Manufacturing	1
+http://example.org/ontology/SC/naics-326122.0-inst	326122.0	Plastics Pipe and Pipe Fitting Manufacturing	4
+http://example.org/ontology/SC/naics-326130.0-inst	326130.0	Laminated Plastics Plate, Sheet (except Packaging), and Shape Manufacturing	1
+http://example.org/ontology/SC/naics-326150.0-inst	326150.0	Urethane and Other Foam Product (except Polystyrene) Manufacturing	8
+http://example.org/ontology/SC/naics-326160.0-inst	326160.0	Plastics Bottle Manufacturing	1
+http://example.org/ontology/SC/naics-326199.0-inst	326199.0	All Other Plastics Product Manufacturing	56
+http://example.org/ontology/SC/naics-326211.0-inst	326211.0	Tire Manufacturing (except Retreading)	2
+http://example.org/ontology/SC/naics-326220.0-inst	326220.0	Rubber and Plastics Hoses and Belting Manufacturing	1
+http://example.org/ontology/SC/naics-326299.0-inst	326299.0	All Other Rubber Product Manufacturing	8
+http://example.org/ontology/SC/naics-327110.0-inst	327110.0	Pottery, Ceramics, and Plumbing Fixture Manufacturing	5
+http://example.org/ontology/SC/naics-327120.0-inst	327120.0	Clay Building Material and Refractories Manufacturing	5
+http://example.org/ontology/SC/naics-327211.0-inst	327211.0	Flat Glass Manufacturing	1
+http://example.org/ontology/SC/naics-327212.0-inst	327212.0	Other Pressed and Blown Glass and Glassware Manufacturing	3
+http://example.org/ontology/SC/naics-327213.0-inst	327213.0	Glass Container Manufacturing	1
+http://example.org/ontology/SC/naics-327215.0-inst	327215.0	Glass Product Manufacturing Made of Purchased Glass	7
+http://example.org/ontology/SC/naics-327310.0-inst	327310.0	Cement Manufacturing	3
+http://example.org/ontology/SC/naics-327320.0-inst	327320.0	Ready-Mix Concrete Manufacturing	19
+http://example.org/ontology/SC/naics-327331.0-inst	327331.0	Concrete Block and Brick Manufacturing	7
+http://example.org/ontology/SC/naics-327332.0-inst	327332.0	Concrete Pipe Manufacturing	1
+http://example.org/ontology/SC/naics-327390.0-inst	327390.0	Other Concrete Product Manufacturing	31
+http://example.org/ontology/SC/naics-327420.0-inst	327420.0	Gypsum Product Manufacturing	8
+http://example.org/ontology/SC/naics-327910.0-inst	327910.0	Abrasive Product Manufacturing	1
+http://example.org/ontology/SC/naics-327991.0-inst	327991.0	Cut Stone and Stone Product Manufacturing	12
+http://example.org/ontology/SC/naics-327992.0-inst	327992.0	Ground or Treated Mineral and Earth Manufacturing	4
+http://example.org/ontology/SC/naics-327993.0-inst	327993.0	Mineral Wool Manufacturing	3
+http://example.org/ontology/SC/naics-327999.0-inst	327999.0	All Other Miscellaneous Nonmetallic Mineral Product Manufacturing	2
+http://example.org/ontology/SC/naics-331110.0-inst	331110.0	Iron and Steel Mills and Ferroalloy Manufacturing	8
+http://example.org/ontology/SC/naics-331210.0-inst	331210.0	Iron and Steel Pipe and Tube Manufacturing from Purchased Steel	2
+http://example.org/ontology/SC/naics-331222.0-inst	331222.0	Steel Wire Drawing	1
+http://example.org/ontology/SC/naics-331313.0-inst	331313.0	Alumina Refining and Primary Aluminum Production	1
+http://example.org/ontology/SC/naics-331318.0-inst	331318.0	Other Aluminum Rolling, Drawing, and Extruding	4
+http://example.org/ontology/SC/naics-331410.0-inst	331410.0	Nonferrous Metal (except Aluminum) Smelting and Refining	7
+http://example.org/ontology/SC/naics-331420.0-inst	331420.0	Copper Rolling, Drawing, Extruding, and Alloying	2
+http://example.org/ontology/SC/naics-331491.0-inst	331491.0	Nonferrous Metal (except Copper and Aluminum) Rolling, Drawing, and Extruding	4
+http://example.org/ontology/SC/naics-331492.0-inst	331492.0	Secondary Smelting, Refining, and Alloying of Nonferrous Metal (except Copper and Aluminum)	1
+http://example.org/ontology/SC/naics-331511.0-inst	331511.0	Iron Foundries	2
+http://example.org/ontology/SC/naics-331512.0-inst	331512.0	Steel Investment Foundries	3
+http://example.org/ontology/SC/naics-331524.0-inst	331524.0	Aluminum Foundries (except Die-Casting)	1
+http://example.org/ontology/SC/naics-331529.0-inst	331529.0	Other Nonferrous Metal Foundries (except Die-Casting)	1
+http://example.org/ontology/SC/naics-332111.0-inst	332111.0	IRON AND STEEL FORGING	69
+http://example.org/ontology/SC/naics-332111.0-inst	332111.0	Iron and Steel Forging	69
+http://example.org/ontology/SC/naics-332112.0-inst	332112.0	NONFERROUS FORGING	5
+http://example.org/ontology/SC/naics-332114.0-inst	332114.0	CUSTOM ROLL FORMING	10
+http://example.org/ontology/SC/naics-332115.0-inst	332115.0	CROWN AND CLOSURE MANUFACTURING	2
+http://example.org/ontology/SC/naics-332116.0-inst	332116.0	METAL STAMPING	338
+http://example.org/ontology/SC/naics-332117.0-inst	332117.0	POWDER METALLURGY PART MANUFACTURING	13
+http://example.org/ontology/SC/naics-332119.0-inst	332119.0	Metal Crown, Closure, and Other Metal Stamping (except Automotive)	6
+http://example.org/ontology/SC/naics-332211.0-inst	332211.0	CUTLERY AND FLATWARE (EXCEPT PRECIOUS) MANUFACTURING	14
+http://example.org/ontology/SC/naics-332212.0-inst	332212.0	HAND AND EDGE TOOL MANUFACTURING	89
+http://example.org/ontology/SC/naics-332213.0-inst	332213.0	SAW BLADE AND HANDSAW MANUFACTURING	17
+http://example.org/ontology/SC/naics-332214.0-inst	332214.0	KITCHEN UTENSIL, POT, AND PAN MANUFACTURING	23
+http://example.org/ontology/SC/naics-332215.0-inst	332215.0	Metal Kitchen Cookware, Utensil, Cutlery, and Flatware (except Precious) Manufacturing	5
+http://example.org/ontology/SC/naics-332216.0-inst	332216.0	Saw Blade and Handtool Manufacturing	8
+http://example.org/ontology/SC/naics-332311.0-inst	332311.0	PREFABRICATED METAL BUILDING AND COMPONENT MANUFACTURING	119
+http://example.org/ontology/SC/naics-332311.0-inst	332311.0	Prefabricated Metal Building and Component Manufacturing	119
+http://example.org/ontology/SC/naics-332312.0-inst	332312.0	FABRICATED STRUCTURAL METAL MANUFACTURING	235
+http://example.org/ontology/SC/naics-332312.0-inst	332312.0	Fabricated Structural Metal Manufacturing	235
+http://example.org/ontology/SC/naics-332313.0-inst	332313.0	PLATE WORK MANUFACTURING	14
+http://example.org/ontology/SC/naics-332313.0-inst	332313.0	Plate Work Manufacturing	14
+http://example.org/ontology/SC/naics-332321.0-inst	332321.0	METAL WINDOW AND DOOR MANUFACTURING	193
+http://example.org/ontology/SC/naics-332321.0-inst	332321.0	Metal Window and Door Manufacturing	193
+http://example.org/ontology/SC/naics-332322.0-inst	332322.0	SHEET METAL WORK MANUFACTURING	535
+http://example.org/ontology/SC/naics-332322.0-inst	332322.0	Sheet Metal Work Manufacturing	535
+http://example.org/ontology/SC/naics-332323.0-inst	332323.0	ORNAMENTAL AND ARCHITECTURAL METAL WORK MANUFACTURING	128
+http://example.org/ontology/SC/naics-332323.0-inst	332323.0	Ornamental and Architectural Metal Work Manufacturing	128
+http://example.org/ontology/SC/naics-332410.0-inst	332410.0	POWER BOILER AND HEAT EXCHANGER MANUFACTURING	83
+http://example.org/ontology/SC/naics-332410.0-inst	332410.0	Power Boiler and Heat Exchanger Manufacturing	83
+http://example.org/ontology/SC/naics-332420.0-inst	332420.0	METAL TANK (HEAVY GAUGE) MANUFACTURING	80
+http://example.org/ontology/SC/naics-332420.0-inst	332420.0	Metal Tank (Heavy Gauge) Manufacturing	80
+http://example.org/ontology/SC/naics-332431.0-inst	332431.0	METAL CAN MANUFACTURING	15
+http://example.org/ontology/SC/naics-332431.0-inst	332431.0	Metal Can Manufacturing	15
+http://example.org/ontology/SC/naics-332439.0-inst	332439.0	OTHER METAL CONTAINER MANUFACTURING	49
+http://example.org/ontology/SC/naics-332510.0-inst	332510.0	HARDWARE MANUFACTURING	116
+http://example.org/ontology/SC/naics-332510.0-inst	332510.0	Hardware Manufacturing	116
+http://example.org/ontology/SC/naics-332611.0-inst	332611.0	SPRING (HEAVY GAUGE) MANUFACTURING	64
+http://example.org/ontology/SC/naics-332612.0-inst	332612.0	SPRING (LIGHT GAUGE) MANUFACTURING	3
+http://example.org/ontology/SC/naics-332613.0-inst	332613.0	Spring Manufacturing	2
+http://example.org/ontology/SC/naics-332618.0-inst	332618.0	OTHER FABRICATED WIRE PRODUCT MANUFACTURING	199
+http://example.org/ontology/SC/naics-332618.0-inst	332618.0	Other Fabricated Wire Product Manufacturing	199
+http://example.org/ontology/SC/naics-332710.0-inst	332710.0	MACHINE SHOPS	1624
+http://example.org/ontology/SC/naics-332710.0-inst	332710.0	Machine Shops	1624
+http://example.org/ontology/SC/naics-332721.0-inst	332721.0	PRECISION TURNED PRODUCT MANUFACTURING	34
+http://example.org/ontology/SC/naics-332721.0-inst	332721.0	Precision Turned Product Manufacturing	34
+http://example.org/ontology/SC/naics-332722.0-inst	332722.0	BOLT, NUT, SCREW, RIVET, AND WASHER MANUFACTURING	100
+http://example.org/ontology/SC/naics-332722.0-inst	332722.0	Bolt, Nut, Screw, Rivet, and Washer Manufacturing	100
+http://example.org/ontology/SC/naics-332811.0-inst	332811.0	METAL HEAT TREATING	80
+http://example.org/ontology/SC/naics-332811.0-inst	332811.0	Metal Heat Treating	80
+http://example.org/ontology/SC/naics-332812.0-inst	332812.0	METAL COATING, ENGRAVING (EXCEPT JEWELRY AND SILVERWARE), AND ALLIED SERVICES TO MANUFACTURERS	166
+http://example.org/ontology/SC/naics-332812.0-inst	332812.0	Metal Coating, Engraving (except Jewelry and Silverware), and Allied Services to Manufacturers	166
+http://example.org/ontology/SC/naics-332813.0-inst	332813.0	ELECTROPLATING, PLATING, POLISHING, ANODIZING AND COLORING	311
+http://example.org/ontology/SC/naics-332813.0-inst	332813.0	Electroplating, Plating, Polishing, Anodizing, and Coloring	311
+http://example.org/ontology/SC/naics-332911.0-inst	332911.0	INDUSTRIAL VALVE MANUFACTURING	74
+http://example.org/ontology/SC/naics-332911.0-inst	332911.0	Industrial Valve Manufacturing	74
+http://example.org/ontology/SC/naics-332912.0-inst	332912.0	FLUID POWER VALVE AND HOSE FITTING MANUFACTURING	71
+http://example.org/ontology/SC/naics-332912.0-inst	332912.0	Fluid Power Valve and Hose Fitting Manufacturing	71
+http://example.org/ontology/SC/naics-332913.0-inst	332913.0	PLUMBING FIXTURE FITTING AND TRIM MANUFACTURING	12
+http://example.org/ontology/SC/naics-332913.0-inst	332913.0	Plumbing Fixture Fitting and Trim Manufacturing	12
+http://example.org/ontology/SC/naics-332919.0-inst	332919.0	OTHER METAL VALVE AND PIPE FITTING MANUFACTURING	125
+http://example.org/ontology/SC/naics-332919.0-inst	332919.0	Other Metal Valve and Pipe Fitting Manufacturing	125
+http://example.org/ontology/SC/naics-332991.0-inst	332991.0	BALL AND ROLLER BEARING MANUFACTURING	30
+http://example.org/ontology/SC/naics-332992.0-inst	332992.0	SMALL ARMS AMMUNITION MANUFACTURING	19
+http://example.org/ontology/SC/naics-332992.0-inst	332992.0	Small Arms Ammunition Manufacturing	19
+http://example.org/ontology/SC/naics-332994.0-inst	332994.0	SMALL ARMS MANUFACTURING	58
+http://example.org/ontology/SC/naics-332994.0-inst	332994.0	Small Arms, Ordnance, and Ordnance Accessories Manufacturing	58
+http://example.org/ontology/SC/naics-332995.0-inst	332995.0	OTHER ORDNANCE AND ACCESSORIES MANUFACTURING	4
+http://example.org/ontology/SC/naics-332996.0-inst	332996.0	FABRICATED PIPE AND PIPE FITTING MANUFACTURING	119
+http://example.org/ontology/SC/naics-332996.0-inst	332996.0	Fabricated Pipe and Pipe Fitting Manufacturing	119
+http://example.org/ontology/SC/naics-332997.0-inst	332997.0	INDUSTRIAL PATTERN MANUFACTURING	36
+http://example.org/ontology/SC/naics-332998.0-inst	332998.0	ENAMELED IRON AND METAL SANITARY WARE MANUFACTURING	15
+http://example.org/ontology/SC/naics-332999.0-inst	332999.0	ALL OTHER MISCELLANEOUS FABRICATED METAL PRODUCT MANUFACTURING	500
+http://example.org/ontology/SC/naics-332999.0-inst	332999.0	All Other Miscellaneous Fabricated Metal Product Manufacturing	500
+http://example.org/ontology/SC/naics-333111.0-inst	333111.0	Farm Machinery and Equipment Manufacturing	6
+http://example.org/ontology/SC/naics-333112.0-inst	333112.0	Lawn and Garden Tractor and Home Lawn and Garden Equipment Manufacturing	3
+http://example.org/ontology/SC/naics-333120.0-inst	333120.0	Construction Machinery Manufacturing	13
+http://example.org/ontology/SC/naics-333131.0-inst	333131.0	Mining Machinery and Equipment Manufacturing	5
+http://example.org/ontology/SC/naics-333132.0-inst	333132.0	Oil and Gas Field Machinery and Equipment Manufacturing	1
+http://example.org/ontology/SC/naics-333241.0-inst	333241.0	Food Product Machinery Manufacturing	1
+http://example.org/ontology/SC/naics-333242.0-inst	333242.0	Semiconductor Machinery Manufacturing	6
+http://example.org/ontology/SC/naics-333243.0-inst	333243.0	Sawmill, Woodworking, and Paper Machinery Manufacturing	1
+http://example.org/ontology/SC/naics-333248.0-inst	333248.0	All Other Industrial Machinery Manufacturing	16
+http://example.org/ontology/SC/naics-333310.0-inst	333310.0	Commercial and Service Industry Machinery Manufacturing	69
+http://example.org/ontology/SC/naics-333413.0-inst	333413.0	Industrial and Commercial Fan and Blower and Air Purification Equipment Manufacturing	8
+http://example.org/ontology/SC/naics-333414.0-inst	333414.0	Heating Equipment (except Warm Air Furnaces) Manufacturing	4
+http://example.org/ontology/SC/naics-333415.0-inst	333415.0	Air-Conditioning and Warm Air Heating Equipment and Commercial and Industrial Refrigeration Equipment Manufacturing	15
+http://example.org/ontology/SC/naics-333511.0-inst	333511.0	Industrial Mold Manufacturing	1
+http://example.org/ontology/SC/naics-333514.0-inst	333514.0	Special Die and Tool, Die Set, Jig, and Fixture Manufacturing	5
+http://example.org/ontology/SC/naics-333515.0-inst	333515.0	Cutting Tool and Machine Tool Accessory Manufacturing	7
+http://example.org/ontology/SC/naics-333517.0-inst	333517.0	Machine Tool Manufacturing	12
+http://example.org/ontology/SC/naics-333519.0-inst	333519.0	Rolling Mill and Other Metalworking Machinery Manufacturing	3
+http://example.org/ontology/SC/naics-333611.0-inst	333611.0	Turbine and Turbine Generator Set Units Manufacturing	4
+http://example.org/ontology/SC/naics-333618.0-inst	333618.0	Other Engine Equipment Manufacturing	1
+http://example.org/ontology/SC/naics-333912.0-inst	333912.0	Air and Gas Compressor Manufacturing	1
+http://example.org/ontology/SC/naics-333914.0-inst	333914.0	Measuring, Dispensing, and Other Pumping Equipment Manufacturing	6
+http://example.org/ontology/SC/naics-333922.0-inst	333922.0	Conveyor and Conveying Equipment Manufacturing	5
+http://example.org/ontology/SC/naics-333923.0-inst	333923.0	Overhead Traveling Crane, Hoist, and Monorail System Manufacturing	1
+http://example.org/ontology/SC/naics-333924.0-inst	333924.0	Industrial Truck, Tractor, Trailer, and Stacker Machinery Manufacturing	3
+http://example.org/ontology/SC/naics-333991.0-inst	333991.0	Power-Driven Handtool Manufacturing	1
+http://example.org/ontology/SC/naics-333992.0-inst	333992.0	Welding and Soldering Equipment Manufacturing	2
+http://example.org/ontology/SC/naics-333993.0-inst	333993.0	Packaging Machinery Manufacturing	2
+http://example.org/ontology/SC/naics-333994.0-inst	333994.0	Industrial Process Furnace and Oven Manufacturing	1
+http://example.org/ontology/SC/naics-333996.0-inst	333996.0	Fluid Power Pump and Motor Manufacturing	2
+http://example.org/ontology/SC/naics-333998.0-inst	333998.0	All Other Miscellaneous General Purpose Machinery Manufacturing	20
+http://example.org/ontology/SC/naics-334111.0-inst	334111.0	Electronic Computer Manufacturing	8
+http://example.org/ontology/SC/naics-334112.0-inst	334112.0	Computer Storage Device Manufacturing	8
+http://example.org/ontology/SC/naics-334118.0-inst	334118.0	Computer Terminal and Other Computer Peripheral Equipment Manufacturing	18
+http://example.org/ontology/SC/naics-334210.0-inst	334210.0	Telephone Apparatus Manufacturing	5
+http://example.org/ontology/SC/naics-334220.0-inst	334220.0	Radio and Television Broadcasting and Wireless Communications Equipment Manufacturing	27
+http://example.org/ontology/SC/naics-334290.0-inst	334290.0	Other Communications Equipment Manufacturing	11
+http://example.org/ontology/SC/naics-334310.0-inst	334310.0	Audio and Video Equipment Manufacturing	13
+http://example.org/ontology/SC/naics-334412.0-inst	334412.0	Bare Printed Circuit Board Manufacturing	2
+http://example.org/ontology/SC/naics-334413.0-inst	334413.0	Semiconductor and Related Device Manufacturing	48
+http://example.org/ontology/SC/naics-334416.0-inst	334416.0	Capacitor, Resistor, Coil, Transformer, and Other Inductor Manufacturing	5
+http://example.org/ontology/SC/naics-334417.0-inst	334417.0	Electronic Connector Manufacturing	5
+http://example.org/ontology/SC/naics-334418.0-inst	334418.0	Printed Circuit Assembly (Electronic Assembly) Manufacturing	15
+http://example.org/ontology/SC/naics-334419.0-inst	334419.0	Other Electronic Component Manufacturing	33
+http://example.org/ontology/SC/naics-334510.0-inst	334510.0	Electromedical and Electrotherapeutic Apparatus Manufacturing	14
+http://example.org/ontology/SC/naics-334511.0-inst	334511.0	Search, Detection, Navigation, Guidance, Aeronautical, and Nautical System and Instrument Manufacturing	25
+http://example.org/ontology/SC/naics-334512.0-inst	334512.0	Automatic Environmental Control Manufacturing for Residential, Commercial, and Appliance Use	9
+http://example.org/ontology/SC/naics-334513.0-inst	334513.0	Instruments and Related Products Manufacturing for Measuring, Displaying, and Controlling Industrial Process Variables	13
+http://example.org/ontology/SC/naics-334514.0-inst	334514.0	Totalizing Fluid Meter and Counting Device Manufacturing	1
+http://example.org/ontology/SC/naics-334515.0-inst	334515.0	Instrument Manufacturing for Measuring and Testing Electricity and Electrical Signals	13
+http://example.org/ontology/SC/naics-334516.0-inst	334516.0	Analytical Laboratory Instrument Manufacturing	15
+http://example.org/ontology/SC/naics-334519.0-inst	334519.0	Other Measuring and Controlling Device Manufacturing	16
+http://example.org/ontology/SC/naics-334610.0-inst	334610.0	Manufacturing and Reproducing Magnetic and Optical Media	8
+http://example.org/ontology/SC/naics-335131.0-inst	335131.0	Residential Electric Lighting Fixture Manufacturing	3
+http://example.org/ontology/SC/naics-335132.0-inst	335132.0	Commercial, Industrial, and Institutional Electric Lighting Fixture Manufacturing	8
+http://example.org/ontology/SC/naics-335139.0-inst	335139.0	Electric Lamp Bulb and Other Lighting Equipment Manufacturing	18
+http://example.org/ontology/SC/naics-335210.0-inst	335210.0	Small Electrical Appliance Manufacturing	5
+http://example.org/ontology/SC/naics-335220.0-inst	335220.0	Major Household Appliance Manufacturing	6
+http://example.org/ontology/SC/naics-335311.0-inst	335311.0	Power, Distribution, and Specialty Transformer Manufacturing	3
+http://example.org/ontology/SC/naics-335312.0-inst	335312.0	Motor and Generator Manufacturing	15
+http://example.org/ontology/SC/naics-335313.0-inst	335313.0	Switchgear and Switchboard Apparatus Manufacturing	3
+http://example.org/ontology/SC/naics-335314.0-inst	335314.0	Relay and Industrial Control Manufacturing	14
+http://example.org/ontology/SC/naics-335910.0-inst	335910.0	Battery Manufacturing	4
+http://example.org/ontology/SC/naics-335921.0-inst	335921.0	Fiber Optic Cable Manufacturing	1
+http://example.org/ontology/SC/naics-335929.0-inst	335929.0	Other Communication and Energy Wire Manufacturing	4
+http://example.org/ontology/SC/naics-335931.0-inst	335931.0	Current-Carrying Wiring Device Manufacturing	4
+http://example.org/ontology/SC/naics-335932.0-inst	335932.0	Noncurrent-Carrying Wiring Device Manufacturing	2
+http://example.org/ontology/SC/naics-335991.0-inst	335991.0	Carbon and Graphite Product Manufacturing	1
+http://example.org/ontology/SC/naics-335999.0-inst	335999.0	All Other Miscellaneous Electrical Equipment and Component Manufacturing	30
+http://example.org/ontology/SC/naics-336110.0-inst	336110.0	Automobile and Light Duty Motor Vehicle Manufacturing	7
+http://example.org/ontology/SC/naics-336120.0-inst	336120.0	Heavy Duty Truck Manufacturing	4
+http://example.org/ontology/SC/naics-336211.0-inst	336211.0	Motor Vehicle Body Manufacturing	5
+http://example.org/ontology/SC/naics-336212.0-inst	336212.0	Truck Trailer Manufacturing	5
+http://example.org/ontology/SC/naics-336214.0-inst	336214.0	Travel Trailer and Camper Manufacturing	4
+http://example.org/ontology/SC/naics-336310.0-inst	336310.0	Motor Vehicle Gasoline Engine and Engine Parts Manufacturing	5
+http://example.org/ontology/SC/naics-336320.0-inst	336320.0	Motor Vehicle Electrical and Electronic Equipment Manufacturing	9
+http://example.org/ontology/SC/naics-336330.0-inst	336330.0	Motor Vehicle Steering and Suspension Components (except Spring) Manufacturing	1
+http://example.org/ontology/SC/naics-336340.0-inst	336340.0	Motor Vehicle Brake System Manufacturing	2
+http://example.org/ontology/SC/naics-336350.0-inst	336350.0	Motor Vehicle Transmission and Power Train Parts Manufacturing	4
+http://example.org/ontology/SC/naics-336360.0-inst	336360.0	Motor Vehicle Seating and Interior Trim Manufacturing	4
+http://example.org/ontology/SC/naics-336370.0-inst	336370.0	Motor Vehicle Metal Stamping	1
+http://example.org/ontology/SC/naics-336390.0-inst	336390.0	Other Motor Vehicle Parts Manufacturing	43
+http://example.org/ontology/SC/naics-336411.0-inst	336411.0	Aircraft Manufacturing	16
+http://example.org/ontology/SC/naics-336412.0-inst	336412.0	Aircraft Engine and Engine Parts Manufacturing	10
+http://example.org/ontology/SC/naics-336413.0-inst	336413.0	Other Aircraft Parts and Auxiliary Equipment Manufacturing	22
+http://example.org/ontology/SC/naics-336414.0-inst	336414.0	Guided Missile and Space Vehicle Manufacturing	2
+http://example.org/ontology/SC/naics-336415.0-inst	336415.0	Guided Missile and Space Vehicle Propulsion Unit and Propulsion Unit Parts Manufacturing	2
+http://example.org/ontology/SC/naics-336419.0-inst	336419.0	Other Guided Missile and Space Vehicle Parts and Auxiliary Equipment Manufacturing	1
+http://example.org/ontology/SC/naics-336510.0-inst	336510.0	Railroad Rolling Stock Manufacturing	1
+http://example.org/ontology/SC/naics-336611.0-inst	336611.0	Ship Building and Repairing	1
+http://example.org/ontology/SC/naics-336612.0-inst	336612.0	Boat Building	9
+http://example.org/ontology/SC/naics-336991.0-inst	336991.0	Motorcycle, Bicycle, and Parts Manufacturing	10
+http://example.org/ontology/SC/naics-336992.0-inst	336992.0	Military Armored Vehicle, Tank, and Tank Component Manufacturing	1
+http://example.org/ontology/SC/naics-336999.0-inst	336999.0	All Other Transportation Equipment Manufacturing	5
+http://example.org/ontology/SC/naics-337110.0-inst	337110.0	Wood Kitchen Cabinet and Countertop Manufacturing	28
+http://example.org/ontology/SC/naics-337121.0-inst	337121.0	Upholstered Household Furniture Manufacturing	3
+http://example.org/ontology/SC/naics-337122.0-inst	337122.0	Nonupholstered Wood Household Furniture Manufacturing	8
+http://example.org/ontology/SC/naics-337126.0-inst	337126.0	Household Furniture (except Wood and Upholstered) Manufacturing	6
+http://example.org/ontology/SC/naics-337127.0-inst	337127.0	Institutional Furniture Manufacturing	8
+http://example.org/ontology/SC/naics-337211.0-inst	337211.0	Wood Office Furniture Manufacturing	1
+http://example.org/ontology/SC/naics-337212.0-inst	337212.0	Custom Architectural Woodwork and Millwork Manufacturing	4
+http://example.org/ontology/SC/naics-337214.0-inst	337214.0	Office Furniture (except Wood) Manufacturing	2
+http://example.org/ontology/SC/naics-337215.0-inst	337215.0	Showcase, Partition, Shelving, and Locker Manufacturing	3
+http://example.org/ontology/SC/naics-337910.0-inst	337910.0	Mattress Manufacturing	7
+http://example.org/ontology/SC/naics-337920.0-inst	337920.0	Blind and Shade Manufacturing	14
+http://example.org/ontology/SC/naics-339112.0-inst	339112.0	Surgical and Medical Instrument Manufacturing	39
+http://example.org/ontology/SC/naics-339113.0-inst	339113.0	Surgical Appliance and Supplies Manufacturing	22
+http://example.org/ontology/SC/naics-339114.0-inst	339114.0	Dental Equipment and Supplies Manufacturing	13
+http://example.org/ontology/SC/naics-339115.0-inst	339115.0	Ophthalmic Goods Manufacturing	7
+http://example.org/ontology/SC/naics-339116.0-inst	339116.0	Dental Laboratories	1
+http://example.org/ontology/SC/naics-339910.0-inst	339910.0	Jewelry and Silverware Manufacturing	17
+http://example.org/ontology/SC/naics-339920.0-inst	339920.0	Sporting and Athletic Goods Manufacturing	45
+http://example.org/ontology/SC/naics-339930.0-inst	339930.0	Doll, Toy, and Game Manufacturing	11
+http://example.org/ontology/SC/naics-339940.0-inst	339940.0	Office Supplies (except Paper) Manufacturing	9
+http://example.org/ontology/SC/naics-339950.0-inst	339950.0	Sign Manufacturing	137
+http://example.org/ontology/SC/naics-339991.0-inst	339991.0	Gasket, Packing, and Sealing Device Manufacturing	1
+http://example.org/ontology/SC/naics-339992.0-inst	339992.0	Musical Instrument Manufacturing	5
+http://example.org/ontology/SC/naics-339994.0-inst	339994.0	Broom, Brush, and Mop Manufacturing	5
+http://example.org/ontology/SC/naics-339995.0-inst	339995.0	Burial Casket Manufacturing	1
+http://example.org/ontology/SC/naics-339999.0-inst	339999.0	All Other Miscellaneous Manufacturing	128
+Total rows output: 327

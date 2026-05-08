@@ -1,0 +1,66 @@
+{
+  "clauses": [
+    {
+      "connective": "AND",
+      "type": "spo",
+      "filter": {
+        "op": "eq",
+        "value": "Springfield",
+        "unit": "city",
+        "min": null,
+        "max": null
+      },
+      "subject_hint": "sites",
+      "relation_hint": "located in"
+    },
+    {
+      "connective": "IMPLIED",
+      "type": "spo",
+      "subject_hint": "sites",
+      "relation_hint": "has latitude"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "Wire Bending",
+      "iri": "http://example.org/ontology/SC/WireBendingCapability"
+    },
+    {
+      "label": "Stretching",
+      "iri": "http://example.org/ontology/SC/EtchingCapability"
+    },
+    {
+      "label": "Silver",
+      "iri": "http://example.org/ontology/SC/SilverProcessingCapability"
+    },
+    {
+      "label": "Low Alloy Steel Lead",
+      "iri": "http://example.org/ontology/SC/LowAlloySteelLeadProcessingCapability"
+    },
+    {
+      "label": "Phosphor Bronze",
+      "iri": "http://example.org/ontology/SC/PhosphorBronzeProcessingCapability"
+    },
+    {
+      "label": "Soldering",
+      "iri": "http://example.org/ontology/SC/SolderingCapability"
+    },
+    {
+      "label": "Shear Spinning",
+      "iri": "http://example.org/ontology/SC/SpinningCapability"
+    },
+    {
+      "label": "Silicone",
+      "iri": "http://example.org/ontology/SC/SiliconeProcessingCapability"
+    },
+    {
+      "label": "Graphite",
+      "iri": "http://example.org/ontology/SC/GraphiteProcessingCapability"
+    },
+    {
+      "label": "Blue Temp Steel",
+      "iri": "http://example.org/ontology/SC/BlueTempSteelProcessingCapability"
+    }
+  ]
+}

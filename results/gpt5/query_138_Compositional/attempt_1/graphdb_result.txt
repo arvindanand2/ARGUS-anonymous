@@ -1,0 +1,75 @@
+state	stateLabel	manufacturer	manufacturerLabel	productCount
+http://example.org/ontology/SC/74523-State	74523	http://example.org/ontology/SC/optima-packaging_mskg-company-inst	Optima Packaging Group	13
+http://example.org/ontology/SC/Alabama-State	Alabama	http://example.org/ontology/SC/arccontrols_dhs-company-inst	Arc Controls Inc.	23
+http://example.org/ontology/SC/Arizona-State	Arizona	http://example.org/ontology/SC/us_d&b-company-inst	us.pipglobal	52
+http://example.org/ontology/SC/Arizona-State	Arizona	http://example.org/ontology/SC/us_d&b-company-inst	us.gsk	52
+http://example.org/ontology/SC/Arizona-State	Arizona	http://example.org/ontology/SC/us_d&b-company-inst	Proteor	52
+http://example.org/ontology/SC/Arizona-State	Arizona	http://example.org/ontology/SC/us_d&b-company-inst	Procter & Gamble	52
+http://example.org/ontology/SC/Arkansas-State	Arkansas	http://example.org/ontology/SC/komarscrew_dhs-company-inst	Komar Screw Corporation	39
+http://example.org/ontology/SC/Bo-State	Bo	http://example.org/ontology/SC/flodraulic_mskg-company-inst	Flodraulic Group	28
+http://example.org/ontology/SC/California-State	California	http://example.org/ontology/SC/advancedceramictech_mskg-company-inst	Advanced Ceramic Technology	99
+http://example.org/ontology/SC/China-State	China	http://example.org/ontology/SC/braxtonmfg_mskg-company-inst	Braxton Manufacturing Company, Inc.	4
+http://example.org/ontology/SC/Colorado-State	Colorado	http://example.org/ontology/SC/frontiermetal_dhs-company-inst	Frontier Metal Stamping	27
+http://example.org/ontology/SC/Connecticut-State	Connecticut	http://example.org/ontology/SC/demseymfg_mskg-company-inst	Demsey Manufacturing Co., Inc.	45
+http://example.org/ontology/SC/Delaware-State	Delaware	http://example.org/ontology/SC/performancepunchedparts_mskg-company-inst	Ensinger Penn Fibre, Inc.	23
+http://example.org/ontology/SC/Delhi-State	Delhi	http://example.org/ontology/SC/rosselltechsys_az-company-inst	Rossell Techsys Inc	18
+http://example.org/ontology/SC/Florida-State	Florida	http://example.org/ontology/SC/halkeyroberts_dhs-company-inst	Halkey-Roberts Corporation	30
+http://example.org/ontology/SC/France-State	France	http://example.org/ontology/SC/oxfordlasers_mskg-company-inst	Oxford Lasers	15
+http://example.org/ontology/SC/Fujian-State	Fujian	http://example.org/ontology/SC/innovacera_mskg-company-inst	Xiamen Innovacera Advanced Materials Co., Ltd	19
+http://example.org/ontology/SC/Georgia-State	Georgia	http://example.org/ontology/SC/fellfab_dhs-company-inst	Fellfab	60
+http://example.org/ontology/SC/Guangdong-State	Guangdong	http://example.org/ontology/SC/hkmould-fy_mskg-company-inst	Hong Kong Mould Manufacturing of Canada Ltd.	13
+http://example.org/ontology/SC/Guja-State	Guja	http://example.org/ontology/SC/bc-instruments_mskg-company-inst	b.c. instruments	9
+http://example.org/ontology/SC/Hawaii-State	Hawaii	http://example.org/ontology/SC/eddangmachineworks_dhs-company-inst	Ed Dang Machine Works, Inc.	19
+http://example.org/ontology/SC/Hebei-State	Hebei	http://example.org/ontology/SC/panya_mskg-company-inst	Tianjin Panyam Garden & Horticultural Products Co., Ltd.	48
+http://example.org/ontology/SC/Idaho-State	Idaho	http://example.org/ontology/SC/cygnusaero_dhs-company-inst	Cygnus, Inc.	14
+http://example.org/ontology/SC/Illinois-State	Illinois	http://example.org/ontology/SC/cornellforge_dhs-company-inst	Cornell Forge	113
+http://example.org/ontology/SC/Ind-State	Ind	http://example.org/ontology/SC/nitekmedical_az-company-inst	Nitek Medical	10
+http://example.org/ontology/SC/India-State	India	http://example.org/ontology/SC/aerostarmfg_mskg-company-inst	Aerostar Manufacturing	19
+http://example.org/ontology/SC/Indiana-State	Indiana	http://example.org/ontology/SC/hydstm_dhs-company-inst	Hydronic & Steam Equipment Co., Inc.	118
+http://example.org/ontology/SC/Iowa-State	Iowa	http://example.org/ontology/SC/huffmanwelding_dhs-company-inst	Huffman Welding & Machine, Inc.	39
+http://example.org/ontology/SC/Kansas-State	Kansas	http://example.org/ontology/SC/kmtwaterjet_dhs-company-inst	KMT Waterjet Systems	22
+http://example.org/ontology/SC/Kansas-State	Kansas	http://example.org/ontology/SC/nwpipe_dhs-company-inst	Northwest Pipe Company	22
+http://example.org/ontology/SC/Kentucky-State	Kentucky	http://example.org/ontology/SC/mid-park_dhs-company-inst	Mid-Park, Inc.	24
+http://example.org/ontology/SC/Louisiana-State	Louisiana	http://example.org/ontology/SC/oilstates_dhs-company-inst	Oil States Industries, Inc.	31
+http://example.org/ontology/SC/Maine-State	Maine	http://example.org/ontology/SC/howardtool_mskg-company-inst	Howard Tool Company, Inc.	25
+http://example.org/ontology/SC/Malaysia-State	Malaysia	http://example.org/ontology/SC/kraiburg-tpe_mskg-company-inst	kraiburg tpe gmbh & co. kg	15
+http://example.org/ontology/SC/Maryland-State	Maryland	http://example.org/ontology/SC/laico_mskg-company-inst	LAI International	15
+http://example.org/ontology/SC/Massachusetts-State	Massachusetts	http://example.org/ontology/SC/commercialgear_mskg-company-inst	Commercial Gear & Sprocket Company	26
+http://example.org/ontology/SC/Michigan-State	Michigan	http://example.org/ontology/SC/amhi_dhs-company-inst	American Material Handling, Inc.	38
+http://example.org/ontology/SC/Minnesota-State	Minnesota	http://example.org/ontology/SC/jmlfabrication_mskg-company-inst	JML Fabrication	39
+http://example.org/ontology/SC/Mississippi-State	Mississippi	http://example.org/ontology/SC/jpm-ms_dhs-company-inst	JPM of Mississippi	18
+http://example.org/ontology/SC/Missouri-State	Missouri	http://example.org/ontology/SC/polyfabplastics_mskg-company-inst	Polyfab Plastics & Supply, Inc.	32
+http://example.org/ontology/SC/Montana-State	Montana	http://example.org/ontology/SC/imperiumengineering_mskg-company-inst	Imperium Tool & Instrument, Inc.	18
+http://example.org/ontology/SC/Nebraska-State	Nebraska	http://example.org/ontology/SC/lincolnindustries_dhs-company-inst	Lincoln Industries	21
+http://example.org/ontology/SC/Nevada-State	Nevada	http://example.org/ontology/SC/additivemanufacturingllc_mskg-company-inst	Additive Manufacturing LLC	19
+http://example.org/ontology/SC/New%20Hampshire-State	New Hampshire	http://example.org/ontology/SC/cmprecisiontech_mskg-company-inst	C&M Precision Tech	54
+http://example.org/ontology/SC/New%20Jersey-State	New Jersey	http://example.org/ontology/SC/morengmetal_mskg-company-inst	Moreng Metal Products	26
+http://example.org/ontology/SC/New%20Mexico-State	New Mexico	http://example.org/ontology/SC/agstech_mskg-company-inst	AGS-Tech, Inc.	62
+http://example.org/ontology/SC/New%20York-State	New York	http://example.org/ontology/SC/mediray_mskg-company-inst	Medi-Ray, Inc.	25
+http://example.org/ontology/SC/North%20Carolina-State	North Carolina	http://example.org/ontology/SC/moen_dhs-company-inst	Moen	24
+http://example.org/ontology/SC/North%20Dakota-State	North Dakota	http://example.org/ontology/SC/gpk-fargo_dhs-company-inst	GPK Products, Inc.	10
+http://example.org/ontology/SC/Ohio-State	Ohio	http://example.org/ontology/SC/mcneilindustries_mskg-company-inst	McNeil Industries	51
+http://example.org/ontology/SC/Oklahoma-State	Oklahoma	http://example.org/ontology/SC/inservusa_dhs-company-inst	Inserv Integrated Service Company	27
+http://example.org/ontology/SC/Oregon-State	Oregon	http://example.org/ontology/SC/fuelsafe_mskg-company-inst	Fuel Safe Systems	40
+http://example.org/ontology/SC/Pennsylvania-State	Pennsylvania	http://example.org/ontology/SC/comtecmfg_mskg-company-inst	Comtec MFG, LLC	57
+http://example.org/ontology/SC/Qro-State	Qro	http://example.org/ontology/SC/lamltd_mskg-company-inst	London Automotive & Manufacturing Ltd	2
+http://example.org/ontology/SC/QuerÃ%C2%83Â%C2%83Ã%C2%82Â%C2%83Ã%C2%83Â%C2%82Ã%C2%82Â%C2%83Ã%C2%83Â%C2%83Ã%C2%82Â%C2%82Ã%C2%83Â%C2%82Ã%C2%82Â£Ã%C2%83Â%C2%83Ã%C2%82Â%C2%83Ã%C2%83Â%C2%82Ã%C2%82Â%C2%82Ã%C2%83Â%C2%83Ã%C2%82Â%C2%82Ã%C2%83Â%C2%82Ã%C2%82Â©Taro-State	QuerÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ£ÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂ©Taro	http://example.org/ontology/SC/centracore_mskg-company-inst	Centracore, LLC	8
+http://example.org/ontology/SC/Rhode%20Island-State	Rhode Island	http://example.org/ontology/SC/pilgrimaerospace_az-company-inst	Pilgrim Aerospace Fasteners	11
+http://example.org/ontology/SC/Singapore-State	Singapore	http://example.org/ontology/SC/enbigroup_mskg-company-inst	Enbi Group	17
+http://example.org/ontology/SC/South%20Carolina-State	South Carolina	http://example.org/ontology/SC/hoke_dhs-company-inst	Hoke	22
+http://example.org/ontology/SC/South%20Dakota-State	South Dakota	http://example.org/ontology/SC/appliedeng_dhs-company-inst	Applied Engineering, Inc.	19
+http://example.org/ontology/SC/Sp-State	Sp	http://example.org/ontology/SC/espas-inc_mskg-company-inst	espas, inc.	3
+http://example.org/ontology/SC/Surrey-State	Surrey	http://example.org/ontology/SC/amtechsystems_az-company-inst	Amtech Systems, Inc.	13
+http://example.org/ontology/SC/Tamil%20Nadu-State	Tamil Nadu	http://example.org/ontology/SC/flex_mskg-company-inst	Flex Ltd.	69
+http://example.org/ontology/SC/Tennessee-State	Tennessee	http://example.org/ontology/SC/globalthermoforming_az-company-inst	Global Thermoforming, Inc.	28
+http://example.org/ontology/SC/Texas-State	Texas	http://example.org/ontology/SC/aaatech_dhs-company-inst	AAA Technology and Specialties Co., Inc.	63
+http://example.org/ontology/SC/Tun-State	Tun	http://example.org/ontology/SC/icam_mskg-company-inst	ICAM Technologies Corporation	12
+http://example.org/ontology/SC/Ut.-State	Ut.	http://example.org/ontology/SC/actaero_mskg-company-inst	ACT Aerospace	10
+http://example.org/ontology/SC/Utah-State	Utah	http://example.org/ontology/SC/eatonmetal_dhs-company-inst	Eaton Metal Products	44
+http://example.org/ontology/SC/Vermont-State	Vermont	http://example.org/ontology/SC/camdevelopment_mskg-company-inst	Cam Development & Micro Components, Inc.	4
+http://example.org/ontology/SC/Virginia-State	Virginia	http://example.org/ontology/SC/kosmomachine_mskg-company-inst	Kosmo Machine, Inc.	19
+http://example.org/ontology/SC/Virginia-State	Virginia	http://example.org/ontology/SC/leonardo_az-company-inst	Leonardo Electronics US Inc.	19
+http://example.org/ontology/SC/Washington-State	Washington	http://example.org/ontology/SC/pentzcastsolutions_mskg-company-inst	Pentz Cast Solutions	31
+http://example.org/ontology/SC/Wisconsin-State	Wisconsin	http://example.org/ontology/SC/genmet_dhs-company-inst	Genmet Corp.	62
+http://example.org/ontology/SC/Wyoming-State	Wyoming	http://example.org/ontology/SC/lnh_dhs-company-inst	L&H Industrial	36
+Total rows output: 73

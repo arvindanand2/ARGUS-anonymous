@@ -1,0 +1,3 @@
+manufacturer	label	employees
+http://example.org/ontology/SC/onsemi_az-company-inst	Onsemi	30100
+Total rows output: 1

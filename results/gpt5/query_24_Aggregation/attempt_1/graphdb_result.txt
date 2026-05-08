@@ -1,0 +1,34 @@
+state	stateLabel	totalEmployees
+http://example.org/ontology/SC/Alabama-State	Alabama	16
+http://example.org/ontology/SC/Arizona-State	Arizona	117538
+http://example.org/ontology/SC/California-State	California	224
+http://example.org/ontology/SC/Illinois-State	Illinois	213
+http://example.org/ontology/SC/Indiana-State	Indiana	3
+http://example.org/ontology/SC/Iowa-State	Iowa	65
+http://example.org/ontology/SC/Kansas-State	Kansas	180
+http://example.org/ontology/SC/Karnataka-State	Karnataka	3
+http://example.org/ontology/SC/Kentucky-State	Kentucky	1
+http://example.org/ontology/SC/Louisiana-State	Louisiana	6
+http://example.org/ontology/SC/Maine-State	Maine	6690
+http://example.org/ontology/SC/Maryland-State	Maryland	617
+http://example.org/ontology/SC/Massachusetts-State	Massachusetts	23000
+http://example.org/ontology/SC/Minnesota-State	Minnesota	6006
+http://example.org/ontology/SC/Missouri-State	Missouri	90
+http://example.org/ontology/SC/Nebraska-State	Nebraska	300
+http://example.org/ontology/SC/Nevada-State	Nevada	1074
+http://example.org/ontology/SC/New%20Hampshire-State	New Hampshire	11
+http://example.org/ontology/SC/New%20Jersey-State	New Jersey	70
+http://example.org/ontology/SC/New%20Mexico-State	New Mexico	13
+http://example.org/ontology/SC/Ohio-State	Ohio	2
+http://example.org/ontology/SC/Oregon-State	Oregon	112
+http://example.org/ontology/SC/South%20Dakota-State	South Dakota	42
+http://example.org/ontology/SC/Tamil%20Nadu-State	Tamil Nadu	74
+http://example.org/ontology/SC/Tennessee-State	Tennessee	117
+http://example.org/ontology/SC/Texas-State	Texas	203
+http://example.org/ontology/SC/Ukraine-State	Ukraine	30
+http://example.org/ontology/SC/Utah-State	Utah	38
+http://example.org/ontology/SC/Virginia-State	Virginia	99
+http://example.org/ontology/SC/Washington-State	Washington	522
+http://example.org/ontology/SC/Wc1E%207Bt,%20Uk-State	Wc1E 7Bt, Uk	15
+http://example.org/ontology/SC/Wisconsin-State	Wisconsin	6
+Total rows output: 32

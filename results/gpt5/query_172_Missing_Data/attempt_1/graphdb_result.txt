@@ -1,0 +1,127 @@
+manufacturer	manufacturerLabel	site
+http://example.org/ontology/SC/accuspecmachine_mskg-company-inst	Accu-Spec Machine Products	http://example.org/ontology/SC/accuspecmachine_mskg-site-Gastonia-1600.0
+http://example.org/ontology/SC/bc-instruments_mskg-company-inst	b.c. instruments	http://example.org/ontology/SC/bc-instruments_mskg-site-Anand-388121.0
+http://example.org/ontology/SC/bstglobal_mskg-company-inst	BST Global	http://example.org/ontology/SC/bstglobal_mskg-site-Singapore-49213.0
+http://example.org/ontology/SC/henryusa_mskg-company-inst	Henry Repeating Arms	http://example.org/ontology/SC/henryusa_mskg-site-Fuerth-90763.0
+http://example.org/ontology/SC/innovacera_mskg-company-inst	Xiamen Innovacera Advanced Materials Co., Ltd	http://example.org/ontology/SC/innovacera_mskg-site-Xiamen-361006.0
+http://example.org/ontology/SC/kraiburg-tpe_mskg-company-inst	kraiburg tpe gmbh & co. kg	http://example.org/ontology/SC/kraiburg-tpe_mskg-site-Selangor-68100.0
+http://example.org/ontology/SC/rapiddirect_mskg-company-inst	Rapid Direct, Inc.	http://example.org/ontology/SC/rapiddirect_mskg-site-Shenzhen-518104.0
+http://example.org/ontology/SC/smart-sourcing_mskg-company-inst	Smart Sourcing, Inc.	http://example.org/ontology/SC/smart-sourcing_mskg-site-Ningbo-315040.0
+http://example.org/ontology/SC/smtnet_mskg-company-inst	Qinyi Electronics Co., Ltd	http://example.org/ontology/SC/smtnet_mskg-site-Shenzhen-518104.0
+http://example.org/ontology/SC/wintec-machining_mskg-company-inst	Wintec Precision Machining Co., Ltd	http://example.org/ontology/SC/wintec-machining_mskg-site-Shenzhen-518106.0
+http://example.org/ontology/SC/power-electronics_az-company-inst	Power Electronics	http://example.org/ontology/SC/power-electronics_az-site-Tlalnepantla-35330
+http://example.org/ontology/SC/pilgrimaerospace_az-company-inst	Pilgrim Aerospace Fasteners	http://example.org/ontology/SC/pilgrimaerospace_az-site-Providence-2906
+http://example.org/ontology/SC/moveras_az-company-inst	Moveras	http://example.org/ontology/SC/moveras_az-site-Salem-3079
+http://example.org/ontology/SC/pof-usa_az-company-inst	Pof-Usa	http://example.org/ontology/SC/pof-usa_az-site-Kyiv-1054
+http://example.org/ontology/SC/elitesolarsystems_az-company-inst	Elite Solar Systems, Inc.	http://example.org/ontology/SC/elitesolarsystems_az-site-Gardena-90248-2304
+http://example.org/ontology/SC/cwst_az-company-inst	Curtiss-Wright Surface Technologies	http://example.org/ontology/SC/cwst_az-site-Wilmington-1887
+http://example.org/ontology/SC/chromalloy_az-company-inst	Chromalloy	http://example.org/ontology/SC/chromalloy_az-site-Windsor-6095
+http://example.org/ontology/SC/bearcatpumps_az-company-inst	Bearcat Pumps	http://example.org/ontology/SC/bearcatpumps_az-site-Lanham-20706-4407
+http://example.org/ontology/SC/clarios_az-company-inst	Clarios	http://example.org/ontology/SC/clarios_az-site-Glendale-53209-4408
+http://example.org/ontology/SC/calgoncarbon_az-company-inst	Calgoncarbon	http://example.org/ontology/SC/calgoncarbon_az-site-SaoPaulo-04101-300
+http://example.org/ontology/SC/asml_az-company-inst	Asml	http://example.org/ontology/SC/asml_az-site-Westbrook-4092
+http://example.org/ontology/SC/airproducts_az-company-inst	Airproducts	http://example.org/ontology/SC/airproducts_az-site-SÃ%C2%83Â%C2%83Ã%C2%82Â%C2%83Ã%C2%83Â%C2%82Ã%C2%82Â%C2%83Ã%C2%83Â%C2%83Ã%C2%82Â%C2%82Ã%C2%83Â%C2%82Ã%C2%82Â£Ã%C2%83Â%C2%83Ã%C2%82Â%C2%83Ã%C2%83Â%C2%82Ã%C2%82Â%C2%86Ã%C2%83Â%C2%83Ã%C2%82Â%C2%82Ã%C2%83Â%C2%82Ã%C2%82Â%C2%92oPaulo-05000-903
+http://example.org/ontology/SC/amtechsystems_az-company-inst	Amtech Systems, Inc.	http://example.org/ontology/SC/amtechsystems_az-site-AshVale-GU12%205RT
+http://example.org/ontology/SC/dermspectra_az-company-inst	Dermspectra	http://example.org/ontology/SC/dermspectra_az-site-Portsmouth-3801
+http://example.org/ontology/SC/inteplast_az-company-inst	Inteplast Group	http://example.org/ontology/SC/inteplast_az-site-Livingston-7039
+http://example.org/ontology/SC/rosselltechsys_az-company-inst	Rossell Techsys Inc	http://example.org/ontology/SC/rosselltechsys_az-site-NewDelhi-110001
+http://example.org/ontology/SC/optilab_az-company-inst	Optilab	http://example.org/ontology/SC/optilab_az-site-Suzhou-215122
+http://example.org/ontology/SC/pxg_az-company-inst	Pxg	http://example.org/ontology/SC/pxg_az-site-MasonCity-50401-1576
+http://example.org/ontology/SC/nsaero_az-company-inst	Northstar Aerospace	http://example.org/ontology/SC/nsaero_az-site-BedfordPark-60638-6106
+http://example.org/ontology/SC/forms-surfaces_az-company-inst	Forms+Surfaces	http://example.org/ontology/SC/forms-surfaces_az-site-London-WC1E%207BT
+http://example.org/ontology/SC/lasercomponents_az-company-inst	Lasercomponents	http://example.org/ontology/SC/lasercomponents_az-site-Bedford-3110
+http://example.org/ontology/SC/medtronic_az-company-inst	Medtronic	http://example.org/ontology/SC/medtronic_az-site-Minneapolis-55432-5604
+http://example.org/ontology/SC/taseglobal_az-company-inst	Tase Global	http://example.org/ontology/SC/taseglobal_az-site-Chennai-602%20105
+http://example.org/ontology/SC/viasat_az-company-inst	Viasat	http://example.org/ontology/SC/viasat_az-site-SaltLakeCity-84114-6751
+http://example.org/ontology/SC/dopsys_az-company-inst	Doppler Systems, LLC	http://example.org/ontology/SC/dopsys_az-site-Bangalore-560044
+http://example.org/ontology/SC/mtdparts_d&b-company-inst	mtdparts	http://example.org/ontology/SC/mtdparts_d&b-site-Nogales-85621-3554
+http://example.org/ontology/SC/mtdparts_d&b-company-inst	mtdparts	http://example.org/ontology/SC/mtdparts_d&b-site-Tempe-85284-2938
+http://example.org/ontology/SC/mtdparts_d&b-company-inst	mtdparts	http://example.org/ontology/SC/mtdparts_d&b-site-Tucson-85756-9188
+http://example.org/ontology/SC/nameplatedistribution_d&b-company-inst	Nameplate Distribution, Inc.	http://example.org/ontology/SC/nameplatedistribution_d&b-site-Phoenix-85017-5513
+http://example.org/ontology/SC/laserspecialists_d&b-company-inst	Laser Specialists of AZ	http://example.org/ontology/SC/laserspecialists_d&b-site-Gilbert-85295-0761
+http://example.org/ontology/SC/orbitalsciencesllc_d&b-company-inst	Orbital Sciences LLC	http://example.org/ontology/SC/orbitalsciencesllc_d&b-site-Chandler-85286-6615
+http://example.org/ontology/SC/ninaconstructionsupply_d&b-company-inst	Nina Construction Supply	http://example.org/ontology/SC/ninaconstructionsupply_d&b-site-Avondale-85323-1208
+http://example.org/ontology/SC/otcindustrial_d&b-company-inst	OTC Industrial Technologies	http://example.org/ontology/SC/otcindustrial_d&b-site-Tucson-85705-2952
+http://example.org/ontology/SC/pbfmfg_d&b-company-inst	PBF Manufacturing Company, Inc.	http://example.org/ontology/SC/pbfmfg_d&b-site-Tucson-85705-6438
+http://example.org/ontology/SC/oldcastleinfrastructure_d&b-company-inst	oldcastleinfrastructure	http://example.org/ontology/SC/oldcastleinfrastructure_d&b-site-Phoenix-85019
+http://example.org/ontology/SC/niagarawater_d&b-company-inst	Niagara Bottling	http://example.org/ontology/SC/niagarawater_d&b-site-Phoenix-85043-3427
+http://example.org/ontology/SC/phoenixdroneservice_d&b-company-inst	Phoenix Drone Service	http://example.org/ontology/SC/phoenixdroneservice_d&b-site-Phoenix-85044-6811
+http://example.org/ontology/SC/plasticsgeneral_d&b-company-inst	Plastics General Polymers	http://example.org/ontology/SC/plasticsgeneral_d&b-site-Chandler-85226-4472
+http://example.org/ontology/SC/pathogendx_d&b-company-inst	PathogenDx	http://example.org/ontology/SC/pathogendx_d&b-site-Tucson-85260-5957
+http://example.org/ontology/SC/ringtech_d&b-company-inst	Ringtech	http://example.org/ontology/SC/ringtech_d&b-site-Avondale-85392-4242
+http://example.org/ontology/SC/claytonhomes_d&b-company-inst	Clayton Homes	http://example.org/ontology/SC/claytonhomes_d&b-site-Snowflake-85937-5246
+http://example.org/ontology/SC/campbellredimix_d&b-company-inst	Campbell Redi-Mix Inc.	http://example.org/ontology/SC/campbellredimix_d&b-site-Kingman-86401-6784
+http://example.org/ontology/SC/calportland_d&b-company-inst	CalPortland	http://example.org/ontology/SC/calportland_d&b-site-Mesa-85215-9702
+http://example.org/ontology/SC/damselindefense_d&b-company-inst	Damsel in Defense	http://example.org/ontology/SC/damselindefense_d&b-site-Hereford-85615-8437
+http://example.org/ontology/SC/desertsignsaz_d&b-company-inst	Desert Signs	http://example.org/ontology/SC/desertsignsaz_d&b-site-Yuma-85365-2742
+http://example.org/ontology/SC/dunbarstoneinc_d&b-company-inst	Dunbar Stone Company	http://example.org/ontology/SC/dunbarstoneinc_d&b-site-ChinoValley-86323
+http://example.org/ontology/SC/entegris_d&b-company-inst	Entegris	http://example.org/ontology/SC/entegris_d&b-site-Tempe-85281-1495
+http://example.org/ontology/SC/dm-fab_d&b-company-inst	Diversified Metal Fabrication LLC	http://example.org/ontology/SC/dm-fab_d&b-site-Phoenix-85048-1822
+http://example.org/ontology/SC/edgewoodlumber_d&b-company-inst	Edgewood Lumber and Sawmill LLC	http://example.org/ontology/SC/edgewoodlumber_d&b-site-Mesa-85204-3824
+http://example.org/ontology/SC/everbrite_d&b-company-inst	Everbrite	http://example.org/ontology/SC/everbrite_d&b-site-Phoenix-85040-3728
+http://example.org/ontology/SC/fedex_d&b-company-inst	fedex	http://example.org/ontology/SC/fedex_d&b-site-Phoenix-85004-2188
+http://example.org/ontology/SC/floratech_d&b-company-inst	Floratech	http://example.org/ontology/SC/floratech_d&b-site-Buckeye-85326-5111
+http://example.org/ontology/SC/floratech_d&b-company-inst	Floratech	http://example.org/ontology/SC/floratech_d&b-site-Gilbert-85233-2238
+http://example.org/ontology/SC/fertizona_d&b-company-inst	Fertizona	http://example.org/ontology/SC/fertizona_d&b-site-Waddell-85355
+http://example.org/ontology/SC/globalsignworks_d&b-company-inst	Global Sign Works LLC	http://example.org/ontology/SC/globalsignworks_d&b-site-Peoria-85383-2634
+http://example.org/ontology/SC/fleetwest_d&b-company-inst	Fleetwest	http://example.org/ontology/SC/fleetwest_d&b-site-Tempe-85284-1328
+http://example.org/ontology/SC/hallofframes_d&b-company-inst	hallofframes	http://example.org/ontology/SC/hallofframes_d&b-site-Gilbert-85297-2008
+http://example.org/ontology/SC/fryfab_d&b-company-inst	Fry Fabrications	http://example.org/ontology/SC/fryfab_d&b-site-Tempe-85281-4383
+http://example.org/ontology/SC/fiestacanning_d&b-company-inst	Fiesta Canning	http://example.org/ontology/SC/fiestacanning_d&b-site-McNeal-85617-9513
+http://example.org/ontology/SC/firestik_d&b-company-inst	Firestik Antenna Company	http://example.org/ontology/SC/firestik_d&b-site-Tucson-85711-1121
+http://example.org/ontology/SC/evoqua_d&b-company-inst	evoqua	http://example.org/ontology/SC/evoqua_d&b-site-Mesa-85202-1885
+http://example.org/ontology/SC/jmeagle_d&b-company-inst	JM Eagle	http://example.org/ontology/SC/jmeagle_d&b-site-Phoenix-85023-5020
+http://example.org/ontology/SC/hummingbirdmarket_d&b-company-inst	Hummingbird Market	http://example.org/ontology/SC/hummingbirdmarket_d&b-site-Tucson-85718-2213
+http://example.org/ontology/SC/hexiussemi_d&b-company-inst	Hexius Semiconductor	http://example.org/ontology/SC/hexiussemi_d&b-site-Tempe-85282-7382
+http://example.org/ontology/SC/kalilbottling_d&b-company-inst	Kalil Bottling Co.	http://example.org/ontology/SC/kalilbottling_d&b-site-Flagstaff-86001-8746
+http://example.org/ontology/SC/internationalpaper_d&b-company-inst	internationalpaper	http://example.org/ontology/SC/internationalpaper_d&b-site-Phoenix-85034-2714
+http://example.org/ontology/SC/internationalpaper_d&b-company-inst	internationalpaper	http://example.org/ontology/SC/internationalpaper_d&b-site-Tolleson-85353-9256
+http://example.org/ontology/SC/internationalpaper_d&b-company-inst	internationalpaper	http://example.org/ontology/SC/internationalpaper_d&b-site-Nogales-85034-2719
+http://example.org/ontology/SC/josesheetmetal_d&b-company-inst	Jose's Sheet Metal	http://example.org/ontology/SC/josesheetmetal_d&b-site-Mesa-85210-1623
+http://example.org/ontology/SC/corporate_d&b-company-inst	Hanger, Inc.	http://example.org/ontology/SC/corporate_d&b-site-Tucson-85704-1196
+http://example.org/ontology/SC/corporate_d&b-company-inst	Hanger, Inc.	http://example.org/ontology/SC/corporate_d&b-site-LakeHavasuCity-86403-5729
+http://example.org/ontology/SC/us_d&b-company-inst	us.pipglobal	http://example.org/ontology/SC/us_d&b-site-Scottsdale-85254-6302
+http://example.org/ontology/SC/us_d&b-company-inst	us.gsk	http://example.org/ontology/SC/us_d&b-site-Scottsdale-85254-6302
+http://example.org/ontology/SC/us_d&b-company-inst	Proteor	http://example.org/ontology/SC/us_d&b-site-Scottsdale-85254-6302
+http://example.org/ontology/SC/us_d&b-company-inst	Procter & Gamble	http://example.org/ontology/SC/us_d&b-site-Scottsdale-85254-6302
+http://example.org/ontology/SC/us_d&b-company-inst	us.pipglobal	http://example.org/ontology/SC/us_d&b-site-Chandler-85249-3865
+http://example.org/ontology/SC/us_d&b-company-inst	us.gsk	http://example.org/ontology/SC/us_d&b-site-Chandler-85249-3865
+http://example.org/ontology/SC/us_d&b-company-inst	Proteor	http://example.org/ontology/SC/us_d&b-site-Chandler-85249-3865
+http://example.org/ontology/SC/us_d&b-company-inst	Procter & Gamble	http://example.org/ontology/SC/us_d&b-site-Chandler-85249-3865
+http://example.org/ontology/SC/us_d&b-company-inst	us.pipglobal	http://example.org/ontology/SC/us_d&b-site-Scottsdale-85043-6108
+http://example.org/ontology/SC/us_d&b-company-inst	us.gsk	http://example.org/ontology/SC/us_d&b-site-Scottsdale-85043-6108
+http://example.org/ontology/SC/us_d&b-company-inst	Proteor	http://example.org/ontology/SC/us_d&b-site-Scottsdale-85043-6108
+http://example.org/ontology/SC/us_d&b-company-inst	Procter & Gamble	http://example.org/ontology/SC/us_d&b-site-Scottsdale-85043-6108
+http://example.org/ontology/SC/americanshuttersllc_d&b-company-inst	American Shutters LLC	http://example.org/ontology/SC/americanshuttersllc_d&b-site-Mesa-85202-6412
+http://example.org/ontology/SC/advantageaero_d&b-company-inst	Advantage Aerospace, LLC	http://example.org/ontology/SC/advantageaero_d&b-site-Chandler-85225-1112
+http://example.org/ontology/SC/airgas_d&b-company-inst	airgas	http://example.org/ontology/SC/airgas_d&b-site-Yuma-85365-2218
+http://example.org/ontology/SC/airgas_d&b-company-inst	airgas	http://example.org/ontology/SC/airgas_d&b-site-Tucson-85747-9139
+http://example.org/ontology/SC/aeopowersports_d&b-company-inst	aeopowersports	http://example.org/ontology/SC/aeopowersports_d&b-site-Mesa-85215-9772
+http://example.org/ontology/SC/ammoinc_d&b-company-inst	Ammo, Inc.	http://example.org/ontology/SC/ammoinc_d&b-site-Payson-85541-3524
+http://example.org/ontology/SC/usa_d&b-company-inst	usa.philips	http://example.org/ontology/SC/usa_d&b-site-Phoenix-85034-6403
+http://example.org/ontology/SC/aafintl_d&b-company-inst	American Air Filter International	http://example.org/ontology/SC/aafintl_d&b-site-Tucson-85714-1641
+http://example.org/ontology/SC/azbanners_d&b-company-inst	AZ Banners	http://example.org/ontology/SC/azbanners_d&b-site-Phoenix-85021-2432
+http://example.org/ontology/SC/artisticstairs-us_d&b-company-inst	Artistic Stairs	http://example.org/ontology/SC/artisticstairs-us_d&b-site-Tucson-85745-1235
+http://example.org/ontology/SC/azcustomcoatings_d&b-company-inst	AZ Custom Coatings	http://example.org/ontology/SC/azcustomcoatings_d&b-site-Phoenix-85040-2808
+http://example.org/ontology/SC/ballardtruss_d&b-company-inst	Ballard Truss	http://example.org/ontology/SC/ballardtruss_d&b-site-Mesa-85210-6106
+http://example.org/ontology/SC/ballardtruss_d&b-company-inst	Ballard Truss	http://example.org/ontology/SC/ballardtruss_d&b-site-Eloy-85131-2233
+http://example.org/ontology/SC/bluechipsignworks_d&b-company-inst	Blue Chip Signworks	http://example.org/ontology/SC/bluechipsignworks_d&b-site-Tempe-85284-3320
+http://example.org/ontology/SC/badgermeter_d&b-company-inst	badgermeter	http://example.org/ontology/SC/badgermeter_d&b-site-Nogales-85621-4232
+http://example.org/ontology/SC/bannerhealth_d&b-company-inst	Banner Health	http://example.org/ontology/SC/bannerhealth_d&b-site-Mesa-85206-1750
+http://example.org/ontology/SC/aztecblindsandshutters_d&b-company-inst	Aztec Blinds and Shutters	http://example.org/ontology/SC/aztecblindsandshutters_d&b-site-Tucson-85705-5276
+http://example.org/ontology/SC/azmetromix_d&b-company-inst	Arizona Metro Mix	http://example.org/ontology/SC/azmetromix_d&b-site-Mesa-85215-9112
+http://example.org/ontology/SC/coca-colacompany_d&b-company-inst	Coca-Cola Company	http://example.org/ontology/SC/coca-colacompany_d&b-site-HuachucaCity-85616-9659
+http://example.org/ontology/SC/coca-colacompany_d&b-company-inst	Coca-Cola Company	http://example.org/ontology/SC/coca-colacompany_d&b-site-Yuma-85365-2001
+http://example.org/ontology/SC/cabinetcoatings_d&b-company-inst	Cabinet Coatings of America	http://example.org/ontology/SC/cabinetcoatings_d&b-site-Glendale-85301-7572
+http://example.org/ontology/SC/caterpillar_d&b-company-inst	caterpillar	http://example.org/ontology/SC/caterpillar_d&b-site-GreenValley-85745-3601
+http://example.org/ontology/SC/max-11_d&b-company-inst	Lage Manufacturing	http://example.org/ontology/SC/max-11_d&b-site-Mesa-85204
+http://example.org/ontology/SC/aztshirts_d&b-company-inst	Abiding Impression Screen Printing & Embroidery	http://example.org/ontology/SC/aztshirts_d&b-site-ArizonaCity-85123-8655
+http://example.org/ontology/SC/cycloneclean_d&b-company-inst	Cyclone Technology	http://example.org/ontology/SC/cycloneclean_d&b-site-Phoenix-85034-6719
+http://example.org/ontology/SC/sleepez_d&b-company-inst	Sleep EZ	http://example.org/ontology/SC/sleepez_d&b-site-Glendale-85306-3619
+http://example.org/ontology/SC/spectrumplastics_d&b-company-inst	spectrumplastics	http://example.org/ontology/SC/spectrumplastics_d&b-site-Nogales-85621-4505
+http://example.org/ontology/SC/flowersfoods_d&b-company-inst	Flowers Foods	http://example.org/ontology/SC/flowersfoods_d&b-site-Chandler-85226-2436
+http://example.org/ontology/SC/flowersfoods_d&b-company-inst	Flowers Foods	http://example.org/ontology/SC/flowersfoods_d&b-site-Tucson-85713-4895
+http://example.org/ontology/SC/microchip_d&b-company-inst	Microchip Technology Inc.	http://example.org/ontology/SC/microchip_d&b-site-Tempe-85281-6922
+http://example.org/ontology/SC/microchip_d&b-company-inst	Microchip Technology Inc.	http://example.org/ontology/SC/microchip_d&b-site-Tucson-85281-6918
+http://example.org/ontology/SC/infineon_d&b-company-inst	www-blue.infineon	http://example.org/ontology/SC/infineon_d&b-site-Chandler-85286-8458
+Total rows output: 125

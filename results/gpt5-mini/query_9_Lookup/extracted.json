@@ -1,0 +1,62 @@
+{
+  "clauses": [
+    {
+      "type": "spo",
+      "subject_hint": "cities",
+      "connective": "AND",
+      "filter": {
+        "op": "on",
+        "value": "San ",
+        "unit": "",
+        "min": null,
+        "max": null
+      },
+      "relation_hint": "name contains",
+      "object_hint": "San "
+    },
+    {
+      "type": "spo",
+      "subject_hint": "cities",
+      "connective": "AND",
+      "relation_hint": "located in",
+      "object_hint": "states"
+    },
+    {
+      "type": "spo",
+      "subject_hint": "states",
+      "connective": "IMPLIED",
+      "relation_hint": "has name"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "Silver",
+      "iri": "http://example.org/ontology/SC/SilverProcessingCapability"
+    },
+    {
+      "label": "Sand Blasting",
+      "iri": "http://example.org/ontology/SC/SandBlastingCapability"
+    },
+    {
+      "label": "Belt Sanding",
+      "iri": "http://example.org/ontology/SC/BeltSandingCapability"
+    },
+    {
+      "label": "Sintering",
+      "iri": "http://example.org/ontology/SC/SinteringCapability"
+    },
+    {
+      "label": "BABA",
+      "iri": "http://example.org/ontology/SC/BABA"
+    },
+    {
+      "label": "Silicone",
+      "iri": "http://example.org/ontology/SC/SiliconeProcessingCapability"
+    },
+    {
+      "label": "Submerged Arc Welding",
+      "iri": "http://example.org/ontology/SC/SubmergedArcWeldingCapability"
+    }
+  ]
+}

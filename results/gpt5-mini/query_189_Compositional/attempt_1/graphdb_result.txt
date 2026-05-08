@@ -1,0 +1,110 @@
+cityLabel	avgEmployeeCount
+Mesa	0.0
+Tucson	0.0
+Detroit Lakes	0.0
+Phoenix	0.0
+Gilbert	0.0
+Lafayette	0.0
+Louisville	0.0
+Northbrook	0.0
+Nogales	0.0
+Paradise Valley	0.0
+Stanton	0.0
+Cerritos	0.0
+Duson	0.0
+Santa Ana	0.0
+Kanchipuram	0.0
+Horicon	0.0
+Tempe	0.0
+Tolleson	0.0
+Stanfield	0.0
+Cedarburg	0.0
+Du Quoin	0.0
+Birmingham	0.0
+Chandler	0.0
+West Sacramento	0.0
+Elkhorn	0.0
+Prescott Valley	0.0
+Liberty Lake	0.0
+Camp Verde	0.0
+Sunnyvale	0.0
+Paramount	0.0
+Indianapolis	0.0
+Scottsdale	0.0
+Dewey	0.0
+Lavergne	0.0
+Pasco	0.0
+Gardena	0.0
+Clifton	0.0
+Surprise	0.0
+Clarkdale	0.0
+Lynchburg	0.0
+St George	0.0
+Lanham	0.0
+Greenville	0.0
+Kingman	0.0
+Cleveland	0.0
+Flagstaff	0.0
+Carefree	0.0
+Apache Junction	0.0
+Seattle	0.0
+Safford	0.0
+Marana	0.0
+Salem	0.0
+Maryland Heights	0.0
+West Jordan	0.0
+Forest Grove	0.0
+Fort Worth	0.0
+Sacramento	0.0
+Louis	0.0
+London	0.0
+Coolidge	0.0
+Chennai	0.0
+Crystal Lake	0.0
+Glendale	0.0
+Maricopa	0.0
+Waddell	0.0
+Prescott	0.0
+Bangalore	0.0
+El Mirage	0.0
+Sedona	0.0
+Fountain Hills	0.0
+Mohave Valley	0.0
+Hereford	0.0
+Sun City	0.0
+San Tan Valley	0.0
+Cottonwood	0.0
+Peoria	0.0
+Desert Hills	0.0
+Cave Creek	0.0
+Queen Creek	0.0
+Yuma	0.0
+Chino Valley	0.0
+Buckeye	0.0
+Fort Mohave	0.0
+Bullhead City	0.0
+Goodyear	0.0
+Lake Havasu City	0.0
+Tubac	0.0
+Casa Grande	0.0
+Parker	0.0
+Youngtown	0.0
+Vail	0.0
+Avondale	0.0
+Willcox	0.0
+Black Canyon City	0.0
+Lakeside	0.0
+Show Low	0.0
+Bisbee	0.0
+Cornville	0.0
+Anthem	0.0
+Golden Valley	0.0
+Green Valley	0.0
+Sierra Vista	0.0
+Meadview	0.0
+Payson	0.0
+Superior	0.0
+Florence	0.0
+Douglas	0.0
+Rio Rico	0.0
+Total rows output: 108

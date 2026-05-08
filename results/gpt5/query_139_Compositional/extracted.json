@@ -1,0 +1,64 @@
+{
+  "clauses": [
+    {
+      "connective": "AND",
+      "type": "spo",
+      "enum_values": [
+        "Ceramic"
+      ],
+      "subject_hint": "manufacturers",
+      "relation_hint": "has material capability"
+    },
+    {
+      "connective": "IMPLIED",
+      "type": "scope",
+      "enum_values": [
+        "New York",
+        "New Jersey",
+        "New Mexico",
+        "New Hampshire"
+      ],
+      "subject_hint": "manufacturers",
+      "relation_hint": "located in"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "Ceramic",
+      "iri": "http://example.org/ontology/SC/CeramicProcessingCapability"
+    },
+    {
+      "label": "Ceramic Mold Casting",
+      "iri": "http://example.org/ontology/SC/CeramicMoldCastingCapability"
+    },
+    {
+      "label": "Chemical Processing",
+      "iri": "http://example.org/ontology/SC/ChemicalProcessingCapability"
+    },
+    {
+      "label": "Forming",
+      "iri": "http://example.org/ontology/SC/FormingCapability"
+    },
+    {
+      "label": "NIST",
+      "iri": "http://example.org/ontology/SC/nist"
+    },
+    {
+      "label": "LEED",
+      "iri": "http://example.org/ontology/SC/LEED"
+    },
+    {
+      "label": "Diamond Machining",
+      "iri": "http://example.org/ontology/SC/DiamondMachiningCapability"
+    },
+    {
+      "label": "Zero Stock Machining",
+      "iri": "http://example.org/ontology/SC/ZeroStockMachiningCapability"
+    },
+    {
+      "label": "Casting",
+      "iri": "http://example.org/ontology/SC/CastingCapability"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+industry	industryLabel	supplierCount
+http://example.org/ontology/SC/aerospace-inst	Aerospace	4407
+Total rows output: 1

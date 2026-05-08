@@ -1,0 +1,60 @@
+{
+  "clauses": [
+    {
+      "object_hint": "Casting",
+      "connective": "AND",
+      "type": "spo",
+      "subject_hint": "companies",
+      "relation_hint": "company name term"
+    },
+    {
+      "connective": "IMPLIED",
+      "type": "spo",
+      "subject_hint": "companies",
+      "relation_hint": "has postal code"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "Casting",
+      "iri": "http://example.org/ontology/SC/CastingCapability"
+    },
+    {
+      "label": "Die Casting",
+      "iri": "http://example.org/ontology/SC/DieCastingCapability"
+    },
+    {
+      "label": "Spin Casting",
+      "iri": "http://example.org/ontology/SC/CastingCapability"
+    },
+    {
+      "label": "Sand Casting",
+      "iri": "http://example.org/ontology/SC/SandCastingCapability"
+    },
+    {
+      "label": "Gravity Casting",
+      "iri": "http://example.org/ontology/SC/GravityCastingCapability"
+    },
+    {
+      "label": "Ceramic Mold Casting",
+      "iri": "http://example.org/ontology/SC/CeramicMoldCastingCapability"
+    },
+    {
+      "label": "Cast Steel",
+      "iri": "http://example.org/ontology/SC/CastSteelProcessingCapability"
+    },
+    {
+      "label": "Machining Of Casting",
+      "iri": "http://example.org/ontology/SC/MachiningOfCastingCapability"
+    },
+    {
+      "label": "Squeeze Casting",
+      "iri": "http://example.org/ontology/SC/SqueezeCastingCapability"
+    },
+    {
+      "label": "Vacuum Casting",
+      "iri": "http://example.org/ontology/SC/VacuumCastingCapability"
+    }
+  ]
+}

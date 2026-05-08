@@ -1,0 +1,3 @@
+count
+1
+Total rows output: 1

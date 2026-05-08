@@ -1,0 +1,46 @@
+org	label	employees
+http://example.org/ontology/SC/onsemi_az-company-inst	Onsemi	30100
+http://example.org/ontology/SC/amkor_az-company-inst	Amkor	28700
+http://example.org/ontology/SC/advancedenergy_mskg-company-inst	Advanced Energy Industries Inc.	23000
+http://example.org/ontology/SC/microchip_d&b-company-inst	Microchip Technology Inc.	22600
+http://example.org/ontology/SC/aligntech_az-company-inst	Align Technology, Inc.	21610
+http://example.org/ontology/SC/bench_az-company-inst	Bench	12703
+http://example.org/ontology/SC/carlisleit_d&b-company-inst	Amphenol CIT	8533
+http://example.org/ontology/SC/cavco_d&b-company-inst	cavco	7000
+http://example.org/ontology/SC/asml_az-company-inst	Asml	6690
+http://example.org/ontology/SC/standardaero_az-company-inst	Standardaero	6000
+http://example.org/ontology/SC/firstsolar_d&b-company-inst	First Solar	5500
+http://example.org/ontology/SC/uei_d&b-company-inst	Universal Electronics Inc.	4177
+http://example.org/ontology/SC/viavisolutions_az-company-inst	Viavisolutions	3600
+http://example.org/ontology/SC/axon_az-company-inst	Axon	3330
+http://example.org/ontology/SC/rogerscorp_mskg-company-inst	ROGERSCORP	3300
+http://example.org/ontology/SC/footprintus_az-company-inst	Footprint	3043
+http://example.org/ontology/SC/fender_az-company-inst	Fender	2787
+http://example.org/ontology/SC/emdgroup_d&b-company-inst	Merck KGaA, Darmstadt, Germany	2300
+http://example.org/ontology/SC/leoni_d&b-company-inst	leoni	2100
+http://example.org/ontology/SC/edsmanufacturing_d&b-company-inst	EDS Manufacturing, Inc.	1900
+http://example.org/ontology/SC/dbmglobal_az-company-inst	DBM Global	1500
+http://example.org/ontology/SC/nikolamotor_az-company-inst	Nikola Corporation	1500
+http://example.org/ontology/SC/verifone_d&b-company-inst	verifone	1431
+http://example.org/ontology/SC/diagnostics_d&b-company-inst	Roche Diagnostics	1200
+http://example.org/ontology/SC/westfall-technik_d&b-company-inst	Westfall Technik, LLC	1081
+http://example.org/ontology/SC/archglobalprecision_d&b-company-inst	Arch Global Precision	1080
+http://example.org/ontology/SC/ericksoncompanies_az-company-inst	Erickson Companies	1074
+http://example.org/ontology/SC/pctinternational_az-company-inst	PCT International, Inc.	1000
+http://example.org/ontology/SC/kalilbottling_d&b-company-inst	Kalil Bottling Co.	972
+http://example.org/ontology/SC/amphenol-optimize_d&b-company-inst	Amphenol Optimize	905
+http://example.org/ontology/SC/radiall_az-company-inst	Radiall	887
+http://example.org/ontology/SC/sargentaerospace_az-company-inst	Sargent Aerospace & Defense	800
+http://example.org/ontology/SC/icaholdings_d&b-company-inst	ICA Holdings	750
+http://example.org/ontology/SC/confluentmedical_d&b-company-inst	Confluent Medical Technologies	716
+http://example.org/ontology/SC/svprobe_d&b-company-inst	Nidec SV Probe	703
+http://example.org/ontology/SC/mtdparts_d&b-company-inst	mtdparts	650
+http://example.org/ontology/SC/modinds_dhs-company-inst	Modern Industries Inc.	600
+http://example.org/ontology/SC/aznutritional_az-company-inst	Arizona Nutritional Supplements	600
+http://example.org/ontology/SC/comtechefdata_az-company-inst	Comtech EF Data	600
+http://example.org/ontology/SC/sumcousa_az-company-inst	Sumco Phoenix Corporation	600
+http://example.org/ontology/SC/pursuitaero_d&b-company-inst	Pursuit Aerospace	577
+http://example.org/ontology/SC/4frontventures_d&b-company-inst	4front Ventures	514
+http://example.org/ontology/SC/uda_az-company-inst	United Dairymen of Arizona	502
+http://example.org/ontology/SC/datepac_az-company-inst	Datepac, LLC	501
+Total rows output: 44

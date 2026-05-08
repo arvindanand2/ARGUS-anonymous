@@ -1,0 +1,5 @@
+bucket	companyCount
+Small: <=50	2518
+Medium: 51-250	230
+Large: >250	70
+Total rows output: 3

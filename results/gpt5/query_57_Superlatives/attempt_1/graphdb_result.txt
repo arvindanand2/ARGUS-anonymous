@@ -1,0 +1,3 @@
+manufacturer	label	numDistinctProcessMaterialCapabilities
+http://example.org/ontology/SC/cnc-machining_mskg-company-inst	CNC Machining	1598
+Total rows output: 1

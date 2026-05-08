@@ -1,0 +1,67 @@
+{
+  "clauses": [
+    {
+      "connective": "AND",
+      "type": "spo",
+      "subject_hint": "manufacturers",
+      "relation_hint": "has process capability"
+    },
+    {
+      "object_hint": "Single-Point Cutting",
+      "connective": "IMPLIED",
+      "type": "scope",
+      "filter": {
+        "op": "eq",
+        "value": "Single-Point Cutting",
+        "unit": "class label",
+        "min": null,
+        "max": null
+      },
+      "subject_hint": "process capabilities",
+      "relation_hint": "is descendant of class labeled"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "Single-Point Cutting",
+      "iri": "http://example.org/ontology/SC/SinglePointCuttingCapability"
+    },
+    {
+      "label": "Multipoint Cutting",
+      "iri": "http://example.org/ontology/SC/MultipointCuttingCapability"
+    },
+    {
+      "label": "Standard Machining",
+      "iri": "http://example.org/ontology/SC/MachiningCapability"
+    },
+    {
+      "label": "Machining",
+      "iri": "http://example.org/ontology/SC/MachiningCapability"
+    },
+    {
+      "label": "CNC Machining",
+      "iri": "http://example.org/ontology/SC/CNCMachiningCapability"
+    },
+    {
+      "label": "Shaping",
+      "iri": "http://example.org/ontology/SC/ShapingCapability"
+    },
+    {
+      "label": "Live Tooling",
+      "iri": "http://example.org/ontology/SC/LiveToolingCapability"
+    },
+    {
+      "label": "Five Axis Machining",
+      "iri": "http://example.org/ontology/SC/FiveAxisMachiningCapability"
+    },
+    {
+      "label": "Specialized Machining",
+      "iri": "http://example.org/ontology/SC/SpecializedMachiningCapability"
+    },
+    {
+      "label": "Seven Axis Machining",
+      "iri": "http://example.org/ontology/SC/SevenAxisMachiningCapability"
+    }
+  ]
+}

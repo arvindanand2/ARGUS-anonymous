@@ -1,0 +1,108 @@
+manufacturer	manufacturerLabel
+http://example.org/ontology/SC/accuspecmachine_mskg-company-inst	Accu-Spec Machine Products
+http://example.org/ontology/SC/bc-instruments_mskg-company-inst	b.c. instruments
+http://example.org/ontology/SC/bstglobal_mskg-company-inst	BST Global
+http://example.org/ontology/SC/henryusa_mskg-company-inst	Henry Repeating Arms
+http://example.org/ontology/SC/innovacera_mskg-company-inst	Xiamen Innovacera Advanced Materials Co., Ltd
+http://example.org/ontology/SC/kraiburg-tpe_mskg-company-inst	kraiburg tpe gmbh & co. kg
+http://example.org/ontology/SC/rapiddirect_mskg-company-inst	Rapid Direct, Inc.
+http://example.org/ontology/SC/smart-sourcing_mskg-company-inst	Smart Sourcing, Inc.
+http://example.org/ontology/SC/smtnet_mskg-company-inst	Qinyi Electronics Co., Ltd
+http://example.org/ontology/SC/wintec-machining_mskg-company-inst	Wintec Precision Machining Co., Ltd
+http://example.org/ontology/SC/power-electronics_az-company-inst	Power Electronics
+http://example.org/ontology/SC/pilgrimaerospace_az-company-inst	Pilgrim Aerospace Fasteners
+http://example.org/ontology/SC/moveras_az-company-inst	Moveras
+http://example.org/ontology/SC/pof-usa_az-company-inst	Pof-Usa
+http://example.org/ontology/SC/elitesolarsystems_az-company-inst	Elite Solar Systems, Inc.
+http://example.org/ontology/SC/cwst_az-company-inst	Curtiss-Wright Surface Technologies
+http://example.org/ontology/SC/chromalloy_az-company-inst	Chromalloy
+http://example.org/ontology/SC/bearcatpumps_az-company-inst	Bearcat Pumps
+http://example.org/ontology/SC/clarios_az-company-inst	Clarios
+http://example.org/ontology/SC/calgoncarbon_az-company-inst	Calgoncarbon
+http://example.org/ontology/SC/asml_az-company-inst	Asml
+http://example.org/ontology/SC/airproducts_az-company-inst	Airproducts
+http://example.org/ontology/SC/amtechsystems_az-company-inst	Amtech Systems, Inc.
+http://example.org/ontology/SC/dermspectra_az-company-inst	Dermspectra
+http://example.org/ontology/SC/inteplast_az-company-inst	Inteplast Group
+http://example.org/ontology/SC/rosselltechsys_az-company-inst	Rossell Techsys Inc
+http://example.org/ontology/SC/optilab_az-company-inst	Optilab
+http://example.org/ontology/SC/pxg_az-company-inst	Pxg
+http://example.org/ontology/SC/nsaero_az-company-inst	Northstar Aerospace
+http://example.org/ontology/SC/forms-surfaces_az-company-inst	Forms+Surfaces
+http://example.org/ontology/SC/lasercomponents_az-company-inst	Lasercomponents
+http://example.org/ontology/SC/medtronic_az-company-inst	Medtronic
+http://example.org/ontology/SC/taseglobal_az-company-inst	Tase Global
+http://example.org/ontology/SC/viasat_az-company-inst	Viasat
+http://example.org/ontology/SC/dopsys_az-company-inst	Doppler Systems, LLC
+http://example.org/ontology/SC/mtdparts_d&b-company-inst	mtdparts
+http://example.org/ontology/SC/nameplatedistribution_d&b-company-inst	Nameplate Distribution, Inc.
+http://example.org/ontology/SC/laserspecialists_d&b-company-inst	Laser Specialists of AZ
+http://example.org/ontology/SC/orbitalsciencesllc_d&b-company-inst	Orbital Sciences LLC
+http://example.org/ontology/SC/ninaconstructionsupply_d&b-company-inst	Nina Construction Supply
+http://example.org/ontology/SC/otcindustrial_d&b-company-inst	OTC Industrial Technologies
+http://example.org/ontology/SC/pbfmfg_d&b-company-inst	PBF Manufacturing Company, Inc.
+http://example.org/ontology/SC/oldcastleinfrastructure_d&b-company-inst	oldcastleinfrastructure
+http://example.org/ontology/SC/niagarawater_d&b-company-inst	Niagara Bottling
+http://example.org/ontology/SC/phoenixdroneservice_d&b-company-inst	Phoenix Drone Service
+http://example.org/ontology/SC/plasticsgeneral_d&b-company-inst	Plastics General Polymers
+http://example.org/ontology/SC/pathogendx_d&b-company-inst	PathogenDx
+http://example.org/ontology/SC/ringtech_d&b-company-inst	Ringtech
+http://example.org/ontology/SC/claytonhomes_d&b-company-inst	Clayton Homes
+http://example.org/ontology/SC/campbellredimix_d&b-company-inst	Campbell Redi-Mix Inc.
+http://example.org/ontology/SC/calportland_d&b-company-inst	CalPortland
+http://example.org/ontology/SC/damselindefense_d&b-company-inst	Damsel in Defense
+http://example.org/ontology/SC/desertsignsaz_d&b-company-inst	Desert Signs
+http://example.org/ontology/SC/dunbarstoneinc_d&b-company-inst	Dunbar Stone Company
+http://example.org/ontology/SC/entegris_d&b-company-inst	Entegris
+http://example.org/ontology/SC/dm-fab_d&b-company-inst	Diversified Metal Fabrication LLC
+http://example.org/ontology/SC/edgewoodlumber_d&b-company-inst	Edgewood Lumber and Sawmill LLC
+http://example.org/ontology/SC/everbrite_d&b-company-inst	Everbrite
+http://example.org/ontology/SC/fedex_d&b-company-inst	fedex
+http://example.org/ontology/SC/floratech_d&b-company-inst	Floratech
+http://example.org/ontology/SC/fertizona_d&b-company-inst	Fertizona
+http://example.org/ontology/SC/globalsignworks_d&b-company-inst	Global Sign Works LLC
+http://example.org/ontology/SC/fleetwest_d&b-company-inst	Fleetwest
+http://example.org/ontology/SC/hallofframes_d&b-company-inst	hallofframes
+http://example.org/ontology/SC/fryfab_d&b-company-inst	Fry Fabrications
+http://example.org/ontology/SC/fiestacanning_d&b-company-inst	Fiesta Canning
+http://example.org/ontology/SC/firestik_d&b-company-inst	Firestik Antenna Company
+http://example.org/ontology/SC/evoqua_d&b-company-inst	evoqua
+http://example.org/ontology/SC/jmeagle_d&b-company-inst	JM Eagle
+http://example.org/ontology/SC/hummingbirdmarket_d&b-company-inst	Hummingbird Market
+http://example.org/ontology/SC/hexiussemi_d&b-company-inst	Hexius Semiconductor
+http://example.org/ontology/SC/kalilbottling_d&b-company-inst	Kalil Bottling Co.
+http://example.org/ontology/SC/internationalpaper_d&b-company-inst	internationalpaper
+http://example.org/ontology/SC/josesheetmetal_d&b-company-inst	Jose's Sheet Metal
+http://example.org/ontology/SC/corporate_d&b-company-inst	Hanger, Inc.
+http://example.org/ontology/SC/us_d&b-company-inst	us.pipglobal
+http://example.org/ontology/SC/us_d&b-company-inst	us.gsk
+http://example.org/ontology/SC/us_d&b-company-inst	Proteor
+http://example.org/ontology/SC/us_d&b-company-inst	Procter & Gamble
+http://example.org/ontology/SC/americanshuttersllc_d&b-company-inst	American Shutters LLC
+http://example.org/ontology/SC/advantageaero_d&b-company-inst	Advantage Aerospace, LLC
+http://example.org/ontology/SC/airgas_d&b-company-inst	airgas
+http://example.org/ontology/SC/aeopowersports_d&b-company-inst	aeopowersports
+http://example.org/ontology/SC/ammoinc_d&b-company-inst	Ammo, Inc.
+http://example.org/ontology/SC/usa_d&b-company-inst	usa.philips
+http://example.org/ontology/SC/aafintl_d&b-company-inst	American Air Filter International
+http://example.org/ontology/SC/azbanners_d&b-company-inst	AZ Banners
+http://example.org/ontology/SC/artisticstairs-us_d&b-company-inst	Artistic Stairs
+http://example.org/ontology/SC/azcustomcoatings_d&b-company-inst	AZ Custom Coatings
+http://example.org/ontology/SC/ballardtruss_d&b-company-inst	Ballard Truss
+http://example.org/ontology/SC/bluechipsignworks_d&b-company-inst	Blue Chip Signworks
+http://example.org/ontology/SC/badgermeter_d&b-company-inst	badgermeter
+http://example.org/ontology/SC/bannerhealth_d&b-company-inst	Banner Health
+http://example.org/ontology/SC/aztecblindsandshutters_d&b-company-inst	Aztec Blinds and Shutters
+http://example.org/ontology/SC/azmetromix_d&b-company-inst	Arizona Metro Mix
+http://example.org/ontology/SC/coca-colacompany_d&b-company-inst	Coca-Cola Company
+http://example.org/ontology/SC/cabinetcoatings_d&b-company-inst	Cabinet Coatings of America
+http://example.org/ontology/SC/caterpillar_d&b-company-inst	caterpillar
+http://example.org/ontology/SC/max-11_d&b-company-inst	Lage Manufacturing
+http://example.org/ontology/SC/aztshirts_d&b-company-inst	Abiding Impression Screen Printing & Embroidery
+http://example.org/ontology/SC/cycloneclean_d&b-company-inst	Cyclone Technology
+http://example.org/ontology/SC/sleepez_d&b-company-inst	Sleep EZ
+http://example.org/ontology/SC/spectrumplastics_d&b-company-inst	spectrumplastics
+http://example.org/ontology/SC/flowersfoods_d&b-company-inst	Flowers Foods
+http://example.org/ontology/SC/microchip_d&b-company-inst	Microchip Technology Inc.
+http://example.org/ontology/SC/infineon_d&b-company-inst	www-blue.infineon
+Total rows output: 106

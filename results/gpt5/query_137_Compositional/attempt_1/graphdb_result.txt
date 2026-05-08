@@ -1,0 +1,3 @@
+manufacturer	manufacturerLabel
+http://example.org/ontology/SC/otcindustrial_d&b-company-inst	OTC Industrial Technologies
+Total rows output: 1

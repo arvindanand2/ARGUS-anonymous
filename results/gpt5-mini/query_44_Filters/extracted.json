@@ -1,0 +1,57 @@
+{
+  "clauses": [
+    {
+      "type": "scope",
+      "subject_hint": "manufacturers",
+      "connective": "IMPLIED",
+      "filter": {
+        "op": "on",
+        "value": "^New ",
+        "unit": "regex",
+        "min": null,
+        "max": null
+      },
+      "relation_hint": "located in",
+      "object_hint": "state name matches regex ^New "
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "FDA",
+      "iri": "http://example.org/ontology/SC/FDA"
+    },
+    {
+      "label": "BABA",
+      "iri": "http://example.org/ontology/SC/BABA"
+    },
+    {
+      "label": "ASME",
+      "iri": "http://example.org/ontology/SC/ASME"
+    },
+    {
+      "label": "NIST",
+      "iri": "http://example.org/ontology/SC/nist"
+    },
+    {
+      "label": "Kosher Approved",
+      "iri": "http://example.org/ontology/SC/KosherApproved"
+    },
+    {
+      "label": "FDA 21 CFR Part 820",
+      "iri": "http://example.org/ontology/SC/FDA21CFRPart820"
+    },
+    {
+      "label": "FDA GMP",
+      "iri": "http://example.org/ontology/SC/FDAGMP"
+    },
+    {
+      "label": "LEED",
+      "iri": "http://example.org/ontology/SC/LEED"
+    },
+    {
+      "label": "Quality",
+      "iri": "http://example.org/ontology/SC/QualityCertificate"
+    }
+  ]
+}

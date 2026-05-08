@@ -1,0 +1,72 @@
+{
+  "clauses": [
+    {
+      "type": "spo",
+      "subject_hint": "suppliers",
+      "connective": "AND",
+      "relation_hint": "manufactures",
+      "object_hint": "product name contains \"Pipe\""
+    },
+    {
+      "type": "spo",
+      "subject_hint": "industries",
+      "connective": "AND",
+      "relation_hint": "has supplier",
+      "object_hint": "suppliers"
+    },
+    {
+      "modifier": {
+        "kind": "most",
+        "k": 100,
+        "by": "number of suppliers that manufacture products containing \"Pipe\""
+      },
+      "type": "modifier",
+      "subject_hint": "industries",
+      "connective": "AND",
+      "filter": {
+        "op": "gt",
+        "value": 100,
+        "unit": "count",
+        "min": null,
+        "max": null
+      },
+      "relation_hint": "number of suppliers",
+      "object_hint": "that manufacture products containing \"Pipe\""
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "Pipe Bending",
+      "iri": "http://example.org/ontology/SC/BendingCapability"
+    },
+    {
+      "label": "Tubing",
+      "iri": "http://example.org/ontology/SC/TubingCapability"
+    },
+    {
+      "label": "ASME",
+      "iri": "http://example.org/ontology/SC/ASME"
+    },
+    {
+      "label": "NADCAP",
+      "iri": "http://example.org/ontology/SC/NADCAP"
+    },
+    {
+      "label": "AWS Welder",
+      "iri": "http://example.org/ontology/SC/AWSWelder"
+    },
+    {
+      "label": "ISO 14000",
+      "iri": "http://example.org/ontology/SC/ISO14000"
+    },
+    {
+      "label": "Quality",
+      "iri": "http://example.org/ontology/SC/QualityCertificate"
+    },
+    {
+      "label": "BABA",
+      "iri": "http://example.org/ontology/SC/BABA"
+    }
+  ]
+}

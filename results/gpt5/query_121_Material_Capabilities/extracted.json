@@ -1,0 +1,57 @@
+{
+  "clauses": [
+    {
+      "connective": "AND",
+      "type": "spo",
+      "enum_values": [
+        "Carbon",
+        "Graphite"
+      ],
+      "subject_hint": "manufacturers",
+      "relation_hint": "has material capability"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "Carbon Fiber",
+      "iri": "http://example.org/ontology/SC/CarbonFiberProcessingCapability"
+    },
+    {
+      "label": "Graphite",
+      "iri": "http://example.org/ontology/SC/GraphiteProcessingCapability"
+    },
+    {
+      "label": "Carbide",
+      "iri": "http://example.org/ontology/SC/CarbideProcessingCapability"
+    },
+    {
+      "label": "Carbon",
+      "iri": "http://example.org/ontology/SC/CarbonProcessingCapability"
+    },
+    {
+      "label": "NADCAP",
+      "iri": "http://example.org/ontology/SC/NADCAP"
+    },
+    {
+      "label": "Carbide Machining",
+      "iri": "http://example.org/ontology/SC/CarbideMachiningCapability"
+    },
+    {
+      "label": "Carbon Arc Welding",
+      "iri": "http://example.org/ontology/SC/CarbonArcWeldingCapability"
+    },
+    {
+      "label": "Titanium",
+      "iri": "http://example.org/ontology/SC/TitaniumProcessingCapability"
+    },
+    {
+      "label": "Fiber Glass",
+      "iri": "http://example.org/ontology/SC/FiberGlassProcessingCapability"
+    },
+    {
+      "label": "ASME",
+      "iri": "http://example.org/ontology/SC/ASME"
+    }
+  ]
+}

@@ -1,0 +1,484 @@
+manufacturer	manufacturerLabel	materialCapability	materialLabel
+http://example.org/ontology/SC/abilityengineering_dhs-company-inst	Ability Engineering Technology, Inc.	http://example.org/ontology/SC/abilityengineering_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/accusealrubber_mskg-company-inst	Accuseal Rubber Inc.	http://example.org/ontology/SC/accusealrubber_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/acmanufacturing_mskg-company-inst	AC Manufacturing	http://example.org/ontology/SC/acmanufacturing_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/adron_dhs-company-inst	Adron Tool Corporation	http://example.org/ontology/SC/adron_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/adron_dhs-company-inst	Adron Tool Corporation	http://example.org/ontology/SC/adron_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/aeedm_mskg-company-inst	Advanced Engineering & EDM	http://example.org/ontology/SC/aeedm_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/aerographite_mskg-company-inst	Aero Industries LLC	http://example.org/ontology/SC/aerographite_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/aerographite_mskg-company-inst	Aero Industries LLC	http://example.org/ontology/SC/aerographite_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/aeroparts_dhs-company-inst	Aeroparts Manufacturing & Repair, Inc.	http://example.org/ontology/SC/aeroparts_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/afsinc_mskg-company-inst	American Foundry Society	http://example.org/ontology/SC/afsinc_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/aib-aidb_dhs-company-inst	Alabama Industries for the Blind	http://example.org/ontology/SC/aib-aidb_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/ajaxtocco_dhs-company-inst	Ajax Tocco Magnethermic	http://example.org/ontology/SC/ajaxtocco_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/ajaxtocco_dhs-company-inst	Ajax Tocco Magnethermic	http://example.org/ontology/SC/ajaxtocco_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/akron-gasket_mskg-company-inst	Akron Gasket and Packing Enterprises	http://example.org/ontology/SC/akron-gasket_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/alfalaval_dhs-company-inst	Alfa Laval	http://example.org/ontology/SC/alfalaval_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/allmetalsprocessing_dhs-company-inst	All Metals Processing of Orange County, LLC	http://example.org/ontology/SC/allmetalsprocessing_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/almcosteel_dhs-company-inst	Almco Steel	http://example.org/ontology/SC/almcosteel_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/alnitak_mskg-company-inst	Alnitak Corporation	http://example.org/ontology/SC/alnitak_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/aloma_mskg-company-inst	Aloma Shim and Manufacturing Company	http://example.org/ontology/SC/aloma_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/alpharesources_dhs-company-inst	Alpha Resources LLC	http://example.org/ontology/SC/alpharesources_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/alpharesources_dhs-company-inst	Alpha Resources LLC	http://example.org/ontology/SC/alpharesources_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/alside_dhs-company-inst	AlsidÃÂÃÂÃÂÃÂÃÂÃÂÃÂÃÂµ	http://example.org/ontology/SC/alside_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/alternativecuttingmethods_mskg-company-inst	Alternative Cutting Methods	http://example.org/ontology/SC/alternativecuttingmethods_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/alumiplate_dhs-company-inst	Alumiplate	http://example.org/ontology/SC/alumiplate_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/ameco-usa_mskg-company-inst	American Manufacturing & Engineering Co.	http://example.org/ontology/SC/ameco-usa_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/ameri-source_mskg-company-inst	Ameri-Source Specialty Products	http://example.org/ontology/SC/ameri-source_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/americanmicroinc_mskg-company-inst	American Micro Industries, Inc.	http://example.org/ontology/SC/americanmicroinc_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/ameristeel_dhs-company-inst	Ameristeel, Inc.	http://example.org/ontology/SC/ameristeel_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/amsted_dhs-company-inst	Amsted Industries	http://example.org/ontology/SC/amsted_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/amsted_dhs-company-inst	Amsted Industries	http://example.org/ontology/SC/amsted_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/anaerobesystems_dhs-company-inst	Anaerobe Systems	http://example.org/ontology/SC/anaerobesystems_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/anchorglass_dhs-company-inst	Anchor Glass Container Corporation	http://example.org/ontology/SC/anchorglass_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/andersonshumaker_dhs-company-inst	Anderson Shumaker Company	http://example.org/ontology/SC/andersonshumaker_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/aotco_mskg-company-inst	AOTCO Metal Finishing LLC	http://example.org/ontology/SC/aotco_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/apexcreative_mskg-company-inst	Apex Creative	http://example.org/ontology/SC/apexcreative_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/appliedceramics_mskg-company-inst	Applied Ceramics, Inc.	http://example.org/ontology/SC/appliedceramics_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/apsmaterials_mskg-company-inst	APS Materials, Inc.	http://example.org/ontology/SC/apsmaterials_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/apsmaterials_mskg-company-inst	APS Materials, Inc.	http://example.org/ontology/SC/apsmaterials_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/aquajetservices_mskg-company-inst	AquaJet Services, LLC	http://example.org/ontology/SC/aquajetservices_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/aremco_mskg-company-inst	Aremco Products Inc.	http://example.org/ontology/SC/aremco_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/armstrongrm_mskg-company-inst	Armstrong RM	http://example.org/ontology/SC/armstrongrm_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/arrowsprings_dhs-company-inst	Arrow Springs	http://example.org/ontology/SC/arrowsprings_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/ascentaerospace_mskg-company-inst	Ascent Aerospace	http://example.org/ontology/SC/ascentaerospace_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/auburnmfg_mskg-company-inst	Auburn Manufacturing, Inc.	http://example.org/ontology/SC/auburnmfg_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/babcock_dhs-company-inst	Babcock & Wilcox	http://example.org/ontology/SC/babcock_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/bbqpits_dhs-company-inst	BBQ Pits by Klose	http://example.org/ontology/SC/bbqpits_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/bc-instruments_mskg-company-inst	b.c. instruments	http://example.org/ontology/SC/bc-instruments_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/bellandcarlson_dhs-company-inst	Bell and Carlson	http://example.org/ontology/SC/bellandcarlson_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/bencotechnology_mskg-company-inst	Benco Technology	http://example.org/ontology/SC/bencotechnology_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/benoit-inc_dhs-company-inst	Benoit	http://example.org/ontology/SC/benoit-inc_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/berrymetal_mskg-company-inst	Berry Metal Company	http://example.org/ontology/SC/berrymetal_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/betar_mskg-company-inst	Betar, Inc.	http://example.org/ontology/SC/betar_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/bfi_mskg-company-inst	BF Industries, Inc.	http://example.org/ontology/SC/bfi_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/blaylock-gasket_mskg-company-inst	Blaylock Gasket & Packing	http://example.org/ontology/SC/blaylock-gasket_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/blueridgetool_dhs-company-inst	blue ridge tool & machine co.	http://example.org/ontology/SC/blueridgetool_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/blueridgetool_dhs-company-inst	blue ridge tool & machine co.	http://example.org/ontology/SC/blueridgetool_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/bluewaterthermal_dhs-company-inst	Bluewater Thermal Solutions	http://example.org/ontology/SC/bluewaterthermal_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/boydcorp_mskg-company-inst	Boyd Corporation	http://example.org/ontology/SC/boydcorp_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/braddockmt_dhs-company-inst	Braddock Metallurgical, Inc.	http://example.org/ontology/SC/braddockmt_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/broadwaymetal_mskg-company-inst	Broadway Metal Works	http://example.org/ontology/SC/broadwaymetal_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/brushresearch_dhs-company-inst	Brush Research Manufacturing Co.	http://example.org/ontology/SC/brushresearch_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/bullentech_mskg-company-inst	Bullen Ultrasonics	http://example.org/ontology/SC/bullentech_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/byingtonsteel_dhs-company-inst	Byington Steel Treating, Inc.	http://example.org/ontology/SC/byingtonsteel_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/c-hmachine_dhs-company-inst	C&H Machine, Inc.	http://example.org/ontology/SC/c-hmachine_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/calfaucets_dhs-company-inst	California Faucets	http://example.org/ontology/SC/calfaucets_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/calfaucets_dhs-company-inst	California Faucets	http://example.org/ontology/SC/calfaucets_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/candk_dhs-company-inst	Chalmers & Kubeck	http://example.org/ontology/SC/candk_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/carmanindustries_dhs-company-inst	Carman Industries	http://example.org/ontology/SC/carmanindustries_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/carmanindustries_dhs-company-inst	Carman Industries	http://example.org/ontology/SC/carmanindustries_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/castechnologies_mskg-company-inst	Castechnologies Inc.	http://example.org/ontology/SC/castechnologies_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/castlemetals_dhs-company-inst	A.M. Castle & Co.	http://example.org/ontology/SC/castlemetals_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/celcoinc_dhs-company-inst	Celco Inc.	http://example.org/ontology/SC/celcoinc_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/ceramicmanufacturing_mskg-company-inst	LSP Industrial Ceramics, Inc.	http://example.org/ontology/SC/ceramicmanufacturing_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/ceramicmanufacturing_mskg-company-inst	LSP Industrial Ceramics, Inc.	http://example.org/ontology/SC/ceramicmanufacturing_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/ceramicsrefractories_mskg-company-inst	Saint-Gobain Performance Ceramics & Refractories	http://example.org/ontology/SC/ceramicsrefractories_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/chaversgasket_mskg-company-inst	Chavers Gasket	http://example.org/ontology/SC/chaversgasket_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/chemresearchco_dhs-company-inst	Chemresearch Corporation	http://example.org/ontology/SC/chemresearchco_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/chenangovalleytech_mskg-company-inst	Chenango Valley Technologies	http://example.org/ontology/SC/chenangovalleytech_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/chicagogasket_mskg-company-inst	Chicago Gasket Company	http://example.org/ontology/SC/chicagogasket_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/chicagogasket_mskg-company-inst	Chicago Gasket Company	http://example.org/ontology/SC/chicagogasket_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/clevelandcityforge_dhs-company-inst	Cleveland City Forge	http://example.org/ontology/SC/clevelandcityforge_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/cmcfinishing_dhs-company-inst	CMC	http://example.org/ontology/SC/cmcfinishing_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/cnc-machining_mskg-company-inst	CNC Machining	http://example.org/ontology/SC/cnc-machining_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/coilingtech_dhs-company-inst	Coiling Technologies, Inc.	http://example.org/ontology/SC/coilingtech_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/columbiamw_mskg-company-inst	Columbia Machine Works	http://example.org/ontology/SC/columbiamw_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/comcoinc_dhs-company-inst	Comco Inc.	http://example.org/ontology/SC/comcoinc_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/commercialfluidpower_mskg-company-inst	Commercial Fluid Power	http://example.org/ontology/SC/commercialfluidpower_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/coreysteel_mskg-company-inst	Corey Steel Company	http://example.org/ontology/SC/coreysteel_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/craddockfinishing_dhs-company-inst	Craddock Finishing Corporation	http://example.org/ontology/SC/craddockfinishing_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/cramersinc_mskg-company-inst	Cramers' Inc.	http://example.org/ontology/SC/cramersinc_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/crowcorp_dhs-company-inst	Crow Corporation	http://example.org/ontology/SC/crowcorp_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/crownplastics_mskg-company-inst	Crown Plastics	http://example.org/ontology/SC/crownplastics_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/ctgasket_mskg-company-inst	CTG, Inc.	http://example.org/ontology/SC/ctgasket_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/customprocessingservices_mskg-company-inst	Custom Processing Services	http://example.org/ontology/SC/customprocessingservices_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/cuttingdynamics_dhs-company-inst	Cutting Dynamics	http://example.org/ontology/SC/cuttingdynamics_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/cyrusshank_dhs-company-inst	Cyrus Shank Company	http://example.org/ontology/SC/cyrusshank_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/daco-precision_dhs-company-inst	Daco Precision-Tool	http://example.org/ontology/SC/daco-precision_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/datron_mskg-company-inst	Datron Dynamics, Inc.	http://example.org/ontology/SC/datron_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/deckermachineworks_mskg-company-inst	Decker Machine Works, Inc.	http://example.org/ontology/SC/deckermachineworks_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/deltahi-tech_dhs-company-inst	Delta Hi-Tech Group	http://example.org/ontology/SC/deltahi-tech_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/denvermachine_mskg-company-inst	Denver Machine Shop	http://example.org/ontology/SC/denvermachine_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/denvermachine_mskg-company-inst	Denver Machine Shop	http://example.org/ontology/SC/denvermachine_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/designtanks_mskg-company-inst	Design Tanks	http://example.org/ontology/SC/designtanks_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/deublin_dhs-company-inst	Deublin Company	http://example.org/ontology/SC/deublin_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/diameters-inc_dhs-company-inst	Diameters, Inc.	http://example.org/ontology/SC/diameters-inc_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/dimarmfg_mskg-company-inst	Dimar Manufacturing Corporation	http://example.org/ontology/SC/dimarmfg_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/diversifiedbronze_mskg-company-inst	Diversified Bronze & Manufacturing, Inc.	http://example.org/ontology/SC/diversifiedbronze_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/divplast_mskg-company-inst	Diversified Plastics, Inc.	http://example.org/ontology/SC/divplast_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/dstwaterjet_mskg-company-inst	Definitive Solutions & Technologies, Inc.	http://example.org/ontology/SC/dstwaterjet_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/dunmore_mskg-company-inst	Dunmore	http://example.org/ontology/SC/dunmore_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/dyecnc_mskg-company-inst	Dye CNC	http://example.org/ontology/SC/dyecnc_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/dynamiccoatingsinc_mskg-company-inst	Dynamic Coatings, Inc.	http://example.org/ontology/SC/dynamiccoatingsinc_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/dynamicmanufacturinginc_mskg-company-inst	Dynamic Manufacturing	http://example.org/ontology/SC/dynamicmanufacturinginc_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/dynomaxinc_mskg-company-inst	Dynomax, Inc.	http://example.org/ontology/SC/dynomaxinc_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/eaglemetals_dhs-company-inst	Eagle Metals	http://example.org/ontology/SC/eaglemetals_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/eastvalleyprecision_mskg-company-inst	East Valley Precision	http://example.org/ontology/SC/eastvalleyprecision_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/eddington_mskg-company-inst	Eddington Industries	http://example.org/ontology/SC/eddington_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/edmdept_mskg-company-inst	EDM Intelligent Solutions	http://example.org/ontology/SC/edmdept_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/elconprecision_mskg-company-inst	Elcon Precision LLC	http://example.org/ontology/SC/elconprecision_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/emi-shielding_mskg-company-inst	Spira Manufacturing Corporation	http://example.org/ontology/SC/emi-shielding_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/emjmetals_dhs-company-inst	Earle M. Jorgensen Company (EMJ)	http://example.org/ontology/SC/emjmetals_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/enbigroup_mskg-company-inst	Enbi Group	http://example.org/ontology/SC/enbigroup_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/engseal_mskg-company-inst	Engineered Sealing Products, Inc.	http://example.org/ontology/SC/engseal_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/enterprisetd_mskg-company-inst	Moldcraft / Enterprise Tool & Design	http://example.org/ontology/SC/enterprisetd_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/erdmanmachine_mskg-company-inst	Erdman Machine Co.	http://example.org/ontology/SC/erdmanmachine_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/etmgraphite_mskg-company-inst	Electro Tech Machining	http://example.org/ontology/SC/etmgraphite_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/etmgraphite_mskg-company-inst	Electro Tech Machining	http://example.org/ontology/SC/etmgraphite_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/evoamerica_dhs-company-inst	Evo America, LLC	http://example.org/ontology/SC/evoamerica_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/ewt3dcnc_dhs-company-inst	ewt/3dcnc, inc.	http://example.org/ontology/SC/ewt3dcnc_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/fabtechservices_mskg-company-inst	Fabtech Services, LP	http://example.org/ontology/SC/fabtechservices_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/falconeprecisionmachine_mskg-company-inst	falcone precision machine, inc.	http://example.org/ontology/SC/falconeprecisionmachine_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/farweststeel_dhs-company-inst	Farwest Steel Corporation	http://example.org/ontology/SC/farweststeel_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/finkl_dhs-company-inst	Finkl Steel	http://example.org/ontology/SC/finkl_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/flangeprotection_dhs-company-inst	Flange Protection & Gaskets, Inc.	http://example.org/ontology/SC/flangeprotection_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/flexyshop_mskg-company-inst	flexyshop ltd.	http://example.org/ontology/SC/flexyshop_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/flexyshop_mskg-company-inst	flexyshop ltd.	http://example.org/ontology/SC/flexyshop_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/fluidcomponents_mskg-company-inst	Fluid Components International	http://example.org/ontology/SC/fluidcomponents_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/fluidsealingproducts_dhs-company-inst	Fluid Sealing Products, Inc.	http://example.org/ontology/SC/fluidsealingproducts_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/fluoropolymerproducts_mskg-company-inst	Fluoro-Plastics, Inc.	http://example.org/ontology/SC/fluoropolymerproducts_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/fluoropolymerproducts_mskg-company-inst	Fluoro-Plastics, Inc.	http://example.org/ontology/SC/fluoropolymerproducts_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/forrestmfg_mskg-company-inst	Forrest Manufacturing Co.	http://example.org/ontology/SC/forrestmfg_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/frasersdirectory_mskg-company-inst	Frasers	http://example.org/ontology/SC/frasersdirectory_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/frenchoil_mskg-company-inst	French Oil Mill Machinery Company	http://example.org/ontology/SC/frenchoil_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/fruehaufmfg_mskg-company-inst	Fruehauf Manufacturing, LLC	http://example.org/ontology/SC/fruehaufmfg_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/gbemandrel_mskg-company-inst	gbe mandrel bending inc.	http://example.org/ontology/SC/gbemandrel_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/geartechnology_mskg-company-inst	Gear Technology	http://example.org/ontology/SC/geartechnology_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/gfms_mskg-company-inst	GF Machining Solutions	http://example.org/ontology/SC/gfms_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/ggcmfg_mskg-company-inst	Gannon & Gresham Manufacturing Inc.	http://example.org/ontology/SC/ggcmfg_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/ghxinc_dhs-company-inst	GHX Industrial, LLC	http://example.org/ontology/SC/ghxinc_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/glascol_dhs-company-inst	Glas-Col LLC	http://example.org/ontology/SC/glascol_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/graphicast_mskg-company-inst	Graphicast	http://example.org/ontology/SC/graphicast_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/graphite-eng_mskg-company-inst	Mersen Graphite	http://example.org/ontology/SC/graphite-eng_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/graphite-eng_mskg-company-inst	Mersen Graphite	http://example.org/ontology/SC/graphite-eng_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/hannarubbercompany_mskg-company-inst	Hanna Rubber Company	http://example.org/ontology/SC/hannarubbercompany_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/harbec_mskg-company-inst	Harbec Inc.	http://example.org/ontology/SC/harbec_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/harbec_mskg-company-inst	Harbec Inc.	http://example.org/ontology/SC/harbec_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/heat-treatment-services_mskg-company-inst	Heat Treatment Services	http://example.org/ontology/SC/heat-treatment-services_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/hitechseals_mskg-company-inst	Hi-Tech Seals	http://example.org/ontology/SC/hitechseals_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/hitekmfg_mskg-company-inst	Hi-Tek Manufacturing	http://example.org/ontology/SC/hitekmfg_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/hmdunn_dhs-company-inst	HM Dunn Aerosystems	http://example.org/ontology/SC/hmdunn_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/houstonplating_dhs-company-inst	Houston Plating & Coatings	http://example.org/ontology/SC/houstonplating_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/howardtool_mskg-company-inst	Howard Tool Company, Inc.	http://example.org/ontology/SC/howardtool_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/huronauto_dhs-company-inst	Huron Automatic Screw Company	http://example.org/ontology/SC/huronauto_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/iftworldwide_dhs-company-inst	Imagineering Finishing Technologies	http://example.org/ontology/SC/iftworldwide_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/ijresearch_mskg-company-inst	STC Material Solutions	http://example.org/ontology/SC/ijresearch_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/indusmfg_mskg-company-inst	Indus Precision Manufacturing Inc.	http://example.org/ontology/SC/indusmfg_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/jandjmachine_dhs-company-inst	J & J Machine, Inc.	http://example.org/ontology/SC/jandjmachine_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/janicki_dhs-company-inst	Janicki Industries, Inc.	http://example.org/ontology/SC/janicki_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/jaybee_mskg-company-inst	Jay Bee Machine Works, Inc.	http://example.org/ontology/SC/jaybee_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/jaymfg_mskg-company-inst	Jay Manufacturing	http://example.org/ontology/SC/jaymfg_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/jltroupe_dhs-company-inst	JL Troupe Company	http://example.org/ontology/SC/jltroupe_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/jobcomfg_mskg-company-inst	Jobco Manufacturing & Steel Fabrication LLC	http://example.org/ontology/SC/jobcomfg_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/jpm-ms_dhs-company-inst	JPM of Mississippi	http://example.org/ontology/SC/jpm-ms_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/kalcomachine_dhs-company-inst	Kalco Machine & Manufacturing	http://example.org/ontology/SC/kalcomachine_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/kceemanufacturing_mskg-company-inst	K-Cee Manufacturing	http://example.org/ontology/SC/kceemanufacturing_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/kingsa_mskg-company-inst	Kingsa Industries	http://example.org/ontology/SC/kingsa_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/kmtwaterjet_dhs-company-inst	KMT Waterjet Systems	http://example.org/ontology/SC/kmtwaterjet_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/komarek_dhs-company-inst	K.R. Komarek Inc.	http://example.org/ontology/SC/komarek_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/kosmomachine_mskg-company-inst	Kosmo Machine, Inc.	http://example.org/ontology/SC/kosmomachine_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/lach-diamond_dhs-company-inst	Lach Diamond Inc.	http://example.org/ontology/SC/lach-diamond_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/lacinybros_dhs-company-inst	Laciny Bros., Inc.	http://example.org/ontology/SC/lacinybros_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/leco_dhs-company-inst	Leco Corporation	http://example.org/ontology/SC/leco_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/leco_dhs-company-inst	Leco Corporation	http://example.org/ontology/SC/leco_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/leonardmachine_mskg-company-inst	Leonard Machine Co., LLC	http://example.org/ontology/SC/leonardmachine_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/leroytool_mskg-company-inst	Leroy Tool & Die	http://example.org/ontology/SC/leroytool_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/lfm-frp_mskg-company-inst	L.F. Manufacturing, Inc.	http://example.org/ontology/SC/lfm-frp_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/louisvilledryer_dhs-company-inst	Louisville Dryer Company	http://example.org/ontology/SC/louisvilledryer_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/louisvillegraphite_dhs-company-inst	Louisville Graphite Incorporated	http://example.org/ontology/SC/louisvillegraphite_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/lukeeng_dhs-company-inst	Luke Engineering & Anodizing Co.	http://example.org/ontology/SC/lukeeng_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/machiningsolutionsnm_mskg-company-inst	Machining Solutions LLC	http://example.org/ontology/SC/machiningsolutionsnm_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/magnummetaltreating_mskg-company-inst	Magnum Metal Treating	http://example.org/ontology/SC/magnummetaltreating_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/markingmethods_mskg-company-inst	Marking Methods, Inc.	http://example.org/ontology/SC/markingmethods_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/marmonkeystone_mskg-company-inst	Marmon/Keystone	http://example.org/ontology/SC/marmonkeystone_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/maroneycompany_mskg-company-inst	Maroney Company	http://example.org/ontology/SC/maroneycompany_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/martwash_dhs-company-inst	The Mart Corporation	http://example.org/ontology/SC/martwash_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/maumeepattern_dhs-company-inst	Maumee Pattern Company	http://example.org/ontology/SC/maumeepattern_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/maumeepattern_dhs-company-inst	Maumee Pattern Company	http://example.org/ontology/SC/maumeepattern_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/maverickmachine_mskg-company-inst	Maverick Machine & Hydraulics	http://example.org/ontology/SC/maverickmachine_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/megamex_mskg-company-inst	Mega Mex	http://example.org/ontology/SC/megamex_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/megaprecisiono-rings_mskg-company-inst	Mega Precision O-Rings	http://example.org/ontology/SC/megaprecisiono-rings_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/megastar_dhs-company-inst	Megastar Electroniques Inc.	http://example.org/ontology/SC/megastar_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/metal-fabricators_mskg-company-inst	Metal Fabricators	http://example.org/ontology/SC/metal-fabricators_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/metallurgicalprocessing_dhs-company-inst	Metallurgical Processing Company	http://example.org/ontology/SC/metallurgicalprocessing_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/metalmensales_mskg-company-inst	Metalmen	http://example.org/ontology/SC/metalmensales_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/metals-inc_mskg-company-inst	Metals, Inc.	http://example.org/ontology/SC/metals-inc_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/metalsinc_mskg-company-inst	Arbor Metals	http://example.org/ontology/SC/metalsinc_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/mhbfl_mskg-company-inst	MHBFL	http://example.org/ontology/SC/mhbfl_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/micronlaser_dhs-company-inst	Micron Laser Technology	http://example.org/ontology/SC/micronlaser_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/milcowireedm_dhs-company-inst	Milco Wire EDM	http://example.org/ontology/SC/milcowireedm_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/mimfactories_mskg-company-inst	mimfactories	http://example.org/ontology/SC/mimfactories_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/modmfg_mskg-company-inst	M&S Machine and Manufacturing	http://example.org/ontology/SC/modmfg_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/modusadvanced_mskg-company-inst	Modus Advanced, Inc.	http://example.org/ontology/SC/modusadvanced_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/monmet_mskg-company-inst	Monmet Ltd.	http://example.org/ontology/SC/monmet_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/mooreaddison_dhs-company-inst	Moore Addison	http://example.org/ontology/SC/mooreaddison_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/morganadvancedmaterials_mskg-company-inst	Morgan Advanced Materials	http://example.org/ontology/SC/morganadvancedmaterials_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/morganadvancedmaterials_mskg-company-inst	Morgan Advanced Materials	http://example.org/ontology/SC/morganadvancedmaterials_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/mp-sealing_mskg-company-inst	M&P Sealing	http://example.org/ontology/SC/mp-sealing_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/mppinnovation_mskg-company-inst	MPP (Metal Powder Products)	http://example.org/ontology/SC/mppinnovation_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/msci_mskg-company-inst	MSCI	http://example.org/ontology/SC/msci_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/msci_mskg-company-inst	Metals Service Center Institute (MSCI)	http://example.org/ontology/SC/msci_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/mtialbany_dhs-company-inst	Metal Technology (MTI)	http://example.org/ontology/SC/mtialbany_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/muehlhan_dhs-company-inst	Muehlhan AG	http://example.org/ontology/SC/muehlhan_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/naeco_mskg-company-inst	Naeco	http://example.org/ontology/SC/naeco_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/nashvillerubber_dhs-company-inst	Nashville Rubber & Gasket	http://example.org/ontology/SC/nashvillerubber_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/natcoat_mskg-company-inst	National Coating Corporation	http://example.org/ontology/SC/natcoat_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/national-1_dhs-company-inst	National Sheet Metal Machine, Inc.	http://example.org/ontology/SC/national-1_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/nedc_mskg-company-inst	New England Die Cutting (NEDC)	http://example.org/ontology/SC/nedc_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/nedc_mskg-company-inst	New England Die Cutting (NEDC)	http://example.org/ontology/SC/nedc_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/neudynamics_mskg-company-inst	Neu Dynamics Corporation	http://example.org/ontology/SC/neudynamics_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/nissinoh_mskg-company-inst	Nissin Precision North America	http://example.org/ontology/SC/nissinoh_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/njpt_mskg-company-inst	New Jersey Precision Technologies, Inc.	http://example.org/ontology/SC/njpt_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/norpro_dhs-company-inst	Saint-Gobain Norpro	http://example.org/ontology/SC/norpro_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/northernlightslaser_dhs-company-inst	Northern Lights Laser	http://example.org/ontology/SC/northernlightslaser_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/noveltymachine_dhs-company-inst	Novelty Machine & Supply Co.	http://example.org/ontology/SC/noveltymachine_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/oerlikon_mskg-company-inst	Oerlikon	http://example.org/ontology/SC/oerlikon_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/ogsupply_mskg-company-inst	O.G. Supply, LLC	http://example.org/ontology/SC/ogsupply_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/olyola_dhs-company-inst	Oly-Ola Edgings	http://example.org/ontology/SC/olyola_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/orioncoat_dhs-company-inst	Orion Industries, Ltd.	http://example.org/ontology/SC/orioncoat_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/owensind_dhs-company-inst	Owens Industries	http://example.org/ontology/SC/owensind_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/pacificcoastbolt_dhs-company-inst	Pacific Coast Bolt Corporation	http://example.org/ontology/SC/pacificcoastbolt_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/pacificcontrols_dhs-company-inst	Pacific Controls	http://example.org/ontology/SC/pacificcontrols_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/pacmetaerospace_mskg-company-inst	Pacmet Aerospace	http://example.org/ontology/SC/pacmetaerospace_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/patriotforge_mskg-company-inst	Patriot Forge Co.	http://example.org/ontology/SC/patriotforge_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/pccaero_mskg-company-inst	PCC Aerostructures	http://example.org/ontology/SC/pccaero_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/pdblowers_mskg-company-inst	pdblowers, inc.	http://example.org/ontology/SC/pdblowers_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/pdpeterka_dhs-company-inst	P.D. Peterka & Associates, Inc.	http://example.org/ontology/SC/pdpeterka_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/pdpeterka_dhs-company-inst	P.D. Peterka & Associates, Inc.	http://example.org/ontology/SC/pdpeterka_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/peiferwelding_mskg-company-inst	Peifer Waterjet Cutting - Peifer Welding, Inc.	http://example.org/ontology/SC/peiferwelding_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/pennusa_dhs-company-inst	Pennsylvania Machine Works, LLC	http://example.org/ontology/SC/pennusa_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/perforated-metals_mskg-company-inst	Perforated Metals	http://example.org/ontology/SC/perforated-metals_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/performancecoating_dhs-company-inst	STP Performance Coating, LLC	http://example.org/ontology/SC/performancecoating_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/performexmachining_dhs-company-inst	Performex Machining Inc.	http://example.org/ontology/SC/performexmachining_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/pesllconline_mskg-company-inst	Process Equipment Solutions, LLC	http://example.org/ontology/SC/pesllconline_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/pfi-plastics_mskg-company-inst	Precision Fluorocarbon Inc.	http://example.org/ontology/SC/pfi-plastics_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/pfi-plastics_mskg-company-inst	Precision Fluorocarbon Inc.	http://example.org/ontology/SC/pfi-plastics_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/pgmcorp_mskg-company-inst	PGM Corporation	http://example.org/ontology/SC/pgmcorp_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/pillar_mskg-company-inst	Pillar Induction	http://example.org/ontology/SC/pillar_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/pipingproducts_dhs-company-inst	Piping Products, Inc.	http://example.org/ontology/SC/pipingproducts_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/plastic-bags_mskg-company-inst	Action Bags	http://example.org/ontology/SC/plastic-bags_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/plymouth_dhs-company-inst	Plymouth Tube Company	http://example.org/ontology/SC/plymouth_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/pmgsinter_dhs-company-inst	PMG Group	http://example.org/ontology/SC/pmgsinter_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/pmiky_mskg-company-inst	PMI	http://example.org/ontology/SC/pmiky_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/praxisti_mskg-company-inst	Praxis Powder Technology	http://example.org/ontology/SC/praxisti_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/precisestamping_dhs-company-inst	Precise Stamping, Inc.	http://example.org/ontology/SC/precisestamping_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/precisioncoating_mskg-company-inst	Precision Coating Company, LLC	http://example.org/ontology/SC/precisioncoating_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/preglservices_mskg-company-inst	Pregl Services, Inc.	http://example.org/ontology/SC/preglservices_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/pressuretek_dhs-company-inst	Pressure Tek	http://example.org/ontology/SC/pressuretek_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/primewayedm_dhs-company-inst	Primeway Tool & Engineering	http://example.org/ontology/SC/primewayedm_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/promedmolding_mskg-company-inst	Promed Molded Products, Inc.	http://example.org/ontology/SC/promedmolding_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/prototype-shortrun_dhs-company-inst	Prototype & Short-Run Services, Inc.	http://example.org/ontology/SC/prototype-shortrun_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/pyrometry_mskg-company-inst	Far Associates	http://example.org/ontology/SC/pyrometry_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/quadprecisiontool_mskg-company-inst	Quad Precision Tool	http://example.org/ontology/SC/quadprecisiontool_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/quality-mold_mskg-company-inst	Quality Mold Shop, Inc.	http://example.org/ontology/SC/quality-mold_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/qualitygrinding_dhs-company-inst	Quality Grinding Co., Inc.	http://example.org/ontology/SC/qualitygrinding_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/qualitymachineserviceinc_mskg-company-inst	Quality Machine Service Inc.	http://example.org/ontology/SC/qualitymachineserviceinc_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/qualitymd_mskg-company-inst	Quality Machining & Design, Inc. (QMD)	http://example.org/ontology/SC/qualitymd_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/rache_mskg-company-inst	Rache Corporation	http://example.org/ontology/SC/rache_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/radmold_mskg-company-inst	R&D Mold Machining s.r.o.	http://example.org/ontology/SC/radmold_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/raymor_mskg-company-inst	Raymor Industries Inc.	http://example.org/ontology/SC/raymor_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/rdmathis_dhs-company-inst	R.D. Mathis Company	http://example.org/ontology/SC/rdmathis_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/rdmathis_dhs-company-inst	R.D. Mathis Company	http://example.org/ontology/SC/rdmathis_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/rebermachine_dhs-company-inst	Reber Machine & Tool Co., Inc.	http://example.org/ontology/SC/rebermachine_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/richterprecision_dhs-company-inst	Richter Precision Inc.	http://example.org/ontology/SC/richterprecision_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/ringstamps_mskg-company-inst	C&W Steel Stamp Co.	http://example.org/ontology/SC/ringstamps_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/roccera_mskg-company-inst	Rocera, LLC	http://example.org/ontology/SC/roccera_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/rsgprototype_mskg-company-inst	RSG Prototype Service	http://example.org/ontology/SC/rsgprototype_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/sandsmachine_dhs-company-inst	s and s machine	http://example.org/ontology/SC/sandsmachine_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/saturnedm_mskg-company-inst	Saturn Industries	http://example.org/ontology/SC/saturnedm_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/schgo_mskg-company-inst	Schgo Engineered Products	http://example.org/ontology/SC/schgo_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/sealmethodsinc_mskg-company-inst	Seal Methods Inc.	http://example.org/ontology/SC/sealmethodsinc_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/sealscience_mskg-company-inst	Seal Science, Inc.	http://example.org/ontology/SC/sealscience_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/sei-group_dhs-company-inst	SEI Group	http://example.org/ontology/SC/sei-group_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/selflube_dhs-company-inst	Selflube	http://example.org/ontology/SC/selflube_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/semcomotion_mskg-company-inst	Semco Motion Products / Larsen Mfg.	http://example.org/ontology/SC/semcomotion_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/semi-bulk_dhs-company-inst	Semi-Bulk Systems, Inc.	http://example.org/ontology/SC/semi-bulk_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/sglcarbon_mskg-company-inst	SGL Carbon	http://example.org/ontology/SC/sglcarbon_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/sglcarbon_mskg-company-inst	SGL Carbon	http://example.org/ontology/SC/sglcarbon_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/sharpdimension_dhs-company-inst	Sharp Dimension, Inc.	http://example.org/ontology/SC/sharpdimension_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/sifco_mskg-company-inst	Sifco Industries, Inc.	http://example.org/ontology/SC/sifco_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/silverstarmetal_mskg-company-inst	Silver Star Metal Fabricating Inc.	http://example.org/ontology/SC/silverstarmetal_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/simsite_mskg-company-inst	Simsite	http://example.org/ontology/SC/simsite_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/simulationsllc_mskg-company-inst	Simulations, LLC	http://example.org/ontology/SC/simulationsllc_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/smbsales_mskg-company-inst	SMB Machinery, LLC	http://example.org/ontology/SC/smbsales_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/southernvalve_dhs-company-inst	Southern Valve Service	http://example.org/ontology/SC/southernvalve_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/southernvalve_dhs-company-inst	Southern Valve Service	http://example.org/ontology/SC/southernvalve_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/spdsales_mskg-company-inst	SPD Sales Limited	http://example.org/ontology/SC/spdsales_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/specialtyheat_dhs-company-inst	Specialty Heating, Cooling & Plumbing	http://example.org/ontology/SC/specialtyheat_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/spectrummachine_mskg-company-inst	Spectrum Machine Inc.	http://example.org/ontology/SC/spectrummachine_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/spyderco_dhs-company-inst	Spyderco, Inc.	http://example.org/ontology/SC/spyderco_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/sst_mskg-company-inst	Specialty Steel Treating, Inc.	http://example.org/ontology/SC/sst_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/standarddie_dhs-company-inst	Standard Die International	http://example.org/ontology/SC/standarddie_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/standarddie_dhs-company-inst	Standard Die International	http://example.org/ontology/SC/standarddie_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/stanfordcomputeroptics_mskg-company-inst	Stanford Computer Optics, Inc.	http://example.org/ontology/SC/stanfordcomputeroptics_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/stateseal_mskg-company-inst	State Seal Company	http://example.org/ontology/SC/stateseal_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/stmarystoolanddie_mskg-company-inst	St. Marys Tool and Die	http://example.org/ontology/SC/stmarystoolanddie_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/stmarystoolanddie_mskg-company-inst	St. Marys Tool and Die	http://example.org/ontology/SC/stmarystoolanddie_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/stregisculvert_dhs-company-inst	St. Regis Culvert, Inc.	http://example.org/ontology/SC/stregisculvert_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/strongwell_mskg-company-inst	Strongwell	http://example.org/ontology/SC/strongwell_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/sturdygrinding_dhs-company-inst	Sturdy Grinding & Machining	http://example.org/ontology/SC/sturdygrinding_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/summersrubber_dhs-company-inst	Summers Rubber Company	http://example.org/ontology/SC/summersrubber_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/summersrubber_dhs-company-inst	Summers Rubber Company	http://example.org/ontology/SC/summersrubber_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/superiormachineia_dhs-company-inst	Superior Machine, Inc.	http://example.org/ontology/SC/superiormachineia_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/surfacefinishes_dhs-company-inst	Surface Finishes	http://example.org/ontology/SC/surfacefinishes_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/swedm_dhs-company-inst	Swiss Wire E.D.M.	http://example.org/ontology/SC/swedm_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/tandsmachining_mskg-company-inst	t & s machining, inc.	http://example.org/ontology/SC/tandsmachining_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/tandt-materials_mskg-company-inst	T&T Materials, Inc.	http://example.org/ontology/SC/tandt-materials_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/tdimolding_mskg-company-inst	Thermal Plastic Design, Inc.	http://example.org/ontology/SC/tdimolding_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/techsteel_mskg-company-inst	Tech Steel & Materials	http://example.org/ontology/SC/techsteel_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/teclausa_mskg-company-inst	Tecla Company, Inc.	http://example.org/ontology/SC/teclausa_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/tenpointtrim_dhs-company-inst	Ten Point Trim	http://example.org/ontology/SC/tenpointtrim_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/texasrubbersupply_mskg-company-inst	Texas Rubber Supply	http://example.org/ontology/SC/texasrubbersupply_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/texasrubbersupply_mskg-company-inst	Texas Rubber Supply	http://example.org/ontology/SC/texasrubbersupply_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/thewarrencompany_mskg-company-inst	The Warren Company	http://example.org/ontology/SC/thewarrencompany_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/thyssenkrupp_dhs-company-inst	Thyssenkrupp AG	http://example.org/ontology/SC/thyssenkrupp_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/tiodize_dhs-company-inst	Tiodize Company, Inc.	http://example.org/ontology/SC/tiodize_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/tiodize_dhs-company-inst	Tiodize Company, Inc.	http://example.org/ontology/SC/tiodize_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/torquetrans_mskg-company-inst	Torque Transmission	http://example.org/ontology/SC/torquetrans_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/toyotanso_mskg-company-inst	Toyo Tanso Co., Ltd.	http://example.org/ontology/SC/toyotanso_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/toyotanso_mskg-company-inst	Toyo Tanso Co., Ltd.	http://example.org/ontology/SC/toyotanso_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/trirtooling_mskg-company-inst	tri-r tooling, inc.	http://example.org/ontology/SC/trirtooling_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/tritecmfg_mskg-company-inst	Tri-Tec Manufacturing	http://example.org/ontology/SC/tritecmfg_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/tru-form_mskg-company-inst	Tru-Form Tool & Manufacturing	http://example.org/ontology/SC/tru-form_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/tth_mskg-company-inst	The Technology House (TTH)	http://example.org/ontology/SC/tth_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/tubefabricatingservices_mskg-company-inst	Tube Fabricating Services	http://example.org/ontology/SC/tubefabricatingservices_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/tubeformingmachinery_mskg-company-inst	Tube Forming Machinery	http://example.org/ontology/SC/tubeformingmachinery_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/turbocam_mskg-company-inst	Turbocam, Inc.	http://example.org/ontology/SC/turbocam_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/twincityedm_dhs-company-inst	Twin City EDM and Manufacturing	http://example.org/ontology/SC/twincityedm_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/udash_mskg-company-inst	Udash Inc.	http://example.org/ontology/SC/udash_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/ultramet_mskg-company-inst	Ultramet	http://example.org/ontology/SC/ultramet_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/ultramet_mskg-company-inst	Ultramet	http://example.org/ontology/SC/ultramet_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/unifiedtool_mskg-company-inst	Unified Tool Die & Mfg. Co., Inc.	http://example.org/ontology/SC/unifiedtool_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/uniquetruckaccessories_dhs-company-inst	Unique Truck Accessories	http://example.org/ontology/SC/uniquetruckaccessories_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/universalgrinding_dhs-company-inst	Universal Grinding Corporation	http://example.org/ontology/SC/universalgrinding_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/universalmw_mskg-company-inst	Universal Metal Works	http://example.org/ontology/SC/universalmw_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/uptonindustries_dhs-company-inst	Upton Industries	http://example.org/ontology/SC/uptonindustries_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/uzelacind_dhs-company-inst	Uzelac Industries, Inc.	http://example.org/ontology/SC/uzelacind_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/valtorc_dhs-company-inst	Valtorc International	http://example.org/ontology/SC/valtorc_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/vaportech_dhs-company-inst	Vapor Technologies, Inc.	http://example.org/ontology/SC/vaportech_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/vidimos_dhs-company-inst	Vidimos, Inc.	http://example.org/ontology/SC/vidimos_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/votaw_mskg-company-inst	Votaw Precision Technologies	http://example.org/ontology/SC/votaw_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/vulcancorp_dhs-company-inst	Vulcan Industries Corporation	http://example.org/ontology/SC/vulcancorp_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/walkerproducts_dhs-company-inst	Walker Products	http://example.org/ontology/SC/walkerproducts_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/warsaweng_dhs-company-inst	Warsaw Engineering & Fabrication	http://example.org/ontology/SC/warsaweng_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/weaverind_mskg-company-inst	Weaver Industries	http://example.org/ontology/SC/weaverind_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/weaverind_mskg-company-inst	Weaver Industries	http://example.org/ontology/SC/weaverind_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/weldmold_dhs-company-inst	Weld Mold Company	http://example.org/ontology/SC/weldmold_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/westlakeplastics_mskg-company-inst	Westlake Plastics	http://example.org/ontology/SC/westlakeplastics_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/whaut_dhs-company-inst	W. Haut Specialty Co.	http://example.org/ontology/SC/whaut_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/williams_mskg-company-inst	Williams	http://example.org/ontology/SC/williams_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/williams_mskg-company-inst	Williams College	http://example.org/ontology/SC/williams_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/williamsform_dhs-company-inst	Williams Form Engineering Corporation	http://example.org/ontology/SC/williamsform_dhs-Graphite-inst	Graphite
+http://example.org/ontology/SC/winston-royalguard_dhs-company-inst	Winston/Royal Guard Corporation	http://example.org/ontology/SC/winston-royalguard_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/wire-products_dhs-company-inst	Wire Products Company	http://example.org/ontology/SC/wire-products_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/woodsage_mskg-company-inst	Woodsage	http://example.org/ontology/SC/woodsage_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/worldfsi_mskg-company-inst	Fluid Sealing International	http://example.org/ontology/SC/worldfsi_mskg-Carbon-inst	Carbon
+http://example.org/ontology/SC/wscp_dhs-company-inst	Warm Springs Composite Products	http://example.org/ontology/SC/wscp_dhs-Carbon-inst	Carbon
+http://example.org/ontology/SC/wztool_mskg-company-inst	WZ Tool Inc.	http://example.org/ontology/SC/wztool_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/ztechprecision_mskg-company-inst	Ztech Precision	http://example.org/ontology/SC/ztechprecision_mskg-Graphite-inst	Graphite
+http://example.org/ontology/SC/martekprober_az-company-inst	Martek, Inc.	http://example.org/ontology/SC/martekprober_az-Graphite-inst	Graphite
+http://example.org/ontology/SC/icmedical_az-company-inst	I.C. Medical	http://example.org/ontology/SC/icmedical_az-Carbon-inst	Carbon
+http://example.org/ontology/SC/adventdiamond_az-company-inst	Advent Diamond, Inc.	http://example.org/ontology/SC/adventdiamond_az-Carbon-inst	Carbon
+http://example.org/ontology/SC/cwst_az-company-inst	Curtiss-Wright Surface Technologies	http://example.org/ontology/SC/cwst_az-Graphite-inst	Graphite
+http://example.org/ontology/SC/car-graph_az-company-inst	Car-Graph, Inc	http://example.org/ontology/SC/car-graph_az-Graphite-inst	Graphite
+http://example.org/ontology/SC/car-graph_az-company-inst	Car-Graph, Inc	http://example.org/ontology/SC/car-graph_az-Carbon-inst	Carbon
+http://example.org/ontology/SC/concisefab_az-company-inst	Concise International	http://example.org/ontology/SC/concisefab_az-Carbon-inst	Carbon
+http://example.org/ontology/SC/schaumaplast_az-company-inst	Schaumaplast	http://example.org/ontology/SC/schaumaplast_az-Graphite-inst	Graphite
+http://example.org/ontology/SC/edwardsvacuum_az-company-inst	Edwards Vacuum	http://example.org/ontology/SC/edwardsvacuum_az-Carbon-inst	Carbon
+http://example.org/ontology/SC/willflosolutions_az-company-inst	Willflo Solutions	http://example.org/ontology/SC/willflosolutions_az-Carbon-inst	Carbon
+http://example.org/ontology/SC/boeckeler_az-company-inst	Boeckeler Instruments, Inc.	http://example.org/ontology/SC/boeckeler_az-Graphite-inst	Graphite
+http://example.org/ontology/SC/ptwna_az-company-inst	Phoenix Technology Works	http://example.org/ontology/SC/ptwna_az-Carbon-inst	Carbon
+http://example.org/ontology/SC/centerforce_az-company-inst	Centerforce	http://example.org/ontology/SC/centerforce_az-Carbon-inst	Carbon
+http://example.org/ontology/SC/armorlube_az-company-inst	Armorlube LLC	http://example.org/ontology/SC/armorlube_az-Carbon-inst	Carbon
+http://example.org/ontology/SC/armorlube_az-company-inst	Armorlube LLC	http://example.org/ontology/SC/armorlube_az-Graphite-inst	Graphite
+http://example.org/ontology/SC/cleanpart_az-company-inst	Cleanpart	http://example.org/ontology/SC/cleanpart_az-Carbon-inst	Carbon
+http://example.org/ontology/SC/dimensionalenergy_az-company-inst	Dimensional Energy	http://example.org/ontology/SC/dimensionalenergy_az-Carbon-inst	Carbon
+http://example.org/ontology/SC/exro_az-company-inst	Exro Technologies Inc.	http://example.org/ontology/SC/exro_az-Carbon-inst	Carbon
+http://example.org/ontology/SC/goodyear_az-company-inst	Goodyear Tire & Rubber Company	http://example.org/ontology/SC/goodyear_az-Carbon-inst	Carbon
+http://example.org/ontology/SC/pivotcycles_az-company-inst	Pivot Cycles	http://example.org/ontology/SC/pivotcycles_az-Carbon-inst	Carbon
+http://example.org/ontology/SC/numericraft_az-company-inst	Numericraft, Inc.	http://example.org/ontology/SC/numericraft_az-Carbon-inst	Carbon
+http://example.org/ontology/SC/odisfiltering_az-company-inst	odis	http://example.org/ontology/SC/odisfiltering_az-Carbon-inst	Carbon
+http://example.org/ontology/SC/sarecycling_az-company-inst	SA Recycling	http://example.org/ontology/SC/sarecycling_az-Carbon-inst	Carbon
+http://example.org/ontology/SC/precisionsouthwest_az-company-inst	Precision Southwest Manufacturing	http://example.org/ontology/SC/precisionsouthwest_az-Carbon-inst	Carbon
+http://example.org/ontology/SC/kloecknermetals_az-company-inst	Kloeckner Metals Corporation	http://example.org/ontology/SC/kloecknermetals_az-Carbon-inst	Carbon
+http://example.org/ontology/SC/magellan_az-company-inst	Magellan Aerospace	http://example.org/ontology/SC/magellan_az-Graphite-inst	Graphite
+http://example.org/ontology/SC/praxisresources_az-company-inst	Praxis Resources, Inc.	http://example.org/ontology/SC/praxisresources_az-Graphite-inst	Graphite
+http://example.org/ontology/SC/orange-sol_az-company-inst	Orange-Sol	http://example.org/ontology/SC/orange-sol_az-Carbon-inst	Carbon
+http://example.org/ontology/SC/sumichem-at_az-company-inst	Sumitomo Chemical Advanced Technologies	http://example.org/ontology/SC/sumichem-at_az-Carbon-inst	Carbon
+http://example.org/ontology/SC/systemsiv_az-company-inst	Systems IV Group	http://example.org/ontology/SC/systemsiv_az-Carbon-inst	Carbon
+http://example.org/ontology/SC/trucolorpaint_az-company-inst	Tru-Color Paint	http://example.org/ontology/SC/trucolorpaint_az-Graphite-inst	Graphite
+http://example.org/ontology/SC/airtronicsinc_az-company-inst	Airtronics, Inc.	http://example.org/ontology/SC/airtronicsinc_az-Carbon-inst	Carbon
+http://example.org/ontology/SC/moldeddevices_az-company-inst	Molded Devices Inc.	http://example.org/ontology/SC/moldeddevices_az-Carbon-inst	Carbon
+http://example.org/ontology/SC/electnano_az-company-inst	Elect Nano	http://example.org/ontology/SC/electnano_az-Carbon-inst	Carbon
+http://example.org/ontology/SC/mechnano_az-company-inst	Mechnano	http://example.org/ontology/SC/mechnano_az-Carbon-inst	Carbon
+http://example.org/ontology/SC/rogersprecision_d&b-company-inst	Rogers Precision	http://example.org/ontology/SC/rogersprecision_d&b-Graphite-inst	Graphite
+http://example.org/ontology/SC/reflektech_d&b-company-inst	Reflek Technologies Corporation	http://example.org/ontology/SC/reflektech_d&b-Graphite-inst	Graphite
+http://example.org/ontology/SC/taipanrods_d&b-company-inst	Taipan Rods	http://example.org/ontology/SC/taipanrods_d&b-Graphite-inst	Graphite
+http://example.org/ontology/SC/techwear_d&b-company-inst	Tech Wear	http://example.org/ontology/SC/techwear_d&b-Carbon-inst	Carbon
+http://example.org/ontology/SC/sonorasystems_d&b-company-inst	Sonora Systems	http://example.org/ontology/SC/sonorasystems_d&b-Graphite-inst	Graphite
+http://example.org/ontology/SC/srcsupply_d&b-company-inst	SRC Supply	http://example.org/ontology/SC/srcsupply_d&b-Carbon-inst	Carbon
+http://example.org/ontology/SC/tnemec_d&b-company-inst	Tnemec Company, Inc.	http://example.org/ontology/SC/tnemec_d&b-Graphite-inst	Graphite
+http://example.org/ontology/SC/tpicomposites_d&b-company-inst	TPI Composites, Inc.	http://example.org/ontology/SC/tpicomposites_d&b-Carbon-inst	Carbon
+http://example.org/ontology/SC/vistaglass_d&b-company-inst	Vista Glass	http://example.org/ontology/SC/vistaglass_d&b-Carbon-inst	Carbon
+http://example.org/ontology/SC/triontech_d&b-company-inst	Trion Technology	http://example.org/ontology/SC/triontech_d&b-Carbon-inst	Carbon
+http://example.org/ontology/SC/watertechnologies_d&b-company-inst	Veolia Water Technologies & Solutions	http://example.org/ontology/SC/watertechnologies_d&b-Carbon-inst	Carbon
+http://example.org/ontology/SC/westwayfeed_d&b-company-inst	Westway Feed Products	http://example.org/ontology/SC/westwayfeed_d&b-Carbon-inst	Carbon
+http://example.org/ontology/SC/kingkoil_d&b-company-inst	King Koil	http://example.org/ontology/SC/kingkoil_d&b-Graphite-inst	Graphite
+http://example.org/ontology/SC/hope_d&b-company-inst	Eden Biochar	http://example.org/ontology/SC/hope_d&b-Carbon-inst	Carbon
+http://example.org/ontology/SC/inhancetechnologies_d&b-company-inst	Inhance Technologies	http://example.org/ontology/SC/inhancetechnologies_d&b-Carbon-inst	Carbon
+http://example.org/ontology/SC/houseofdiamondsaz_d&b-company-inst	House of Diamonds	http://example.org/ontology/SC/houseofdiamondsaz_d&b-Carbon-inst	Carbon
+http://example.org/ontology/SC/nanoflexpower_d&b-company-inst	Nanoflex Power Corporation	http://example.org/ontology/SC/nanoflexpower_d&b-Carbon-inst	Carbon
+http://example.org/ontology/SC/lunsfordcompanies_d&b-company-inst	Lunsford Companies, LLC	http://example.org/ontology/SC/lunsfordcompanies_d&b-Carbon-inst	Carbon
+http://example.org/ontology/SC/msr-fsr_d&b-company-inst	msr-fsr	http://example.org/ontology/SC/msr-fsr_d&b-Graphite-inst	Graphite
+http://example.org/ontology/SC/mastergermandodorremoval_d&b-company-inst	Master Germ & Odor Removal	http://example.org/ontology/SC/mastergermandodorremoval_d&b-Carbon-inst	Carbon
+http://example.org/ontology/SC/piec_d&b-company-inst	Premier Industries, Inc.	http://example.org/ontology/SC/piec_d&b-Carbon-inst	Carbon
+http://example.org/ontology/SC/nmgaerospace_d&b-company-inst	NMG Aerospace	http://example.org/ontology/SC/nmgaerospace_d&b-Graphite-inst	Graphite
+http://example.org/ontology/SC/nordicboatsusa_d&b-company-inst	Nordic Boats	http://example.org/ontology/SC/nordicboatsusa_d&b-Carbon-inst	Carbon
+http://example.org/ontology/SC/onixpickleball_d&b-company-inst	Onix Pickleball	http://example.org/ontology/SC/onixpickleball_d&b-Graphite-inst	Graphite
+http://example.org/ontology/SC/onixpickleball_d&b-company-inst	Onix Pickleball	http://example.org/ontology/SC/onixpickleball_d&b-Carbon-inst	Carbon
+http://example.org/ontology/SC/naturalaction_d&b-company-inst	Natural Action	http://example.org/ontology/SC/naturalaction_d&b-Carbon-inst	Carbon
+http://example.org/ontology/SC/santocabo_d&b-company-inst	Santo Cabo	http://example.org/ontology/SC/santocabo_d&b-Carbon-inst	Carbon
+http://example.org/ontology/SC/sdrifles_d&b-company-inst	Specialized Dynamics	http://example.org/ontology/SC/sdrifles_d&b-Carbon-inst	Carbon
+http://example.org/ontology/SC/proplantsaz_d&b-company-inst	Professional Plants, Inc.	http://example.org/ontology/SC/proplantsaz_d&b-Carbon-inst	Carbon
+http://example.org/ontology/SC/catalinasci_d&b-company-inst	Catalina Scientific	http://example.org/ontology/SC/catalinasci_d&b-Carbon-inst	Carbon
+http://example.org/ontology/SC/clim-a-tech_d&b-company-inst	Climatech Industries	http://example.org/ontology/SC/clim-a-tech_d&b-Graphite-inst	Graphite
+http://example.org/ontology/SC/carbontecharrows_d&b-company-inst	Carbon Tech Arrows	http://example.org/ontology/SC/carbontecharrows_d&b-Carbon-inst	Carbon
+http://example.org/ontology/SC/deepbluewatches_d&b-company-inst	Deep Blue Watches	http://example.org/ontology/SC/deepbluewatches_d&b-Carbon-inst	Carbon
+http://example.org/ontology/SC/earthwisetechnologies_d&b-company-inst	Earthwise Water Technologies, LLC	http://example.org/ontology/SC/earthwisetechnologies_d&b-Carbon-inst	Carbon
+http://example.org/ontology/SC/entegris_d&b-company-inst	Entegris	http://example.org/ontology/SC/entegris_d&b-Graphite-inst	Graphite
+http://example.org/ontology/SC/dicalite_d&b-company-inst	Dicalite Management Group	http://example.org/ontology/SC/dicalite_d&b-Carbon-inst	Carbon
+http://example.org/ontology/SC/custom-packaging-products_d&b-company-inst	Custom Packaging Products	http://example.org/ontology/SC/custom-packaging-products_d&b-Graphite-inst	Graphite
+http://example.org/ontology/SC/custom-packaging-products_d&b-company-inst	Custom Packaging Products	http://example.org/ontology/SC/custom-packaging-products_d&b-Carbon-inst	Carbon
+http://example.org/ontology/SC/ecoverdetechnologies_d&b-company-inst	Ecoverde Technologies	http://example.org/ontology/SC/ecoverdetechnologies_d&b-Carbon-inst	Carbon
+http://example.org/ontology/SC/h2oconcepts_d&b-company-inst	H2O Concepts International, Inc.	http://example.org/ontology/SC/h2oconcepts_d&b-Carbon-inst	Carbon
+http://example.org/ontology/SC/ezfletch_d&b-company-inst	E-Z Fletch	http://example.org/ontology/SC/ezfletch_d&b-Carbon-inst	Carbon
+http://example.org/ontology/SC/grannusllc_d&b-company-inst	Grannus LLC	http://example.org/ontology/SC/grannusllc_d&b-Carbon-inst	Carbon
+http://example.org/ontology/SC/generalplasma_d&b-company-inst	General Plasma Inc.	http://example.org/ontology/SC/generalplasma_d&b-Carbon-inst	Carbon
+http://example.org/ontology/SC/graphitesales_d&b-company-inst	Graphite Sales, Inc.	http://example.org/ontology/SC/graphitesales_d&b-Graphite-inst	Graphite
+http://example.org/ontology/SC/graphitesales_d&b-company-inst	Graphite Sales, Inc.	http://example.org/ontology/SC/graphitesales_d&b-Carbon-inst	Carbon
+http://example.org/ontology/SC/ferrobotics_d&b-company-inst	Ferrobotics Compliant Robot Technology GmbH	http://example.org/ontology/SC/ferrobotics_d&b-Carbon-inst	Carbon
+http://example.org/ontology/SC/finetechusa_d&b-company-inst	Finetech GmbH & Co. KG	http://example.org/ontology/SC/finetechusa_d&b-Carbon-inst	Carbon
+http://example.org/ontology/SC/gtcocalcomp_d&b-company-inst	GTCO Calcomp	http://example.org/ontology/SC/gtcocalcomp_d&b-Carbon-inst	Carbon
+http://example.org/ontology/SC/homemasterfilters_d&b-company-inst	Home Master	http://example.org/ontology/SC/homemasterfilters_d&b-Carbon-inst	Carbon
+http://example.org/ontology/SC/chemicals_d&b-company-inst	Sasol Chemicals	http://example.org/ontology/SC/chemicals_d&b-Carbon-inst	Carbon
+http://example.org/ontology/SC/na_d&b-company-inst	Nice North America	http://example.org/ontology/SC/na_d&b-Graphite-inst	Graphite
+http://example.org/ontology/SC/na_d&b-company-inst	Prysmian Group	http://example.org/ontology/SC/na_d&b-Graphite-inst	Graphite
+http://example.org/ontology/SC/arizonaafo_d&b-company-inst	Arizona AFO	http://example.org/ontology/SC/arizonaafo_d&b-Graphite-inst	Graphite
+http://example.org/ontology/SC/american-hi-tek_d&b-company-inst	American Hi-Tek	http://example.org/ontology/SC/american-hi-tek_d&b-Graphite-inst	Graphite
+http://example.org/ontology/SC/aquastarintl_d&b-company-inst	Aqua Star International	http://example.org/ontology/SC/aquastarintl_d&b-Carbon-inst	Carbon
+http://example.org/ontology/SC/acf-metals_d&b-company-inst	the arizona carbon foil co., inc.	http://example.org/ontology/SC/acf-metals_d&b-Carbon-inst	Carbon
+http://example.org/ontology/SC/acf-metals_d&b-company-inst	the arizona carbon foil co., inc.	http://example.org/ontology/SC/acf-metals_d&b-Graphite-inst	Graphite
+http://example.org/ontology/SC/aid-az_d&b-company-inst	AID Aerospace	http://example.org/ontology/SC/aid-az_d&b-Graphite-inst	Graphite
+http://example.org/ontology/SC/ameriflowwater_d&b-company-inst	Ameriflow Water Systems	http://example.org/ontology/SC/ameriflowwater_d&b-Carbon-inst	Carbon
+http://example.org/ontology/SC/alanscustomclubs_d&b-company-inst	Alan's Custom Clubs	http://example.org/ontology/SC/alanscustomclubs_d&b-Graphite-inst	Graphite
+http://example.org/ontology/SC/adspipe_d&b-company-inst	Advanced Drainage Systems	http://example.org/ontology/SC/adspipe_d&b-Carbon-inst	Carbon
+http://example.org/ontology/SC/blkdiamond_d&b-company-inst	Blk Diamond	http://example.org/ontology/SC/blkdiamond_d&b-Carbon-inst	Carbon
+http://example.org/ontology/SC/azlogs_d&b-company-inst	Arizona Log & Timberworks	http://example.org/ontology/SC/azlogs_d&b-Carbon-inst	Carbon
+http://example.org/ontology/SC/biosensingusa_d&b-company-inst	Biosensing Instrument	http://example.org/ontology/SC/biosensingusa_d&b-Carbon-inst	Carbon
+http://example.org/ontology/SC/azmistsystems_d&b-company-inst	AZ Mist Systems	http://example.org/ontology/SC/azmistsystems_d&b-Carbon-inst	Carbon
+http://example.org/ontology/SC/almax-rp_d&b-company-inst	Almax-RP	http://example.org/ontology/SC/almax-rp_d&b-Carbon-inst	Carbon
+http://example.org/ontology/SC/tmsinternational_d&b-company-inst	TMS International	http://example.org/ontology/SC/tmsinternational_d&b-Graphite-inst	Graphite
+http://example.org/ontology/SC/florasurfaces_d&b-company-inst	Flora Surfaces	http://example.org/ontology/SC/florasurfaces_d&b-Graphite-inst	Graphite
+http://example.org/ontology/SC/sonicpro_d&b-company-inst	Ultrasonics International Corp.	http://example.org/ontology/SC/sonicpro_d&b-Carbon-inst	Carbon
+Total rows output: 482

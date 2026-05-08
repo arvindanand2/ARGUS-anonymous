@@ -1,0 +1,61 @@
+{
+  "clauses": [
+    {
+      "type": "scope",
+      "subject_hint": "manufacturers",
+      "connective": "IMPLIED",
+      "filter": {
+        "op": "on",
+        "value": "subtree",
+        "unit": "",
+        "min": null,
+        "max": null
+      },
+      "relation_hint": "has process capability",
+      "object_hint": "Hole Making"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "Hole Making",
+      "iri": "http://example.org/ontology/SC/HoleMakingCapability"
+    },
+    {
+      "label": "Small Hole Drilling",
+      "iri": "http://example.org/ontology/SC/SmallHoleDrillingCapability"
+    },
+    {
+      "label": "Deep Hole Drilling",
+      "iri": "http://example.org/ontology/SC/DeepHoleDrillingCapability"
+    },
+    {
+      "label": "Hole Drilling EDM",
+      "iri": "http://example.org/ontology/SC/HoleDrillingEDMCapability"
+    },
+    {
+      "label": "Machining",
+      "iri": "http://example.org/ontology/SC/MachiningCapability"
+    },
+    {
+      "label": "Drilling",
+      "iri": "http://example.org/ontology/SC/DrillingCapability"
+    },
+    {
+      "label": "Horizontal Milling",
+      "iri": "http://example.org/ontology/SC/HorizontalMillingCapability"
+    },
+    {
+      "label": "Live Tooling",
+      "iri": "http://example.org/ontology/SC/LiveToolingCapability"
+    },
+    {
+      "label": "Horizontal Boring",
+      "iri": "http://example.org/ontology/SC/HorizontalBoringCapability"
+    },
+    {
+      "label": "Specialized Machining",
+      "iri": "http://example.org/ontology/SC/SpecializedMachiningCapability"
+    }
+  ]
+}

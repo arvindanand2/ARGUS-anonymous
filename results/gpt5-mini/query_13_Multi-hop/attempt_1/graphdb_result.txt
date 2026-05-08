@@ -1,0 +1,469 @@
+capability	capLabel
+http://example.org/ontology/SC/acraaerospace_mskg-CNCTurning-inst	CNC Turning
+http://example.org/ontology/SC/acraaerospace_mskg-EDM-inst	EDM
+http://example.org/ontology/SC/acraaerospace_mskg-Forging-inst	Forging
+http://example.org/ontology/SC/acraaerospace_mskg-CNCMilling-inst	CNC Milling
+http://example.org/ontology/SC/acraaerospace_mskg-WaterjetCutting-inst	Waterjet Cutting
+http://example.org/ontology/SC/acraaerospace_mskg-Casting-inst	Casting
+http://example.org/ontology/SC/actaero_mskg-Painting-inst	Painting
+http://example.org/ontology/SC/actaero_mskg-Fabricating-inst	Fabricating
+http://example.org/ontology/SC/actaero_mskg-CNCMachining-inst	CNC Machining
+http://example.org/ontology/SC/actaero_mskg-WaterjetCutting-inst	Waterjet Cutting
+http://example.org/ontology/SC/actaero_mskg-CompressionMolding-inst	Compression Molding
+http://example.org/ontology/SC/actaero_mskg-LaminatedObjectManufacturing-inst	Laminated Object Manufacturing
+http://example.org/ontology/SC/actaero_mskg-Joining-inst	Joining
+http://example.org/ontology/SC/actaero_mskg-ResinTransferMolding-inst	Resin Transfer Molding
+http://example.org/ontology/SC/acutecprecision_mskg-CNCMachining-inst	CNC Machining
+http://example.org/ontology/SC/acutecprecision_mskg-EDM-inst	EDM
+http://example.org/ontology/SC/acutecprecision_mskg-ID-ODGrinding-inst	ID-OD Grinding
+http://example.org/ontology/SC/acutecprecision_mskg-Lapping-inst	Lapping
+http://example.org/ontology/SC/acutecprecision_mskg-SwissMachining-inst	Swiss Machining
+http://example.org/ontology/SC/acutecprecision_mskg-ChemicalProcessing-inst	Chemical Processing
+http://example.org/ontology/SC/acutecprecision_mskg-CenterlessGrinding-inst	Centerless Grinding
+http://example.org/ontology/SC/acutecprecision_mskg-Brazing-inst	Brazing
+http://example.org/ontology/SC/acutecprecision_mskg-GasTungstenArcWelding-inst	Gas Tungsten Arc Welding
+http://example.org/ontology/SC/acutecprecision_mskg-PressFitting-inst	Press Fitting
+http://example.org/ontology/SC/acutecprecision_mskg-CylindricalGrinding-inst	Cylindrical Grinding
+http://example.org/ontology/SC/acutecprecision_mskg-AdhesiveBonding-inst	Adhesive Bonding
+http://example.org/ontology/SC/acutecprecision_mskg-CNCMilling-inst	CNC Milling
+http://example.org/ontology/SC/acutecprecision_mskg-Painting-inst	Painting
+http://example.org/ontology/SC/acutecprecision_mskg-Grinding-inst	Grinding
+http://example.org/ontology/SC/acutecprecision_mskg-Turning-inst	Turning
+http://example.org/ontology/SC/acutecprecision_mskg-CNCTurning-inst	CNC Turning
+http://example.org/ontology/SC/acutecprecision_mskg-Coating-inst	Coating
+http://example.org/ontology/SC/acutecprecision_mskg-Joining-inst	Joining
+http://example.org/ontology/SC/acutecprecision_mskg-AdditiveManufacturing-inst	Additive Manufacturing
+http://example.org/ontology/SC/acutecprecision_mskg-Honing-inst	Honing
+http://example.org/ontology/SC/aerospacecomponents_dhs-CNCMachining-inst	CNC Machining
+http://example.org/ontology/SC/aerospacecomponents_mskg-InjectionMolding-inst	Injection Molding
+http://example.org/ontology/SC/aerospacecomponents_mskg-CadmiumPlating-inst	Cadmium Plating
+http://example.org/ontology/SC/aerospacecomponents_mskg-SinkerEDM-inst	Sinker EDM
+http://example.org/ontology/SC/aerospacecomponents_mskg-ElectronBeamMachining-inst	Electron Beam Machining
+http://example.org/ontology/SC/aerospacecomponents_mskg-CenterlessGrinding-inst	Centerless Grinding
+http://example.org/ontology/SC/aerospacecomponents_mskg-CNCMilling-inst	CNC Milling
+http://example.org/ontology/SC/aerospacecomponents_mskg-SandBlasting-inst	Sand Blasting
+http://example.org/ontology/SC/aerospacecomponents_mskg-Shearing-inst	Shearing
+http://example.org/ontology/SC/aerospacecomponents_mskg-Turning-inst	Turning
+http://example.org/ontology/SC/aerospacecomponents_mskg-CNCTurning-inst	CNC Turning
+http://example.org/ontology/SC/aerospacecomponents_mskg-ChemicalMachining-inst	Chemical Machining
+http://example.org/ontology/SC/aerospacecomponents_mskg-Coating-inst	Coating
+http://example.org/ontology/SC/aerospacecomponents_mskg-Fabricating-inst	Fabricating
+http://example.org/ontology/SC/aerospacecomponents_mskg-CNCMachining-inst	CNC Machining
+http://example.org/ontology/SC/aerospacecomponents_mskg-PlasmaCutting-inst	Plasma Cutting
+http://example.org/ontology/SC/aerospacecomponents_mskg-DieCasting-inst	Die Casting
+http://example.org/ontology/SC/aerospacecomponents_mskg-Deburring-inst	Deburring
+http://example.org/ontology/SC/aerospacecomponents_mskg-ColdTreatment-inst	Cold Treatment
+http://example.org/ontology/SC/aerospacecomponents_mskg-Drilling-inst	Drilling
+http://example.org/ontology/SC/aerospacecomponents_mskg-Passivation-inst	Passivation
+http://example.org/ontology/SC/aerospacecomponents_mskg-GritBlasting-inst	Grit Blasting
+http://example.org/ontology/SC/aerospacecomponents_mskg-SilverPlating-inst	Silver Plating
+http://example.org/ontology/SC/aerospacecomponents_mskg-RubberInjectionMolding-inst	Rubber Injection Molding
+http://example.org/ontology/SC/aerospacecomponents_mskg-VacuumBrazing-inst	Vacuum Brazing
+http://example.org/ontology/SC/aerospacecomponents_mskg-VacuumHardening-inst	Vacuum Hardening
+http://example.org/ontology/SC/aerospacecomponents_mskg-LaserCutting-inst	Laser Cutting
+http://example.org/ontology/SC/aerospacecomponents_mskg-Milling-inst	Milling
+http://example.org/ontology/SC/aerospacecomponents_mskg-Anodizing-inst	Anodizing
+http://example.org/ontology/SC/aerospacecomponents_mskg-SpotWelding-inst	Spot Welding
+http://example.org/ontology/SC/aerospacecomponents_mskg-Slitting-inst	Slitting
+http://example.org/ontology/SC/aerospacecomponents_mskg-Boring-inst	Boring
+http://example.org/ontology/SC/aerospacecomponents_mskg-InductionBrazing-inst	Induction Brazing
+http://example.org/ontology/SC/aerospacecomponents_mskg-TubeBending-inst	Tube Bending
+http://example.org/ontology/SC/aerospacecomponents_mskg-EDM-inst	EDM
+http://example.org/ontology/SC/aerospacecomponents_mskg-Electroplating-inst	Electroplating
+http://example.org/ontology/SC/aerospacecomponents_mskg-ChemicalConversionCoating-inst	Chemical Conversion Coating
+http://example.org/ontology/SC/aerospacecomponents_mskg-TIGWelding-inst	TIG Welding
+http://example.org/ontology/SC/aerospacecomponents_mskg-Carburizing-inst	Carburizing
+http://example.org/ontology/SC/aerospacecomponents_mskg-CuttoLengthTubing-inst	Cut to Length Tubing
+http://example.org/ontology/SC/aerospacecomponents_mskg-AdhesiveBonding-inst	Adhesive Bonding
+http://example.org/ontology/SC/aerospacecomponents_mskg-LaserBeamWelding-inst	Laser Beam Welding
+http://example.org/ontology/SC/aerospacecomponents_mskg-MoldMaking-inst	Mold Making
+http://example.org/ontology/SC/aerospacecomponents_mskg-Painting-inst	Painting
+http://example.org/ontology/SC/aerospacecomponents_mskg-Grinding-inst	Grinding
+http://example.org/ontology/SC/aerospacecomponents_mskg-MIGWelding-inst	MIG Welding
+http://example.org/ontology/SC/aerospacecomponents_mskg-ShotPeening-inst	Shot Peening
+http://example.org/ontology/SC/aerospacecomponents_mskg-Joining-inst	Joining
+http://example.org/ontology/SC/aerospacecomponents_mskg-AdditiveManufacturing-inst	Additive Manufacturing
+http://example.org/ontology/SC/aerospacecomponents_mskg-PlasmaArcWelding-inst	Plasma Arc Welding
+http://example.org/ontology/SC/aerospacecomponents_mskg-ID-ODGrinding-inst	ID-OD Grinding
+http://example.org/ontology/SC/aerospacemanufacturing_mskg-Machining-inst	Machining
+http://example.org/ontology/SC/aerospacemanufacturing_mskg-CustomTubing-inst	Custom Tubing
+http://example.org/ontology/SC/alphaprecisionaerospace_mskg-CNCMachining-inst	CNC Machining
+http://example.org/ontology/SC/alphaprecisionaerospace_mskg-CNCTurning-inst	CNC Turning
+http://example.org/ontology/SC/alphaprecisionaerospace_mskg-CNCMilling-inst	CNC Milling
+http://example.org/ontology/SC/amtnw_mskg-Machining-inst	Machining
+http://example.org/ontology/SC/amtnw_mskg-CNCMachining-inst	CNC Machining
+http://example.org/ontology/SC/amtnw_mskg-Joining-inst	Joining
+http://example.org/ontology/SC/amtnw_mskg-Kitting-inst	Kitting
+http://example.org/ontology/SC/amtnw_mskg-Turning-inst	Turning
+http://example.org/ontology/SC/araero_mskg-CNCMachining-inst	CNC Machining
+http://example.org/ontology/SC/araero_mskg-AdditiveManufacturing-inst	Additive Manufacturing
+http://example.org/ontology/SC/araero_mskg-Machining-inst	Machining
+http://example.org/ontology/SC/ascentaerospace_mskg-AdditiveManufacturing-inst	Additive Manufacturing
+http://example.org/ontology/SC/ascentaerospace_mskg-Fabricating-inst	Fabricating
+http://example.org/ontology/SC/ascentaerospace_mskg-CNCMachining-inst	CNC Machining
+http://example.org/ontology/SC/ascentaerospace_mskg-Drilling-inst	Drilling
+http://example.org/ontology/SC/ascentaerospace_mskg-Machining-inst	Machining
+http://example.org/ontology/SC/ascentaerospace_mskg-Joining-inst	Joining
+http://example.org/ontology/SC/ascentaerospace_mskg-FiveAxisMachining-inst	Five Axis Machining
+http://example.org/ontology/SC/ascentaerospace_mskg-PlasmaCutting-inst	Plasma Cutting
+http://example.org/ontology/SC/atlanta-aerospace_mskg-WireHarnessAssembly-inst	Wire Harness Assembly
+http://example.org/ontology/SC/b-kmfg_dhs-GritBlasting-inst	Grit Blasting
+http://example.org/ontology/SC/b-kmfg_dhs-CNCTurning-inst	CNC Turning
+http://example.org/ontology/SC/b-kmfg_dhs-ShotPeening-inst	Shot Peening
+http://example.org/ontology/SC/b-kmfg_dhs-WaterjetCutting-inst	Waterjet Cutting
+http://example.org/ontology/SC/b-kmfg_dhs-Painting-inst	Painting
+http://example.org/ontology/SC/b-kmfg_dhs-Milling-inst	Milling
+http://example.org/ontology/SC/b-kmfg_dhs-ElectronBeamWelding-inst	Electron Beam Welding
+http://example.org/ontology/SC/b-kmfg_dhs-Joining-inst	Joining
+http://example.org/ontology/SC/b-kmfg_dhs-Fabricating-inst	Fabricating
+http://example.org/ontology/SC/b-kmfg_dhs-CNCMilling-inst	CNC Milling
+http://example.org/ontology/SC/b-kmfg_dhs-Honing-inst	Honing
+http://example.org/ontology/SC/b-kmfg_dhs-WireEDM-inst	Wire EDM
+http://example.org/ontology/SC/capeaerospace_mskg-Joining-inst	Joining
+http://example.org/ontology/SC/drtaerospace_mskg-CNCMachining-inst	CNC Machining
+http://example.org/ontology/SC/drtaerospace_mskg-SurfaceFinishing-inst	Surface Finishing
+http://example.org/ontology/SC/drtaerospace_mskg-EDM-inst	EDM
+http://example.org/ontology/SC/drtaerospace_mskg-WaterjetCutting-inst	Waterjet Cutting
+http://example.org/ontology/SC/drtaerospace_mskg-Grinding-inst	Grinding
+http://example.org/ontology/SC/drtaerospace_mskg-WireEDM-inst	Wire EDM
+http://example.org/ontology/SC/drtaerospace_mskg-SheetMetalProcessing-inst	Sheet Metal Processing
+http://example.org/ontology/SC/drtaerospace_mskg-Machining-inst	Machining
+http://example.org/ontology/SC/drtaerospace_mskg-AdditiveManufacturing-inst	Additive Manufacturing
+http://example.org/ontology/SC/drtaerospace_mskg-Fabricating-inst	Fabricating
+http://example.org/ontology/SC/drtaerospace_mskg-Honing-inst	Honing
+http://example.org/ontology/SC/howmet_dhs-Extruding-inst	Extruding
+http://example.org/ontology/SC/howmet_dhs-Casting-inst	Casting
+http://example.org/ontology/SC/howmet_dhs-Machining-inst	Machining
+http://example.org/ontology/SC/howmet_dhs-Forging-inst	Forging
+http://example.org/ontology/SC/hurlen-kenig_mskg-Forging-inst	Forging
+http://example.org/ontology/SC/hurlen-kenig_mskg-WaterjetCutting-inst	Waterjet Cutting
+http://example.org/ontology/SC/hurlen-kenig_mskg-Extruding-inst	Extruding
+http://example.org/ontology/SC/hurlen-kenig_mskg-DieCasting-inst	Die Casting
+http://example.org/ontology/SC/hurlen-kenig_mskg-Anodizing-inst	Anodizing
+http://example.org/ontology/SC/hurlen-kenig_mskg-Shearing-inst	Shearing
+http://example.org/ontology/SC/hurlen-kenig_mskg-Machining-inst	Machining
+http://example.org/ontology/SC/hurlen-kenig_mskg-Polishing-inst	Polishing
+http://example.org/ontology/SC/hurlen-kenig_mskg-HeatTreating-inst	Heat Treating
+http://example.org/ontology/SC/hurlen-kenig_mskg-ChemicalMachining-inst	Chemical Machining
+http://example.org/ontology/SC/hurlen-kenig_mskg-CenterlessGrinding-inst	Centerless Grinding
+http://example.org/ontology/SC/hurlen-kenig_mskg-Sawing-inst	Sawing
+http://example.org/ontology/SC/intrexcorp_dhs-FiveAxisMachining-inst	Five Axis Machining
+http://example.org/ontology/SC/intrexcorp_dhs-SwissMachining-inst	Swiss Machining
+http://example.org/ontology/SC/intrexcorp_dhs-Turning-inst	Turning
+http://example.org/ontology/SC/intrexcorp_dhs-CNCMilling-inst	CNC Milling
+http://example.org/ontology/SC/intrexcorp_dhs-CNCMachining-inst	CNC Machining
+http://example.org/ontology/SC/intrexcorp_dhs-ThinWallMachining-inst	Thin Wall Machining
+http://example.org/ontology/SC/intrexcorp_dhs-CNCTurning-inst	CNC Turning
+http://example.org/ontology/SC/kemcoaerospace_mskg-SheetMetalProcessing-inst	Sheet Metal Processing
+http://example.org/ontology/SC/kemcoaerospace_mskg-Machining-inst	Machining
+http://example.org/ontology/SC/kemcoaerospace_mskg-Kitting-inst	Kitting
+http://example.org/ontology/SC/leawichita_mskg-CNCMachining-inst	CNC Machining
+http://example.org/ontology/SC/leawichita_mskg-VacuumMolding-inst	Vacuum Molding
+http://example.org/ontology/SC/leawichita_mskg-Molding-inst	Molding
+http://example.org/ontology/SC/leawichita_mskg-FiveAxisMachining-inst	Five Axis Machining
+http://example.org/ontology/SC/lmiaerospace_dhs-Kitting-inst	Kitting
+http://example.org/ontology/SC/lmiaerospace_dhs-StretchForming-inst	Stretch Forming
+http://example.org/ontology/SC/lmiaerospace_dhs-Joining-inst	Joining
+http://example.org/ontology/SC/lmiaerospace_dhs-Machining-inst	Machining
+http://example.org/ontology/SC/ms-aero_mskg-WireHarnessAssembly-inst	Wire Harness Assembly
+http://example.org/ontology/SC/ms-aero_mskg-Fabricating-inst	Fabricating
+http://example.org/ontology/SC/ms-aero_mskg-Machining-inst	Machining
+http://example.org/ontology/SC/ms-aero_mskg-WaterjetCutting-inst	Waterjet Cutting
+http://example.org/ontology/SC/pacificaerospacecorp_mskg-VacuumAssistedResinTransferMolding-inst	Vacuum Assisted Resin Transfer Molding
+http://example.org/ontology/SC/pacificaerospacecorp_mskg-PlasmaCutting-inst	Plasma Cutting
+http://example.org/ontology/SC/pacificaerospacecorp_mskg-LaserCutting-inst	Laser Cutting
+http://example.org/ontology/SC/pacificaerospacecorp_mskg-FiveAxisMachining-inst	Five Axis Machining
+http://example.org/ontology/SC/pacificaerospacecorp_mskg-Joining-inst	Joining
+http://example.org/ontology/SC/pacmetaerospace_mskg-HeatTreating-inst	Heat Treating
+http://example.org/ontology/SC/pacmetaerospace_mskg-Forming-inst	Forming
+http://example.org/ontology/SC/pacmetaerospace_mskg-CNCMachining-inst	CNC Machining
+http://example.org/ontology/SC/pacmetaerospace_mskg-Stamping-inst	Stamping
+http://example.org/ontology/SC/pacmetaerospace_mskg-Joining-inst	Joining
+http://example.org/ontology/SC/pacmetaerospace_mskg-SurfaceFinishing-inst	Surface Finishing
+http://example.org/ontology/SC/precision-aerospace_dhs-MechanicalWelding-inst	Mechanical Welding
+http://example.org/ontology/SC/precision-aerospace_dhs-FiveAxisMachining-inst	Five Axis Machining
+http://example.org/ontology/SC/precision-aerospace_dhs-GasTungstenArcWelding-inst	Gas Tungsten Arc Welding
+http://example.org/ontology/SC/precision-aerospace_dhs-ChemicalProcessing-inst	Chemical Processing
+http://example.org/ontology/SC/precision-aerospace_dhs-CNCMachining-inst	CNC Machining
+http://example.org/ontology/SC/precision-aerospace_dhs-Machining-inst	Machining
+http://example.org/ontology/SC/precision-aerospace_dhs-EDM-inst	EDM
+http://example.org/ontology/SC/precision-aerospace_dhs-SwissMachining-inst	Swiss Machining
+http://example.org/ontology/SC/precision-aerospace_dhs-Stamping-inst	Stamping
+http://example.org/ontology/SC/precision-aerospace_dhs-SinkerEDM-inst	Sinker EDM
+http://example.org/ontology/SC/precision-aerospace_dhs-Passivation-inst	Passivation
+http://example.org/ontology/SC/precision-aerospace_dhs-WireEDM-inst	Wire EDM
+http://example.org/ontology/SC/prescottaerospace_dhs-Milling-inst	Milling
+http://example.org/ontology/SC/prescottaerospace_dhs-CNCMachining-inst	CNC Machining
+http://example.org/ontology/SC/prescottaerospace_dhs-Honing-inst	Honing
+http://example.org/ontology/SC/prescottaerospace_dhs-Turning-inst	Turning
+http://example.org/ontology/SC/prescottaerospace_dhs-WireEDM-inst	Wire EDM
+http://example.org/ontology/SC/prescottaerospace_dhs-UltrasonicCleaning-inst	Ultrasonic Cleaning
+http://example.org/ontology/SC/prescottaerospace_dhs-Deburring-inst	Deburring
+http://example.org/ontology/SC/prescottaerospace_dhs-CenterlessGrinding-inst	Centerless Grinding
+http://example.org/ontology/SC/ramec_mskg-CNCMachining-inst	CNC Machining
+http://example.org/ontology/SC/ramec_mskg-Machining-inst	Machining
+http://example.org/ontology/SC/rantech_mskg-SurfaceFinishing-inst	Surface Finishing
+http://example.org/ontology/SC/rantech_mskg-CNCMilling-inst	CNC Milling
+http://example.org/ontology/SC/rantech_mskg-LaserCutting-inst	Laser Cutting
+http://example.org/ontology/SC/rantech_mskg-WaterjetCutting-inst	Waterjet Cutting
+http://example.org/ontology/SC/rantech_mskg-FiveAxisMachining-inst	Five Axis Machining
+http://example.org/ontology/SC/rantech_mskg-CNCRouting-inst	CNC Routing
+http://example.org/ontology/SC/rantech_mskg-Forming-inst	Forming
+http://example.org/ontology/SC/rantech_mskg-CNCTurning-inst	CNC Turning
+http://example.org/ontology/SC/rantech_mskg-SheetMetalProcessing-inst	Sheet Metal Processing
+http://example.org/ontology/SC/rantech_mskg-Joining-inst	Joining
+http://example.org/ontology/SC/rantech_mskg-AdditiveManufacturing-inst	Additive Manufacturing
+http://example.org/ontology/SC/regentaerospace_dhs-Stamping-inst	Stamping
+http://example.org/ontology/SC/regentaerospace_dhs-InjectionMolding-inst	Injection Molding
+http://example.org/ontology/SC/regentaerospace_dhs-VacuumForming-inst	Vacuum Forming
+http://example.org/ontology/SC/son-aero_mskg-CNCMachining-inst	CNC Machining
+http://example.org/ontology/SC/son-aero_mskg-Milling-inst	Milling
+http://example.org/ontology/SC/son-aero_mskg-AdditiveManufacturing-inst	Additive Manufacturing
+http://example.org/ontology/SC/son-aero_mskg-InjectionMolding-inst	Injection Molding
+http://example.org/ontology/SC/son-aero_mskg-Turning-inst	Turning
+http://example.org/ontology/SC/son-aero_mskg-Machining-inst	Machining
+http://example.org/ontology/SC/son-aero_mskg-FiveAxisMachining-inst	Five Axis Machining
+http://example.org/ontology/SC/son-aero_mskg-CNCTurning-inst	CNC Turning
+http://example.org/ontology/SC/son-aero_mskg-CompressionMolding-inst	Compression Molding
+http://example.org/ontology/SC/son-aero_mskg-RubberInjectionMolding-inst	Rubber Injection Molding
+http://example.org/ontology/SC/son-aero_mskg-ToolMaking-inst	Tool Making
+http://example.org/ontology/SC/swanda_dhs-CNCMachining-inst	CNC Machining
+http://example.org/ontology/SC/swanda_dhs-Fabricating-inst	Fabricating
+http://example.org/ontology/SC/swanda_dhs-Machining-inst	Machining
+http://example.org/ontology/SC/swanda_dhs-Joining-inst	Joining
+http://example.org/ontology/SC/tjaerospace_mskg-CNCMachining-inst	CNC Machining
+http://example.org/ontology/SC/tjaerospace_mskg-CNCMilling-inst	CNC Milling
+http://example.org/ontology/SC/tjaerospace_mskg-Deburring-inst	Deburring
+http://example.org/ontology/SC/tjaerospace_mskg-Kitting-inst	Kitting
+http://example.org/ontology/SC/tjaerospace_mskg-UltrasonicCleaning-inst	Ultrasonic Cleaning
+http://example.org/ontology/SC/tjaerospace_mskg-CNCTurning-inst	CNC Turning
+http://example.org/ontology/SC/tjaerospace_mskg-SheetMetalProcessing-inst	Sheet Metal Processing
+http://example.org/ontology/SC/tjaerospace_mskg-Joining-inst	Joining
+http://example.org/ontology/SC/tjaerospace_mskg-AdditiveManufacturing-inst	Additive Manufacturing
+http://example.org/ontology/SC/tylaska_mskg-HeatTreating-inst	Heat Treating
+http://example.org/ontology/SC/tylaska_mskg-Fabricating-inst	Fabricating
+http://example.org/ontology/SC/tylaska_mskg-CNCMachining-inst	CNC Machining
+http://example.org/ontology/SC/tylaska_mskg-InvestmentCasting-inst	Investment Casting
+http://example.org/ontology/SC/tylaska_mskg-Anodizing-inst	Anodizing
+http://example.org/ontology/SC/unitedstarsaerospace_dhs-Joining-inst	Joining
+http://example.org/ontology/SC/unitedstarsaerospace_dhs-CNCTurning-inst	CNC Turning
+http://example.org/ontology/SC/unitedstarsaerospace_dhs-CNCMilling-inst	CNC Milling
+http://example.org/ontology/SC/unitedstarsaerospace_dhs-WaterjetCutting-inst	Waterjet Cutting
+http://example.org/ontology/SC/venturaaerospace_mskg-WireHarnessAssembly-inst	Wire Harness Assembly
+http://example.org/ontology/SC/vtaerospace_mskg-CNCTurning-inst	CNC Turning
+http://example.org/ontology/SC/vtaerospace_mskg-SheetMetalProcessing-inst	Sheet Metal Processing
+http://example.org/ontology/SC/vtaerospace_mskg-CNCMilling-inst	CNC Milling
+http://example.org/ontology/SC/vtaerospace_mskg-Joining-inst	Joining
+http://example.org/ontology/SC/vtaerospace_mskg-Fabricating-inst	Fabricating
+http://example.org/ontology/SC/weatherfordaerospace_dhs-Painting-inst	Painting
+http://example.org/ontology/SC/weatherfordaerospace_dhs-Fabricating-inst	Fabricating
+http://example.org/ontology/SC/weatherfordaerospace_dhs-Forming-inst	Forming
+http://example.org/ontology/SC/weatherfordaerospace_dhs-ShotPeening-inst	Shot Peening
+http://example.org/ontology/SC/weatherfordaerospace_dhs-RollForming-inst	Roll Forming
+http://example.org/ontology/SC/weatherfordaerospace_dhs-StressRelieving-inst	Stress Relieving
+http://example.org/ontology/SC/weatherfordaerospace_dhs-ChemicalConversionCoating-inst	Chemical Conversion Coating
+http://example.org/ontology/SC/weatherfordaerospace_dhs-Machining-inst	Machining
+http://example.org/ontology/SC/weatherfordaerospace_dhs-ChemicalMachining-inst	Chemical Machining
+http://example.org/ontology/SC/weatherfordaerospace_dhs-FiveAxisMachining-inst	Five Axis Machining
+http://example.org/ontology/SC/weatherfordaerospace_dhs-Anodizing-inst	Anodizing
+http://example.org/ontology/SC/atfaerospace_az-Turning-inst	Turning
+http://example.org/ontology/SC/atfaerospace_az-CNCMilling-inst	CNC Milling
+http://example.org/ontology/SC/atfaerospace_az-Joining-inst	Joining
+http://example.org/ontology/SC/atfaerospace_az-SpecializedMachining-inst	Specialized Machining
+http://example.org/ontology/SC/pilgrimaerospace_az-Rolling-inst	Rolling
+http://example.org/ontology/SC/pilgrimaerospace_az-Forging-inst	Forging
+http://example.org/ontology/SC/pilgrimaerospace_az-Drilling-inst	Drilling
+http://example.org/ontology/SC/aidc_az-Joining-inst	Joining
+http://example.org/ontology/SC/aidc_az-InjectionMolding-inst	Injection Molding
+http://example.org/ontology/SC/aidc_az-CNCMachining-inst	CNC Machining
+http://example.org/ontology/SC/aidc_az-DieCasting-inst	Die Casting
+http://example.org/ontology/SC/aerospacecontacts_az-WireBending-inst	Wire Bending
+http://example.org/ontology/SC/aerospacecontacts_az-DieCasting-inst	Die Casting
+http://example.org/ontology/SC/aerospacecontacts_az-TubeBending-inst	Tube Bending
+http://example.org/ontology/SC/aerospacecontacts_az-HeatTreating-inst	Heat Treating
+http://example.org/ontology/SC/aerospacecontacts_az-Machining-inst	Machining
+http://example.org/ontology/SC/aerospacecontacts_az-Passivation-inst	Passivation
+http://example.org/ontology/SC/aerospacecontacts_az-InjectionMolding-inst	Injection Molding
+http://example.org/ontology/SC/aerospacecontacts_az-Kitting-inst	Kitting
+http://example.org/ontology/SC/aerospacecontacts_az-Anodizing-inst	Anodizing
+http://example.org/ontology/SC/aerospacecontacts_az-Forming-inst	Forming
+http://example.org/ontology/SC/aerospacecontacts_az-CNCMachining-inst	CNC Machining
+http://example.org/ontology/SC/aerospacecontacts_az-Plating-inst	Plating
+http://example.org/ontology/SC/aerospacecontacts_az-Joining-inst	Joining
+http://example.org/ontology/SC/trsaero_az-HeatTreating-inst	Heat Treating
+http://example.org/ontology/SC/trsaero_az-ChemicalProcessing-inst	Chemical Processing
+http://example.org/ontology/SC/trsaero_az-Joining-inst	Joining
+http://example.org/ontology/SC/trsaero_az-Riveting-inst	Riveting
+http://example.org/ontology/SC/trsaero_az-Machining-inst	Machining
+http://example.org/ontology/SC/gulfstream_az-CNCMachining-inst	CNC Machining
+http://example.org/ontology/SC/radiusaerospace_az-VacuumBrazing-inst	Vacuum Brazing
+http://example.org/ontology/SC/radiusaerospace_az-Painting-inst	Painting
+http://example.org/ontology/SC/radiusaerospace_az-BulgeForming-inst	Bulge Forming
+http://example.org/ontology/SC/radiusaerospace_az-Joining-inst	Joining
+http://example.org/ontology/SC/radiusaerospace_az-ChemicalMachining-inst	Chemical Machining
+http://example.org/ontology/SC/radiusaerospace_az-Forming-inst	Forming
+http://example.org/ontology/SC/radiusaerospace_az-Grinding-inst	Grinding
+http://example.org/ontology/SC/radiusaerospace_az-Fabricating-inst	Fabricating
+http://example.org/ontology/SC/radiusaerospace_az-EDM-inst	EDM
+http://example.org/ontology/SC/radiusaerospace_az-StretchForming-inst	Stretch Forming
+http://example.org/ontology/SC/radiusaerospace_az-FiveAxisMachining-inst	Five Axis Machining
+http://example.org/ontology/SC/radiusaerospace_az-Anodizing-inst	Anodizing
+http://example.org/ontology/SC/radiusaerospace_az-Machining-inst	Machining
+http://example.org/ontology/SC/radiusaerospace_az-SinkerEDM-inst	Sinker EDM
+http://example.org/ontology/SC/rompec_az-ElectrolessNickelPlating-inst	Electroless Nickel Plating
+http://example.org/ontology/SC/rompec_az-UltrasonicCleaning-inst	Ultrasonic Cleaning
+http://example.org/ontology/SC/rompec_az-ChromePlating-inst	Chrome Plating
+http://example.org/ontology/SC/rompec_az-Bending-inst	Bending
+http://example.org/ontology/SC/rompec_az-Brazing-inst	Brazing
+http://example.org/ontology/SC/rompec_az-Polishing-inst	Polishing
+http://example.org/ontology/SC/rompec_az-CNCMilling-inst	CNC Milling
+http://example.org/ontology/SC/rompec_az-Honing-inst	Honing
+http://example.org/ontology/SC/rompec_az-SurfacePreparation-inst	Surface Preparation
+http://example.org/ontology/SC/rompec_az-VerticalMilling-inst	Vertical Milling
+http://example.org/ontology/SC/rompec_az-CNCMachining-inst	CNC Machining
+http://example.org/ontology/SC/rompec_az-CopperPlating-inst	Copper Plating
+http://example.org/ontology/SC/rompec_az-Grinding-inst	Grinding
+http://example.org/ontology/SC/rompec_az-Lapping-inst	Lapping
+http://example.org/ontology/SC/nsaero_az-GearHobbing-inst	Gear Hobbing
+http://example.org/ontology/SC/nsaero_az-CurvicGrinding-inst	Curvic Grinding
+http://example.org/ontology/SC/nsaero_az-Shaping-inst	Shaping
+http://example.org/ontology/SC/nsaero_az-CNCMilling-inst	CNC Milling
+http://example.org/ontology/SC/nsaero_az-Broaching-inst	Broaching
+http://example.org/ontology/SC/nsaero_az-Plating-inst	Plating
+http://example.org/ontology/SC/nsaero_az-Machining-inst	Machining
+http://example.org/ontology/SC/nsaero_az-ChemicalProcessing-inst	Chemical Processing
+http://example.org/ontology/SC/nsaero_az-Joining-inst	Joining
+http://example.org/ontology/SC/nsaero_az-HeatTreating-inst	Heat Treating
+http://example.org/ontology/SC/nsaero_az-LaserCutting-inst	Laser Cutting
+http://example.org/ontology/SC/nsaero_az-CNCMachining-inst	CNC Machining
+http://example.org/ontology/SC/magellan_az-Honing-inst	Honing
+http://example.org/ontology/SC/magellan_az-Casting-inst	Casting
+http://example.org/ontology/SC/magellan_az-VacuumBrazing-inst	Vacuum Brazing
+http://example.org/ontology/SC/magellan_az-Broaching-inst	Broaching
+http://example.org/ontology/SC/magellan_az-HeatTreating-inst	Heat Treating
+http://example.org/ontology/SC/magellan_az-Joining-inst	Joining
+http://example.org/ontology/SC/magellan_az-HoleMaking-inst	Hole Making
+http://example.org/ontology/SC/magellan_az-AdhesiveBonding-inst	Adhesive Bonding
+http://example.org/ontology/SC/magellan_az-SurfaceFinishing-inst	Surface Finishing
+http://example.org/ontology/SC/magellan_az-CNCMachining-inst	CNC Machining
+http://example.org/ontology/SC/magellan_az-ChemicalProcessing-inst	Chemical Processing
+http://example.org/ontology/SC/magellan_az-Brazing-inst	Brazing
+http://example.org/ontology/SC/magellan_az-ChromePlating-inst	Chrome Plating
+http://example.org/ontology/SC/magellan_az-CNCTurning-inst	CNC Turning
+http://example.org/ontology/SC/magellan_az-AdditiveManufacturing-inst	Additive Manufacturing
+http://example.org/ontology/SC/magellan_az-LaserCutting-inst	Laser Cutting
+http://example.org/ontology/SC/magellan_az-Anodizing-inst	Anodizing
+http://example.org/ontology/SC/magellan_az-Machining-inst	Machining
+http://example.org/ontology/SC/magellan_az-Grinding-inst	Grinding
+http://example.org/ontology/SC/magellan_az-SandCasting-inst	Sand Casting
+http://example.org/ontology/SC/magellan_az-EDM-inst	EDM
+http://example.org/ontology/SC/magellan_az-Kitting-inst	Kitting
+http://example.org/ontology/SC/magellan_az-GearHobbing-inst	Gear Hobbing
+http://example.org/ontology/SC/magellan_az-Coating-inst	Coating
+http://example.org/ontology/SC/magellan_az-FiveAxisMachining-inst	Five Axis Machining
+http://example.org/ontology/SC/spectrum-aero_az-CNCMachining-inst	CNC Machining
+http://example.org/ontology/SC/spectrum-aero_az-Machining-inst	Machining
+http://example.org/ontology/SC/spectrum-aero_az-Casting-inst	Casting
+http://example.org/ontology/SC/spectrum-aero_az-Joining-inst	Joining
+http://example.org/ontology/SC/freefallaerospace_az-Soldering-inst	Soldering
+http://example.org/ontology/SC/gh-aerospace_az-CNCMachining-inst	CNC Machining
+http://example.org/ontology/SC/gh-aerospace_az-SurfaceFinishing-inst	Surface Finishing
+http://example.org/ontology/SC/gh-aerospace_az-Grinding-inst	Grinding
+http://example.org/ontology/SC/gh-aerospace_az-Lapping-inst	Lapping
+http://example.org/ontology/SC/gh-aerospace_az-SheetMetalProcessing-inst	Sheet Metal Processing
+http://example.org/ontology/SC/gh-aerospace_az-Honing-inst	Honing
+http://example.org/ontology/SC/gh-aerospace_az-Joining-inst	Joining
+http://example.org/ontology/SC/a1pma_az-LaserCutting-inst	Laser Cutting
+http://example.org/ontology/SC/a1pma_az-Joining-inst	Joining
+http://example.org/ontology/SC/a1pma_az-MIGWelding-inst	MIG Welding
+http://example.org/ontology/SC/a1pma_az-RollForming-inst	Roll Forming
+http://example.org/ontology/SC/a1pma_az-TIGWelding-inst	TIG Welding
+http://example.org/ontology/SC/aps-az_az-Tapping-inst	Tapping
+http://example.org/ontology/SC/aps-az_az-Grinding-inst	Grinding
+http://example.org/ontology/SC/aps-az_az-Turning-inst	Turning
+http://example.org/ontology/SC/aps-az_az-Boring-inst	Boring
+http://example.org/ontology/SC/aps-az_az-Drilling-inst	Drilling
+http://example.org/ontology/SC/aps-az_az-Threading-inst	Threading
+http://example.org/ontology/SC/aps-az_az-CNCMachining-inst	CNC Machining
+http://example.org/ontology/SC/aps-az_az-Deburring-inst	Deburring
+http://example.org/ontology/SC/aps-az_az-Milling-inst	Milling
+http://example.org/ontology/SC/aps-az_az-Honing-inst	Honing
+http://example.org/ontology/SC/taeaerospace_d&b-Painting-inst	Painting
+http://example.org/ontology/SC/taeaerospace_d&b-Machining-inst	Machining
+http://example.org/ontology/SC/taskaero_d&b-Packing-inst	Packing
+http://example.org/ontology/SC/taskaero_d&b-Joining-inst	Joining
+http://example.org/ontology/SC/nmgaerospace_d&b-ShotPeening-inst	Shot Peening
+http://example.org/ontology/SC/nmgaerospace_d&b-HeatTreating-inst	Heat Treating
+http://example.org/ontology/SC/nmgaerospace_d&b-PowderCoating-inst	Powder Coating
+http://example.org/ontology/SC/nmgaerospace_d&b-Brazing-inst	Brazing
+http://example.org/ontology/SC/nmgaerospace_d&b-Fabricating-inst	Fabricating
+http://example.org/ontology/SC/nmgaerospace_d&b-TubeBending-inst	Tube Bending
+http://example.org/ontology/SC/nmgaerospace_d&b-Machining-inst	Machining
+http://example.org/ontology/SC/nmgaerospace_d&b-Joining-inst	Joining
+http://example.org/ontology/SC/nmgaerospace_d&b-Anodizing-inst	Anodizing
+http://example.org/ontology/SC/nmgaerospace_d&b-Painting-inst	Painting
+http://example.org/ontology/SC/pursuitaero_d&b-WireEDM-inst	Wire EDM
+http://example.org/ontology/SC/pursuitaero_d&b-UpsetForging-inst	Upset Forging
+http://example.org/ontology/SC/pursuitaero_d&b-Casting-inst	Casting
+http://example.org/ontology/SC/pursuitaero_d&b-Forging-inst	Forging
+http://example.org/ontology/SC/pursuitaero_d&b-HeatTreating-inst	Heat Treating
+http://example.org/ontology/SC/pursuitaero_d&b-CNCMachining-inst	CNC Machining
+http://example.org/ontology/SC/pursuitaero_d&b-EDM-inst	EDM
+http://example.org/ontology/SC/pursuitaero_d&b-ChemicalProcessing-inst	Chemical Processing
+http://example.org/ontology/SC/pursuitaero_d&b-SinkerEDM-inst	Sinker EDM
+http://example.org/ontology/SC/craneae_d&b-Machining-inst	Machining
+http://example.org/ontology/SC/advantageaero_d&b-Electropolishing-inst	Electropolishing
+http://example.org/ontology/SC/advantageaero_d&b-CNCMachining-inst	CNC Machining
+http://example.org/ontology/SC/aid-az_d&b-SandBlasting-inst	Sand Blasting
+http://example.org/ontology/SC/aid-az_d&b-WetPainting-inst	Wet Painting
+http://example.org/ontology/SC/aid-az_d&b-Casting-inst	Casting
+http://example.org/ontology/SC/aid-az_d&b-PowderCoating-inst	Powder Coating
+http://example.org/ontology/SC/aid-az_d&b-Passivation-inst	Passivation
+http://example.org/ontology/SC/aid-az_d&b-ChemicalConversionCoating-inst	Chemical Conversion Coating
+http://example.org/ontology/SC/aatcinc_d&b-AdditiveManufacturing-inst	Additive Manufacturing
+http://example.org/ontology/SC/aatcinc_d&b-HeatTreating-inst	Heat Treating
+http://example.org/ontology/SC/aatcinc_d&b-Machining-inst	Machining
+http://example.org/ontology/SC/aatcinc_d&b-InvestmentCasting-inst	Investment Casting
+http://example.org/ontology/SC/aatcinc_d&b-Casting-inst	Casting
+http://example.org/ontology/SC/aatcinc_d&b-CNCMachining-inst	CNC Machining
+http://example.org/ontology/SC/aatcinc_d&b-Joining-inst	Joining
+http://example.org/ontology/SC/aatcinc_d&b-InjectionMolding-inst	Injection Molding
+http://example.org/ontology/SC/barnesaero_d&b-CNCTurning-inst	CNC Turning
+http://example.org/ontology/SC/barnesaero_d&b-HorizontalMilling-inst	Horizontal Milling
+http://example.org/ontology/SC/barnesaero_d&b-CNCMachining-inst	CNC Machining
+http://example.org/ontology/SC/barnesaero_d&b-Honing-inst	Honing
+http://example.org/ontology/SC/barnesaero_d&b-CNCMilling-inst	CNC Milling
+http://example.org/ontology/SC/barnesaero_d&b-ElectronBeamWelding-inst	Electron Beam Welding
+http://example.org/ontology/SC/barnesaero_d&b-Turning-inst	Turning
+http://example.org/ontology/SC/barnesaero_d&b-ChemicalProcessing-inst	Chemical Processing
+http://example.org/ontology/SC/barnesaero_d&b-WireEDM-inst	Wire EDM
+http://example.org/ontology/SC/barnesaero_d&b-Drilling-inst	Drilling
+http://example.org/ontology/SC/barnesaero_d&b-ShotPeening-inst	Shot Peening
+http://example.org/ontology/SC/barnesaero_d&b-WaterjetCutting-inst	Waterjet Cutting
+http://example.org/ontology/SC/barnesaero_d&b-RollForming-inst	Roll Forming
+http://example.org/ontology/SC/barnesaero_d&b-Brazing-inst	Brazing
+http://example.org/ontology/SC/barnesaero_d&b-Punching-inst	Punching
+http://example.org/ontology/SC/barnesaero_d&b-CreepFeedGrinding-inst	Creep Feed Grinding
+http://example.org/ontology/SC/barnesaero_d&b-NickelPlating-inst	Nickel Plating
+http://example.org/ontology/SC/barnesaero_d&b-SinkerEDM-inst	Sinker EDM
+http://example.org/ontology/SC/barnesaero_d&b-Milling-inst	Milling
+http://example.org/ontology/SC/barnesaero_d&b-LaserCutting-inst	Laser Cutting
+http://example.org/ontology/SC/barnesaero_d&b-Joining-inst	Joining
+http://example.org/ontology/SC/barnesaero_d&b-Painting-inst	Painting
+http://example.org/ontology/SC/barnesaero_d&b-SevenAxisMachining-inst	Seven Axis Machining
+http://example.org/ontology/SC/barnesaero_d&b-Grinding-inst	Grinding
+http://example.org/ontology/SC/barnesaero_d&b-TIGWelding-inst	TIG Welding
+http://example.org/ontology/SC/barnesaero_d&b-DiffusionBonding-inst	Diffusion Bonding
+http://example.org/ontology/SC/barnesaero_d&b-Machining-inst	Machining
+http://example.org/ontology/SC/barnesaero_d&b-PlasmaSpraying-inst	Plasma Spraying
+http://example.org/ontology/SC/barnesaero_d&b-Lapping-inst	Lapping
+http://example.org/ontology/SC/barnesaero_d&b-FiveAxisMachining-inst	Five Axis Machining
+http://example.org/ontology/SC/barnesaero_d&b-VerticalMilling-inst	Vertical Milling
+http://example.org/ontology/SC/barnesaero_d&b-ThermalSprayCoating-inst	Thermal Spray Coating
+http://example.org/ontology/SC/barnesaero_d&b-VacuumBrazing-inst	Vacuum Brazing
+http://example.org/ontology/SC/barnesaero_d&b-Etching-inst	Etching
+http://example.org/ontology/SC/barnesaero_d&b-Fabricating-inst	Fabricating
+http://example.org/ontology/SC/barnesaero_d&b-EDM-inst	EDM
+http://example.org/ontology/SC/barnesaero_d&b-Kitting-inst	Kitting
+http://example.org/ontology/SC/sonicaerospace_d&b-CNCMachining-inst	CNC Machining
+Total rows output: 467

@@ -1,0 +1,6 @@
+manufacturer	label
+http://example.org/ontology/SC/101pipe_dhs-company-inst	101 Pipe & Casing, Inc.
+http://example.org/ontology/SC/coblaco_dhs-company-inst	Coblaco Services, Inc.
+http://example.org/ontology/SC/low-wind_az-company-inst	Low Wind LLC
+http://example.org/ontology/SC/suntech-power_d&b-company-inst	Wuxi Suntech Power Co., Ltd.
+Total rows output: 4

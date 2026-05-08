@@ -1,0 +1,3 @@
+city	cityLabel	numManufacturers
+http://example.org/ontology/SC/Phoenix-City	Phoenix	22
+Total rows output: 1

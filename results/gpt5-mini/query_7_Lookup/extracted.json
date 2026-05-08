@@ -1,0 +1,44 @@
+{
+  "clauses": [
+    {
+      "type": "spo",
+      "subject_hint": "sites",
+      "connective": "AND",
+      "relation_hint": "has postal address",
+      "object_hint": "contains 'Suite'"
+    },
+    {
+      "type": "spo",
+      "subject_hint": "sites",
+      "connective": "AND",
+      "relation_hint": "has ZIP code"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "NIST 800171",
+      "iri": "http://example.org/ontology/SC/NIST800171"
+    },
+    {
+      "label": "Zelux",
+      "iri": "http://example.org/ontology/SC/ZeluxProcessingCapability"
+    },
+    {
+      "label": "foodservice",
+      "iri": "http://example.org/ontology/SC/FoodIndustry"
+    },
+    {
+      "label": "Square Tubing",
+      "iri": "http://example.org/ontology/SC/SquareTubingCapability"
+    },
+    {
+      "label": "Zinc Alloy",
+      "iri": "http://example.org/ontology/SC/ZincAlloyProcessingCapability"
+    },
+    {
+      "label": "PPS",
+      "iri": "http://example.org/ontology/SC/PPSProcessingCapability"
+    }
+  ]
+}

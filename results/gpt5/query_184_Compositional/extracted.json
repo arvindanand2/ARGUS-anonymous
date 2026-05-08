@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "connective": "IMPLIED",
+      "type": "scope",
+      "filter": {
+        "op": "eq",
+        "value": "California",
+        "unit": "",
+        "min": null,
+        "max": null
+      },
+      "subject_hint": "companies",
+      "relation_hint": "located in"
+    },
+    {
+      "connective": "AND",
+      "type": "spo",
+      "filter": {
+        "op": "gte",
+        "value": 20,
+        "unit": "",
+        "min": null,
+        "max": null
+      },
+      "subject_hint": "companies",
+      "relation_hint": "has number of employees"
+    },
+    {
+      "object_hint": "name ends with \"ing\"",
+      "connective": "AND",
+      "type": "spo",
+      "filter": {
+        "op": "gte",
+        "value": 1,
+        "unit": "count",
+        "min": null,
+        "max": null
+      },
+      "subject_hint": "companies",
+      "relation_hint": "has process capability"
+    }
+  ],
+  "mapping": [
+    "Pattern filter 'name ends with \"ing\"' is represented as a free-text hint; schema lacks a text pattern operator."
+  ],
+  "relevant_iris": [
+    {
+      "label": "Professional",
+      "iri": "http://example.org/ontology/SC/Professional"
+    },
+    {
+      "label": "Quality",
+      "iri": "http://example.org/ontology/SC/QualityCertificate"
+    },
+    {
+      "label": "NADCAP",
+      "iri": "http://example.org/ontology/SC/NADCAP"
+    },
+    {
+      "label": "FDA 21 CFR Part 820",
+      "iri": "http://example.org/ontology/SC/FDA21CFRPart820"
+    },
+    {
+      "label": "HACCP",
+      "iri": "http://example.org/ontology/SC/HACCP"
+    },
+    {
+      "label": "ISO 9001",
+      "iri": "http://example.org/ontology/SC/ISO9001"
+    },
+    {
+      "label": "Occupational Health And Safety",
+      "iri": "http://example.org/ontology/SC/OccupationalHealthAndSafety"
+    },
+    {
+      "label": "Peen Forming",
+      "iri": "http://example.org/ontology/SC/FormingCapability"
+    },
+    {
+      "label": "ISO Quality",
+      "iri": "http://example.org/ontology/SC/ISOQualityCertificate"
+    }
+  ]
+}

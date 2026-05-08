@@ -1,0 +1,4 @@
+industry	industryLabel	numManufacturers
+http://example.org/ontology/SC/aerospace-inst	Aerospace	4407
+http://example.org/ontology/SC/aerospace-inst	aerospace	4407
+Total rows output: 2

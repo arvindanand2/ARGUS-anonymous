@@ -1,0 +1,197 @@
+cert	certLabel
+http://example.org/ontology/SC/accurateplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/advcosinc_dhs-ISO9001	ISO 9001
+http://example.org/ontology/SC/advcosinc_dhs-AS9100	AS 9100
+http://example.org/ontology/SC/akronporcelain_mskg-ISO9000	ISO 9000
+http://example.org/ontology/SC/akronporcelain_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/all-plastics_mskg-ISO13485	ISO 13485
+http://example.org/ontology/SC/alliedplastics_mskg-ISO14001	ISO 14001
+http://example.org/ontology/SC/alliedplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/appliedplastics_mskg-ISO13485	ISO 13485
+http://example.org/ontology/SC/atlas-plastics_mskg-ITAR	ITAR
+http://example.org/ontology/SC/atlas-plastics_mskg-ISO13485	ISO 13485
+http://example.org/ontology/SC/atlas-plastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/atrausa_mskg-IATF16949	IATF 16949
+http://example.org/ontology/SC/bamarplastics_mskg-AS9100	AS 9100
+http://example.org/ontology/SC/bamarplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/bamarplastics_mskg-ISO16949	ISO 16949
+http://example.org/ontology/SC/boedeker_mskg-ITAR	ITAR
+http://example.org/ontology/SC/boedeker_mskg-FDA	FDA
+http://example.org/ontology/SC/boedeker_mskg-FDA21CFRPart820	FDA 21 CFR Part 820
+http://example.org/ontology/SC/boedeker_mskg-ISO13485	ISO 13485
+http://example.org/ontology/SC/boedeker_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/bonarplastics_mskg-FDA	FDA
+http://example.org/ontology/SC/bonarplastics_mskg-ISOQuality	ISO Quality
+http://example.org/ontology/SC/canyonplastics_mskg-FDA21CFRPart820	FDA 21 CFR Part 820
+http://example.org/ontology/SC/canyonplastics_mskg-AS9100	AS 9100
+http://example.org/ontology/SC/canyonplastics_mskg-ISO13485	ISO 13485
+http://example.org/ontology/SC/canyonplastics_mskg-FDAGMP	FDA GMP
+http://example.org/ontology/SC/canyonplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/chemtechplastics_mskg-IATF16949	IATF 16949
+http://example.org/ontology/SC/chemtechplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/cmgplastics_mskg-FDA	FDA
+http://example.org/ontology/SC/cmgplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/cmiplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/craftedplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/crownplastics_mskg-FDA	FDA
+http://example.org/ontology/SC/crownplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/currierplastics_mskg-FDA	FDA
+http://example.org/ontology/SC/currierplastics_mskg-ISO13485	ISO 13485
+http://example.org/ontology/SC/customplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/customplasticsinc_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/damarplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/deluxeplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/dinesol_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/divplast_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/divplast_mskg-ITAR	ITAR
+http://example.org/ontology/SC/divplast_mskg-FDA	FDA
+http://example.org/ontology/SC/divplast_mskg-ISO13485	ISO 13485
+http://example.org/ontology/SC/dpnebraska_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/drugplastics_mskg-ISOQuality	ISO Quality
+http://example.org/ontology/SC/drugplastics_mskg-FDA	FDA
+http://example.org/ontology/SC/e-tplastics_mskg-FDA	FDA
+http://example.org/ontology/SC/eagle-plastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/ecommercialplastics_mskg-IATF16949	IATF 16949
+http://example.org/ontology/SC/ecommercialplastics_mskg-FDA	FDA
+http://example.org/ontology/SC/ecommercialplastics_mskg-FDAGMP	FDA GMP
+http://example.org/ontology/SC/ecommercialplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/emuplasticstx_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/engineeredplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/fluoropolymerproducts_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/gavcoplastics_mskg-ITAR	ITAR
+http://example.org/ontology/SC/gavcoplastics_mskg-AS9100	AS 9100
+http://example.org/ontology/SC/gavcoplastics_mskg-ISO13485	ISO 13485
+http://example.org/ontology/SC/gavcoplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/granitestateplastics_mskg-ISO13485	ISO 13485
+http://example.org/ontology/SC/greenfieldprecisionplastics_mskg-ISO14001	ISO 14001
+http://example.org/ontology/SC/greenfieldprecisionplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/hansenplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/harbor-plastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/heritage-plastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/hibco_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/hitech-plastics_mskg-FDA	FDA
+http://example.org/ontology/SC/hitech-plastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/hitech-plastics_mskg-AS9100	AS 9100
+http://example.org/ontology/SC/htiplastic_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/htiplastic_mskg-FDA21CFRPart820	FDA 21 CFR Part 820
+http://example.org/ontology/SC/htiplastic_mskg-ISO13485	ISO 13485
+http://example.org/ontology/SC/hubplastics_mskg-FDA	FDA
+http://example.org/ontology/SC/hubplastics_mskg-FDAGMP	FDA GMP
+http://example.org/ontology/SC/hudsonvalleyplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/innovative-plastics_mskg-ISOQuality	ISO Quality
+http://example.org/ontology/SC/innovative-plastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/intekplastics_dhs-ISOQuality	ISO Quality
+http://example.org/ontology/SC/intertechplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/intertechplastics_mskg-ISO13485	ISO 13485
+http://example.org/ontology/SC/ironwood_mskg-ITAR	ITAR
+http://example.org/ontology/SC/ironwood_mskg-IATF16949	IATF 16949
+http://example.org/ontology/SC/ironwood_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/jamestownplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/jamestownplastics_mskg-ISO13485	ISO 13485
+http://example.org/ontology/SC/jgplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/jgplastics_mskg-ITAR	ITAR
+http://example.org/ontology/SC/jgplastics_mskg-AS9100	AS 9100
+http://example.org/ontology/SC/jgplastics_mskg-ISO13485	ISO 13485
+http://example.org/ontology/SC/jgplastics_mskg-FDA	FDA
+http://example.org/ontology/SC/kal-plastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/lefkoplastics_mskg-IATF16949	IATF 16949
+http://example.org/ontology/SC/lefkoplastics_mskg-ISO14001	ISO 14001
+http://example.org/ontology/SC/lefkoplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/letourneauplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/lincoln-plastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/microtool-plastic_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/midamericaplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/minplastics_mskg-FDA	FDA
+http://example.org/ontology/SC/modernplastics_mskg-FDA	FDA
+http://example.org/ontology/SC/modernplastics_mskg-AS9120	AS 9120
+http://example.org/ontology/SC/modernplastics_mskg-AS9100	AS 9100
+http://example.org/ontology/SC/modernplastics_mskg-ISO13485	ISO 13485
+http://example.org/ontology/SC/modernplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/nbplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/nbplastics_mskg-ISO13485	ISO 13485
+http://example.org/ontology/SC/neodeshaplasticsinc_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/newplasticsplus_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/northlandplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/nubsplasticsinc_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/paarloplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/pappplastics_mskg-IATF16949	IATF 16949
+http://example.org/ontology/SC/pappplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/pappplastics_mskg-QS9000	QS 9000
+http://example.org/ontology/SC/pcpiplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/pdsplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/peninsulaplastics_mskg-IATF16949	IATF 16949
+http://example.org/ontology/SC/peninsulaplastics_mskg-ISO14001	ISO 14001
+http://example.org/ontology/SC/peninsulaplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/plasticsunlimited_mskg-AS9100	AS 9100
+http://example.org/ontology/SC/plasticsunlimited_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/pleiger_mskg-FDA	FDA
+http://example.org/ontology/SC/polyfabplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/premiertechnicalplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/qapinc_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/r-bplastics_dhs-ISO9001	ISO 9001
+http://example.org/ontology/SC/r-bplastics_dhs-AS9100	AS 9100
+http://example.org/ontology/SC/rdplast_mskg-AS9100	AS 9100
+http://example.org/ontology/SC/redlineplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/royalplastics_mskg-FDA	FDA
+http://example.org/ontology/SC/royalplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/sareplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/seawayplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/seawayplastics_mskg-ITAR	ITAR
+http://example.org/ontology/SC/seawayplastics_mskg-ISO13485	ISO 13485
+http://example.org/ontology/SC/seawayplastics_mskg-NADCAP	NADCAP
+http://example.org/ontology/SC/seawayplastics_mskg-FDA	FDA
+http://example.org/ontology/SC/seelyeplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/servicetoolandplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/sigmaplasticsgroup_mskg-FDA	FDA
+http://example.org/ontology/SC/sigmaplasticsgroup_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/sigmaplasticsgroup_mskg-KosherApproved	Kosher Approved
+http://example.org/ontology/SC/silganplastics_mskg-FDA	FDA
+http://example.org/ontology/SC/specialtyplasticsonline_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/spencerplastics_mskg-IATF16949	IATF 16949
+http://example.org/ontology/SC/spencerplastics_mskg-ISO14001	ISO 14001
+http://example.org/ontology/SC/starplastics_mskg-IATF16949	IATF 16949
+http://example.org/ontology/SC/starplastics_mskg-ISO14001	ISO 14001
+http://example.org/ontology/SC/starplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/stratusplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/stratusplastics_mskg-IATF16949	IATF 16949
+http://example.org/ontology/SC/taborplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/team1plastics_mskg-ISO16949	ISO 16949
+http://example.org/ontology/SC/team1plastics_mskg-IATF16949	IATF 16949
+http://example.org/ontology/SC/team1plastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/tessy_mskg-FDA	FDA
+http://example.org/ontology/SC/tessy_mskg-ISO14001	ISO 14001
+http://example.org/ontology/SC/tessy_mskg-FDA21CFRPart820	FDA 21 CFR Part 820
+http://example.org/ontology/SC/tessy_mskg-ISO13485	ISO 13485
+http://example.org/ontology/SC/threerplastics_mskg-ITAR	ITAR
+http://example.org/ontology/SC/threerplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/tramecplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/trimack_mskg-NADCAP	NADCAP
+http://example.org/ontology/SC/trimack_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/trimack_mskg-AS9100	AS 9100
+http://example.org/ontology/SC/tristateplastics_mskg-ISOQuality	ISO Quality
+http://example.org/ontology/SC/tristateplastics_mskg-FDA	FDA
+http://example.org/ontology/SC/tru-formplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/tru-formplastics_mskg-AS9100	AS 9100
+http://example.org/ontology/SC/tstar_mskg-FDA	FDA
+http://example.org/ontology/SC/tstar_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/vanderveerplastics_mskg-ITAR	ITAR
+http://example.org/ontology/SC/vanderveerplastics_mskg-AS9100	AS 9100
+http://example.org/ontology/SC/visionplastics_mskg-ITAR	ITAR
+http://example.org/ontology/SC/visionplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/vitalplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/voltplastics_dhs-ISO9001	ISO 9001
+http://example.org/ontology/SC/wesconplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/westlakeplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/westlakeplastics_mskg-FDA	FDA
+http://example.org/ontology/SC/westlakeplastics_mskg-ISO13485	ISO 13485
+http://example.org/ontology/SC/woodlandplastics_mskg-ISO9001	ISO 9001
+http://example.org/ontology/SC/swpaz_az-ISO9001	ISO 9001
+http://example.org/ontology/SC/plasticsplus_d&b-FDA	FDA
+http://example.org/ontology/SC/plasticsplus_d&b-ISO13485	ISO 13485
+http://example.org/ontology/SC/plasticsplus_d&b-FDAGMP	FDA GMP
+http://example.org/ontology/SC/plasticsplus_d&b-ISO9001	ISO 9001
+http://example.org/ontology/SC/ensoplastics_d&b-FDA	FDA
+http://example.org/ontology/SC/empireplasticsinc_d&b-ITAR	ITAR
+http://example.org/ontology/SC/empireplasticsinc_d&b-AS9100	AS 9100
+http://example.org/ontology/SC/dpcpipe_d&b-BABA	BABA
+Total rows output: 195

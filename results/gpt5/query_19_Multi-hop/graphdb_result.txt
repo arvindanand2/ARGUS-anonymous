@@ -1,0 +1,3 @@
+latitude	longitude
+41.9181524	-87.9906751
+Total rows output: 1

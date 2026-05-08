@@ -1,0 +1,83 @@
+{
+  "clauses": [
+    {
+      "connective": "AND",
+      "type": "spo",
+      "enum_values": [
+        "Urethane",
+        "Stainless Steel",
+        "Iron",
+        "Bronze"
+      ],
+      "subject_hint": "manufacturers",
+      "relation_hint": "has material capability"
+    },
+    {
+      "connective": "IMPLIED",
+      "type": "modifier",
+      "filter": {
+        "op": "eq",
+        "value": 0,
+        "unit": "",
+        "min": null,
+        "max": null
+      },
+      "modifier": {
+        "kind": "limit",
+        "k": null,
+        "by": null
+      },
+      "enum_values": [
+        "Urethane",
+        "Stainless Steel",
+        "Iron",
+        "Bronze"
+      ],
+      "subject_hint": "manufacturers",
+      "relation_hint": "number of distinct materials outside set"
+    }
+  ],
+  "mapping": [],
+  "relevant_iris": [
+    {
+      "label": "Stainless Steel",
+      "iri": "http://example.org/ontology/SC/StainlessSteelProcessingCapability"
+    },
+    {
+      "label": "Urethane",
+      "iri": "http://example.org/ontology/SC/UrethaneProcessingCapability"
+    },
+    {
+      "label": "Super Alloy",
+      "iri": "http://example.org/ontology/SC/SuperAlloyProcessingCapability"
+    },
+    {
+      "label": "Alloy Steel",
+      "iri": "http://example.org/ontology/SC/AlloySteelProcessingCapability"
+    },
+    {
+      "label": "Cast Steel",
+      "iri": "http://example.org/ontology/SC/CastSteelProcessingCapability"
+    },
+    {
+      "label": "Low Alloy Steel Lead",
+      "iri": "http://example.org/ontology/SC/LowAlloySteelLeadProcessingCapability"
+    },
+    {
+      "label": "Inconel",
+      "iri": "http://example.org/ontology/SC/InconelProcessingCapability"
+    },
+    {
+      "label": "ASME",
+      "iri": "http://example.org/ontology/SC/ASME"
+    },
+    {
+      "label": "Steel",
+      "iri": "http://example.org/ontology/SC/SteelProcessingCapability"
+    },
+    {
+      "label": "Brass",
+      "iri": "http://example.org/ontology/SC/BrassProcessingCapability"
+    }
+  ]
+}

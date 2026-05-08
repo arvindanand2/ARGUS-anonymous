@@ -1,0 +1,235 @@
+@base <http://example.org/ontology/SC/> .
+@prefix iof-core: <https://spec.industrialontologies.org/ontology/core/Core/> .
+@prefix iof-scro: <https://spec.industrialontologies.org/ontology/supplychain/SupplyChain/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sdk: <http://example.org/ontology/SC/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Anonymized sample instance data (3 manufacturers).
+# All identifiers, labels, addresses, coordinates, web addresses,
+# and descriptions are synthetic and do not correspond to any real entity.
+
+sdk:company-a-inst a iof-core:Manufacturer ;
+    rdfs:label "Company A" ;
+    sdk:hasMaterialCapability sdk:company-a-Steel-inst,
+        sdk:company-a-Aluminum-inst ;
+    sdk:hasNumberOfEmployees "100"^^xsd:string ;
+    sdk:hasPrimaryNAICSClassifier sdk:naics-000001-inst ;
+    sdk:hasProcessCapability sdk:company-a-Coating-inst,
+        sdk:company-a-Machining-inst ;
+    sdk:hasWebAddress sdk:WebAddress-company-a-inst ;
+    sdk:manufactures sdk:Product-A1-product,
+        sdk:Product-A2-product ;
+    sdk:organizationLocatedIn sdk:company-a-site-00000 ;
+    sdk:suppliesToIndustry sdk:Industry-Alpha-inst,
+        sdk:Industry-Beta-inst ;
+    iof-core:describedBy sdk:company-a-description .
+
+sdk:company-b-inst a iof-core:Manufacturer ;
+    rdfs:label "Company B" ;
+    sdk:hasCertificate sdk:company-b-ISO-9001 ;
+    sdk:hasMaterialCapability sdk:company-b-Plastic-inst,
+        sdk:company-b-Polyethylene-inst ;
+    sdk:hasNumberOfEmployees "100"^^xsd:string ;
+    sdk:hasPrimaryNAICSClassifier sdk:naics-000002-inst ;
+    sdk:hasProcessCapability sdk:company-b-Extruding-inst,
+        sdk:company-b-Injection-Molding-inst ;
+    sdk:hasWebAddress sdk:WebAddress-company-b-inst ;
+    sdk:manufactures sdk:Product-B1-product,
+        sdk:Product-B2-product ;
+    sdk:organizationLocatedIn sdk:company-b-site-00000 ;
+    sdk:suppliesToIndustry sdk:Industry-Gamma-inst ;
+    iof-core:describedBy sdk:company-b-description .
+
+sdk:company-c-inst a iof-core:Manufacturer ;
+    rdfs:label "Company C" ;
+    sdk:hasMaterialCapability sdk:company-c-Aluminum-inst,
+        sdk:company-c-Steel-inst ;
+    sdk:hasNumberOfEmployees "100"^^xsd:string ;
+    sdk:hasOwnershipStatusClassifier sdk:Small-Disadvantaged-Business-inst ;
+    sdk:hasPrimaryNAICSClassifier sdk:naics-000003-inst ;
+    sdk:hasProcessCapability sdk:company-c-Welding-inst,
+        sdk:company-c-Coating-inst ;
+    sdk:hasWebAddress sdk:WebAddress-company-c-inst ;
+    sdk:manufactures sdk:Product-C1-product,
+        sdk:Product-C2-product ;
+    sdk:organizationLocatedIn sdk:company-c-site-00000 ;
+    sdk:suppliesToIndustry sdk:Industry-Alpha-inst,
+        sdk:Industry-Gamma-inst ;
+    iof-core:describedBy sdk:company-c-description .
+
+# --- Process capabilities ---
+
+sdk:company-a-Coating-inst a sdk:CoatingCapability ;
+    rdfs:label "Coating" .
+
+sdk:company-a-Machining-inst a sdk:MachiningCapability ;
+    rdfs:label "Machining" .
+
+sdk:company-b-Extruding-inst a sdk:ExtrudingCapability ;
+    rdfs:label "Extruding" .
+
+sdk:company-b-Injection-Molding-inst a sdk:InjectionMoldingCapability ;
+    rdfs:label "Injection Molding" .
+
+sdk:company-c-Welding-inst a sdk:MigWeldingCapability ;
+    rdfs:label "MIG Welding" .
+
+sdk:company-c-Coating-inst a sdk:CoatingCapability ;
+    rdfs:label "Coating" .
+
+# --- Material capabilities ---
+
+sdk:company-a-Steel-inst a sdk:SteelProcessingCapability ;
+    rdfs:label "Steel" .
+
+sdk:company-a-Aluminum-inst a sdk:AluminumProcessingCapability ;
+    rdfs:label "Aluminum" .
+
+sdk:company-b-Plastic-inst a sdk:PlasticProcessingCapability ;
+    rdfs:label "Plastic" .
+
+sdk:company-b-Polyethylene-inst a sdk:PolyethyleneProcessingCapability ;
+    rdfs:label "Polyethylene" .
+
+sdk:company-c-Aluminum-inst a sdk:AluminumProcessingCapability ;
+    rdfs:label "Aluminum" .
+
+sdk:company-c-Steel-inst a sdk:SteelProcessingCapability ;
+    rdfs:label "Steel" .
+
+# --- Sites and addresses ---
+
+sdk:company-a-site-00000 a sdk:GeospatialLocation ;
+    sdk:hasPostalAddress sdk:company-a-site-00000-postal-address ;
+    sdk:hasSpatialCoordinates sdk:company-a-site-00000-coordinates ;
+    sdk:hasZIPcode sdk:company-a-site-00000-zip ;
+    sdk:locatedInCity <https://datacommons.org/place/geoId/0000000> .
+
+sdk:company-a-site-00000-coordinates a sdk:TwoDimensionalCartesianSpatialCoordinateDatum ;
+    sdk:hasLatitudeValue "0.0" ;
+    sdk:hasLongitudeValue "0.0" .
+
+sdk:company-a-site-00000-postal-address a sdk:PostalAddress ;
+    iof-scro:hasTextValue "0 Anonymized Street" .
+
+sdk:company-a-site-00000-zip a sdk:USPostalCode ;
+    sdk:hasIntegerValue "11111"^^xsd:string .
+
+sdk:company-b-site-00000 a sdk:GeospatialLocation ;
+    sdk:hasPostalAddress sdk:company-b-site-00000-postal-address ;
+    sdk:hasSpatialCoordinates sdk:company-b-site-00000-coordinates ;
+    sdk:hasZIPcode sdk:company-b-site-00000-zip ;
+    sdk:locatedInCity <https://datacommons.org/place/geoId/0000000> .
+
+sdk:company-b-site-00000-coordinates a sdk:TwoDimensionalCartesianSpatialCoordinateDatum ;
+    sdk:hasLatitudeValue "0.0" ;
+    sdk:hasLongitudeValue "0.0" .
+
+sdk:company-b-site-00000-postal-address a sdk:PostalAddress ;
+    iof-scro:hasTextValue "0 Anonymized Street" .
+
+sdk:company-b-site-00000-zip a sdk:USPostalCode ;
+    sdk:hasIntegerValue "11111"^^xsd:string .
+
+sdk:company-c-site-00000 a sdk:GeospatialLocation ;
+    sdk:hasPostalAddress sdk:company-c-site-00000-postal-address ;
+    sdk:hasSpatialCoordinates sdk:company-c-site-00000-coordinates ;
+    sdk:hasZIPcode sdk:company-c-site-00000-zip ;
+    sdk:locatedInCity <https://datacommons.org/place/geoId/0000000> .
+
+sdk:company-c-site-00000-coordinates a sdk:TwoDimensionalCartesianSpatialCoordinateDatum ;
+    sdk:hasLatitudeValue "0.0" ;
+    sdk:hasLongitudeValue "0.0" .
+
+sdk:company-c-site-00000-postal-address a sdk:PostalAddress ;
+    iof-scro:hasTextValue "0 Anonymized Street" .
+
+sdk:company-c-site-00000-zip a sdk:USPostalCode ;
+    sdk:hasIntegerValue "11111"^^xsd:string .
+
+# --- Web addresses ---
+
+sdk:WebAddress-company-a-inst a sdk:WebAddress ;
+    rdfs:label "https://www.example.com/a" .
+
+sdk:WebAddress-company-b-inst a sdk:WebAddress ;
+    rdfs:label "https://www.example.com/b" .
+
+sdk:WebAddress-company-c-inst a sdk:WebAddress ;
+    rdfs:label "https://www.example.com/c" .
+
+# --- Certificates ---
+
+sdk:company-b-ISO-9001 a sdk:ISO-9001 ;
+    rdfs:label "ISO 9001" .
+
+# --- Business descriptions (synthetic) ---
+
+sdk:company-a-description a sdk:BusinessDescription ;
+    iof-scro:hasTextValue "Anonymized manufacturer description for Company A." .
+
+sdk:company-b-description a sdk:BusinessDescription ;
+    iof-scro:hasTextValue "Anonymized manufacturer description for Company B." .
+
+sdk:company-c-description a sdk:BusinessDescription ;
+    iof-scro:hasTextValue "Anonymized manufacturer description for Company C." .
+
+# --- Industries ---
+
+sdk:Industry-Alpha-inst a sdk:AutomotiveIndustry ;
+    rdfs:label "Industry Alpha" .
+
+sdk:Industry-Beta-inst a sdk:UtilitiesIndustry ;
+    rdfs:label "Industry Beta" .
+
+sdk:Industry-Gamma-inst a sdk:ConsumerGoodsIndustry ;
+    rdfs:label "Industry Gamma" .
+
+# --- Products ---
+
+sdk:Product-A1-product a iof-core:MaterialProduct ;
+    rdfs:label "Product A1" .
+
+sdk:Product-A2-product a iof-core:MaterialProduct ;
+    rdfs:label "Product A2" .
+
+sdk:Product-B1-product a iof-core:MaterialProduct ;
+    rdfs:label "Product B1" .
+
+sdk:Product-B2-product a iof-core:MaterialProduct ;
+    rdfs:label "Product B2" .
+
+sdk:Product-C1-product a iof-core:MaterialProduct ;
+    rdfs:label "Product C1" .
+
+sdk:Product-C2-product a iof-core:MaterialProduct ;
+    rdfs:label "Product C2" .
+
+# --- Ownership status ---
+
+sdk:Small-Disadvantaged-Business-inst a sdk:SmallDisadvantagedBusinessBusinessStatus ;
+    rdfs:label "Small Disadvantaged Business" .
+
+# --- NAICS classifiers (anonymized) ---
+
+sdk:naics-000001-inst a sdk:NAICS000001 ;
+    sdk:hasNAICSCodeValue "000001"^^xsd:string ;
+    sdk:hasNAICSTextValue "Anonymized NAICS Industry 1" .
+
+sdk:naics-000002-inst a sdk:NAICS000002 ;
+    sdk:hasNAICSCodeValue "000002"^^xsd:string ;
+    sdk:hasNAICSTextValue "Anonymized NAICS Industry 2" .
+
+sdk:naics-000003-inst a sdk:NAICS000003 ;
+    sdk:hasNAICSCodeValue "000003"^^xsd:string ;
+    sdk:hasNAICSTextValue "Anonymized NAICS Industry 3" .
+
+# --- Geography (anonymized via zero geoIds) ---
+
+<https://datacommons.org/place/geoId/0000000> a sdk:City ;
+    rdfs:label "Anonymized City" ;
+    sdk:locatedInState <https://datacommons.org/place/geoId/00> .
+
+<https://datacommons.org/place/geoId/00> a sdk:State ;
+    rdfs:label "Anonymized State" .
